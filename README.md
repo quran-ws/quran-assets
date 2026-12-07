@@ -4,9 +4,6 @@
 
 **A library of Mushaf visual elements, including surah headers, page frames, and ayah markers, sourced from printed Mushafs and Arabic fonts and provided as recolourable SVGs.**
 
-<a href="https://quran.ws/blocks/quran-assets"><img alt="See it work" src="https://img.shields.io/badge/See_it_work-15705D?style=for-the-badge&labelColor=102F29"></a>
-<a href="https://quran.ws/docs/reference/quran-assets"><img alt="Documentation" src="https://img.shields.io/badge/Documentation-102F29?style=for-the-badge&labelColor=102F29"></a>
-
 </div>
 
 Use it when designing a Quran application or website and you need ready-made Mushaf-style visual elements instead of recreating them yourself.
@@ -22,22 +19,11 @@ Use it when designing a Quran application or website and you need ready-made Mus
 | **Licence** | 40 of 47 font markers OFL-1.1 · scan assets by permission of the King Fahd Complex, not for printing |
 
 > [!NOTE]
-> Every asset carries its own licence and status in `catalog.json`. 40 of the 47 font markers are OFL-1.1 and confirmed; the 24 scan-derived ornaments are tracings of mushafs printed by the King Fahd Glorious Qur'an Printing Complex, which permits reuse and republication for any purpose other than printing. [The full position](https://quran.ws/docs/reference/licensing).
+> Every asset carries its own licence and status in `catalog.json`. 40 of the 47 font markers are OFL-1.1 and confirmed; the 24 scan-derived ornaments are tracings of mushafs printed by the King Fahd Glorious Qur'an Printing Complex, which permits reuse and republication for any purpose other than printing. [The full position](https://github.com/quran-ws/docs/blob/main/content/en/licensing.md).
 
 ```sh
 # not published yet — read from assets/ in the repository
 ```
-
-## Where the documentation is
-
-Everything about using it lives on the site. This repository is the source.
-
-| | |
-|---|---|
-| **Overview and demo** | [quran.ws/blocks/quran-assets](https://quran.ws/blocks/quran-assets) |
-| **Reference** | [quran.ws/docs/reference/quran-assets](https://quran.ws/docs/reference/quran-assets) |
-| **Use markers, frames and ornaments** | [quran.ws/docs/build/assets](https://quran.ws/docs/build/assets) |
-| **Licensing in full** | [quran.ws/docs/reference/licensing](https://quran.ws/docs/reference/licensing) |
 
 ## What is in here
 
