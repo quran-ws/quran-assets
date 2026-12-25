@@ -8,7 +8,9 @@
     "generated",
     "schema",
     "count",
-    "assets"
+    "assets",
+    "label_sets",
+    "label_layouts"
   ],
   "properties": {
     "generated": {
@@ -26,6 +28,19 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/asset"
+      }
+    },
+    "label_sets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/label_set"
+      }
+    },
+    "label_layouts": {
+      "type": "object",
+      "description": "Where each mushaf edition puts its labels, measured on its pages, in printed points.",
+      "additionalProperties": {
+        "$ref": "#/$defs/label_layout"
       }
     }
   },
@@ -121,7 +136,7 @@
             "properties": {
               "name": {
                 "type": "string",
-                "pattern": "^(slot|line|ink|c[0-9]+)$"
+                "pattern": "^(slot|line|ink|[cs][0-9]+)$"
               },
               "hex": {
                 "type": "string",
@@ -129,6 +144,10 @@
               },
               "stroke": {
                 "const": true
+              },
+              "shade": {
+                "const": true,
+                "description": "A gradient. The hex is its strongest colour."
               }
             }
           }
@@ -161,6 +180,8 @@
               "role": {
                 "enum": [
                   "surah-name",
+                  "juz-name",
+                  "page-number",
                   "text-area",
                   "ayah-number"
                 ]
@@ -243,14 +264,18 @@
         "slices": {
           "type": "object",
           "additionalProperties": false,
+          "description": "The pieces of a page frame, in drawing units. See docs/CONVENTIONS.md, Page frame slices.",
           "required": [
             "files",
-            "corner",
+            "scale",
+            "axis",
             "repeat",
-            "corner_mode",
-            "reconstruction_iou"
+            "cut",
+            "outset",
+            "inset",
+            "printed",
+            "solid"
           ],
-          "description": "9-slice pieces of a page frame, in frame units (100 = frame height). Absent when the border does not tile.",
           "properties": {
             "files": {
               "type": "object",
@@ -259,56 +284,230 @@
               },
               "required": [
                 "corner",
-                "edge-h",
-                "edge-v"
+                "joint",
+                "edge"
               ]
             },
-            "corner": {
-              "type": "object",
-              "required": [
-                "w",
-                "h"
-              ],
-              "additionalProperties": false,
-              "properties": {
-                "w": {
-                  "type": "number",
-                  "exclusiveMinimum": 0
-                },
-                "h": {
-                  "type": "number",
-                  "exclusiveMinimum": 0
-                }
-              }
+            "scale": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "One drawing unit in the units of the finished file."
+            },
+            "axis": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "From the corner of the outer line to the first flower."
             },
             "repeat": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "From flower to flower."
+            },
+            "repeat_short": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "The same for edge-short."
+            },
+            "cut": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Reach of the joint to both sides of a flower."
+            },
+            "outset": {
+              "type": "number",
+              "minimum": 0,
+              "description": "How far the artwork stands out over the outer line."
+            },
+            "inset": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "From the outer line to the inner edge of the innermost rule."
+            },
+            "printed": {
               "type": "object",
-              "required": [
-                "h",
-                "v"
-              ],
               "additionalProperties": false,
+              "required": [
+                "top",
+                "side",
+                "bottom"
+              ],
               "properties": {
-                "h": {
+                "top": {
+                  "oneOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "oneOf": [
+                          {
+                            "enum": [
+                              "edge",
+                              "edge-short"
+                            ]
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "plaque"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "plaque": {
+                                "type": "number",
+                                "exclusiveMinimum": 0
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "side": {
+                  "oneOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "oneOf": [
+                          {
+                            "enum": [
+                              "edge",
+                              "edge-short"
+                            ]
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "plaque"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "plaque": {
+                                "type": "number",
+                                "exclusiveMinimum": 0
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "bottom": {
+                  "oneOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "oneOf": [
+                          {
+                            "enum": [
+                              "edge",
+                              "edge-short"
+                            ]
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "plaque"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "plaque": {
+                                "type": "number",
+                                "exclusiveMinimum": 0
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "plaque": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "end",
+                "least",
+                "name",
+                "number",
+                "text",
+                "outset"
+              ],
+              "description": "Places for labels inside the border.",
+              "properties": {
+                "end": {
                   "type": "number",
                   "exclusiveMinimum": 0
                 },
-                "v": {
+                "least": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "name": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "description": "Printed length for a name."
+                },
+                "number": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "description": "Printed length for the page number."
+                },
+                "text": {
+                  "type": "array",
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "outset": {
                   "type": "number",
                   "exclusiveMinimum": 0
                 }
               }
             },
-            "corner_mode": {
-              "enum": [
-                "mirror",
-                "rotate"
-              ]
-            },
-            "reconstruction_iou": {
-              "type": "number",
-              "minimum": 0,
-              "maximum": 1
+            "solid": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "line",
+                "mono"
+              ],
+              "description": "The layers (data-layer) that are filled, next to the pen lines, in the one-colour variants.",
+              "properties": {
+                "line": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "mono": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
             }
           }
         },
@@ -345,6 +544,10 @@
               "pattern": "^U\\+[0-9A-F]{4,6}$"
             }
           }
+        },
+        "label_layout": {
+          "type": "string",
+          "description": "Page frames: the entry of label_layouts whose running heads and page number go with the border."
         }
       }
     },
@@ -357,6 +560,7 @@
         "kind": {
           "enum": [
             "mushaf-scan",
+            "mushaf-vector",
             "font"
           ]
         },
@@ -365,7 +569,10 @@
           "pattern": "^[0-9a-f]{64}$"
         },
         "url": {
-          "type": "string",
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "uri"
         },
         "url_mirror": {
@@ -453,6 +660,24 @@
         },
         "extracted": {
           "type": "string"
+        },
+        "use": {
+          "enum": [
+            "drawing",
+            "layout"
+          ],
+          "description": "What a second print was used for."
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "pages_read": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "url_template": {
+          "type": "string"
         }
       },
       "allOf": [
@@ -501,6 +726,100 @@
     "path": {
       "type": "string",
       "pattern": "^(assets|dist)/[^\\\\ ]+$"
+    },
+    "label_set": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "style",
+        "lineage",
+        "units",
+        "riwayah",
+        "index",
+        "count",
+        "kinds",
+        "sources",
+        "license"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z-]+/[a-z0-9-]+$"
+        },
+        "type": {
+          "enum": [
+            "running-heads",
+            "page-numbers",
+            "margin-marks",
+            "margin-medallions"
+          ]
+        },
+        "style": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "lineage": {
+          "const": "vector"
+        },
+        "units": {
+          "const": "points"
+        },
+        "riwayah": {
+          "type": "string"
+        },
+        "index": {
+          "$ref": "#/$defs/path"
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kinds": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "license": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "status"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "status": {
+              "enum": [
+                "confirmed",
+                "provisional",
+                "pending"
+              ]
+            },
+            "attribution": {
+              "type": "string"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "label_layout": {
+      "type": "object"
     }
   }
 }

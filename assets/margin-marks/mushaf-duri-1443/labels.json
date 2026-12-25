@@ -1,0 +1,23 @@
+{
+  "type": "margin-marks",
+  "style": "mushaf-duri-1443",
+  "mushaf": "duri-1443",
+  "riwayah": "al-Duri 'an Abi 'Amr",
+  "units": "points",
+  "license_key": "kfgqpc-unrecorded",
+  "sources": [
+    {
+      "kind": "mushaf-vector",
+      "mushaf": "duri-1443",
+      "riwayah": "al-Duri 'an Abi 'Amr",
+      "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/douri-1443/Douri-1443/{page:03d}___douri__DM.ai",
+      "pages_read": 61
+    }
+  ],
+  "labels": [
+    {"id": "thumn", "of": "thumn", "text": "ثمن", "text_with_numbers": "ثمن {thumn}", "file": "thumn.svg", "view_box": [13.038, 17.631], "words": ["fraction"], "number_slots": [{"number": "thumn", "center_x": 6.804, "baseline": 17.511, "scale": 0.799, "digit_spacing": -0.444, "printed_range": {"center_x": [-0.004, 0.01], "baseline": [-0.006, 0.061]}, "box": [2.604, 11.239, 8.4, 6.392]}], "in_medallion": {"x": 10.678, "y": 45.948}, "center_offset": -0.0, "fill_rule": "evenodd", "pages_read": ["4-10", "13-15", "17", "50", "77", "107", "176", "187", "193", "251", "269", "293", "309", "365", "416", "443", "445", "454", "480", "567", "578", "588-589", "595", "598", "600", "602"], "medallion": "medallion_quarter", "source": {"file": "004___douri__DM.ai", "sha256": "e7df886cb24a3ae0af4814ae606578c18f8d4e61edcadc2e7a39a173cabd156b", "page": 4, "box": [36.001, 80.742, 49.038, 90.971], "origin": [36.0008, 80.742]}},
+    {"id": "hizb", "of": "hizb", "text": "الحزب", "text_with_numbers": "الحزب {hizb}", "file": "hizb.svg", "view_box": [18.045, 17.846], "words": ["hizb"], "number_slots": [{"number": "hizb", "center_x": 9.031, "baseline": 17.727, "scale": 0.792, "digit_spacing": -0.44, "printed_range": {"center_x": [-0.028, 0.01], "baseline": [-0.027, 0.012]}, "box": [4.831, 11.51, 8.4, 6.336]}], "in_medallion": {"x": 8.174, "y": 46.998}, "center_offset": -0.0, "fill_rule": "evenodd", "pages_read": ["11", "151", "591"], "moved": [{"page": 11, "y": -0.448}], "medallion": "medallion_hizb", "source": {"file": "151___douri__DM.ai", "sha256": "c13900e72a678031d4c559c65a96010ebeddd4bc97f03622a442f9d7d0f33e2b", "page": 151, "box": [331.136, 134.039, 349.179, 143.662], "origin": [331.135, 134.0391]}},
+    {"id": "juz", "of": "juz", "text": "الجزء الحزب", "text_with_numbers": "الجزء {juz} الحزب {hizb}", "file": "juz.svg", "view_box": [22.997, 17.568], "words": ["juz", "hizb"], "number_slots": [{"number": "juz", "center_x": 4.601, "baseline": 6.334, "scale": 0.708, "digit_spacing": -0.394, "printed_range": {"center_x": [-0.011, 0.378], "baseline": [-0.693, 0.421]}, "box": [0.001, 0.776, 9.2, 5.664]}, {"number": "hizb", "center_x": 4.602, "baseline": 15.964, "scale": 0.708, "digit_spacing": -0.394, "printed_range": {"center_x": [-0.03, 0.285], "baseline": [-0.681, 0.437]}, "box": [0.002, 10.406, 9.2, 5.664]}], "in_medallion": {"x": 4.2, "y": 46.472}, "center_offset": 3.227, "fill_rule": "evenodd", "pages_read": ["62", "121", "202", "502", "522", "582"], "medallion": "medallion_hizb", "source": {"file": "062___douri__DM.ai", "sha256": "54115bf6a6eb298b6f9ea774d0e17af6f5cafd9695d195816c00de7fe801a92a", "page": 62, "box": [38.974, 80.464, 52.519, 98.031], "origin": [29.5229, 80.4642]}},
+    {"id": "sajdah_thumn", "of": "sajdah_thumn", "text": "سجدة ثمن", "text_with_numbers": "سجدة ثمن {thumn}", "file": "sajdah-thumn.svg", "view_box": [20.825, 27.961], "words": ["sajdah", "rule", "fraction"], "number_slots": [{"number": "thumn", "center_x": 10.694, "baseline": 27.841, "scale": 0.798, "digit_spacing": -0.444, "printed_range": {"center_x": [0.0, 0.0], "baseline": [0.0, 0.0]}, "box": [6.494, 21.577, 8.4, 6.384]}], "in_medallion": {"x": 6.784, "y": 45.374}, "center_offset": 0.0, "fill_rule": "evenodd", "pages_read": ["379"], "other_layouts": [{"page": 334, "medallion": "medallion_sajdah", "medallion_height": 59.701, "in_medallion": {"x": 7.951, "y": 26.166}, "size": [20.824, 21.457], "number_baseline": 28.739}], "medallion": "medallion_sajdah_quarter", "source": {"file": "379___douri__DM.ai", "sha256": "707d42f0568b7b8aa88f7c5cd084b64874d539267ef6a811c4956093143407e7", "page": 379, "box": [329.746, 208.647, 350.57, 229.189], "origin": [329.7461, 208.6472]}}
+  ]
+}

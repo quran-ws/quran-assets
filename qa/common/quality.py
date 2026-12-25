@@ -152,7 +152,8 @@ def review_asset(directory, out, widths):
             interior = cv2.erode(enclosed.astype(np.uint8), np.ones((2 * margin + 1, 2 * margin + 1), np.uint8)) > 0
             zone = lines & interior
             result["interior_line_pixels"] = int(zone.sum())
-            result["uncovered_line_fraction"] = float(((fills < 200) & zone).sum() / max(1, zone.sum()))
+            # Two fills that meet under the middle of a line cover 3/4 of its pixels there (191).
+            result["uncovered_line_fraction"] = float(((fills < 150) & zone).sum() / max(1, zone.sum()))
             Image.fromarray(on_white(raster(root, width, "fills"))).save(out / "fills.png")
         report["sizes"][str(width)] = result
         sheet = Image.new("RGB", (actual.shape[1], actual.shape[0] * 2 + 48), "white")
@@ -199,7 +200,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     if args.tolerance < 0 or any(width <= 0 for width in args.widths):
         parser.error("widths must be positive and tolerance must be nonnegative")
-    report = {"version": 2, "assets": {}}
+    report = {"version": 3, "assets": {}}
     for meta in sorted(args.assets.glob("*/*/meta.json")):
         if args.style and meta.parent.name != args.style:
             continue

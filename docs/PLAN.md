@@ -31,12 +31,15 @@ quran-assets/
 ├── assets/                       committed outputs, the product
 │   ├── surah-headers/<style>/    color.svg mono.svg line.svg meta.json preview.png
 │   ├── ayah-markers/<style>/     color.svg mono.svg meta.json preview.png
-│   └── page-frames/<style>/      full.svg  mono.svg  slices/{corner,edge-h,edge-v,...}.svg meta.json
+│   ├── page-frames/<style>/      color.svg  mono.svg  line.svg  slices/{corner,joint,edge,...}.svg meta.json
+│   └── {running-heads,page-numbers,margin-marks,margin-medallions}/<style>/   labels.json and one SVG per label
 ├── sources/                      inputs, NOT committed (manifest + fetchers only)
 │   ├── mushafs.json  fetch_mushafs.sh
 │   └── fonts.json    fetch_fonts.py            (from ayah-markers)
 ├── pipeline/                     python package `qa`
-│   ├── scan/    render detect clean symmetry vectorize strokes slice
+│   ├── scan/    render detect clean symmetry vectorize strokes
+│   ├── frame/   path pieces border build frame.js
+│   ├── labels/  check
 │   ├── font/    extract layer number_box build_font                    (from ayah-markers)
 │   ├── common/  svgout catalog validate preview license
 │   └── jobs/    surah-headers.json ayah-markers.json page-frames.json
@@ -113,16 +116,14 @@ Two sub-types, because they're used differently:
 
 *Opening spread frames* (`page-frames/<mushaf>-opening`): the ornate Fatiha/Baqara pair, pages 1–2 of every mushaf. Detect as the largest colour-dense component on those pages; it's a left/right mirror pair, so trace the right page and emit the left as a mirrored `<use>`. The text block is the `slot`. Shipped as a whole SVG with a fixed aspect — apps place them like a header.
 
-*Regular page borders* — **done**. `qa/scan/slicer.py` runs after `vectorize` and writes
-`slices/{corner,edge-h,edge-v}.svg` beside the whole `color.svg`; `frame(asset, {width, height})`
-in `dist/index.js` (and `qa.common.frame.assemble` in Python) puts them together at any page
-size. Two things the plan did not anticipate: the repeat length has to be *confirmed* by
-correlating neighbouring windows, because an alternating two-motif band autocorrelates at half
-its true period (Mumtaza); and the three pieces must be traced from one quantization of the
-whole frame, or each fits its own k-means and the seams do not match. Every cut is gated on
-rebuilding the frame it came from (IoU ≥ 0.70): 7 of 8 tile, `hafs-madinah-kabir` does not and
-ships whole. Warsh and Mumtaza no longer need the tile-symmetrisation of §3.5 — slicing solves
-the same problem better.
+*Regular page borders* — **done**, twice. The first version cut each traced frame into a corner
+and two repeat units, and stretched the units to fit. Since 25 Dec 2026 each border is a drawing
+in pieces (`qa/frame/`, METHOD §7): a side is a whole number of repeats at one scale, all nine
+frames work at any size, and the Kabir border has optional places for labels.
+`frame(asset, {width, height, labels})` in `dist/index.js` draws one.
+
+*Page labels* — **done**. Running heads, page-number digits, margin marks and medallions of the
+Complex, as outlines from its Illustrator files (`qa/labels/`, METHOD §8).
 
 ## 5. Distribution
 
@@ -175,13 +176,13 @@ redistributable — `qa validate` enforces that a `confirmed` claim has an evide
 gate, 54 tests), `qa` CLI, per-type job files, unified catalog + JSON Schema + `qa validate`
 in CI.
 
-**Phase 2 — page frames: slicer done** (see §4). Still open: opening-spread frames
+**Phase 2 — page frames done** (see §4). Still open: opening-spread frames
 (`<mushaf>-opening`, pages 1–2), which need their own detector and job.
 
 **Phase 3 — demo + dist mostly done.** `qa dist` builds the package and sprite sheets; CI
 publishes `demo/` to Pages and a tagged build produces a release zip. The demo now also
 dresses a real typeset page (KFGQPC Hafs p. 604) in any mushaf's ornaments — marks, headers
-placed from `data-slot`, and the sliced border tiled to that page's aspect. Not done: npm
+placed from `data-slot`, and the border built around that page's text. Not done: npm
 publish (blocked on §6), `assets.quran.ws` DNS, merging the ayah-markers demo.
 
 **Phase 4 — font lineage done (11 Sep 2026).** `quranpedia/ayah-markers` merged as a plain copy

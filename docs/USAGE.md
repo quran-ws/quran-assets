@@ -16,49 +16,84 @@ Recolour: `.c2{fill:var(--brand)} .line{stroke:#222}`. Mono: set `color` on the 
 `line.svg` with `color`, and `stroke-width` can be overridden per width class if you want bolder.
 
 ## Page frame
-`data-slot` is the text area of the page in viewBox units. `color.svg` has the source page's
-aspect; the interior is transparent, so the app's page background shows through and
-`.slot{fill:…}` tints it.
 
-For a page of *your* aspect, use the slices — the corner keeps its shape and only the edge runs
-repeat, which is what stretching the whole frame gets wrong:
+`frame()` draws a border for a page of any size:
 
 ```js
-import { get, frame } from "@quran.ws/assets";
+import { get, frame, frameLayout } from "@quran.ws/assets";
 
-const asset = get("page-frames", "mushaf-qalon");
-if (asset.slices) {
-  const svg = await frame(asset, { width: 210, height: 297 });   // any box, e.g. A4
-  page.append(svg);                                              // size it with CSS
-} else {
-  // this border does not tile (hafs-madinah-kabir): use color.svg and scale it
+const border = get("page-frames", "mushaf-qalon");
+const box = { width: 393, height: 852 };                 // any unit: px, mm, points
+
+page.append(await frame(border, box));                   // an <svg> with this viewBox
+const [area] = frameLayout(border, box).slots;           // { role: "text-area", x, y, w, h }
+```
+
+The ornament keeps its shape at every size. `frame()` chooses whole repeats and one scale for
+both directions, and centres the border in the box. A blank strip of at most about 3 % of the
+short side can stay around it. Put the text in `area`: the border is drawn around the text
+area, not over it.
+
+Options, next to `width` and `height`:
+
+| option | what |
+|---|---|
+| `variant` | `"color"` (default), `"mono"` or `"line"`. The last two draw in `currentColor`. |
+| `labels` | the places to open inside the border, see below |
+| `scale` | the wanted size of one drawing unit. Without it, the band takes the same share of the short side as in the printed page. Pass a smaller scale for a thinner band. |
+
+`frameMarkup()` takes the same options and returns the SVG as text. It needs no DOM.
+`dist/frame.js` holds the two functions `layout` and `markup` without the catalog, for an app
+that loads the pieces itself.
+
+`color.svg`, `mono.svg` and `line.svg` are the finished border at the shape of the printed page.
+Their interior is transparent. Do not stretch them to another shape: use `frame()`.
+
+### Places for surah name, juz and page number
+
+`mushaf-hafs-madinah-kabir` has plaques inside its border, and each one is optional:
+
+```js
+const box = { width: 1024, height: 1366, labels: ["surah-name", "juz-name", "page-number"] };
+const svg = await frame(get("page-frames", "mushaf-hafs-madinah-kabir"), box);
+for (const slot of frameLayout(border, box).slots) {
+  // { role: "surah-name", x, y, w, h }: draw your label centred here
 }
 ```
 
-The border needs its own margin: it is drawn *around* the text, not over it. Give the page a
-margin of at least the band thickness — `slices.corner.h` is a safe value in frame units, or
-read `slots[0].y` (the text area's inset) from the catalog. Colours work exactly as elsewhere
-(`.c2{fill:…}`); each piece carries the same class names because all three are traced from one
-quantization of the frame.
+One name at the top gives one plaque in the middle. Two names give a plaque at each end. The
+border closes where a plaque is left out. The other borders have no plaques: `labels` throws for them,
+and `asset.slices.plaque` is undefined. Put the labels outside those borders, as the prints do.
+`labelLayouts` has the measured distances.
 
-**Slices are colour-only.** A frame's `variants` lists `color`, `mono` and `line`, and it is
-natural to assume the slices follow. They do not — a `slices/` directory only ever holds
-`corner.svg`, `edge-h.svg` and `edge-v.svg`, traced from the colour quantization:
+## Page labels
 
-```sh
-$ find assets -path '*slices*' -type f | sed 's#.*/slices/##' | sort | uniq -c
-   7 corner.svg
-   7 edge-h.svg
-   7 edge-v.svg
+The surah names, juz and hizb names, page-number digits and margin marks of the King Fahd
+Complex, as outlines:
+
+```js
+import { labelSet, labels } from "@quran.ws/assets";
+
+const heads = await labels(labelSet("running-heads", "mushaf-hafs-1441"));
+const name = heads.find((label) => label.of === "surah" && label.number === 18);
+name.url;        // …/surah-018.svg, one <g class="ink" fill="currentColor">
+name.view_box;   // [width, height] in points
+name.baseline;   // from the top of the view box
 ```
 
-So a tiled border is full colour or it is not tiled. A mono or line border is available only
-whole, at the source page's own aspect — `variants.mono` / `variants.line` with `color.svg`'s
-scaling caveat above. There is nothing to read from the catalog that says this; `asset.slices`
-is truthy for a mono request exactly as it is for a colour one, and returns colour geometry.
+A page number is a row of digits, left to right, each moved by the `advance` of the one before:
 
-Seven of the eight frames have slices at all. `mushaf-hafs-madinah-kabir` has none — its border
-does not tile — which is what the `else` branch in the example above is for.
+```js
+const digits = await labels(labelSet("page-numbers", "mushaf-hafs-1441"));
+let x = 0;
+for (const figure of String(298)) {
+  const digit = digits.find((label) => label.number === Number(figure));
+  place(digit.url, x, -digit.baseline);
+  x += digit.advance;
+}
+```
+
+Surah 1 has no running head: it fills an opening page, and none of the prints puts a label there.
 
 ## Ayah marker
 55 of them: 8 traced from mushaf scans (`mushaf-qalon`…, one per riwāyah) and 47 taken from the
@@ -115,8 +150,11 @@ qalonHeader.slots[0]         // {role:'surah-name', x,y,w,h,cx,cy}
 qalonHeader.lineage          // 'scan'  — always equals the style id's prefix
 qalonHeader.sources[0]       // {kind:'mushaf-scan', mushaf, riwayah, file, sha256, archive_url, pdf_page, crop_box_px, …}
 qalonHeader.license          // {id:'LicenseRef-KFGQPC', status:'confirmed', …}
-cat.assets.find(a => a.id === 'page-frames/mushaf-qalon').slices
-                             // {files:{corner,'edge-h','edge-v'}, corner:{w,h}, repeat:{h,v}, corner_mode, reconstruction_iou}
+const frame = cat.assets.find(a => a.id === 'page-frames/mushaf-qalon');
+frame.slices                 // {files:{corner,joint,edge}, axis, repeat, cut, outset, inset, scale, printed, solid}
+cat.label_sets               // [{id:'running-heads/mushaf-hafs-1441', index:'assets/…/labels.json', count, kinds, license, …}]
+cat.label_layouts            // {'hafs-1441':{running_head, page_number, margin_mark, sets, exceptions, …}, …}
+frame.label_layout           // 'qalun-1443': the entry of label_layouts that goes with this border
 
 const marker = cat.assets.find(a => a.id === 'ayah-markers/font-003-regular');
 marker.variants              // {color, mono} — no `line`: a font marker has no linework
@@ -126,11 +164,15 @@ marker.sources[0]            // {kind:'font', source, family, variant, source_ur
 marker.license               // {id:'OFL-1.1', status:'confirmed', …}
 ```
 
-The same data ships as a typed module: `import { assets, byId, get, ofType, url, slot, frame }
-from "@quran.ws/assets"` (`dist/index.d.ts` has the types). One `<symbol>` sheet per type is in
-`dist/sprites/<type>.svg`; inline the sheet in the DOM and `<use href="#surah-headers-qalon">`
-— an external `<use>` across files is not portable.
+The same data ships as a typed module: `import { assets, byId, get, ofType, url, slot, frame,
+frameMarkup, frameLayout, labelSets, labelLayouts, labelSet, labels } from "@quran.ws/assets"`
+(`dist/index.d.ts` has the types). `dist/sprites/<type>.svg` has one `<symbol>` sheet for the
+surah headers and one for the ayah markers; inline the sheet in the DOM and
+`<use href="#surah-headers-mushaf-qalon">` — an external `<use>` across files is not portable.
+Page frames have no sheet, because `frame()` draws each one at the size it needs.
 
-Check `license.status` before you ship anything: 7 font-derived markers are
-`pending`, so the npm package is marked private. The scan-derived assets are `confirmed` for
-any purpose other than printing.
+Check `license.status` before you ship anything. 7 font-derived markers are `pending`. The
+`mushaf-hafs-madinah-mumtaza-1414` frame and the label sets are `provisional`: the recorded
+position of the Complex names eight other mushafs. The npm package is private while any asset
+is not `confirmed`. The other scan-derived assets are `confirmed` for any purpose other than
+printing.

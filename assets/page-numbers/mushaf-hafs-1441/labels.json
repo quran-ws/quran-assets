@@ -1,0 +1,29 @@
+{
+  "type": "page-numbers",
+  "style": "mushaf-hafs-1441",
+  "mushaf": "hafs-1441",
+  "riwayah": "Hafs 'an 'Asim",
+  "units": "points",
+  "license_key": "kfgqpc-unrecorded",
+  "sources": [
+    {
+      "kind": "mushaf-vector",
+      "mushaf": "hafs-1441",
+      "riwayah": "Hafs 'an 'Asim",
+      "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
+      "pages_read": 604
+    }
+  ],
+  "labels": [
+    {"id": "digit_0", "of": "digit", "number": 0, "text": "٠", "file": "digit-0.svg", "view_box": [4.13, 8.0], "baseline": 7.85, "advance": 4.13, "left_bearing": 1.099, "ink": [1.955, 2.437], "fill_rule": "nonzero", "uses": 115, "source": {"file": "010___Hafs39__DM.ai", "sha256": "a5f5d117f5321511e7026b1f6d296baf809cc720680f08f9171553f342b9e33c", "page": 10, "box": [216.038, 508.813, 217.993, 511.251], "origin": [214.9389, 506.0497], "baseline": 513.9}},
+    {"id": "digit_1", "of": "digit", "number": 1, "text": "١", "file": "digit-1.svg", "view_box": [4.798, 8.0], "baseline": 7.85, "advance": 4.798, "left_bearing": 1.11, "ink": [2.68, 7.648], "fill_rule": "nonzero", "uses": 220, "source": {"file": "010___Hafs39__DM.ai", "sha256": "a5f5d117f5321511e7026b1f6d296baf809cc720680f08f9171553f342b9e33c", "page": 10, "box": [211.231, 506.239, 213.91, 513.888], "origin": [210.1199, 506.0497], "baseline": 513.9}},
+    {"id": "digit_2", "of": "digit", "number": 2, "text": "٢", "file": "digit-2.svg", "view_box": [5.5, 8.0], "baseline": 7.85, "advance": 5.5, "left_bearing": 0.953, "ink": [3.498, 7.678], "fill_rule": "nonzero", "uses": 220, "source": {"file": "012___Hafs39__DM.ai", "sha256": "9e566fdf661237a2b2ed28b117c274408e9b12a0b3948c24d9c92cee9bbe6d27", "page": 12, "box": [215.187, 506.227, 218.685, 513.905], "origin": [214.2333, 506.0497], "baseline": 513.9}},
+    {"id": "digit_3", "of": "digit", "number": 3, "text": "٣", "file": "digit-3.svg", "view_box": [6.571, 8.0], "baseline": 7.85, "advance": 6.571, "left_bearing": 0.411, "ink": [5.552, 7.665], "fill_rule": "nonzero", "uses": 221, "source": {"file": "003___Hafs39__DM.ai", "sha256": "375b1fc9284e724029d9da86dcb3779f4e6afdec9ca117dba9cb58a2d9575182", "page": 3, "box": [165.228, 506.238, 170.78, 513.903], "origin": [164.8169, 506.0502], "baseline": 513.9}},
+    {"id": "digit_4", "of": "digit", "number": 4, "text": "٤", "file": "digit-4.svg", "view_box": [5.851, 8.0], "baseline": 7.85, "advance": 5.851, "left_bearing": 1.013, "ink": [4.156, 7.643], "fill_rule": "nonzero", "uses": 221, "source": {"file": "004___Hafs39__DM.ai", "sha256": "c883936e3fc9a617d9492e9e11659177063de600a7501837f5f76a36b32f93ef", "page": 4, "box": [212.685, 506.26, 216.841, 513.903], "origin": [211.6708, 506.0502], "baseline": 513.9}},
+    {"id": "digit_5", "of": "digit", "number": 5, "text": "٥", "file": "digit-5.svg", "view_box": [5.935, 8.0], "baseline": 7.85, "advance": 5.935, "left_bearing": 1.066, "ink": [3.875, 5.356], "fill_rule": "nonzero", "uses": 220, "source": {"file": "005___Hafs39__DM.ai", "sha256": "289f3eac1f0c2de2b4b58e69d521dc1526f36eb993c2b7698f139838357e9e9a", "page": 5, "box": [166.192, 507.333, 170.067, 512.689], "origin": [165.1259, 506.0497], "baseline": 513.9}},
+    {"id": "digit_6", "of": "digit", "number": 6, "text": "٦", "file": "digit-6.svg", "view_box": [6.745, 8.0], "baseline": 7.85, "advance": 6.745, "left_bearing": 1.018, "ink": [4.885, 7.705], "fill_rule": "nonzero", "uses": 125, "source": {"file": "006___Hafs39__DM.ai", "sha256": "29d23015a01ecd478b0e3cd38ef53d00c57280edb4d7908c01c363e2b7b79f1f", "page": 6, "box": [212.239, 506.192, 217.124, 513.898], "origin": [211.2205, 506.0502], "baseline": 513.9}},
+    {"id": "digit_7", "of": "digit", "number": 7, "text": "٧", "file": "digit-7.svg", "view_box": [6.6, 8.0], "baseline": 7.85, "advance": 6.6, "left_bearing": 0.633, "ink": [5.278, 7.748], "fill_rule": "nonzero", "uses": 120, "source": {"file": "007___Hafs39__DM.ai", "sha256": "c27f660788ad73251084afc3fdd9117ee87f65460847630b14081a313bc1a47b", "page": 7, "box": [165.429, 506.183, 170.708, 513.931], "origin": [164.7958, 506.0502], "baseline": 513.9}},
+    {"id": "digit_8", "of": "digit", "number": 8, "text": "٨", "file": "digit-8.svg", "view_box": [7.126, 8.0], "baseline": 7.85, "advance": 7.126, "left_bearing": 0.686, "ink": [5.69, 7.713], "fill_rule": "nonzero", "uses": 120, "source": {"file": "008___Hafs39__DM.ai", "sha256": "04b35175a200caeeb75a07488731618833023e01d2b9fc1d56fb46a9444ba967", "page": 8, "box": [211.715, 506.208, 217.405, 513.922], "origin": [211.0277, 506.0504], "baseline": 513.9}},
+    {"id": "digit_9", "of": "digit", "number": 9, "text": "٩", "file": "digit-9.svg", "view_box": [6.11, 8.0], "baseline": 7.85, "advance": 6.11, "left_bearing": 1.032, "ink": [4.343, 7.726], "fill_rule": "nonzero", "uses": 120, "source": {"file": "009___Hafs39__DM.ai", "sha256": "311127d40249e8d0de3b04f1d41da51e542abc2fb0b9c2b9ff485a22e41f591f", "page": 9, "box": [166.077, 506.163, 170.419, 513.889], "origin": [165.0442, 506.0501], "baseline": 513.9}}
+  ]
+}

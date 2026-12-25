@@ -1,0 +1,23 @@
+{
+  "type": "margin-medallions",
+  "style": "mushaf-qalun-1443",
+  "mushaf": "qalun-1443",
+  "riwayah": "Qalun 'an Nafi'",
+  "units": "points",
+  "license_key": "kfgqpc-unrecorded",
+  "sources": [
+    {
+      "kind": "mushaf-vector",
+      "mushaf": "qalun-1443",
+      "riwayah": "Qalun 'an Nafi'",
+      "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1443-qalon/qaloun-ai/{page:03d}___qaloun__DM.ai",
+      "pages_read": 172
+    }
+  ],
+  "labels": [
+    {"id": "medallion_division", "of": "division", "file": "division.svg", "view_box": [27.0, 104.932], "slot": [1.55, 39.296, 23.9, 26.4], "symmetry": "4", "hollow": false, "used_for": ["hizb", "nisf_al_hizb", "rubu_al_hizb", "thumn"], "uses_read": 122, "fill_rule": "evenodd", "pages_read": ["3", "5-11", "13-14", "16-17", "22", "36", "42", "46", "50", "56", "62", "77", "86", "116", "121", "126", "136", "146", "151", "156", "167", "176", "182", "187", "193", "201", "226", "235", "246", "255", "259", "264", "267", "269", "293", "312", "316", "326", "354", "359", "385", "400", "408", "413", "426", "431", "440", "443", "445", "449", "454", "458", "463", "467", "472", "502", "505", "507", "513", "515", "517", "519-520", "522-523", "525", "528", "530-531", "533", "536", "540", "543", "547", "550-551", "553-555", "557", "559", "561", "563", "565-566", "568-569", "571", "573", "575-580", "582-586", "588-592", "594-596", "598", "600-601"], "source": {"file": "003___qaloun__DM.ai", "sha256": "8d6b789e0737c13784df8f2dc248d5fb2614fa541421c21268b6e3894e0b6bdb", "page": 3, "box": [333.744, 298.901, 360.744, 403.833], "origin": [333.7441, 298.9007]}},
+    {"id": "medallion_sajdah_division", "of": "sajdah_division", "file": "sajdah-division.svg", "view_box": [27.0, 113.436], "slot": [1.55, 39.297, 23.9, 34.9], "symmetry": "4", "hollow": false, "used_for": ["sajdah_hizb", "sajdah_rubu_al_hizb", "sajdah_thumn"], "uses_read": 6, "fill_rule": "evenodd", "pages_read": ["251", "272", "334", "365", "379", "480"], "source": {"file": "251___qaloun__DM.ai", "sha256": "912bdcb7067c48b8ea3f4e3cf83123d6ffc9c1e426c0e6c96d9e71359fb2be4c", "page": 251, "box": [333.744, 114.453, 360.744, 227.889], "origin": [333.7441, 114.453]}},
+    {"id": "medallion_sajdah", "of": "sajdah", "file": "sajdah.svg", "view_box": [27.001, 63.14], "slot": [1.55, 35.213, 23.9, 26.4], "symmetry": "2", "hollow": false, "used_for": ["sajdah"], "uses_read": 4, "fill_rule": "evenodd", "pages_read": ["176", "293", "416", "454"], "source": {"file": "176___qaloun__DM.ai", "sha256": "85e509c3caa1db63599fdaa43dab0433b24d0cbee65cbc5bf2afb4a93677e05c", "page": 176, "box": [21.933, 410.474, 48.933, 473.613], "origin": [21.9331, 410.474]}},
+    {"id": "medallion_sajdah_above_division", "of": "sajdah_above_division", "file": "sajdah-above-division.svg", "view_box": [27.0, 125.833], "slot": [1.55, 34.926, 23.9, 22.85], "symmetry": "4", "hollow": false, "used_for": ["sajdah", "rubu_al_hizb"], "uses_read": 1, "fill_rule": "evenodd", "pages_read": ["309"], "slots": [[1.55, 34.926, 23.9, 22.85], [1.55, 68.105, 23.9, 22.85]], "marks": [{"mark": "sajdah", "x": 4.802, "y": 39.705, "size": [17.396, 10.776], "scale": 1.0, "difference_from_the_single_mark": 0.002}, {"mark": "rubu_al_hizb", "x": 8.765, "y": 72.124, "size": [9.47, 13.494], "scale": 0.9, "difference_from_the_single_mark": 0.057}], "source": {"file": "309___qaloun__DM.ai", "sha256": "3624395d20d69b2a8d2bede5e6e332424edc966caa37427cbcce3ea4beb233a7", "page": 309, "box": [333.744, 225.289, 360.744, 351.121], "origin": [333.7436, 225.2892]}}
+  ]
+}

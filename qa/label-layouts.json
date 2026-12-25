@@ -1,0 +1,1274 @@
+{
+ "_doc": [
+  "Where each print puts its labels, measured on its pages. Everything is in printed points; one sheet is `sheet` points.",
+  "border: the outer edge of the flat ornament around the text, `[left, top, right, bottom]` on the sheet. Right pages have odd numbers.",
+  "running_head: ink_inset from the side of the border, baseline above the border. page_number: centred on the border, baseline below it, digits set by their `advance` times `scale`.",
+  "margin_mark: the medallion stands in the outer margin (right of a right page, left of a left page), next to the text line of its ayah.",
+  "sets: which label set the print uses, in order of preference. exceptions: pages that do it differently, or a label drawn a second time."
+ ],
+ "layouts": {
+  "hafs-1441": {
+   "style": "mushaf-hafs-1441",
+   "riwayah": "Hafs 'an 'Asim",
+   "sheet": [
+    382.677,
+    547.086
+   ],
+   "pages_read": 604,
+   "complete": true,
+   "medallion_ink": {
+    "name": "Light Green",
+    "cmyk": [
+     0.25,
+     0,
+     0.25,
+     0
+    ]
+   },
+   "sets": {
+    "running-heads": [
+     "running-heads/mushaf-hafs-1441"
+    ],
+    "page-numbers": [
+     "page-numbers/mushaf-hafs-1441"
+    ],
+    "margin-marks": [
+     "margin-marks/mushaf-hafs-1441"
+    ],
+    "margin-medallions": [
+     "margin-medallions/mushaf-hafs-1441"
+    ]
+   },
+   "border": {
+    "right_page": [
+     21.48,
+     48.27,
+     314.71,
+     498.82
+    ],
+    "left_page": [
+     67.97,
+     48.27,
+     361.2,
+     498.82
+    ]
+   },
+   "running_head": {
+    "surah": {
+     "side": "left",
+     "ink_inset": 5.45,
+     "baseline_above_border": 7.17,
+     "gap_between_names": 13.61,
+     "order": "right to left in surah order"
+    },
+    "juz": {
+     "side": "right",
+     "ink_inset": 5.45,
+     "baseline_above_border": 7.17
+    }
+   },
+   "page_number": {
+    "centred_on": "border",
+    "centred_by": "advance",
+    "baseline_below_border": 15.09,
+    "gap_to_border": 7.38,
+    "digit_height": 7.71,
+    "scale": 1,
+    "digit_spacing": 0,
+    "composed_against_print": {
+     "pages": 602,
+     "within_005": 422,
+     "within_025": 491,
+     "largest": 1.48,
+     "worst_page": 43
+    },
+    "pair_spacing_on_other_pages": {
+     "pages": [
+      "43",
+      "364",
+      "382-541",
+      "582-584",
+      "586-590",
+      "593-599",
+      "601",
+      "603-604"
+     ],
+     "extra_space": {
+      "00": 0.08,
+      "01": -0.39,
+      "02": 0.07,
+      "03": 0.1,
+      "04": 0.05,
+      "05": 0.23,
+      "06": -0.79,
+      "07": -0.21,
+      "08": -0.18,
+      "10": 0.13,
+      "11": -0.41,
+      "12": -0.13,
+      "13": 0.06,
+      "15": 0.16,
+      "16": -0.74,
+      "17": -0.22,
+      "18": -0.04,
+      "19": -0.36,
+      "20": -0.52,
+      "21": -0.39,
+      "22": -0.31,
+      "23": -0.05,
+      "24": -0.28,
+      "25": -0.32,
+      "26": -0.28,
+      "27": -0.11,
+      "28": -0.39,
+      "29": -0.45,
+      "30": -0.35,
+      "31": -0.11,
+      "32": -0.08,
+      "33": 0.24,
+      "34": -0.2,
+      "35": -0.25,
+      "36": -0.05,
+      "37": 0.13,
+      "38": -0.52,
+      "39": -0.14,
+      "40": -0.34,
+      "41": -0.72,
+      "42": -0.44,
+      "43": -0.29,
+      "44": -0.36,
+      "45": -0.24,
+      "46": -1.07,
+      "47": -0.53,
+      "48": 0.07,
+      "49": -0.73,
+      "50": 0.27,
+      "51": -0.31,
+      "52": 0.07,
+      "53": 0.19,
+      "54": 0.12,
+      "55": 0.19,
+      "56": -0.63,
+      "57": -0.12,
+      "59": -0.28,
+      "61": -0.39,
+      "62": -0.16,
+      "63": 0.07,
+      "65": 0.05,
+      "66": -0.73,
+      "67": -0.2,
+      "69": -0.34,
+      "70": -0.09,
+      "71": -0.14,
+      "72": -0.08,
+      "73": 0.21,
+      "74": -0.05,
+      "75": -0.04,
+      "76": -0.1,
+      "77": 0.1,
+      "78": -0.26,
+      "79": -0.16,
+      "80": -0.31,
+      "81": -0.68,
+      "82": -0.42,
+      "83": -0.27,
+      "84": -0.28,
+      "85": -0.17,
+      "86": -1.09,
+      "87": -0.57,
+      "88": 0.04,
+      "89": -0.64,
+      "90": -0.07,
+      "91": -0.44,
+      "92": -0.15,
+      "94": -0.08,
+      "96": -0.81,
+      "97": -0.26,
+      "98": 0.04,
+      "99": -0.39
+     },
+     "rebuilt_within_005": 157
+    }
+   },
+   "margin_mark": {
+    "side": "outer",
+    "medallion_gap_to_border": 8.25,
+    "medallion_gap_to_sheet_edge": 25.32,
+    "line_centre_y": {
+     "first_line_minus_one": 60.71,
+     "line_pitch": 26.853
+    },
+    "medallion_top_above_line_centre": {
+     "quarter": 53.65,
+     "hizb": 54.64,
+     "measured_range": [
+      49.4,
+      58.3
+     ],
+     "meaning": "two line pitches above the centre of the text line on which the marked ayah begins; placed by hand, so it varies"
+    }
+   },
+   "measured_range": {
+    "surah_baseline_above_border": [
+     6.98,
+     7.58
+    ],
+    "juz_baseline_above_border": [
+     7.15,
+     7.38
+    ],
+    "surah_ink_inset": [
+     5.44,
+     5.48
+    ],
+    "juz_ink_inset": [
+     5.42,
+     5.48
+    ],
+    "gap_between_names": [
+     13.61,
+     14.17
+    ],
+    "page_number_baseline_below_border": [
+     15.07,
+     15.11
+    ],
+    "medallion_gap_to_border": [
+     7.74,
+     8.93
+    ]
+   },
+   "exceptions": [
+    {
+     "pages": [
+      "1"
+     ],
+     "what": "surah_001 has no running head in any of the five editions: page 1 carries no label at all"
+    },
+    {
+     "pages": [
+      "1-2"
+     ],
+     "what": "the two opening pages carry no running head, page number or margin mark"
+    },
+    {
+     "pages": [
+      "193"
+     ],
+     "what": "surah_009 is printed from another drawing",
+     "label": "surah_009",
+     "size": [
+      43.683,
+      15.103
+     ],
+     "largest_difference": 1.128
+    },
+    {
+     "pages": [
+      "445"
+     ],
+     "what": "surah_036 is printed from another drawing",
+     "label": "surah_036",
+     "size": [
+      32.308,
+      14.482
+     ],
+     "largest_difference": 0.901
+    },
+    {
+     "pages": [
+      "193"
+     ],
+     "what": "juz_10 is printed from another drawing",
+     "label": "juz_10",
+     "size": [
+      47.834,
+      13.434
+     ],
+     "largest_difference": 1.884
+    },
+    {
+     "pages": [
+      "342-349"
+     ],
+     "what": "juz_18 is printed from another drawing",
+     "label": "juz_18",
+     "size": [
+      62.982,
+      15.579
+     ],
+     "largest_difference": 0.139
+    },
+    {
+     "pages": [
+      "445"
+     ],
+     "what": "juz_23 is printed from another drawing",
+     "label": "juz_23",
+     "size": [
+      78.82,
+      15.752
+     ],
+     "largest_difference": 2.107
+    },
+    {
+     "pages": [
+      "458"
+     ],
+     "what": "juz_23 is printed from another drawing",
+     "label": "juz_23",
+     "size": [
+      79.433,
+      15.696
+     ],
+     "largest_difference": 0.136
+    },
+    {
+     "pages": [
+      "529-530",
+      "534-537"
+     ],
+     "what": "juz_27 is printed from another drawing",
+     "label": "juz_27",
+     "size": [
+      80.07,
+      14.461
+     ],
+     "largest_difference": 2.382
+    },
+    {
+     "pages": [
+      "269"
+     ],
+     "what": "the surah name and the juz name are one object in the file; they are separate here"
+    },
+    {
+     "pages": [
+      "17"
+     ],
+     "what": "the page number is two objects, one for each digit"
+    },
+    {
+     "pages": [
+      "43",
+      "364",
+      "382-541",
+      "582-584",
+      "586-590",
+      "593-599",
+      "601",
+      "603-604"
+     ],
+     "what": "the digits are spaced by pairs (pair_spacing_on_other_pages), not by the common metrics alone",
+     "largest_offset": 1.47,
+     "worst_page": 43
+    },
+    {
+     "pages": [
+      "43"
+     ],
+     "what": "the page number stands 1.7 pt off the centre of the border"
+    },
+    {
+     "pages": [
+      "7"
+     ],
+     "what": "nisf_al_hizb: the two words stand 0.5 pt closer together"
+    },
+    {
+     "pages": [
+      "62",
+      "102"
+     ],
+     "what": "juz: the word الجزء is a slightly different drawing"
+    },
+    {
+     "pages": [
+      "173"
+     ],
+     "what": "hizb: the number is set at 0.606 of the page-number size, not 0.633"
+    },
+    {
+     "pages": [
+      "173",
+      "175",
+      "177",
+      "179",
+      "322",
+      "324",
+      "326",
+      "329",
+      "582"
+     ],
+     "what": "the two digits of the number stand slightly closer or wider"
+    },
+    {
+     "pages": [
+      "292",
+      "295",
+      "297",
+      "299"
+     ],
+     "what": "hizb 30: the zero of the number stands 0.84 pt lower than in every other mark"
+    },
+    {
+     "pages": [
+      "382",
+      "402",
+      "502",
+      "562"
+     ],
+     "what": "the medallion stands up to 0.5 pt nearer the border"
+    },
+    {
+     "pages": [
+      "121",
+      "201"
+     ],
+     "what": "a juz begins below the first line; the running head still names the old one"
+    },
+    {
+     "pages": [
+      "62",
+      "502"
+     ],
+     "what": "a juz begins below the first line; the running head already names the new one"
+    },
+    {
+     "pages": [
+      "106",
+      "221",
+      "255",
+      "267",
+      "312",
+      "440",
+      "458",
+      "467",
+      "489",
+      "502",
+      "515",
+      "531",
+      "534",
+      "545",
+      "551",
+      "554",
+      "564",
+      "570",
+      "577",
+      "580",
+      "586",
+      "589-590",
+      "592-594"
+     ],
+     "what": "one surah ends and one begins; the running head names the new one"
+    },
+    {
+     "pages": [
+      "235",
+      "293",
+      "359",
+      "385",
+      "396",
+      "404",
+      "434",
+      "520",
+      "523",
+      "528",
+      "537",
+      "566",
+      "568",
+      "575",
+      "578",
+      "583"
+     ],
+     "what": "one surah ends and one begins; the running head names the old one"
+    },
+    {
+     "pages": [
+      "587"
+     ],
+     "what": "surah 82 and surah 83 are both on the page; the running head names 82 only"
+    },
+    {
+     "pages": [],
+     "what": "surah_014: the index data spells the name ابراهيم; every print, and the Complex's own ayah data, has إبراهيم"
+    },
+    {
+     "pages": [],
+     "what": "surah_076: the index data spells the name الانسان; every print, and the Complex's own ayah data, has الإنسان"
+    },
+    {
+     "pages": [],
+     "what": "surah_082: the index data spells the name الإنفطار; every print, and the Complex's own ayah data, has الانفطار"
+    },
+    {
+     "pages": [],
+     "what": "surah_084: the index data spells the name الإنشقاق; every print, and the Complex's own ayah data, has الانشقاق"
+    }
+   ]
+  },
+  "shubah-1443": {
+   "style": "mushaf-shubah-1443",
+   "riwayah": "Shu'bah 'an 'Asim",
+   "sheet": [
+    382.677,
+    547.086
+   ],
+   "pages_read": 59,
+   "complete": false,
+   "medallion_ink": {
+    "name": "PANTONE 1495 C",
+    "tint": 0.53
+   },
+   "sets": {
+    "running-heads": [
+     "running-heads/mushaf-hafs-1441"
+    ],
+    "page-numbers": [
+     "page-numbers/mushaf-hafs-1441"
+    ],
+    "margin-marks": [
+     "margin-marks/mushaf-hafs-1441"
+    ],
+    "margin-medallions": [
+     "margin-medallions/mushaf-hafs-1441"
+    ]
+   },
+   "border": {
+    "right_page": [
+     21.14,
+     47.92,
+     315.04,
+     499.17
+    ],
+    "left_page": [
+     67.63,
+     47.92,
+     361.53,
+     499.17
+    ],
+    "other_boxes": {
+     "right_page": [
+      {
+       "box": [
+        21.48,
+        48.27,
+        314.71,
+        498.82
+       ],
+       "pages": 3
+      }
+     ],
+     "left_page": [
+      {
+       "box": [
+        67.97,
+        48.27,
+        361.2,
+        498.82
+       ],
+       "pages": 3
+      }
+     ]
+    }
+   },
+   "running_head": {
+    "surah": {
+     "side": "left",
+     "ink_inset": 5.78,
+     "baseline_above_border": 6.82,
+     "gap_between_names": 13.61,
+     "order": "right to left in surah order"
+    },
+    "juz": {
+     "side": "right",
+     "ink_inset": 5.78,
+     "baseline_above_border": 6.82
+    }
+   },
+   "page_number": {
+    "centred_on": "border",
+    "centred_by": "advance",
+    "baseline_below_border": 14.73,
+    "gap_to_border": 7.03,
+    "digit_height": 7.71,
+    "scale": 1,
+    "digit_spacing": 0,
+    "composed_against_print": {
+     "pages": 57,
+     "within_005": 41,
+     "within_025": 51,
+     "largest": 0.74,
+     "worst_page": 416
+    }
+   },
+   "margin_mark": {
+    "side": "outer",
+    "medallion_gap_to_border": 7.92,
+    "medallion_gap_to_sheet_edge": 25.32
+   },
+   "measured_range": {
+    "surah_baseline_above_border": [
+     6.74,
+     7.22
+    ],
+    "juz_baseline_above_border": [
+     6.81,
+     7.18
+    ],
+    "surah_ink_inset": [
+     5.45,
+     5.81
+    ],
+    "juz_ink_inset": [
+     5.45,
+     5.81
+    ],
+    "gap_between_names": [
+     13.61,
+     14.17
+    ],
+    "page_number_baseline_below_border": [
+     14.71,
+     15.11
+    ],
+    "medallion_gap_to_border": [
+     7.65,
+     8.6
+    ]
+   },
+   "exceptions": [
+    {
+     "pages": [
+      "1"
+     ],
+     "what": "surah_001 has no running head in any of the five editions: page 1 carries no label at all"
+    },
+    {
+     "pages": [
+      "1-2"
+     ],
+     "what": "the two opening pages carry no running head, page number or margin mark"
+    },
+    {
+     "pages": [],
+     "what": "surah_014: the index data spells the name ابراهيم; every print, and the Complex's own ayah data, has إبراهيم"
+    },
+    {
+     "pages": [],
+     "what": "surah_076: the index data spells the name الانسان; every print, and the Complex's own ayah data, has الإنسان"
+    },
+    {
+     "pages": [],
+     "what": "surah_082: the index data spells the name الإنفطار; every print, and the Complex's own ayah data, has الانفطار"
+    },
+    {
+     "pages": [],
+     "what": "surah_084: the index data spells the name الإنشقاق; every print, and the Complex's own ayah data, has الانشقاق"
+    },
+    {
+     "pages": [
+      "193",
+      "445"
+     ],
+     "what": "the same other drawings as in hafs-1441"
+    },
+    {
+     "pages": [
+      "602"
+     ],
+     "what": "surah_108 is printed from another drawing",
+     "largest_difference": 0.874
+    }
+   ]
+  },
+  "duri-1443": {
+   "style": "mushaf-duri-1443",
+   "riwayah": "al-Duri 'an Abi 'Amr",
+   "sheet": [
+    382.677,
+    547.086
+   ],
+   "pages_read": 61,
+   "complete": false,
+   "medallion_ink": {
+    "name": "PANTONE 467 C",
+    "tint": 1
+   },
+   "sets": {
+    "running-heads": [
+     "running-heads/mushaf-hafs-1441"
+    ],
+    "page-numbers": [
+     "page-numbers/mushaf-hafs-1441"
+    ],
+    "margin-marks": [
+     "margin-marks/mushaf-duri-1443",
+     "margin-marks/mushaf-hafs-1441"
+    ],
+    "margin-medallions": [
+     "margin-medallions/mushaf-hafs-1441"
+    ]
+   },
+   "border": {
+    "right_page": [
+     21.14,
+     47.92,
+     315.04,
+     499.17
+    ],
+    "left_page": [
+     67.63,
+     47.92,
+     361.53,
+     499.17
+    ]
+   },
+   "running_head": {
+    "surah": {
+     "side": "left",
+     "ink_inset": 5.78,
+     "baseline_above_border": 6.82,
+     "gap_between_names": 13.61,
+     "order": "right to left in surah order"
+    },
+    "juz": {
+     "side": "right",
+     "ink_inset": 5.79,
+     "baseline_above_border": 6.82
+    }
+   },
+   "page_number": {
+    "centred_on": "border",
+    "centred_by": "advance",
+    "baseline_below_border": 14.73,
+    "gap_to_border": 7.03,
+    "digit_height": 7.71,
+    "scale": 1,
+    "digit_spacing": 0,
+    "composed_against_print": {
+     "pages": 59,
+     "within_005": 43,
+     "within_025": 53,
+     "largest": 0.74,
+     "worst_page": 416
+    }
+   },
+   "margin_mark": {
+    "side": "outer",
+    "medallion_gap_to_border": 7.92,
+    "medallion_gap_to_sheet_edge": 25.32
+   },
+   "measured_range": {
+    "surah_baseline_above_border": [
+     6.73,
+     6.91
+    ],
+    "juz_baseline_above_border": [
+     6.8,
+     7.02
+    ],
+    "surah_ink_inset": [
+     5.77,
+     5.81
+    ],
+    "juz_ink_inset": [
+     5.76,
+     5.81
+    ],
+    "gap_between_names": [
+     13.61,
+     14.17
+    ],
+    "page_number_baseline_below_border": [
+     14.71,
+     14.76
+    ],
+    "medallion_gap_to_border": [
+     7.65,
+     7.92
+    ]
+   },
+   "exceptions": [
+    {
+     "pages": [
+      "1"
+     ],
+     "what": "surah_001 has no running head in any of the five editions: page 1 carries no label at all"
+    },
+    {
+     "pages": [
+      "1-2"
+     ],
+     "what": "the two opening pages carry no running head, page number or margin mark"
+    },
+    {
+     "pages": [
+      "22"
+     ],
+     "what": "juz is printed from another drawing",
+     "label": "juz",
+     "size": null,
+     "largest_difference": 0.049
+    },
+    {
+     "pages": [
+      "42"
+     ],
+     "what": "juz is printed from another drawing",
+     "label": "juz",
+     "size": null,
+     "largest_difference": 0.625
+    },
+    {
+     "pages": [],
+     "what": "surah_014: the index data spells the name ابراهيم; every print, and the Complex's own ayah data, has إبراهيم"
+    },
+    {
+     "pages": [],
+     "what": "surah_076: the index data spells the name الانسان; every print, and the Complex's own ayah data, has الإنسان"
+    },
+    {
+     "pages": [],
+     "what": "surah_082: the index data spells the name الإنفطار; every print, and the Complex's own ayah data, has الانفطار"
+    },
+    {
+     "pages": [],
+     "what": "surah_084: the index data spells the name الإنشقاق; every print, and the Complex's own ayah data, has الانشقاق"
+    },
+    {
+     "pages": [
+      "193",
+      "445"
+     ],
+     "what": "the same other drawings as in hafs-1441"
+    },
+    {
+     "pages": [
+      "202"
+     ],
+     "what": "the juz 11 mark is printed here; the edition's ayah data puts the start of juz 11 on page 201"
+    },
+    {
+     "pages": [
+      "334"
+     ],
+     "what": "sajdah_thumn is set in the short sajdah medallion"
+    },
+    {
+     "pages": [
+      "309"
+     ],
+     "what": "sajdah: the dots stand 0.3 pt lower"
+    },
+    {
+     "pages": [
+      "522"
+     ],
+     "what": "juz: the numbers are set at 0.567, as in hafs-1441, not at 0.708"
+    },
+    {
+     "pages": [
+      "106"
+     ],
+     "what": "a quarter begins on another page than in hafs-1441"
+    }
+   ]
+  },
+  "warsh-1442": {
+   "style": "mushaf-warsh-1442",
+   "riwayah": "Warsh 'an Nafi'",
+   "sheet": [
+    382.677,
+    547.086
+   ],
+   "pages_read": 172,
+   "complete": false,
+   "medallion_ink": {
+    "name": "warsh",
+    "cmyk": [
+     0.11,
+     0.33,
+     0,
+     0.05
+    ]
+   },
+   "sets": {
+    "running-heads": [
+     "running-heads/mushaf-warsh-1442"
+    ],
+    "page-numbers": [
+     "page-numbers/mushaf-hafs-1441"
+    ],
+    "margin-marks": [
+     "margin-marks/mushaf-warsh-1442"
+    ],
+    "margin-medallions": [
+     "margin-medallions/mushaf-warsh-1442"
+    ]
+   },
+   "border": {
+    "right_page": [
+     19.53,
+     49.34,
+     323.46,
+     497.75
+    ],
+    "left_page": [
+     59.22,
+     49.34,
+     363.15,
+     497.75
+    ]
+   },
+   "running_head": {
+    "surah": {
+     "side": "right",
+     "ink_inset": 5.67,
+     "baseline_above_border": 9.55,
+     "gap_between_names": 18.78,
+     "order": "right to left in surah order"
+    },
+    "juz": {
+     "side": "left",
+     "ink_inset": 5.67,
+     "baseline_above_border": 9.4
+    }
+   },
+   "page_number": {
+    "centred_on": "border",
+    "centred_by": "ink",
+    "baseline_below_border": 15.21,
+    "gap_to_border": 7.39,
+    "digit_height": 7.81,
+    "scale": 1.0133,
+    "digit_spacing": 0,
+    "composed_against_print": {
+     "pages": 170,
+     "within_005": 170,
+     "within_025": 170,
+     "largest": 0.04,
+     "worst_page": 489
+    }
+   },
+   "margin_mark": {
+    "side": "outer",
+    "medallion_gap_to_border": 10.28,
+    "medallion_gap_to_sheet_edge": 21.93
+   },
+   "measured_range": {
+    "surah_baseline_above_border": [
+     9.19,
+     9.93
+    ],
+    "juz_baseline_above_border": [
+     9.13,
+     9.63
+    ],
+    "surah_ink_inset": [
+     5.67,
+     5.67
+    ],
+    "juz_ink_inset": [
+     5.67,
+     5.67
+    ],
+    "gap_between_names": [
+     15.67,
+     22.59
+    ],
+    "page_number_baseline_below_border": [
+     15.17,
+     15.24
+    ],
+    "medallion_gap_to_border": [
+     10.28,
+     10.28
+    ]
+   },
+   "exceptions": [
+    {
+     "pages": [
+      "1"
+     ],
+     "what": "surah_001 has no running head in any of the five editions: page 1 carries no label at all"
+    },
+    {
+     "pages": [
+      "1-2"
+     ],
+     "what": "the two opening pages carry no running head, page number or margin mark"
+    },
+    {
+     "pages": [],
+     "what": "surah_014: the index data spells the name ابراهيم; every print, and the Complex's own ayah data, has إبراهيم"
+    },
+    {
+     "pages": [],
+     "what": "surah_076: the index data spells the name الانسان; every print, and the Complex's own ayah data, has الإنسان"
+    },
+    {
+     "pages": [],
+     "what": "surah_082: the index data spells the name الإنفطار; every print, and the Complex's own ayah data, has الانفطار"
+    },
+    {
+     "pages": [],
+     "what": "surah_084: the index data spells the name الإنشقاق; every print, and the Complex's own ayah data, has الانشقاق"
+    },
+    {
+     "pages": [
+      "13"
+     ],
+     "what": "the border and the medallion are on a layer called Layer 1, not Ornaments"
+    },
+    {
+     "pages": [
+      "176",
+      "454"
+     ],
+     "what": "sajdah stands 1.4 pt higher in its medallion"
+    },
+    {
+     "pages": [
+      "251"
+     ],
+     "what": "the thumn medallion and the sajdah medallion are one shape"
+    },
+    {
+     "pages": [
+      "309"
+     ],
+     "what": "the sajdah and rubu_al_hizb marks share one joined medallion"
+    },
+    {
+     "pages": [
+      "341",
+      "528",
+      "589",
+      "598"
+     ],
+     "what": "no sajdah mark: these four ayahs are not among the eleven sajdahs marked in this edition"
+    },
+    {
+     "pages": [
+      "106",
+      "116",
+      "206",
+      "396",
+      "404",
+      "493",
+      "496",
+      "500",
+      "554",
+      "555",
+      "564",
+      "565",
+      "566",
+      "567",
+      "584",
+      "585"
+     ],
+     "what": "a quarter begins on another page than in hafs-1441"
+    }
+   ]
+  },
+  "qalun-1443": {
+   "style": "mushaf-qalun-1443",
+   "riwayah": "Qalun 'an Nafi'",
+   "sheet": [
+    382.677,
+    547.086
+   ],
+   "pages_read": 172,
+   "complete": false,
+   "medallion_ink": {
+    "name": null,
+    "cmyk": [
+     0.43,
+     0,
+     0,
+     0
+    ]
+   },
+   "sets": {
+    "running-heads": [
+     "running-heads/mushaf-qalun-1443"
+    ],
+    "page-numbers": [
+     "page-numbers/mushaf-hafs-1441"
+    ],
+    "margin-marks": [
+     "margin-marks/mushaf-qalun-1443"
+    ],
+    "margin-medallions": [
+     "margin-medallions/mushaf-qalun-1443"
+    ]
+   },
+   "border": {
+    "right_page": [
+     19.53,
+     49.34,
+     323.46,
+     497.75
+    ],
+    "left_page": [
+     59.22,
+     49.34,
+     363.14,
+     497.75
+    ],
+    "other_boxes": {
+     "left_page": [
+      {
+       "box": [
+        59.22,
+        49.34,
+        363.15,
+        497.75
+       ],
+       "pages": 5
+      }
+     ]
+    }
+   },
+   "running_head": {
+    "surah": {
+     "side": "right",
+     "ink_inset": 5.67,
+     "baseline_above_border": 9.73,
+     "gap_between_names": 20.8,
+     "order": "right to left in surah order"
+    },
+    "hizb": {
+     "side": "left",
+     "ink_inset": 5.76,
+     "baseline_above_border": 9.45
+    }
+   },
+   "page_number": {
+    "centred_on": "border",
+    "centred_by": "ink",
+    "baseline_below_border": 15.21,
+    "gap_to_border": 7.39,
+    "digit_height": 7.81,
+    "scale": 1.0133,
+    "digit_spacing": 0,
+    "composed_against_print": {
+     "pages": 170,
+     "within_005": 170,
+     "within_025": 170,
+     "largest": 0.04,
+     "worst_page": 489
+    }
+   },
+   "margin_mark": {
+    "side": "outer",
+    "medallion_gap_to_border": 10.28,
+    "medallion_gap_to_sheet_edge": 21.93
+   },
+   "measured_range": {
+    "surah_baseline_above_border": [
+     8.69,
+     10.07
+    ],
+    "hizb_baseline_above_border": [
+     8.51,
+     10.11
+    ],
+    "surah_ink_inset": [
+     5.6,
+     5.86
+    ],
+    "hizb_ink_inset": [
+     5.47,
+     6.12
+    ],
+    "gap_between_names": [
+     13.35,
+     25.04
+    ],
+    "page_number_baseline_below_border": [
+     15.17,
+     15.24
+    ],
+    "medallion_gap_to_border": [
+     10.28,
+     10.28
+    ]
+   },
+   "exceptions": [
+    {
+     "pages": [
+      "1"
+     ],
+     "what": "surah_001 has no running head in any of the five editions: page 1 carries no label at all"
+    },
+    {
+     "pages": [
+      "1-2"
+     ],
+     "what": "the two opening pages carry no running head, page number or margin mark"
+    },
+    {
+     "pages": [],
+     "what": "surah_014: the index data spells the name ابراهيم; every print, and the Complex's own ayah data, has إبراهيم"
+    },
+    {
+     "pages": [],
+     "what": "surah_076: the index data spells the name الانسان; every print, and the Complex's own ayah data, has الإنسان"
+    },
+    {
+     "pages": [],
+     "what": "surah_082: the index data spells the name الإنفطار; every print, and the Complex's own ayah data, has الانفطار"
+    },
+    {
+     "pages": [],
+     "what": "surah_084: the index data spells the name الإنشقاق; every print, and the Complex's own ayah data, has الانشقاق"
+    },
+    {
+     "pages": [
+      "309"
+     ],
+     "what": "the sajdah and rubu_al_hizb marks share one joined medallion; rubu_al_hizb is set at 0.9"
+    },
+    {
+     "pages": [
+      "341",
+      "528",
+      "589",
+      "598"
+     ],
+     "what": "no sajdah mark: these four ayahs are not among the eleven sajdahs marked in this edition"
+    },
+    {
+     "pages": [
+      "106",
+      "116",
+      "206",
+      "299",
+      "396",
+      "404",
+      "486",
+      "493",
+      "496",
+      "533",
+      "534",
+      "554",
+      "555",
+      "557",
+      "559",
+      "564",
+      "565",
+      "566",
+      "568",
+      "584",
+      "585",
+      "586",
+      "587"
+     ],
+     "what": "a quarter begins on another page than in hafs-1441"
+    }
+   ]
+  }
+ }
+}

@@ -20,6 +20,42 @@ def test_catalog_matches_the_schema():
     assert errors == []
 
 
+def test_label_sets_follow_the_contract():
+    problems = []
+    assert CATALOG["label_sets"]
+    for label_set in CATALOG["label_sets"]:
+        validate.check_label_set(label_set, problems)
+        validate.check_license(label_set, problems)
+    assert problems == []
+
+
+def test_every_surah_that_has_a_running_head_is_there():
+    """Surah 1 fills an opening page, which has no running head in any of the prints."""
+    for label_set in CATALOG["label_sets"]:
+        labels = json.loads((ROOT / label_set["index"]).read_text())["labels"]
+        numbers = {of: [label.get("number") for label in labels if label["of"] == of] for of in label_set["kinds"]}
+        if label_set["type"] == "running-heads":
+            assert numbers["surah"] == list(range(2, 115))
+            assert numbers.get("juz") == list(range(1, 31)) or numbers.get("hizb") == list(range(1, 61))
+        if label_set["type"] == "page-numbers":
+            assert numbers == {"digit": list(range(10))}
+
+
+def test_every_print_names_label_sets_that_exist():
+    known = {label_set["id"] for label_set in CATALOG["label_sets"]}
+    for layout in CATALOG["label_layouts"].values():
+        for named in layout["sets"].values():
+            assert named and set(named) <= known
+
+
+def test_every_page_frame_names_the_labels_that_go_with_it():
+    for asset in CATALOG["assets"]:
+        if asset["type"] == "page-frames":
+            assert asset["label_layout"] in CATALOG["label_layouts"], asset["id"]
+        else:
+            assert "label_layout" not in asset, asset["id"]
+
+
 def test_every_job_produced_an_entry():
     jobs = load_jobs()["jobs"]
     expected = {f"{TYPE_DIR[j['asset']]}/{style_id('scan', j['mushaf'])}" for j in jobs}

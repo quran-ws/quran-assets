@@ -1,4 +1,7 @@
-"""Optimize SVGs and refresh path counts to describe the delivered files."""
+"""Optimize SVGs and refresh path counts to describe the delivered files.
+
+Page frames are left alone: `qa build` writes them in their final form, and their slices are
+the source that the finished files are built from."""
 import os
 from pathlib import Path
 import shutil
@@ -32,6 +35,8 @@ def main():
     if executable is None:
         raise SystemExit("SVGO is missing: install dependencies or set SVGO to its executable path.")
     for metadata in sorted((ROOT / "assets").glob("*/*/meta.json")):
+        if metadata.parent.parent.name == "page-frames":
+            continue
         for svg in sorted(metadata.parent.glob("*.svg")):
             subprocess.run([executable, "-q", "--config", str(Path(__file__).resolve().parent / "svgo.config.mjs"), str(svg), "-o", str(svg)], check=True)
         refresh_counts(metadata.parent)

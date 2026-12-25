@@ -31,8 +31,8 @@ No licence is asserted for them. They ship in the repository and in `dist/` as
 
 ## Scan-derived assets — `assets/*/mushaf-*`
 
-These are vector tracings of ornaments in eight mushafs printed by the King Fahd Glorious
-Qur'an Printing Complex. The designs belong to the Complex. **The Complex permits reuse and
+These are vector drawings and tracings of ornaments in eight mushafs printed by the King Fahd
+Glorious Qur'an Printing Complex. The designs belong to the Complex. **The Complex permits reuse and
 republication for any purpose other than printing.** The owner of quran-ws recorded this
 position on 2026-11-23. Each of the eight mushafs has an evidence file in `sources/licenses/`,
 and the catalogue gives the licence as `LicenseRef-KFGQPC`, status `confirmed`.
@@ -53,6 +53,14 @@ What that means in practice:
 * Attribution is the Complex and the mushaf, listed per asset in the generated
   `dist/LICENSES.md`.
 * This record does not permit printing. Ask the Complex.
+
+## Not recorded yet — the 1414 frame and the page labels
+
+`assets/page-frames/mushaf-hafs-madinah-mumtaza-1414` and the label sets
+(`assets/running-heads`, `page-numbers`, `margin-marks`, `margin-medallions`) also come from
+mushafs of the Complex, but the recorded position names eight other mushafs. They carry the
+same licence id with `status: "provisional"`. To confirm one, the owner adds an evidence file
+`sources/licenses/<style>.txt` and sets its licence key.
 
 `demo/page/604.svg` comes from the separate quran-svg-pipeline repository and is not covered by
 the above; see `demo/page/README.md`.

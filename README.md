@@ -2,7 +2,7 @@
 
 <img src=".github/banner.svg" alt="Quran Assets — Pages & Assets, Beta" width="820">
 
-**A library of Mushaf visual elements, including surah headers, page frames, and ayah markers, sourced from printed Mushafs and Arabic fonts and provided as recolourable SVGs.**
+**A library of Mushaf visual elements: surah headers, page frames, ayah markers, and the labels around the text, sourced from printed Mushafs and Arabic fonts and provided as recolourable SVGs.**
 
 </div>
 
@@ -14,12 +14,14 @@ Use it when designing a Quran application or website and you need ready-made Mus
 
 | | |
 |---|---|
-| **Assets** | 71 · two lineages |
+| **Assets** | 72 ornaments: 8 surah headers, 9 page frames, 55 ayah markers |
+| **Page labels** | 518 outlines: surah, juz and hizb names, page-number digits, margin marks |
+| **Page frames** | drawn at any page size, with whole repeats and one scale |
 | **Provenance** | Scan or font recorded in every file |
 | **Licence** | 40 of 47 font markers OFL-1.1 · scan assets by permission of the King Fahd Complex, not for printing |
 
 > [!NOTE]
-> Every asset carries its own licence and status in `catalog.json`. 40 of the 47 font markers are OFL-1.1 and confirmed; the 24 scan-derived ornaments are tracings of mushafs printed by the King Fahd Glorious Qur'an Printing Complex, which permits reuse and republication for any purpose other than printing. [The full position](https://github.com/quran-ws/docs/blob/main/content/en/licensing.md).
+> Every asset carries its own licence and status in `catalog.json`. 40 of the 47 font markers are OFL-1.1 and confirmed; 24 of the 25 scan-derived ornaments come from eight mushafs printed by the King Fahd Glorious Qur'an Printing Complex, which permits reuse and republication for any purpose other than printing. [The full position](https://github.com/quran-ws/docs/blob/main/content/en/licensing.md).
 
 ```sh
 # not published yet — read from assets/ in the repository
@@ -29,7 +31,7 @@ Use it when designing a Quran application or website and you need ready-made Mus
 
 | | |
 |---|---|
-| `assets/` | the SVGs: `surah-headers/`, `page-frames/`, `ayah-markers/` |
+| `assets/` | the SVGs: `surah-headers/`, `page-frames/`, `ayah-markers/`, and the labels: `running-heads/`, `page-numbers/`, `margin-marks/`, `margin-medallions/` |
 | `catalog.json` | one entry per asset — the contract every consumer reads |
 | `sources/` | the scans and fonts each asset was traced from |
 | `qa/` | the audits that keep the catalogue honest |

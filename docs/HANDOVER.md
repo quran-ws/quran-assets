@@ -1,5 +1,20 @@
 # Handover
 
+> **Updated 25 Dec 2026.** The page frames are new. Each one is now a drawing of its ornament
+> (METHOD §7), and `frame()` draws it at any size with whole repeats and one scale. The Kabir
+> border has places for a surah name, a juz and a page number, each optional. There is a ninth
+> frame, `mushaf-hafs-madinah-mumtaza-1414`, from a 600 dpi scan. The labels around the text are
+> here too: 518 outlines in 11 sets (METHOD §8).
+>
+> Three things are open:
+>
+> * **Licence.** The recorded position of the Complex names eight mushafs. The 1414 frame and the
+>   label sets are not among them, so they are `provisional`. To confirm one, add
+>   `sources/licenses/<style>.txt` and change its key in `qa/licenses.json` or in the asset.
+> * **Headers and markers are still traces.** They were not part of this change. The strengths
+>   of a drawing (constant lines, gradients, no press noise) would suit them as well.
+> * **`demo/index.html` is a generated file.** `python -m qa demo` rebuilds it.
+
 > **Updated 11 Sep 2026.** The font lineage is merged: `quranpedia/ayah-markers` is in, its 47
 > markers normalised to the same SVG contract as the 24 scan assets, under one naming standard
 > (`<lineage>-<name>`) and one catalog. 71 assets, 0 problems, 389 tests. `qa dist` now also
@@ -37,16 +52,15 @@ came from"*.
 
 ## 1. State of the repo
 
-* 8 mushafs × 3 types = 24 scan assets, plus 47 font-derived ayah markers = 79, all generated
-  by `python -m qa build` with no manual boxes,
-  plus 3 slice pieces for each of the 7 page frames whose border tiles. `demo/index.html` shows
-  every one beside its scan and on a real page; open it and look before reading on.
+* 72 assets: 8 surah headers, 9 page frames, 55 ayah markers (8 traced, 47 from fonts), and 11
+  sets of page labels. `demo/index.html` shows the assets beside their scans and on a real page;
+  open it and look before reading on.
 * Everything is reproducible: `sources/fetch_mushafs.sh`, then `python -m qa build`,
   `qa optimize`, `qa catalog`, `qa demo`, `qa dist`. Set `QA_SOURCES_DIR` if the PDFs live
   elsewhere. Page renders are cached in `work/pages/` (ignored).
 * Guard rails that did not exist before: `python -m qa validate` (catalog schema, SVG contract,
   license traceability), `python -m qa quality --baseline tests/quality-baseline.json` (raster
-  regression gate at 360/1000/4000 px), and 54 tests. CI runs all three.
+  regression gate at 360/1000/4000 px), and the tests. CI runs the first and the last.
 * `docs/METHOD.md` explains every stage; `docs/CONVENTIONS.md` the SVG contract.
 * Git history before this repo lives in Abdullah's local `quran-surah-header` folder (one
   commit + a large uncommitted round blocked by a stale `.git/HEAD.lock`); this repo starts fresh.
@@ -80,10 +94,9 @@ two petal shades survive (defect 1 is much reduced, not gone); light-cluster cru
 had broken outlines at 4000 px that the app-size review missed, fixed with per-job line
 classification and gentler spur pruning; detached scan marks are removed from frame crops,
 which also let Mumtaza resolve to 4-fold symmetry (670 KB → 207 KB); Kabir's frame keeps its
-rotational symmetry. Defects 5 (Warsh/Mumtaza unsymmetrised) is obsolete: slicing replaced it.
-Defect 6 (Mumtaza stray stroke) went with the detached-mark cleaning. Still open: 3 (stroke
-junctions), 4 (only 1–2 stroke width classes), 7 (Kabir is source-limited — it is also the one
-frame whose border will not slice), 8, 9, 10.
+rotational symmetry. For the page frames the whole list is closed: they are drawings since
+25 Dec 2026. Still open for headers and markers: 3 (stroke junctions), 4 (only 1–2 stroke width
+classes), 7 (Kabir is source-limited), 8, 9, 10.
 
 **The original list:**
 
@@ -146,5 +159,5 @@ numpy, scikit-image 0.25, vtracer 0.6.12, poppler `pdfimages`, node + svgo 3.
 Now (10 Sep 2026) it runs on the macOS host itself: Python 3.13 in `.venv` (uv-managed),
 `requirements.txt` pinned, Homebrew cairo + poppler — CairoSVG needs
 `DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib` on Apple Silicon — and `npm install --no-save
-svgo@3` for the optimize pass. Headers ~2 s, markers ~1 s, frames ~35 s each (slicing traces
-the whole frame a second time). No GPU, no network after the PDFs are fetched.
+svgo@3` for the optimize pass. Headers ~2 s, markers ~1 s each, all frames together ~3 s. No GPU,
+no network after the PDFs are fetched.

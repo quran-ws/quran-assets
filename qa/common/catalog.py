@@ -5,6 +5,7 @@ Schema: tests/catalog.schema.json, validated by `python -m qa validate`.
 """
 import json
 import time
+from collections import Counter
 from pathlib import Path
 
 from qa import ROOT, PKG, split_style
@@ -20,15 +21,19 @@ def aspect(view_box):
 
 
 def slices(geometry, directory):
-    """9-slice pieces of a page frame, in the frame's own units (100 = frame height)."""
-    unit = 100.0 / geometry["frame_px"][1]
-    return {
-        "files": {name: f"{directory}/{relative}" for name, relative in geometry["files"].items()},
-        "corner": {"w": round(geometry["corner_px"][2] * unit, 4), "h": round(geometry["corner_px"][3] * unit, 4)},
-        "repeat": {"h": round(geometry["repeat_px"]["h"] * unit, 4), "v": round(geometry["repeat_px"]["v"] * unit, 4)},
-        "corner_mode": geometry["corner_mode"],
-        "reconstruction_iou": geometry["reconstruction_iou"],
-    }
+    """The pieces of a page frame. Their numbers are in drawing units; `scale` turns one into
+    a unit of the finished file."""
+    return {**geometry, "files": {name: f"{directory}/{relative}" for name, relative in geometry["files"].items()}}
+
+
+def slots(m, typ):
+    """Where an app draws: the box from `meta.json`, or several for a page frame."""
+    boxes = m.get("slots") or ([dict(zip("xywh", map(float, m["slot"].split())), role=SLOT_ROLE[typ])] if m.get("slot") else [])
+    # `r`: the largest circle that fits the marker's interior, for an app that would rather
+    # place a round badge than a box. Font markers only.
+    circle = {"r": float(m["slot_circle"]["r"])} if m.get("slot_circle") else {}
+    return [{"role": b["role"], "x": b["x"], "y": b["y"], "w": b["w"], "h": b["h"],
+             "cx": b["x"] + b["w"] / 2, "cy": b["y"] + b["h"] / 2, **circle} for b in boxes]
 
 
 def sources(m, lineage):
@@ -41,7 +46,21 @@ def sources(m, lineage):
     provenance = m.get("provenance") or {}
     if lineage == "font":
         return [{k: v for k, v in s.items() if v is not None} for s in provenance.get("sources", [])]
-    return [{"kind": "mushaf-scan", **{k: v for k, v in provenance.items() if k != "pipeline"}}]
+    scans = [provenance, *m.get("more_sources", ())]
+    return [{"kind": "mushaf-scan", **{k: v for k, v in scan.items() if k != "pipeline"}} for scan in scans]
+
+
+def label_sets():
+    """One entry per set of labels: many small files that share a type, a print and a licence."""
+    out = []
+    for index in sorted((ROOT / "assets").glob("*/*/labels.json")):
+        m = json.loads(index.read_text())
+        typ, style = index.parent.parent.name, index.parent.name
+        out.append({"id": f"{typ}/{style}", "type": typ, "style": style, "lineage": "vector", "units": "points",
+                    "riwayah": m["riwayah"], "index": str(index.relative_to(ROOT)), "count": len(m["labels"]),
+                    "kinds": dict(Counter(label["of"] for label in m["labels"])), "sources": m["sources"],
+                    "license": dict(LICENSES[m["license_key"]])})
+    return out
 
 
 def write_catalog():
@@ -53,25 +72,23 @@ def write_catalog():
         lineage, _ = split_style(style)
         crop_name = "source.svg" if lineage == "font" else None
         crop = crop_name or ("source.jpg" if (meta.parent / "source.jpg").exists() else "source.png")
-        sx = [float(v) for v in m["slot"].split()] if m.get("slot") else None
         items.append({"id": f"{typ}/{style}", "type": typ, "style": style, "lineage": lineage, "units": "normalized-100",
                       "riwayah": m.get("riwayah"), "viewBox": m.get("viewBox"), "aspect": aspect(m.get("viewBox")),
                       "variants": {k: f"{d}/{k}.svg" for k in ("color", "mono", "line") if (meta.parent / f"{k}.svg").exists()},
                       "source_crop": f"{d}/{crop}",
-                      "palette": [{"name": p["class"], "hex": p["hex"], **({"stroke": True} if p.get("stroke") else {})} for p in m.get("palette", [])],
+                      "palette": [{"name": p["class"], "hex": p["hex"], **{k: True for k in ("stroke", "shade") if p.get(k)}} for p in m.get("palette", [])],
                       "stroke_widths_px": m.get("stroke_widths_px"),
-                      "slots": [{"role": SLOT_ROLE[typ],
-                                 "x": sx[0], "y": sx[1], "w": sx[2], "h": sx[3], "cx": sx[0] + sx[2] / 2, "cy": sx[1] + sx[3] / 2,
-                                 # `r`: the largest circle that fits the marker's interior, for an app
-                                 # that would rather place a round badge than a box. Font markers only.
-                                 **({"r": float(m["slot_circle"]["r"])} if m.get("slot_circle") else {})}] if sx else [],
+                      "slots": slots(m, typ),
                       "symmetry": m.get("symmetry", {}).get("folds"),
                       **({"font": m["font"]} if m.get("font") else {}),
                       **({"slices": slices(m["slices"], d)} if m.get("slices") else {}),
+                      **({"label_layout": m["label_layout"]} if m.get("label_layout") else {}),
                       "sources": sources(m, lineage),
                       "license": dict(LICENSES[m.get("license_key", lineage)]),
                       "pipeline_commit": (m.get("provenance") or {}).get("pipeline")})
-    json.dump({"generated": time.strftime("%Y-%m-%d"), "schema": "quran-assets/catalog@1", "count": len(items), "assets": items},
+    layouts = PKG / "label-layouts.json"
+    json.dump({"generated": time.strftime("%Y-%m-%d"), "schema": "quran-assets/catalog@1", "count": len(items), "assets": items,
+               "label_sets": label_sets(), "label_layouts": json.loads(layouts.read_text())["layouts"] if layouts.exists() else {}},
               open(ROOT / "catalog.json", "w"), indent=2, ensure_ascii=False)
     return len(items)
 

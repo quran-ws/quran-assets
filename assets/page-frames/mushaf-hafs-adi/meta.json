@@ -1,71 +1,71 @@
 {
   "mushaf": "hafs-adi",
   "asset": "page-frame",
-  "page": 300,
+  "page": 301,
   "source": "hafs-adi.pdf",
   "riwayah": "Hafs 'an 'Asim (al-'Adi)",
-  "generated": "2026-09-10 02:06",
-  "page_px": [
-    1345,
-    1938
-  ],
-  "boxes": [
-    [
-      0,
-      64,
-      1185,
-      1888
-    ]
-  ],
-  "pick": 0,
+  "generated": "2026-12-25 04:28",
   "provenance": {
     "mushaf": "hafs-adi",
     "riwayah": "Hafs 'an 'Asim (al-'Adi)",
     "file": "hafs-adi.pdf",
     "sha256": "1cd2a1544860791a0b795e904680f4ad51bee0f692c35c1f764dc833bd1fe5f8",
     "url": "https://dn720703.ca.archive.org/0/items/quran-pdf-download-hafs/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A.pdf",
+    "url_mirror": null,
     "archive_item": "quran-pdf-download-hafs",
     "archive_url": "https://archive.org/details/quran-pdf-download-hafs",
-    "pdf_page": 300,
+    "pdf_page": 301,
     "crop_box_px": [
-      0,
-      64,
-      1185,
-      1888
+      1,
+      75,
+      1174,
+      1877
     ],
     "occurrence": 0,
     "occurrences_on_page": 1,
-    "pipeline": "quran-assets 3011d73",
-    "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
-    "extracted": "2026-09-10T02:06:31+0300"
+    "pipeline": "quran-assets 078b087"
   },
-  "slot_px": [
-    78,
-    92,
-    1097,
-    1733
+  "more_sources": [
+    {
+      "use": "drawing",
+      "mushaf": "douri",
+      "riwayah": "al-Duri 'an Abi 'Amr",
+      "file": "douri.pdf",
+      "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
+      "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf",
+      "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf",
+      "archive_item": null,
+      "archive_url": null,
+      "pdf_page": 301,
+      "crop_box_px": [
+        273,
+        193,
+        1446,
+        1995
+      ],
+      "occurrence": 0,
+      "occurrences_on_page": 1
+    }
   ],
-  "slot_fill": "#ffffff",
   "symmetry": {
-    "folds": 4,
-    "deskew_deg": 0.0,
-    "axes_px": [
-      587.5,
-      912.0
-    ],
-    "residual": {
-      "lr": 3.94,
-      "ud": 3.24,
-      "both": 5.03
-    },
-    "baseline": 74.66
+    "folds": 1
   },
   "stroke_widths_px": [
-    2.0,
-    3.6
+    1.42,
+    2.66,
+    3.04
   ],
-  "viewBox": "0 0 64.419 100",
-  "slot": "4.2763 5.0439 55.8662 89.9671",
+  "viewBox": "0 0 68.5062 100",
+  "slot": "4.3646 4.3646 59.7769 91.2707",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 4.3646,
+      "y": 4.3646,
+      "w": 59.7769,
+      "h": 91.2707
+    }
+  ],
   "palette": [
     {
       "class": "slot",
@@ -75,87 +75,74 @@
     {
       "class": "c1",
       "hex": "#ffffff",
-      "paths": 3
+      "paths": 1
     },
     {
       "class": "c2",
-      "hex": "#bdd3b6",
-      "paths": 4
+      "hex": "#dae6d5",
+      "paths": 1
     },
     {
       "class": "c3",
-      "hex": "#eaa7c6",
+      "hex": "#bed3b4",
       "paths": 1
     },
     {
       "class": "c4",
-      "hex": "#e379ad",
-      "paths": 2
+      "hex": "#62a62a",
+      "paths": 1
     },
     {
       "class": "c5",
-      "hex": "#5fa629",
+      "hex": "#508622",
       "paths": 1
     },
     {
       "class": "c6",
-      "hex": "#df4a97",
+      "hex": "#323235",
       "paths": 1
     },
     {
-      "class": "c7",
-      "hex": "#4f8522",
-      "paths": 12
+      "class": "s1",
+      "hex": "#d4007b",
+      "paths": 64,
+      "shade": true
     },
     {
       "class": "line",
-      "hex": "#31382e",
-      "paths": 27,
+      "hex": "#323235",
+      "paths": 3,
       "stroke": true
     }
   ],
   "mono_paths": 1,
+  "label_layout": "hafs-1441",
   "slices": {
     "files": {
-      "corner": "slices/corner.svg",
-      "edge-h": "slices/edge-h.svg",
-      "edge-v": "slices/edge-v.svg"
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
     },
-    "corner_px": [
-      0,
-      0,
-      232,
-      157
-    ],
-    "edge_h_px": [
-      232,
-      0,
-      412,
-      92
-    ],
-    "edge_v_px": [
-      0,
-      157,
-      78,
-      346
-    ],
-    "repeat_px": {
-      "h": 180,
-      "v": 189
+    "scale": 0.055471,
+    "outset": 24.18,
+    "inset": 54.5,
+    "solid": {
+      "line": [
+        7
+      ],
+      "mono": [
+        3,
+        4,
+        7
+      ]
     },
-    "repeats": {
-      "h": 4,
-      "v": 7
-    },
-    "band_px": {
-      "top": 92,
-      "left": 78
-    },
-    "frame_px": [
-      1185,
-      1824
-    ],
-    "corner_mode": "mirror",
-    "reconstruction_iou": 0.7423
+    "axis": 214.81,
+    "repeat": 189.25,
+    "cut": 48.0,
+    "printed": {
+      "top": 4,
+      "side": 7,
+      "bottom": 4
+    }
   }
 }
