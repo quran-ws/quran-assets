@@ -13,6 +13,7 @@ import xml.etree.ElementTree as ET
 from jsonschema import Draft202012Validator
 
 from qa import ROOT
+from qa.labels import TYPES as LABEL_TYPES
 
 NS = "{http://www.w3.org/2000/svg}"
 SCHEMA = ROOT / "tests/catalog.schema.json"
@@ -37,7 +38,7 @@ def check_catalog(catalog, problems):
         problems.append(f"catalog{list(error.path)}: {error.message}")
     if catalog.get("count") != len(catalog.get("assets", [])):
         problems.append("catalog: count does not match the number of entries")
-    ids = [a["id"] for a in catalog.get("assets", [])]
+    ids = [a["id"] for a in catalog.get("assets", []) + catalog.get("label_sets", [])]
     if len(set(ids)) != len(ids):
         problems.append("catalog: duplicate asset ids")
 
@@ -82,7 +83,7 @@ def check_svg(asset, problems):
             problems.append(f"{asset['id']}/{variant}: no slot group")
         if variant == "color":
             expected = {p["name"] for p in asset["palette"]}
-            found = {c for c in classes if c in expected or c.startswith("c")}
+            found = {c for c in classes if c in expected or re.fullmatch(r"[cs][0-9]+", c)}
             if found != expected:
                 problems.append(f"{asset['id']}/color: groups {sorted(found)} do not match palette {sorted(expected)}")
         if variant == "mono" and "ink" not in classes:
@@ -91,17 +92,56 @@ def check_svg(asset, problems):
             problems.append(f"{asset['id']}/line: no line group")
 
 
+def check_slices(asset, problems):
+    """Every piece of a page frame is there and says what it is."""
+    for name, relative in (asset.get("slices") or {}).get("files", {}).items():
+        path = ROOT / relative
+        if not path.exists():
+            problems.append(f"{asset['id']}: missing {relative}")
+            continue
+        root = ET.parse(path).getroot()
+        if (root.get("data-slice"), root.get("data-style")) != (name, asset["style"]):
+            problems.append(f"{asset['id']}: {relative} is marked as another piece")
+        for group in root.findall(NS + "g"):
+            if group.get("class") != group.get("data-part") or not (group.get("data-layer") or "").isdigit():
+                problems.append(f"{asset['id']}: a group of {relative} has no part or no layer")
+
+
+def check_label_set(label_set, problems):
+    """One set of labels: the index and the files say the same, and the ink takes any colour."""
+    directory = (ROOT / label_set["index"]).parent
+    index = json.loads((ROOT / label_set["index"]).read_text())
+    if label_set["type"] not in LABEL_TYPES or label_set["style"] != index["style"]:
+        problems.append(f"{label_set['id']}: the index belongs to another set")
+    named = [label["file"] for label in index["labels"]]
+    present = sorted(p.name for p in directory.glob("*.svg"))
+    if sorted(named) != present:
+        problems.append(f"{label_set['id']}: index and folder differ: {sorted(set(named) ^ set(present))[:5]}")
+    for label in index["labels"]:
+        path = directory / label["file"]
+        if not path.exists():
+            continue
+        root = ET.parse(path).getroot()
+        where = f"{label_set['id']}/{label['file']}"
+        if not _same_box(root.get("viewBox"), "0 0 {} {}".format(*label["view_box"])):
+            problems.append(f"{where}: viewBox differs from the index")
+        if _classes(root) != ["ink"] or root.find(NS + "g").get("fill") != "currentColor":
+            problems.append(f"{where}: a label is one ink group in currentColor")
+        if (root.get("data-style"), root.get("data-lineage")) != (label_set["style"], "vector"):
+            problems.append(f"{where}: root does not name its set")
+
+
 def evidence_for(asset):
     """Where a 'confirmed' claim has to be backed up, and whether it is.
 
-    Per style for a scan asset -- written permission is per mushaf. Per source family for a
+    Per style for a scan asset or a label set -- written permission is per mushaf. Per source family for a
     font one: one OFL text covers every weight and every design taken from that family, and
     40 copies of the same licence would be 40 chances to let them drift apart. Every source
     must be covered, so one unverified family in a multi-source outline cannot hide behind
     a verified sibling.
     """
     directory = ROOT / "sources/licenses"
-    if asset["lineage"] == "scan":
+    if asset["lineage"] in ("scan", "vector"):
         return [f"{asset['style']}.txt"], (directory / f"{asset['style']}.txt").exists()
     wanted = [f"{re.sub(r'[^a-z0-9]+', '', s['family'].lower())}.txt" for s in asset["sources"] if s.get("family")]
     wanted = sorted(set(wanted))
@@ -126,10 +166,14 @@ def main():
         if (ROOT / asset.get("source_crop", "")).exists() is False:
             problems.append(f"{asset['id']}: missing {asset.get('source_crop')}")
         check_svg(asset, problems)
+        check_slices(asset, problems)
         check_license(asset, problems)
+    for label_set in catalog.get("label_sets", []):
+        check_label_set(label_set, problems)
+        check_license(label_set, problems)
     for problem in problems:
         print("FAIL:", problem)
-    print(f"{len(catalog.get('assets', []))} assets checked, {len(problems)} problems")
+    print(f"{len(catalog.get('assets', []))} assets and {len(catalog.get('label_sets', []))} label sets checked, {len(problems)} problems")
     return int(bool(problems))
 
 

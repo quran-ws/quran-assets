@@ -8,11 +8,13 @@
     python -m qa preview          demo/review.html (per-asset review sheet)
     python -m qa demo             demo/index.html (the public demo)
     python -m qa dist             build dist/ for npm and the CDN
+    python -m qa labels DIR       compare the page labels with the publisher's page files
 
 `--type` takes the directory name (surah-headers, page-frames, ayah-markers); `--style`
 is the `<lineage>-<name>` style id (`mushaf-qalon`, `font-003-regular`). With no
 `--lineage`, `build` runs both: the scan pipeline over the mushaf PDFs and the font
-one over what is committed in qa/font/. `--to` applies to the scan stages only.
+one over what is committed in qa/font/. `--to` applies to the scan stages only. Page
+frames are drawings: they are built from their own slices and need no PDF.
 """
 import argparse
 import sys
@@ -40,12 +42,16 @@ def main(argv=None):
     dist = sub.add_parser("dist", help="build dist/ for npm and the CDN")
     dist.add_argument("--exclude-unconfirmed", action="store_true",
                       help="leave out assets whose license is not 'confirmed' (default: ship them flagged)")
+    sub.add_parser("labels", help="compare the page labels with the publisher's page files", add_help=False)
     sub.add_parser("quality", help="raster review and regression gate (see `qa quality --help`)", add_help=False)
 
     argv = list(sys.argv[1:] if argv is None else argv)
     if argv and argv[0] == "quality":   # its own flags, forwarded untouched
         from qa.common.quality import main as quality_main
         return quality_main(argv[1:])
+    if argv and argv[0] == "labels":
+        from qa.labels.check import main as labels_main
+        return labels_main(argv[1:])
     args = parser.parse_args(argv)
 
     if args.command == "build":
@@ -62,7 +68,12 @@ def main(argv=None):
             lineage = style_lineage
         if lineage in (None, "scan"):
             from qa.scan.build import build as run_scan
-            run_scan(mushaf=(name if args.style else None), asset=ASSET_OF_TYPE.get(args.type), to=args.to, force=args.force)
+            mushaf = name if args.style else None
+            if args.type != "page-frames":
+                run_scan(mushaf=mushaf, asset=ASSET_OF_TYPE.get(args.type), to=args.to, force=args.force)
+            if args.type in (None, "page-frames") and args.to == "vectorize":
+                from qa.frame.build import build as run_frames
+                run_frames(mushaf=mushaf)
         if lineage == "font" and args.type not in (None, "ayah-markers"):
             # Say so rather than exiting 0 having built nothing.
             raise SystemExit(f"the font lineage only produces ayah-markers, not {args.type}")

@@ -1,71 +1,48 @@
 {
   "mushaf": "hafs-madinah-mumtaza",
   "asset": "page-frame",
-  "page": 300,
+  "page": 301,
   "source": "hafs-madinah-mumtaza.pdf",
   "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
-  "generated": "2026-09-10 02:08",
-  "page_px": [
-    1816,
-    2609
-  ],
-  "boxes": [
-    [
-      72,
-      202,
-      1596,
-      2408
-    ]
-  ],
-  "pick": 0,
+  "generated": "2026-12-25 04:28",
   "provenance": {
     "mushaf": "hafs-madinah-mumtaza",
     "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
     "file": "hafs-madinah-mumtaza.pdf",
     "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
     "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
+    "url_mirror": null,
     "archive_item": "20240718_20240718_0417",
     "archive_url": "https://archive.org/details/20240718_20240718_0417",
-    "pdf_page": 300,
+    "pdf_page": 301,
     "crop_box_px": [
-      72,
-      202,
-      1596,
-      2408
+      237,
+      216,
+      1726,
+      2394
     ],
     "occurrence": 0,
     "occurrences_on_page": 1,
-    "pipeline": "quran-assets 3011d73",
-    "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
-    "extracted": "2026-09-10T02:08:21+0300"
+    "pipeline": "quran-assets 078b087"
   },
-  "slot_px": [
-    206,
-    206,
-    1318,
-    1998
-  ],
-  "slot_fill": "#ffffff",
+  "more_sources": [],
   "symmetry": {
-    "folds": 4,
-    "deskew_deg": 0.0,
-    "axes_px": [
-      762.0,
-      1103.0
-    ],
-    "residual": {
-      "lr": 1.52,
-      "ud": 2.87,
-      "both": 3.36
-    },
-    "baseline": 73.87
+    "folds": 1
   },
   "stroke_widths_px": [
-    2.0,
-    5.0
+    1.7
   ],
-  "viewBox": "0 0 69.084 100",
-  "slot": "9.3382 9.3382 50.408 81.233",
+  "viewBox": "0 0 70.253 100",
+  "slot": "8.4387 8.4387 53.3755 83.1225",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 8.4387,
+      "y": 8.4387,
+      "w": 53.3755,
+      "h": 83.1225
+    }
+  ],
   "palette": [
     {
       "class": "slot",
@@ -79,83 +56,87 @@
     },
     {
       "class": "c2",
-      "hex": "#f7e45d",
-      "paths": 2
-    },
-    {
-      "class": "c3",
-      "hex": "#d4ded5",
+      "hex": "#d8e7de",
       "paths": 1
     },
     {
+      "class": "c3",
+      "hex": "#ffe75f",
+      "paths": 2
+    },
+    {
       "class": "c4",
-      "hex": "#75b695",
-      "paths": 6
+      "hex": "#76b695",
+      "paths": 1
     },
     {
       "class": "c5",
-      "hex": "#d97c71",
+      "hex": "#dc8121",
       "paths": 1
     },
     {
       "class": "c6",
-      "hex": "#d98222",
+      "hex": "#d6675a",
       "paths": 1
     },
     {
       "class": "c7",
-      "hex": "#4c7257",
+      "hex": "#467e62",
       "paths": 1
     },
     {
+      "class": "c8",
+      "hex": "#323235",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#589b79",
+      "paths": 300,
+      "shade": true
+    },
+    {
+      "class": "s2",
+      "hex": "#d35543",
+      "paths": 136,
+      "shade": true
+    },
+    {
       "class": "line",
-      "hex": "#373b39",
-      "paths": 33,
+      "hex": "#323235",
+      "paths": 1,
       "stroke": true
     }
   ],
-  "mono_paths": 5,
+  "mono_paths": 1,
+  "label_layout": "hafs-1441",
   "slices": {
     "files": {
-      "corner": "slices/corner.svg",
-      "edge-h": "slices/edge-h.svg",
-      "edge-v": "slices/edge-v.svg"
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
     },
-    "corner_px": [
-      0,
-      0,
-      343,
-      240
-    ],
-    "edge_h_px": [
-      343,
-      0,
-      552,
-      206
-    ],
-    "edge_v_px": [
-      0,
-      240,
-      206,
-      456
-    ],
-    "repeat_px": {
-      "h": 209,
-      "v": 216
+    "scale": 0.045931,
+    "outset": 61.8,
+    "inset": 121.92,
+    "solid": {
+      "line": [
+        10
+      ],
+      "mono": [
+        2,
+        3,
+        4,
+        10
+      ]
     },
-    "repeats": {
-      "h": 4,
-      "v": 7
-    },
-    "band_px": {
-      "top": 206,
-      "left": 206
-    },
-    "frame_px": [
-      1524,
-      2206
-    ],
-    "corner_mode": "mirror",
-    "reconstruction_iou": 0.9063
+    "axis": 271.2,
+    "repeat": 215.88,
+    "cut": 25.0,
+    "printed": {
+      "top": 4,
+      "side": 7,
+      "bottom": 4
+    }
   }
 }

@@ -1,0 +1,24 @@
+{
+  "type": "margin-medallions",
+  "style": "mushaf-warsh-1442",
+  "mushaf": "warsh-1442",
+  "riwayah": "Warsh 'an Nafi'",
+  "units": "points",
+  "license_key": "kfgqpc-unrecorded",
+  "sources": [
+    {
+      "kind": "mushaf-vector",
+      "mushaf": "warsh-1442",
+      "riwayah": "Warsh 'an Nafi'",
+      "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1442-ai-warsh/warsh-ai/{page:03d}___Warsh39__DM.ai",
+      "pages_read": 172
+    }
+  ],
+  "labels": [
+    {"id": "medallion_division", "of": "division", "file": "division.svg", "view_box": [27.0, 104.933], "slot": [1.55, 39.296, 23.9, 26.4], "symmetry": "4", "hollow": true, "used_for": ["hizb", "juz", "nisf_al_hizb", "rubu_al_hizb", "thumn"], "uses_read": 122, "fill_rule": "evenodd", "pages_read": ["4-11", "13-15", "17", "22", "36", "42", "46", "50", "56", "62", "77", "86", "116", "121", "126", "136", "146", "151", "156", "167", "176", "182", "187", "193", "201", "226", "246", "255", "259", "264", "267", "269", "293", "299", "312", "316", "326", "354", "359", "385", "400", "408", "413", "426", "431", "440", "443", "445", "449", "454", "458", "463", "467", "472", "486", "500", "502", "505", "507", "513", "515", "517", "519-520", "522-523", "525", "528", "530-531", "534", "536", "540", "543", "545", "547", "550-551", "553-555", "559", "561", "563", "565-569", "571", "573", "575-580", "582-584", "586-592", "594-596", "598", "600", "602"], "source": {"file": "004___Warsh39__DM.ai", "sha256": "a6de57520fa9fc0d2fd5980e25d3ae81a9c4156e970457deca649dbfba84cf4c", "page": 4, "box": [21.933, 37.408, 48.933, 142.34], "origin": [21.9332, 37.4079]}},
+    {"id": "medallion_sajdah_division", "of": "sajdah_division", "file": "sajdah-division.svg", "view_box": [27.0, 113.438], "slot": [1.55, 39.297, 23.9, 34.9], "symmetry": "4", "hollow": true, "used_for": ["sajdah_hizb", "sajdah_rubu_al_hizb", "sajdah_thumn"], "uses_read": 5, "fill_rule": "evenodd", "pages_read": ["272", "334", "365", "379", "480"], "source": {"file": "272___Warsh39__DM.ai", "sha256": "669f8b134ef5e5a7b31ed20ce37b6e1c1f8a577af9ac3eebe33484d2e4a41863", "page": 272, "box": [21.933, 296.647, 48.933, 410.084], "origin": [21.9332, 296.6472]}},
+    {"id": "medallion_sajdah", "of": "sajdah", "file": "sajdah.svg", "view_box": [27.001, 63.138], "slot": [1.55, 35.213, 23.9, 26.4], "symmetry": "2", "hollow": true, "used_for": ["sajdah"], "uses_read": 4, "fill_rule": "evenodd", "pages_read": ["176", "293", "416", "454"], "source": {"file": "176___Warsh39__DM.ai", "sha256": "67234606069f68feafea2dd34b2ac26e3cea81269c7a20e0e0685b237f391a6e", "page": 176, "box": [21.933, 411.701, 48.933, 474.839], "origin": [21.9332, 411.7007]}},
+    {"id": "medallion_division_above_sajdah", "of": "division_above_sajdah", "file": "division-above-sajdah.svg", "view_box": [27.0, 146.666], "slot": [1.55, 39.296, 23.9, 26.4], "symmetry": "2", "hollow": true, "used_for": ["thumn", "sajdah"], "uses_read": 1, "fill_rule": "evenodd", "pages_read": ["251"], "slots": [[1.55, 39.296, 23.9, 26.4], [1.55, 118.741, 23.9, 26.4]], "marks": [{"mark": "thumn", "x": 6.949, "y": 43.433, "size": [13.102, 14.097], "scale": 1.0, "difference_from_the_single_mark": 0.001}, {"mark": "sajdah", "x": 4.801, "y": 124.8, "size": [17.397, 10.776], "scale": 1.0, "difference_from_the_single_mark": 0.002}], "source": {"file": "251___Warsh39__DM.ai", "sha256": "0a410699af0d484e7c4239f95540e0ba90fa208798d32cbeaad5c3acf70714fb", "page": 251, "box": [333.744, 36.996, 360.744, 183.662], "origin": [333.744, 36.9961]}},
+    {"id": "medallion_sajdah_above_division", "of": "sajdah_above_division", "file": "sajdah-above-division.svg", "view_box": [27.0, 125.833], "slot": [1.55, 34.926, 23.9, 22.85], "symmetry": "4", "hollow": true, "used_for": ["sajdah", "rubu_al_hizb"], "uses_read": 1, "fill_rule": "evenodd", "pages_read": ["309"], "slots": [[1.55, 34.926, 23.9, 22.85], [1.55, 68.105, 23.9, 22.85]], "marks": [{"mark": "sajdah", "x": 4.802, "y": 40.486, "size": [17.397, 10.78], "scale": 1.0, "difference_from_the_single_mark": 0.003}, {"mark": "rubu_al_hizb", "x": 8.239, "y": 70.371, "size": [10.523, 16.77], "scale": 1.0, "difference_from_the_single_mark": 0.002}], "source": {"file": "309___Warsh39__DM.ai", "sha256": "e83a715dcdc01df1e9f219147f73e401d2e05f1e3121d7a30bea86341973bcbd", "page": 309, "box": [333.743, 225.289, 360.743, 351.121], "origin": [333.7429, 225.2886]}}
+  ]
+}

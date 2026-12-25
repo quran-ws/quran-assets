@@ -1,6 +1,8 @@
 # SVG conventions
 
-All three asset types share one contract so an app can treat them uniformly.
+Surah headers, page frames and ayah markers share one contract, so an app can treat them
+uniformly. The labels around the text (running heads, page numbers, margin marks) are small
+files with an index of their own. [Page labels](#page-labels) describes them.
 
 ## Naming — `<lineage>-<name>`
 
@@ -31,7 +33,7 @@ The bare names stay bare where they are not asset ids: `sources/mushafs.json` an
 | `meta.json` | palette, slot, viewBox, stroke widths, symmetry, provenance, detection boxes |
 | `source.png` / `source.jpg` | the raw crop from the scan (title / text / number included) |
 | `clean.png` / `clean.jpg` | the cleaned crop that was traced |
-| `slices/` | page frames only, when the border tiles: `corner.svg`, `edge-h.svg`, `edge-v.svg` |
+| `slices/` | page frames only: the pieces that the border is drawn from, at any size |
 
 Not every asset has every file, so read `catalog.json → variants` rather than assuming three.
 A font-derived marker ships `color.svg`, `mono.svg`, `meta.json` and `source.svg` (the extracted
@@ -60,7 +62,7 @@ scan, so no `clean.png`.
 * **data-slot** = `x y w h` in viewBox units: the empty area the app fills (surah name / page text /
   ayah number). `catalog.json` also gives `cx, cy`.
 * **data-symmetry**: `4` (quadrant mirrored both ways), `2` (left/right), `c2` (180° rotation),
-  `1` (traced whole). Mirrored files have `<defs><g id="q-<style>-<asset>-<variant>">…</g></defs>`
+  `1` (whole, no mirroring; every page frame). Mirrored files have `<defs><g id="q-<style>-<asset>-<variant>">…</g></defs>`
   + `<use>` elements. The id is unique per file, so any number of assets can be inlined into one
   document without their `<use>` references crossing — the sprite sheet still namespaces it again.
 * Paths use absolute `M/C/L/Z` (after svgo: relative + `h/v` too) — no transforms except the one
@@ -81,6 +83,17 @@ scan, so no `clean.png`.
 `mono.svg`: `<g class="slot">` + `<g class="ink" data-part="ink" fill="currentColor">`.
 `line.svg`: `<g class="slot">` + `<g class="line" data-part="line" stroke="currentColor">`.
 
+A page frame adds three things to this:
+
+* **A class can occur in several groups.** A border is a stack of layers, and a colour can be
+  printed below the vines and again above them. `.c2{fill:…}` recolours all of them.
+* **`s1`, `s2`, … are shades.** Their paths are filled with gradients, so that a petal keeps
+  its soft inner colour. Each stop has a class of its own: recolour with
+  `.s1-stop{stop-color:…}`. Keep the opacity of the stops, because it gives the shade its form.
+  The palette entry of a shade has `"shade": true` and the strongest colour of its stops.
+* **Pen lines have mitred corners** (`stroke-linejoin="miter"`, limit 8), because the straight
+  rules meet at right angles.
+
 **The slot group is a scan thing.** A traced cartouche leaves its middle empty, so a transparent
 group there is real geometry and `.slot{fill:…}` tints it. A font-derived marker's interior is
 painted solid by its base fill, so a rect behind the artwork is invisible and one in front would
@@ -88,7 +101,7 @@ cover it — measured, not assumed. Those ship the number box as `data-slot` and
 `catalog.json → slots[]` only, and `slots[].r`, the largest circle fitting the interior, for an
 app that wants a round badge instead of a box. `qa validate` requires the group for scan assets
 alone. Every asset carries `data-slot` either way, so placing something in the slot is the same
-code for all 71.
+code for all 72.
 
 Every group carries **both** `class` and `data-part` with the same name — pick whichever your
 tooling prefers (`.c2 {…}`, `[data-part="c2"] {…}`).
@@ -108,24 +121,75 @@ the file must be right on its own.
 `mushaf, asset, page, riwayah, page_px, boxes` (all detections on the page), `pick`, `slot_px`,
 `slot_fill`, `viewBox`, `slot`, `palette[{class, hex, paths, stroke?}]`, `mono_paths`,
 `stroke_widths_px` (in *source* pixels), `symmetry{folds, deskew_deg, axes_px, residual, baseline}`,
-`provenance{…}`, and for a sliced page frame `slices{files, corner_px, edge_h_px, edge_v_px,
-repeat_px, repeats, band_px, frame_px, corner_mode, reconstruction_iou}`.
+`provenance{…}`, and for a page frame `slices{…}` and, when several prints were used,
+`more_sources[]` with the `use` that was made of each.
 `catalog.json` is generated from these and validated against `tests/catalog.schema.json`
 (`python -m qa validate`).
 
 ## Page-frame slices
 
-A frame whose border tiles also ships three pieces in `slices/`, all in the **frame's** units
-(100 = the whole frame's height, so they compose without rescaling):
+`slices/` is the source of a page frame. `color.svg`, `line.svg` and `mono.svg` are built from
+it and show the border at the counts of the printed page. Every frame has these pieces:
 
-* `corner.svg` — the corner motif; the other three corners are its mirrors (`corner_mode:
-  "mirror"`) or its 180° rotations (`"rotate"`).
-* `edge-h.svg`, `edge-v.svg` — one repeat unit each, carrying `data-repeat` (its length in
-  frame units) and `data-frame-viewbox`.
+| piece | what |
+|---|---|
+| `corner.svg` | the top-left corner, from the corner point to the first joint on both sides |
+| `edge.svg` | the ornament between two joints |
+| `joint.svg` | the flower on the axis between two repeats, `cut` units to both sides |
+| `edge-short.svg` | a second, shorter edge; `mushaf-hafs-madinah-kabir` only |
+| `plaque.svg`, `plaque-bar.svg` | the left end of a label plaque, and the straight lines between its ends; `mushaf-hafs-madinah-kabir` only |
 
-`catalog.json → slices` gives `corner{w,h}`, `repeat{h,v}`, `corner_mode` and the
-`reconstruction_iou` the pieces scored against the whole frame. Assemble with `frame()` from
-`@quran.ws/assets` (or `qa.common.frame.assemble` in Python): corners at the four corners, the
-edge units repeated between them, each stretched by the same rounding remainder so the run fits
-exactly. Frames without a `slices` entry (`hafs-madinah-kabir`, whose border does not tile
-cleanly) ship whole only.
+A piece shows a horizontal side at the top of the page. `x` runs along the side, `y` runs from
+the outermost straight line (`y = 0`) into the page. The upright sides use the same pieces with
+`x` and `y` exchanged. Each group has `data-layer`, its place in the stack. Groups with the
+same `data-layer` and `data-part` in different pieces become one shape in the finished border.
+
+`catalog.json → slices` has the numbers for the assembly, in drawing units:
+
+| key | what |
+|---|---|
+| `files` | the path of each piece |
+| `axis` | from the corner point to the axis of the first flower |
+| `repeat`, `repeat_short` | from flower to flower across `edge` and `edge-short` |
+| `cut` | how far a joint reaches to both sides of its axis |
+| `outset`, `inset` | how far the artwork reaches over the outer line, and how deep the band is |
+| `scale` | drawing units → `viewBox` units of `color.svg` |
+| `printed` | the counts of the printed page: `top`, `side`, `bottom` |
+| `plaque` | `end`, `least` (shortest length), `name` and `number` (printed lengths), `text` (blank ends, top and bottom of the free space), `outset` |
+| `solid` | the layers that are filled in `line` and `mono`, next to the pen lines |
+
+The assembly has four rules. `frame()` in `@quran.ws/assets` and `qa/frame/border.py` both
+follow them, and `tests/test_frame_js.py` compares the two:
+
+1. A side is a whole number of repeats. The ornament is never stretched.
+2. Both directions use one scale.
+3. The second half of a side mirrors the first.
+4. The counts and the scale that leave the smallest blank strip win. The strip stays outside
+   the border, equal on opposite sides.
+
+## Page labels
+
+Running heads, page-number digits, margin marks and the medallions behind them are the
+publisher's own outlines, taken from its Illustrator page files. One folder holds one set:
+`assets/<type>/<style>/`, with `type` one of `running-heads`, `page-numbers`, `margin-marks`,
+`margin-medallions`, and a style id that ends in the year of the print (`mushaf-hafs-1441`).
+
+Each file is one label: `<g class="ink" fill="currentColor">` in a tight `viewBox`, in printed
+points. `labels.json` is the index of the set:
+
+| key | what |
+|---|---|
+| `id`, `of`, `number`, `text` | what the label says: `surah` 18, `juz` 15, `digit` 4, `sajdah` … |
+| `file`, `view_box` | the SVG file and its size `[width, height]` in points |
+| `baseline` | the baseline of the writing, from the top of the view box |
+| `advance` | digits: the distance to the next digit |
+| `number_slots` | margin marks: where the juz or hizb number stands, and its size |
+| `medallion`, `in_medallion` | margin marks: which medallion stands behind, and the place in it |
+| `slot` | medallions: the free space inside |
+| `source` | the page file, its sha256, and the place of the label on that page |
+
+`catalog.json → label_sets` lists the sets with their licence. `catalog.json → label_layouts`
+has the measured positions of the labels for five prints: which side the surah name stands on,
+the distance of the baseline from the border, the place of the page number and of the margin
+marks, and the pages that differ. A page frame names its print in `label_layout`: a border without
+running heads of its own takes those of the nearest print.

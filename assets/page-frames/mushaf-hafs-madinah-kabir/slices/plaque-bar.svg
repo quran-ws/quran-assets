@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="mushaf-hafs-madinah-kabir" data-lineage="scan" data-mushaf="hafs-madinah-kabir" data-asset="page-frame" data-source-file="juzuamma-2.pdf" data-source-page="16" data-source-box="142 227 2391 3744" data-source-url="https://qurancomplex.gov.sa/wp-content/uploads/isdarat/hafs/juzuamma-2.pdf" data-variant="color" data-slice="plaque-bar" viewBox="-.05 -20.71 10.1 90.51">
+<metadata>{"mushaf": "hafs-madinah-kabir", "riwayah": "Hafs 'an 'Asim (Madinah, large)", "file": "juzuamma-2.pdf", "sha256": "5d14f40fe3b52ad31d46b5b4c5df039c2c7a7b4d37deaf907c66461521dce30a", "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/hafs/juzuamma-2.pdf", "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuamma-2/juzuamma-2.pdf", "archive_item": null, "archive_url": null, "pdf_page": 16, "crop_box_px": [142, 227, 2391, 3744], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets 078b087"}</metadata>
+<g class="c1" data-part="c1" data-layer="1" fill="#ffffff">
+<path d="M-.05-19.79l10.1 0 0 5.11-10.1 0zM-.05-10.35l10.1 0 0 4.4-10.1 0zM-.05 54.54l10.1 0 0 4.62-10.1 0zM-.05 63.67l10.1 0 0 5.22-10.1 0z"/>
+</g>
+<g class="c3" data-part="c3" data-layer="2" fill="#00a2e7">
+<path d="M-.05-14.7l10.1 0 0 4.38-10.1 0zM-.05 59.14l10.1 0 0 4.56-10.1 0z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="3" fill="#e8f6fe">
+<path d="M-.05-5.98l10.1 0 0 60.54-10.1 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="7" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.44">
+<path d="M0-14.69l10 0M0-10.34l10 0M0-5.96l10 0M0 54.55l10 0M0 59.15l10 0"/>
+</g>
+<g class="line" data-part="line" data-layer="8" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.48">
+<path d="M0 63.69l10 0"/>
+</g>
+<g class="line" data-part="line" data-layer="9" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.86">
+<path d="M0-19.78l10 0M0 68.87l10 0"/>
+</g>
+</svg>

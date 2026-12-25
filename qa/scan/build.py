@@ -2,9 +2,10 @@
 """Scan lineage: render -> detect -> clean -> symmetry -> vectorize -> svgout.
 
 Driven by `python -m qa build` (see `python -m qa build --help`); one job per
-(mushaf, asset type) in qa/jobs/<type>.json.
+(mushaf, asset type) in qa/jobs/<type>.json. Page frames are not made here: they are
+drawings, see qa/frame/build.py.
 
-Outputs land in assets/<type>/<style>/  (type = surah-headers | page-frames | ayah-markers,
+Outputs land in assets/<type>/<style>/  (type = surah-headers | ayah-markers,
 style = `mushaf-<mushaf id>` -- the `<lineage>-<name>` rule, see qa.style_id):
   source.png   raw crop (title included)          clean.png   title removed (what gets traced)
   mono.svg     single-colour (currentColor)       color.svg   multi-colour layers
@@ -14,7 +15,7 @@ import json, time, hashlib, re
 from pathlib import Path
 import cv2, numpy as np
 from qa import ROOT, SOURCES, TYPE_DIR, JOBS_DIR, git_rev, load_jobs, style_id
-from . import render, detect, clean, slicer, vectorize, svgout, symmetry
+from . import render, detect, clean, vectorize, svgout, symmetry
 
 def load():
     src = {s["id"]: s for s in json.load(open(ROOT / "sources" / "mushafs.json"))["sources"]}
@@ -95,7 +96,6 @@ def run_job(job, cfg, src, to="vectorize", force=False, log=print):
     meta["slot_px"] = slot; meta["slot_fill"] = "#%02x%02x%02x" % bg if bg else None
     if to == "clean": json.dump(meta, open(out / "meta.json", "w"), indent=2, ensure_ascii=False); return meta
     # 4 vectorize + 5 standardize
-    full_clean, full_slot_mask = cleaned.copy(), None if slot_mask is None else slot_mask.copy()
     vk = {**at.get("vectorize", {}), **job.get("vectorize", {})}
     scale = vk.pop("scale", 2); k = vk.pop("k", 6)
     h, w = cleaned.shape[:2]
@@ -123,61 +123,17 @@ def run_job(job, cfg, src, to="vectorize", force=False, log=print):
     meta["viewBox"] = m1["viewBox"]; meta["slot"] = m1["slot"]
     meta["palette"] = [{"class": l["cls"], "hex": l["hex"], "paths": len(l["paths"]), **({"stroke": True} if l.get("stroke") else {})} for l in layers]
     meta["mono_paths"] = len(mono)
-    if asset == "page-frame":
-        meta["slices"] = write_slices(out, full_clean, full_slot_mask, meta, k, scale, vk, log)
     json.dump(meta, open(out / "meta.json", "w"), indent=2, ensure_ascii=False)
     log(f"  mono {len(mono)} paths, color {len(layers)} layers -> {out.relative_to(ROOT)}")
     return meta
 
-MIN_RECONSTRUCTION_IOU = 0.70   # below this the pieces do not rebuild the frame; ship it whole
-
-
-def write_slices(out, cleaned, slot_mask, meta, k, scale, vk, log):
-    """9-slice pieces for a page frame, or None when the border does not tile.
-
-    The pieces are checked before they are written: cut them out of the cleaned scan,
-    reassemble the frame the way the `frame()` helper does, and compare the ink with the
-    original. A border whose corner or repeat we read wrongly fails here and ships whole.
-    """
-    geometry = slicer.analyse(cleaned, meta["slot_px"], meta.get("symmetry", {}).get("folds"))
-    if geometry is None:
-        log("  slices: border is not periodic enough to slice; shipping the frame whole")
-        return None
-    boxes = {"corner": geometry["corner_px"], "edge-h": geometry["edge_h_px"], "edge-v": geometry["edge_v_px"]}
-    pieces = {name: cleaned[b[1]:b[3], b[0]:b[2]] for name, b in boxes.items()}
-    rebuilt = slicer.assemble(pieces, tuple(geometry["frame_px"]), geometry)
-    ink = lambda image: cv2.cvtColor(image, cv2.COLOR_BGR2GRAY) < 210
-    a, b = ink(cleaned), ink(rebuilt)
-    iou = float((a & b).sum() / max(1, (a | b).sum()))
-    geometry["reconstruction_iou"] = round(iou, 4)
-    if iou < MIN_RECONSTRUCTION_IOU:
-        log(f"  slices: reconstruction IoU {iou:.3f} < {MIN_RECONSTRUCTION_IOU}; shipping the frame whole")
-        return None
-    traced = vectorize.trace_color(cleaned, k=k, scale=scale, slot_mask=slot_mask, crops=boxes,
-                                  **{a_: b_ for a_, b_ in vk.items() if a_ in vectorize.COLOR_KEYS or a_ in vectorize.VTRACER_KEYS})
-    directory = out / "slices"; directory.mkdir(exist_ok=True)
-    height_px = geometry["frame_px"][1]
-    written = {}
-    for name, box in boxes.items():
-        x0, y0, x1, y1 = box
-        extra = {"data-slice": name, "data-frame-viewbox": meta["viewBox"]}
-        if name != "corner":
-            extra["data-repeat"] = _fmt_units((x1 - x0) if name == "edge-h" else (y1 - y0), height_px)
-        svgout.write_svg(directory / f"{name}.svg", traced[name], x1 - x0, y1 - y0, scale,
-                         meta["mushaf"], meta["asset"], "color", None, extra_attrs=extra,
-                         provenance=meta["provenance"], norm_h=height_px)
-        written[name] = f"slices/{name}.svg"
-    log(f"  slices: corner {boxes['corner'][2]}x{boxes['corner'][3]}px, repeat {geometry['repeat_px']}, reconstruction IoU {iou:.3f}")
-    return {"files": written, **geometry}
-
-
-def _fmt_units(value, height_px):
-    return round(value * 100.0 / height_px, 4)
-
 
 def build(mushaf=None, asset=None, to="vectorize", force=False):
     cfg, src = load()
-    jobs = [j for j in cfg["jobs"] if (not mushaf or j["mushaf"] == mushaf) and (not asset or j["asset"] == asset)]
+    # A type with its own builder (page frames, qa/frame/) is drawn, not traced.
+    traced = {name for name, defaults in cfg["asset_types"].items() if "builder" not in defaults}
+    jobs = [j for j in cfg["jobs"] if j["asset"] in traced
+            and (not mushaf or j["mushaf"] == mushaf) and (not asset or j["asset"] == asset)]
     if not jobs:
         raise SystemExit("no jobs match that --mushaf/--asset selection")
     for j in jobs:

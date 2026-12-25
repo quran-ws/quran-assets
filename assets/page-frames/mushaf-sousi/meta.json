@@ -1,23 +1,10 @@
 {
   "mushaf": "sousi",
   "asset": "page-frame",
-  "page": 300,
+  "page": 301,
   "source": "sousi.pdf",
   "riwayah": "al-Susi 'an Abi 'Amr",
-  "generated": "2026-09-10 02:07",
-  "page_px": [
-    1532,
-    2189
-  ],
-  "boxes": [
-    [
-      67,
-      183,
-      1280,
-      2006
-    ]
-  ],
-  "pick": 0,
+  "generated": "2026-12-25 04:28",
   "provenance": {
     "mushaf": "sousi",
     "riwayah": "al-Susi 'an Abi 'Amr",
@@ -27,46 +14,58 @@
     "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/sousi-1/sousi-1.pdf",
     "archive_item": null,
     "archive_url": null,
-    "pdf_page": 300,
+    "pdf_page": 301,
     "crop_box_px": [
-      67,
-      183,
-      1280,
-      2006
+      271,
+      200,
+      1448,
+      1989
     ],
     "occurrence": 0,
     "occurrences_on_page": 1,
-    "pipeline": "quran-assets 3011d73",
-    "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
-    "extracted": "2026-09-10T02:07:20+0300"
+    "pipeline": "quran-assets 078b087"
   },
-  "slot_px": [
-    96,
-    98,
-    1116,
-    1725
+  "more_sources": [
+    {
+      "use": "drawing",
+      "mushaf": "douri",
+      "riwayah": "al-Duri 'an Abi 'Amr",
+      "file": "douri.pdf",
+      "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
+      "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf",
+      "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf",
+      "archive_item": null,
+      "archive_url": null,
+      "pdf_page": 301,
+      "crop_box_px": [
+        273,
+        193,
+        1446,
+        1995
+      ],
+      "occurrence": 0,
+      "occurrences_on_page": 1
+    }
   ],
-  "slot_fill": "#ffffff",
   "symmetry": {
-    "folds": 4,
-    "deskew_deg": 0.0,
-    "axes_px": [
-      606.0,
-      911.0
-    ],
-    "residual": {
-      "lr": 5.37,
-      "ud": 6.1,
-      "both": 6.75
-    },
-    "baseline": 85.27
+    "folds": 1
   },
   "stroke_widths_px": [
-    2.0,
-    4.0
+    1.43,
+    2.67,
+    3.05
   ],
-  "viewBox": "0 0 66.52 100",
-  "slot": "5.2689 5.3787 55.9824 89.2975",
+  "viewBox": "0 0 68.5062 100",
+  "slot": "4.3646 4.3646 59.7769 91.2707",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 4.3646,
+      "y": 4.3646,
+      "w": 59.7769,
+      "h": 91.2707
+    }
+  ],
   "palette": [
     {
       "class": "slot",
@@ -76,72 +75,73 @@
     {
       "class": "c1",
       "hex": "#ffffff",
-      "paths": 7
+      "paths": 1
     },
     {
       "class": "c2",
-      "hex": "#fdc8b4",
+      "hex": "#ffcbba",
       "paths": 1
     },
     {
       "class": "c3",
-      "hex": "#bbc3cb",
+      "hex": "#bec4cd",
       "paths": 2
     },
     {
       "class": "c4",
-      "hex": "#003b6d",
-      "paths": 11
+      "hex": "#ff8735",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#003e73",
+      "paths": 1
+    },
+    {
+      "class": "c6",
+      "hex": "#323235",
+      "paths": 1
+    },
+    {
+      "class": "c7",
+      "hex": "#00396a",
+      "paths": 1
     },
     {
       "class": "line",
-      "hex": "#30313e",
-      "paths": 19,
+      "hex": "#323235",
+      "paths": 3,
       "stroke": true
     }
   ],
   "mono_paths": 1,
+  "label_layout": "duri-1443",
   "slices": {
     "files": {
-      "corner": "slices/corner.svg",
-      "edge-h": "slices/edge-h.svg",
-      "edge-v": "slices/edge-v.svg"
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
     },
-    "corner_px": [
-      0,
-      0,
-      214,
-      160
-    ],
-    "edge_h_px": [
-      214,
-      0,
-      396,
-      98
-    ],
-    "edge_v_px": [
-      0,
-      160,
-      96,
-      348
-    ],
-    "repeat_px": {
-      "h": 182,
-      "v": 188
+    "scale": 0.055471,
+    "outset": 24.18,
+    "inset": 54.5,
+    "solid": {
+      "line": [
+        8
+      ],
+      "mono": [
+        3,
+        4,
+        8
+      ]
     },
-    "repeats": {
-      "h": 4,
-      "v": 7
-    },
-    "band_px": {
-      "top": 98,
-      "left": 96
-    },
-    "frame_px": [
-      1213,
-      1823
-    ],
-    "corner_mode": "mirror",
-    "reconstruction_iou": 0.7775
+    "axis": 214.81,
+    "repeat": 189.25,
+    "cut": 48.0,
+    "printed": {
+      "top": 4,
+      "side": 7,
+      "bottom": 4
+    }
   }
 }

@@ -1,71 +1,49 @@
 {
   "mushaf": "qalon",
   "asset": "page-frame",
-  "page": 300,
+  "page": 301,
   "source": "qalon.pdf",
   "riwayah": "Qalun 'an Nafi'",
-  "generated": "2026-09-10 02:05",
-  "page_px": [
-    1531,
-    2189
-  ],
-  "boxes": [
-    [
-      65,
-      185,
-      1307,
-      2004
-    ]
-  ],
-  "pick": 0,
+  "generated": "2026-12-25 04:28",
   "provenance": {
     "mushaf": "qalon",
     "riwayah": "Qalun 'an Nafi'",
     "file": "qalon.pdf",
     "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
     "url": "https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf",
+    "url_mirror": null,
     "archive_item": "quran-qalon",
     "archive_url": "https://archive.org/details/quran-qalon",
-    "pdf_page": 300,
+    "pdf_page": 301,
     "crop_box_px": [
-      65,
-      185,
-      1307,
-      2004
+      237,
+      197,
+      1452,
+      1991
     ],
     "occurrence": 0,
     "occurrences_on_page": 1,
-    "pipeline": "quran-assets 3011d73",
-    "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
-    "extracted": "2026-09-10T02:05:58+0300"
+    "pipeline": "quran-assets 078b087"
   },
-  "slot_px": [
-    99,
-    97,
-    1143,
-    1721
-  ],
-  "slot_fill": "#ffffff",
+  "more_sources": [],
   "symmetry": {
-    "folds": 4,
-    "deskew_deg": 0.0,
-    "axes_px": [
-      621.0,
-      909.0
-    ],
-    "residual": {
-      "lr": 1.16,
-      "ud": 4.21,
-      "both": 4.28
-    },
-    "baseline": 59.7
+    "folds": 1
   },
   "stroke_widths_px": [
-    2.0,
-    4.0
+    1.38,
+    1.98
   ],
-  "viewBox": "0 0 68.317 100",
-  "slot": "5.4455 5.3355 57.4257 89.3289",
+  "viewBox": "0 0 68.4447 100",
+  "slot": "4.6671 4.6671 59.1105 90.6658",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 4.6671,
+      "y": 4.6671,
+      "w": 59.1105,
+      "h": 90.6658
+    }
+  ],
   "palette": [
     {
       "class": "slot",
@@ -75,77 +53,66 @@
     {
       "class": "c1",
       "hex": "#ffffff",
-      "paths": 2
+      "paths": 1
     },
     {
       "class": "c2",
-      "hex": "#d4d5d6",
+      "hex": "#d3d2d3",
       "paths": 1
     },
     {
       "class": "c3",
-      "hex": "#a3b6cc",
-      "paths": 1
+      "hex": "#a2b5ca",
+      "paths": 2
     },
     {
       "class": "c4",
-      "hex": "#e887b5",
+      "hex": "#00659c",
       "paths": 1
     },
     {
-      "class": "c5",
-      "hex": "#00659d",
-      "paths": 12
+      "class": "s1",
+      "hex": "#e363a1",
+      "paths": 258,
+      "shade": true
+    },
+    {
+      "class": "s2",
+      "hex": "#075b94",
+      "paths": 150,
+      "shade": true
     },
     {
       "class": "line",
-      "hex": "#42454e",
-      "paths": 36,
+      "hex": "#323235",
+      "paths": 2,
       "stroke": true
     }
   ],
   "mono_paths": 1,
+  "label_layout": "qalun-1443",
   "slices": {
     "files": {
-      "corner": "slices/corner.svg",
-      "edge-h": "slices/edge-h.svg",
-      "edge-v": "slices/edge-v.svg"
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
     },
-    "corner_px": [
-      0,
-      0,
-      172,
-      118
-    ],
-    "edge_h_px": [
-      172,
-      0,
-      284,
-      97
-    ],
-    "edge_v_px": [
-      0,
-      118,
-      99,
-      231
-    ],
-    "repeat_px": {
-      "h": 112,
-      "v": 113
+    "scale": 0.055727,
+    "outset": 21.35,
+    "inset": 62.4,
+    "solid": {
+      "line": [],
+      "mono": [
+        2
+      ]
     },
-    "repeats": {
-      "h": 8,
-      "v": 14
-    },
-    "band_px": {
-      "top": 97,
-      "left": 99
-    },
-    "frame_px": [
-      1242,
-      1819
-    ],
-    "corner_mode": "mirror",
-    "reconstruction_iou": 0.8073
+    "axis": 139.76,
+    "repeat": 113.25,
+    "cut": 39.5,
+    "printed": {
+      "top": 8,
+      "side": 13,
+      "bottom": 8
+    }
   }
 }

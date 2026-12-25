@@ -1,23 +1,10 @@
 {
   "mushaf": "douri",
   "asset": "page-frame",
-  "page": 300,
+  "page": 301,
   "source": "douri.pdf",
   "riwayah": "al-Duri 'an Abi 'Amr",
-  "generated": "2026-09-10 02:09",
-  "page_px": [
-    1532,
-    2189
-  ],
-  "boxes": [
-    [
-      74,
-      180,
-      1273,
-      2008
-    ]
-  ],
-  "pick": 0,
+  "generated": "2026-12-25 04:28",
   "provenance": {
     "mushaf": "douri",
     "riwayah": "al-Duri 'an Abi 'Amr",
@@ -27,46 +14,37 @@
     "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf",
     "archive_item": null,
     "archive_url": null,
-    "pdf_page": 300,
+    "pdf_page": 301,
     "crop_box_px": [
-      74,
-      180,
-      1273,
-      2008
+      273,
+      193,
+      1446,
+      1995
     ],
     "occurrence": 0,
     "occurrences_on_page": 1,
-    "pipeline": "quran-assets 3011d73",
-    "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
-    "extracted": "2026-09-10T02:09:02+0300"
+    "pipeline": "quran-assets 078b087"
   },
-  "slot_px": [
-    90,
-    94,
-    1109,
-    1735
-  ],
-  "slot_fill": "#ffffff",
+  "more_sources": [],
   "symmetry": {
-    "folds": 4,
-    "deskew_deg": 0.0,
-    "axes_px": [
-      599.5,
-      914.0
-    ],
-    "residual": {
-      "lr": 4.0,
-      "ud": 3.24,
-      "both": 5.12
-    },
-    "baseline": 85.75
+    "folds": 1
   },
   "stroke_widths_px": [
-    2.0,
-    4.0
+    1.42,
+    2.66,
+    3.04
   ],
-  "viewBox": "0 0 65.591 100",
-  "slot": "4.9234 5.1422 55.744 89.7702",
+  "viewBox": "0 0 68.5062 100",
+  "slot": "4.3646 4.3646 59.7769 91.2707",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 4.3646,
+      "y": 4.3646,
+      "w": 59.7769,
+      "h": 91.2707
+    }
+  ],
   "palette": [
     {
       "class": "slot",
@@ -76,87 +54,74 @@
     {
       "class": "c1",
       "hex": "#ffffff",
-      "paths": 3
+      "paths": 1
     },
     {
       "class": "c2",
-      "hex": "#96d5f9",
+      "hex": "#dcd6d5",
       "paths": 1
     },
     {
       "class": "c3",
-      "hex": "#c1b7b6",
-      "paths": 2
+      "hex": "#c2b6b4",
+      "paths": 1
     },
     {
       "class": "c4",
-      "hex": "#5bbef2",
-      "paths": 2
+      "hex": "#74402d",
+      "paths": 1
     },
     {
       "class": "c5",
-      "hex": "#1dacec",
+      "hex": "#5e3425",
       "paths": 1
     },
     {
       "class": "c6",
-      "hex": "#73402d",
+      "hex": "#323235",
       "paths": 1
     },
     {
-      "class": "c7",
-      "hex": "#5d3325",
-      "paths": 12
+      "class": "s1",
+      "hex": "#0096e3",
+      "paths": 64,
+      "shade": true
     },
     {
       "class": "line",
-      "hex": "#3e3538",
-      "paths": 17,
+      "hex": "#323235",
+      "paths": 3,
       "stroke": true
     }
   ],
   "mono_paths": 1,
+  "label_layout": "duri-1443",
   "slices": {
     "files": {
-      "corner": "slices/corner.svg",
-      "edge-h": "slices/edge-h.svg",
-      "edge-v": "slices/edge-v.svg"
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
     },
-    "corner_px": [
-      0,
-      0,
-      240,
-      157
-    ],
-    "edge_h_px": [
-      240,
-      0,
-      420,
-      94
-    ],
-    "edge_v_px": [
-      0,
-      157,
-      90,
-      346
-    ],
-    "repeat_px": {
-      "h": 180,
-      "v": 189
+    "scale": 0.055471,
+    "outset": 24.18,
+    "inset": 54.5,
+    "solid": {
+      "line": [
+        7
+      ],
+      "mono": [
+        3,
+        4,
+        7
+      ]
     },
-    "repeats": {
-      "h": 3,
-      "v": 8
-    },
-    "band_px": {
-      "top": 94,
-      "left": 90
-    },
-    "frame_px": [
-      1199,
-      1828
-    ],
-    "corner_mode": "mirror",
-    "reconstruction_iou": 0.9584
+    "axis": 214.81,
+    "repeat": 189.25,
+    "cut": 48.0,
+    "printed": {
+      "top": 4,
+      "side": 7,
+      "bottom": 4
+    }
   }
 }

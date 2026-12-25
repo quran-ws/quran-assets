@@ -1,0 +1,49 @@
+"""The package that `qa dist` builds, used the way an app uses it."""
+import json
+import shutil
+import subprocess
+
+import pytest
+
+from qa import ROOT
+from qa.common import dist
+
+SCRIPT = """
+import { existsSync, readFileSync } from "node:fs";
+import { fileURLToPath, pathToFileURL } from "node:url";
+const assets = await import(pathToFileURL(process.argv[1]).href);
+globalThis.fetch = async (href) => {
+  const path = fileURLToPath(href);
+  return { ok: existsSync(path), status: 404, text: async () => readFileSync(path, "utf8"), json: async () => JSON.parse(readFileSync(path, "utf8")) };
+};
+const seen = {};
+for (const frame of assets.ofType("page-frames")) {
+  const labels = frame.slices.plaque ? ["surah-name", "page-number"] : [];
+  const svg = await assets.frameMarkup(frame.id, { width: 800, height: 1200, labels });
+  seen[frame.id] = { size: svg.length, slots: assets.frameLayout(frame.id, { width: 800, height: 1200, labels }).slots.map((s) => s.role) };
+}
+for (const asset of assets.assets) if (!existsSync(fileURLToPath(assets.url(asset)))) throw new Error(`missing ${asset.id}`);
+for (const set of assets.labelSets) {
+  const labels = await assets.labels(set);
+  seen[set.id] = labels.length;
+  for (const label of labels) if (!existsSync(fileURLToPath(label.url))) throw new Error(`missing ${set.id}/${label.file}`);
+}
+console.log(JSON.stringify(seen));
+"""
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="needs node")
+def test_an_app_can_use_the_package(tmp_path, monkeypatch):
+    monkeypatch.setattr(dist, "DIST", tmp_path)
+    monkeypatch.setattr(dist, "fontbuild", lambda *args, **kwargs: None)       # the font has its own tests
+    dist.main()
+    found = subprocess.run(["node", "--input-type=module", "-e", SCRIPT, str(tmp_path / "index.js")],
+                           capture_output=True, text=True, check=False)
+    assert not found.returncode, found.stderr
+    seen = json.loads(found.stdout)
+    catalog = json.loads((ROOT / "catalog.json").read_text())
+    frames = [asset for asset in catalog["assets"] if asset["type"] == "page-frames"]
+    assert {frame["id"] for frame in frames} | {labels["id"] for labels in catalog["label_sets"]} == set(seen)
+    for frame in frames:
+        wanted = ["text-area", "surah-name", "page-number"] if "plaque" in frame["slices"] else ["text-area"]
+        assert seen[frame["id"]]["slots"] == wanted and seen[frame["id"]]["size"] > 100_000

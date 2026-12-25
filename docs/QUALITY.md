@@ -5,8 +5,8 @@ The review is reproducible and uses the SVGs actually delivered to consumers. In
 set `DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib` when running CairoSVG.
 
 ```sh
-python -m pipeline.quality --out work/quality
-python -m pipeline.quality --baseline tests/quality-baseline.json --out work/quality
+python -m qa quality --out work/quality
+python -m qa quality --baseline tests/quality-baseline.json --out work/quality
 python -m pytest -q
 ```
 
@@ -22,7 +22,9 @@ Metrics:
 - Palette distance: mean marginal Wasserstein distance between fixed 8-bit Lab
   histograms, normalized to 0–1. Fixed bins permit comparison when the palette changes.
   Per-group area deltas are also recorded as diagnostics against that run's palette.
-- Uncovered line fraction: transparent fill beneath internal strokes at 1000px.
+- Uncovered line fraction: transparent fill beneath internal strokes at 1000px. Two fills
+  that meet under the middle of a line cover three quarters of its pixels there, which counts
+  as covered.
   Slot boundaries and exterior edges are excluded by one stroke width because they
   intentionally border transparency. The eligible pixel count is recorded too.
 - Open and isolated endpoints: measured in the shared path coordinates, before
@@ -40,8 +42,27 @@ measurements are in `work/baseline-quality-v2`. The original handover's visual r
 were provisional: enlarged review exposed broken marker outlines and detached scan
 marks that were not evident at app size.
 
-Page-frame slices have their own check, at build time and in the tests: the pieces are cut,
-reassembled the way `frame()` assembles them, and compared with the frame they came from
-(`qa.scan.build.MIN_RECONSTRUCTION_IOU`, 0.70). Six frames pass at 0.74–0.96; `sousi` at 0.78;
-`hafs-madinah-kabir` fails at 0.49 and ships whole. `tests/test_slices.py` also renders the
-assembled SVG against `color.svg` and checks that an arbitrary page box is filled to its edges.
+## Page frames
+
+A page frame is a drawing of the repeating ornament (METHOD §7), so its score is not that of a
+trace. The overlay against one printed page contains the errors of that page: the press puts the
+colours of the Susi page about 2 px beside its black lines, and `ink_iou` stays near 0.54 although
+the same drawing scores 0.86 on the Duri page. Compare a frame with its own baseline only, and
+look at the sheets.
+
+| frame | ink IoU at 1000 px, trace | drawing |
+|---|---|---|
+| mushaf-douri | 0.74 | 0.86 |
+| mushaf-hafs-adi | 0.60 | 0.88 |
+| mushaf-hafs-madinah-kabir | 0.66 | 0.87 |
+| mushaf-hafs-madinah-mumtaza | 0.81 | 0.83 |
+| mushaf-hafs-madinah-mumtaza-1414 | — | 0.83 |
+| mushaf-qalon | 0.76 | 0.88 |
+| mushaf-shubah | 0.76 | 0.73 |
+| mushaf-sousi | 0.72 | 0.55 |
+| mushaf-warsh | 0.68 | 0.82 |
+
+`tests/test_frames.py` holds the geometry: the pieces meet at the same depth with the same pen,
+the border fills a box of any shape without stretching, the blank strip stays under 3.2 % of the
+short side, and each label place is optional. `tests/test_frame_js.py` checks that `frame.js`
+gives the same layout and the same pixels as the Python code.

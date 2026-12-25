@@ -2,16 +2,19 @@
 
 Two lineages produce assets that obey one contract.
 
-* **scan** — traced from mushaf PDFs. `qa/scan/`, driven by `qa/jobs/<type>.json`. §1–§7 below.
+* **scan** — traced or drawn from mushaf PDFs. Surah headers and ayah markers are traced:
+  `qa/scan/`, driven by `qa/jobs/<type>.json`, §1–§6 below. Page frames are drawn: `qa/frame/`, §7.
 * **font** — taken from the `U+06DD` glyph of Arabic fonts. `qa/font/`. §F1–§F5 below.
 
 `python -m qa build` runs both; `--lineage scan|font` runs one. Either way `catalog.json` is
 rewritten afterwards and `qa validate` holds both to `docs/CONVENTIONS.md`.
 
+The page labels are neither: they are the publisher's own outlines, §8.
+
 # The scan lineage
 
-`python -m qa build --lineage scan` executes, per job in `qa/jobs/<type>.json`: **render →
-detect → clean → symmetry → vectorize → svgout → (page frames only) slice**, then rewrites
+For headers and markers, `python -m qa build --lineage scan` executes, per job in
+`qa/jobs/<type>.json`: **render → detect → clean → symmetry → vectorize → svgout**, then rewrites
 `catalog.json`. Each stage is one module in `qa/scan/`; every stage's parameters can be
 overridden per asset type (`defaults` in the job file) or per job.
 
@@ -75,24 +78,67 @@ Writes the standardized SVG (see CONVENTIONS): quadrant in `<defs>`, `<use>` mir
 vtracer's per-path translate into coordinates, `data-*` + `<metadata>` provenance.
 `python -m qa optimize` runs svgo with `qa/common/svgo.config.mjs` (keeps ids, classes, data-*, metadata,
 viewBox; merges paths; 2-decimal precision). Typical sizes after svgo: header 25–40 KB colour,
-10 KB line, 12 KB mono; frame 100–200 KB (600 KB when unsymmetrised); marker 5–9 KB.
+10 KB line, 12 KB mono; marker 5–9 KB.
 
-## 7. slice (`qa/scan/slicer.py`, page frames only)
-An app draws a page border at whatever page size it renders, so a fixed-aspect frame is the
-wrong shape to ship. The border is a corner motif plus a repeating unit, so: take the top band
-and (rotated) the left band; propose repeat lengths from the autocorrelation of the column
-profile and **confirm** each by correlating neighbouring windows — that rejects the half-period
-an alternating two-motif band produces; walk out from the middle while the ornament still
-repeats to find where the periodic run starts; snap the corner out to a whole repeat and to at
-least the width of the band it meets. The three pieces (`slices/corner.svg`, `edge-h.svg`,
-`edge-v.svg`) are traced from **one** quantization of the whole frame, so they share a palette
-and their class names — traced separately, each piece would fit its own k-means and the seams
-would not match. All three carry the frame's units (100 = the whole frame's height).
+## 7. page frames (`qa/frame/`) — drawn, not traced
 
-Before the pieces are written they are checked: cut them from the cleaned scan, reassemble the
-frame the way `frame()` does, and compare the ink with the original. Below IoU 0.70 the frame
-ships whole and says so (`hafs-madinah-kabir`, whose 150-dpi scan defeats the repeat detection).
-Seven of the eight tile, at 0.74–0.96.
+A border is one ornament that repeats 16 to 42 times around the page. A trace of one page copies
+the errors of that page: a colour that the press put a pixel beside its line, paper that shrank,
+a line that broke. A page frame is therefore a **drawing** of the ornament that the print repeats.
+
+**The drawing** is in `assets/page-frames/<style>/slices/`, as SVG files that any editor opens
+(see CONVENTIONS, "Page-frame slices"). It was made once, for each border, in these steps:
+
+1. Render the page at the resolution of its scan. Find the axes of the flowers and fold every
+   repeat onto the first. The mean of all repeats shows the ornament without the noise of the
+   press.
+2. Undo the distortion of the print. The scans of Duri, ʿĀdī, Susi and Shubah are squeezed
+   sideways by 4 to 5 %, Mumtaza by 2.7 %, Qalun and Warsh by 1 %. In the drawing a circle is a
+   circle, and one scale serves both directions.
+3. Find the pen: the ink lines of one border have one to three widths. Lines are strokes of
+   constant width, closed where the draughtsman closed them.
+4. Draw the fills between the pen lines, so that two fills meet under the middle of a line.
+   Shaded petals are gradients with measured colours.
+5. Draw one half of the ornament, and mirror it.
+6. Compare the drawing with the mean of the repeats, and correct it until the difference is
+   inside the noise of the print.
+
+Where the print and a clean drawing disagree, the clean drawing wins: broken arcs are closed,
+a dash that only the press made is gone, and equal flowers are equal.
+
+Four borders are two drawings in other colours: Susi and ʿĀdī use the Duri drawing, Warsh uses
+the Qalun drawing. An edit to one has to reach the other. `tests/test_frames.py` checks that.
+
+**The sources** are in `qa/jobs/page-frames.json`. Two frames do not come from the PDF of their
+mushaf: the Kabir border was drawn from the Complex's sharper `juzuamma-2.pdf`, which prints the
+same ornament (`more_sources` has the mushaf page, for its layout), and the Mumtaza 1414 border
+from a 600 dpi scan.
+
+**The build** (`qa/frame/build.py`) reads the pieces and writes `color.svg`, `line.svg`,
+`mono.svg` and `meta.json`. It takes seconds, and needs no PDF and no network. To correct a
+border, edit a piece and run it again.
+
+**The assembly** (`qa/frame/border.py`, and `frame.js` for apps) puts the pieces around a page of
+any size. `fit` tries each count of repeats in both directions and takes the cheapest result.
+The price has three parts, and one unit of each looks equally bad: a blank strip of 1 % of the
+short side, a scale 6 % off the wanted one, and a plaque 20 % longer or 10 % shorter than the
+printed one. The layers of all pieces are joined before they are written, so that no joint can
+show at any zoom.
+
+## 8. page labels (`qa/labels/`) — the publisher's own outlines
+
+The King Fahd Complex publishes Illustrator files of its mushafs, one for each page. Everything
+outside the Quran text is outlines in those files. Five editions were read (Hafs 1441, Shubah
+1443, Duri 1443, Warsh 1442, Qalun 1443). They have 339 surah names, 60 juz names, 60 hizb names,
+10 digits, 35 margin marks and 14 medallions. The outlines come from the content stream of the
+page, without a renderer and without curve fitting. The Shubah and Duri prints use the running
+heads and digits of the Hafs print, so those sets exist once.
+
+`python -m qa labels DIR` repeats the comparison. `DIR` holds the page files. The index of each
+set names them with their sha256. The command finds each outline of a label file on its page, to
+0.0015 points. It does not read the layer with the Quran text.
+
+`qa/label-layouts.json` has the measured place of each label on the page.
 
 ## Knobs that matter (all in `qa/jobs/<type>.json`)
 `vectorize`: `k`, `scale`, `merge_de`, `min_frac`, `smooth`, `median`, `open_px`, `min_px`,
@@ -178,20 +224,21 @@ font's names or glyph names — the OFL forbids one naming a modified version.
 
 ## Rebuilding from source
 
-The PDFs are not committed. Fetch them and the 24 scan assets regenerate:
+The PDFs are not committed. Fetch them and the 16 headers and markers regenerate. The page
+frames need no PDF: `python -m qa build --type page-frames` builds them from their pieces.
 
 ```bash
 bash sources/fetch_mushafs.sh     # ~2 GB from archive.org
 pip install -r requirements.txt   # + poppler and cairo on PATH
 
-python -m qa build                # render → detect → clean → symmetry → vectorize → slice
+python -m qa build                # render → detect → clean → symmetry → vectorize → svgout
 python -m qa optimize             # svgo, then rewrite meta.json to match the delivered file
 python -m qa validate             # catalog schema, SVG contract, licence traceability
 python -m qa quality --baseline tests/quality-baseline.json --out work/quality
 ```
 
-No manual crop boxes: headers, frames and markers are found on the page by their own
-geometry, with per-job overrides in `qa/jobs/<type>.json`.
+No manual crop boxes: headers and markers are found on the page by their own geometry, with
+per-job overrides in `qa/jobs/<type>.json`.
 
 The font markers need none of that — `python -m qa build --lineage font` rebuilds all 47
 offline from what is committed, in a second. The expensive half (scraping the families,

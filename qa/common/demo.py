@@ -15,10 +15,11 @@ out_body.parent.mkdir(parents=True, exist_ok=True)
 GLYPH = (Path(__file__).resolve().parent / "surah_name_glyph.txt").read_text().strip()
 # Reading order for the scan lineage, by mushaf; ORDER/NAMES are keyed by style id
 # (`mushaf-qalon`), which is what the directories and the catalog use.
-MUSHAFS = ["hafs-madinah-mumtaza", "hafs-madinah-kabir", "hafs-adi", "shubah", "warsh", "qalon", "douri", "sousi"]
+MUSHAFS = ["hafs-madinah-mumtaza-1414", "hafs-madinah-mumtaza", "hafs-madinah-kabir", "hafs-adi", "shubah", "warsh", "qalon", "douri", "sousi"]
 ORDER = [style_id("scan", m) for m in MUSHAFS]
 NAMES = {style_id("scan", k): v for k, v in
-         {"hafs-madinah-mumtaza": "Hafs · Madinah (Mumtaza)", "hafs-madinah-kabir": "Hafs · Madinah (Kabir)",
+         {"hafs-madinah-mumtaza-1414": "Hafs · Madinah (Mumtaza 1414)",
+          "hafs-madinah-mumtaza": "Hafs · Madinah (Mumtaza)", "hafs-madinah-kabir": "Hafs · Madinah (Kabir)",
           "hafs-adi": "Hafs · ʿĀdī", "shubah": "Shuʿbah", "warsh": "Warsh", "qalon": "Qālūn",
           "douri": "al-Dūrī", "sousi": "al-Sūsī"}.items()}
 
@@ -54,7 +55,7 @@ def load_svg(p, uid):
     return s.strip()
 
 TYPES = [("surah-header", "Surah headers", "The title frame above every surah. The name slot is transparent; your calligraphic glyph is placed from <code>data-slot</code>."),
-         ("page-frame", "Page frames", "The decorative border of every page, interior blanked; <code>data-slot</code> is the text area. Running heads and page-number boxes are removed and the ornament healed."),
+         ("page-frame", "Page frames", "The border of every page, drawn from its pieces at any shape. The ornament never stretches: a side is a whole number of repeats, and one scale serves both directions. The Kabir border has places for a surah name, a juz and a page number, each on its own switch."),
          ("ayah-marker", "Ayah markers", "The verse-end ornament with the number removed; <code>data-slot</code> is where the number goes.")]
 import base64, io
 try:
@@ -82,41 +83,95 @@ def page_section(assets_dir):
         return ""
     page = re.sub(r"<\?xml[^>]*\?>", "", PAGE_SVG.read_text()).strip()
     page = page.replace("<svg ", '<svg id="page-svg" ', 1)
-    slices = []
-    for mushaf in ORDER:
-        directory = assets_dir / "page-frames" / mushaf
-        meta = json.loads((directory / "meta.json").read_text()) if (directory / "meta.json").exists() else {}
-        geometry = meta.get("slices")
-        if not geometry:
-            continue
-        unit = 100.0 / geometry["frame_px"][1]
-        pieces = "".join(load_svg(directory / "slices" / f"{name}.svg", f"sl-{mushaf}-{name}")
-                         for name in ("corner", "edge-h", "edge-v"))
-        slices.append(f'<div class="slice-set" data-m="{mushaf}" data-corner-w="{geometry["corner_px"][2]*unit:.4f}" '
-                      f'data-corner-h="{geometry["corner_px"][3]*unit:.4f}" data-repeat-h="{geometry["repeat_px"]["h"]*unit:.4f}" '
-                      f'data-repeat-v="{geometry["repeat_px"]["v"]*unit:.4f}" data-corner-mode="{geometry["corner_mode"]}" '
-                      f'data-band="{geometry["band_px"]["top"]/geometry["frame_px"][1]:.5f}" '
-                      f'data-band-px="{geometry["band_px"]["left"]}" data-frame-w="{geometry["frame_px"][0]}" '
-                      f'data-frame-h="{geometry["frame_px"][1]}">{pieces}</div>')
     options = "".join(f'<option value="{m}">{NAMES.get(m, m)}</option>' for m in ORDER)
     return f"""
 <h2 class="sec"><span>On a real page</span> <small>KFGQPC Hafs, page 604</small></h2>
 <p class="lead">The same page, dressed in each mushaf's ornaments: ayah marks swapped for ours (the page keeps its
 own numbers), our surah-header frame placed behind each name from <code>data-slot</code>, and the page border
-assembled from its <code>slices/</code> — corner, horizontal unit, vertical unit — tiled to <em>this</em> page's
-aspect, not stretched to it. Page geometry and text are the mushaf's own.</p>
+built around <em>this</em> text block from the pieces in <code>slices/</code>. Surah name, juz and page number are the
+King Fahd Complex's own lettering; they stand in the border when it has places for them, and outside it when it has
+none. Page geometry and text are the mushaf's own.</p>
 <section class="pagedemo">
   <div class="pagectl">
     <label>Ornaments <select id="page-style">{options}</select></label>
     <label><input type="checkbox" id="page-markers" checked> ayah marks</label>
     <label><input type="checkbox" id="page-headers" checked> surah headers</label>
     <label><input type="checkbox" id="page-frame" checked> page frame</label>
+    <label><input type="checkbox" class="page-label" value="surah-name" checked> surah name</label>
+    <label><input type="checkbox" class="page-label" value="juz-name" checked> juz</label>
+    <label><input type="checkbox" class="page-label" value="page-number" checked> page number</label>
     <label>Breathing space <input type="range" id="page-inset" min="0" max="30" step="1" value="4"></label>
     <span class="hint" id="page-note"></span>
   </div>
   <div class="pagestage">{page}</div>
-</section>
-<div class="slices" hidden>{"".join(slices)}</div>"""
+</section>"""
+
+
+def label(directory, entry):
+    """One label for the page: its metrics and its outline."""
+    text = (directory / entry["file"]).read_text()
+    return {**{key: entry[key] for key in ("view_box", "baseline", "advance") if key in entry},
+            "art": re.search(r'<g class="ink"[^>]*>(.*?)</g>', text, re.S)[1]}
+
+
+def page_labels(number=604):
+    """The labels of the demo page, as the Hafs print sets them."""
+    def on_page(entry):
+        spans = [span.split("-") for span in entry.get("pages", [])]
+        return any(int(span[0]) <= number <= int(span[-1]) for span in spans)
+
+    heads, digits = (A / kind / "mushaf-hafs-1441" for kind in ("running-heads", "page-numbers"))
+    names = json.loads((heads / "labels.json").read_text())["labels"]
+    figures = {entry["number"]: entry for entry in json.loads((digits / "labels.json").read_text())["labels"]}
+    return {"surah": [label(heads, e) for e in names if e["of"] == "surah" and on_page(e)],
+            "juz": [label(heads, e) for e in names if e["of"] == "juz" and on_page(e)],
+            "number": [label(digits, figures[int(d)]) for d in str(number)]}
+
+
+def frame_data():
+    """What `demo_frames.js` draws from: the pieces and the geometry of every border."""
+    frames = {}
+    for style in styles_for("page-frames"):
+        directory = A / "page-frames" / style
+        meta = json.loads((directory / "meta.json").read_text())
+        slices = meta["slices"]
+        box = [float(v) for v in meta["viewBox"].split()]
+        rows = slices["printed"]["side"]
+        rows = ["edge"] * rows if isinstance(rows, int) else rows
+        tall = 2 * slices["axis"] + sum(slices["repeat" if link == "edge" else "repeat_short"] for link in rows)
+        tops = [slices["printed"][side] for side in ("top", "bottom")]
+        outsets = [slices["plaque"]["outset"] if "plaque" in slices and any(isinstance(k, dict) for k in (row if isinstance(row, list) else []))
+                   else slices["outset"] for row in tops]
+        frames[style] = {"viewBox": box, "sheet": {"height": tall + sum(outsets)}, "slices": slices,
+                         "files": {name: re.sub(r"<\?xml[^>]*\?>\s*|<metadata>.*?</metadata>", "", (directory / file).read_text(), flags=re.S)
+                                   for name, file in slices["files"].items()}}
+    return frames
+
+
+def script_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
+def frame_panel(m, meta, chips, orig, srcline):
+    slices = meta["slices"]
+    places = "".join(f'<label class="chip"><input type="checkbox" data-label="{role}"><span class="cn">{text}</span></label>'
+                     for role, text in (("surah-name", "surah name"), ("juz-name", "juz"), ("page-number", "page number"))) if "plaque" in slices else ""
+    shapes = "".join(f'<button data-shape="{key}"{" class=on" if key == "print" else ""}>{text}</button>' for key, text in
+                     (("print", "Printed page"), ("phone", "Phone"), ("tablet", "Tablet"), ("laptop", "Laptop"), ("wide", "Ultrawide")))
+    return f"""
+<section class="panel p-page-frame" data-m="{m}" data-asset="page-frame" data-lineage="scan">
+  <header class="ph">
+    <div><h2>{NAMES[m]}</h2><p class="meta">{html.escape(meta['riwayah'])} · {len(slices['files'])} pieces · {len(meta['palette'])} groups</p><p class="meta src">{srcline}</p></div>
+    <div class="seg variants" role="group" aria-label="Variant"><button class="on" data-v="color">Colour</button><button data-v="mono">Mono</button><button data-v="line">Line</button><button data-v="orig">Original</button></div>
+  </header>
+  <div class="stage"><div class="drawn"></div><div class="v-orig" hidden><img src="{orig}" alt="the printed page the border was drawn from"></div></div>
+  <div class="ctl">
+    <div class="shapes"><div class="seg" role="group" aria-label="Shape">{shapes}</div>{places}</div>
+    <div class="chips chips-color">{chips}<button class="reset" type="button">Reset colours</button></div>
+    <div class="chips chips-one" hidden><label class="chip"><input type="color" value="#1d3f6e" data-one><span class="cn">ink</span><code>currentColor</code></label></div>
+    <div class="act"><button class="copy" type="button">Copy SVG</button><span class="hint">copies the border at this shape, with the colours above</span></div>
+  </div>
+</section>"""
 
 sections = []
 for asset, title, blurb in TYPES:
@@ -127,6 +182,18 @@ for asset, title, blurb in TYPES:
     meta = json.loads((d / "meta.json").read_text())
     lineage = "font" if m.startswith("font-") else "scan"
     uid = f"{asset}-{m}"
+    if asset == "page-frame":
+        pv = meta["provenance"]
+        chips = "".join(
+            f'<label class="chip" data-cls="{p["class"]}"><input type="color" value="{p["hex"]}" data-cls="{p["class"]}" data-default="{p["hex"]}">'
+            f'<span class="sw" style="background:{p["hex"]}"></span><span class="cn">{p["class"]}</span><code>{p["hex"]}</code></label>'
+            for p in meta["palette"] if p["class"] != "slot" and not p.get("shade"))
+        place = html.escape(f'{pv.get("file") or ""} p.{pv.get("pdf_page")}')
+        url = pv.get("archive_url") or pv.get("url")
+        srcline = (f'<a href="{html.escape(url)}" target="_blank" rel="noopener">{place}</a>' if url else place)
+        source = next(d / name for name in ("source.jpg", "source.png") if (d / name).exists())
+        panels.append(frame_panel(m, meta, chips, orig_data_uri(source), srcline))
+        continue
     color = load_svg(d / "color.svg", f"c-{uid}")
     mono = load_svg(d / "mono.svg", f"m-{uid}")
     line = load_svg(d / "line.svg", f"l-{uid}") if (d / "line.svg").exists() else ""
@@ -146,7 +213,10 @@ for asset, title, blurb in TYPES:
         srcline = (f'{families} · glyph {html.escape(pv.get("glyph", ""))} · {html.escape(pv.get("codepoint", ""))} · '
                    f'{html.escape(", ".join(licences))}')
     elif pv:
-        srcline = (f'<a href="{html.escape(pv.get("archive_url",""))}" target="_blank" rel="noopener">archive.org/{html.escape(pv.get("archive_item",""))}</a> · {html.escape(pv.get("file",""))} p.{pv.get("pdf_page")} · crop {" ".join(map(str, pv.get("crop_box_px",[])))} px · sha256 {pv.get("sha256","")[:12]}…')
+        item, url = pv.get("archive_item"), pv.get("archive_url") or pv.get("url")
+        where = f"archive.org/{item}" if item else pv.get("host") or "source"
+        srcline = (f'<a href="{html.escape(url)}" target="_blank" rel="noopener">{html.escape(where)}</a> · ' if url else "") + (
+            f'{html.escape(pv.get("file") or "")} p.{pv.get("pdf_page")} · crop {" ".join(map(str, pv.get("crop_box_px", [])))} px · sha256 {(pv.get("sha256") or "")[:12]}…')
     else:
         srcline = f"source {meta['source']} p.{meta['page']}"
     vbw = float(meta['viewBox'].split()[2])
@@ -195,6 +265,9 @@ for asset, title, blurb in TYPES:
     count, filt = f'{len(panels)} mushafs', ''
   sections.append(f'<h2 class="sec"><span>{title}</span> <small>{count}</small>{filt}</h2><p class="lead">{blurb}</p>' + "".join(panels))
 
+# The page is one file with no imports, so the module becomes plain functions.
+FRAME_JS = re.sub(r"^export ", "", (ROOT / "qa/frame/frame.js").read_text(), flags=re.M) + "\n" + (Path(__file__).parent / "demo_frames.js").read_text()
+
 body = f"""<title>Mushaf Ornaments</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -232,7 +305,9 @@ button:focus-visible,input:focus-visible{{outline:2px solid var(--focus);outline
 .pagectl select{{font:13px "IBM Plex Sans";padding:4px 6px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}}
 .pagestage{{background:var(--stage-bg,#fbf9f3);border:1px solid var(--line);border-radius:6px;padding:10px;display:flex;justify-content:center}}
 .pagestage svg{{width:min(560px,100%);height:auto;display:block}}
-.slices{{display:none}}
+.p-page-frame .stage{{width:auto;margin:0 20px;padding:14px 0;border:1px solid var(--line);background:var(--stage-bg,var(--stage))}}
+.p-page-frame .drawn,.p-page-frame .v-orig{{margin:0 auto;padding:0 10px}} .p-page-frame .v-orig{{max-width:480px}}
+.labels{{color:var(--name-color,#1e2126)}} .shapes{{display:flex;flex-wrap:wrap;gap:8px;align-items:center}} .shapes .chip input{{margin:0 0 0 4px}}
 .how{{margin-top:36px;border-top:1px solid var(--line);padding-top:20px;color:var(--mute);max-width:75ch}} .how code{{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink)}}
 .how h3{{font:700 20px Amiri,serif;color:var(--ink);margin:0 0 6px}}
 @media (max-width:640px){{.ph{{flex-direction:column}} .stage{{margin:0 10px;padding:10px 2%}} .name span{{font-size:14px}}}}
@@ -278,7 +353,7 @@ $$('.seg.lineage button').forEach(b=>b.addEventListener('click',()=>{{
 }}));
 $$('#bg,#nc,#shownm').forEach(i=>i.addEventListener('input',applyGlobal));
 addEventListener('resize',fitNames);
-$$('.panel').forEach(p=>{{
+$$('.panel:not(.p-page-frame)').forEach(p=>{{
   const svgC=$('.v-color svg',p), svgM=$('.v-mono svg',p);
   $$('.seg button',p).forEach(b=>b.addEventListener('click',()=>{{
     $$('.seg button',p).forEach(x=>x.classList.toggle('on',x===b));
@@ -309,6 +384,12 @@ $$('.panel').forEach(p=>{{
   }});
 }});
 applyGlobal(); if(document.fonts) document.fonts.ready.then(fitNames);
+}})();
+
+/* ---- page frames: drawn from their pieces ---- */
+const FRAMES={script_json(frame_data())}, LABELS={script_json(page_labels())};
+(function(){{
+{FRAME_JS}
 }})();
 
 /* ---- the live page: dress a typeset mushaf page in the selected ornaments ---- */
@@ -347,60 +428,6 @@ applyGlobal(); if(document.fonts) document.fonts.ready.then(fitNames);
     const xs=pts.map(p=>p.x), ys=pts.map(p=>p.y);
     return {{x:Math.min(...xs),y:Math.min(...ys),w:Math.max(...xs)-Math.min(...xs),h:Math.max(...ys)-Math.min(...ys)}};
   }}
-  /* Frames whose border does not tile have no slices: stretch the whole frame instead,
-     and say so — that is what an app would have to do with them. */
-  function wholeFrame(style,W,H,gap){{
-    const src=assetOf('page-frame',style); if(!src) return null;
-    const slot=(src.getAttribute('data-slot')||'').split(/\s+/).map(Number);
-    const band=slot.length===4?slot[1]/100:0.05;
-    const margin=(band*H+gap)/Math.max(0.2,1-2*band);
-    const node=nested(cloneAsset(src),-margin,-margin,W+2*margin,H+2*margin,'none');
-    return {{node,margin,stretched:true}};
-  }}
-  function frameFrom(style,W,H,gap){{
-    const set=$(`.slice-set[data-m="${{style}}"]`); if(!set) return wholeFrame(style,W,H,gap);
-    const d=set.dataset, cw=+d.cornerW, ch=+d.cornerH, rh=+d.repeatH, rv=+d.repeatV, rotate=d.cornerMode==='rotate';
-    /* Match the mushaf's own scale: its border is a band of one thickness around a text
-       block, so map this page's text block onto that mushaf's interior and the band
-       follows. Everything is placed at one uniform scale — stretching the frame to the
-       page box is what made the side borders fatter than the top and bottom. */
-    const bandUnits=(+d.band)*100;                                  /* band in frame units (100 = frame height) */
-    const interior=(+d.frameW)-2*(+d.bandPx);
-    const scale=(W+2*gap)/interior;                                 /* page units per source pixel */
-    const margin=(+d.bandPx)*scale+gap;
-    const perUnit=((+d.bandPx)*scale)/bandUnits;                    /* page units per frame unit */
-    const boxW=W+2*margin, boxH=H+2*margin;
-    const unitW=boxW/perUnit, unitH=boxH/perUnit;                   /* same aspect as the box: no distortion */
-    const inner=document.createElementNS(NS,'svg');
-    inner.setAttribute('viewBox',`0 0 ${{unitW.toFixed(4)}} ${{unitH.toFixed(4)}}`);
-    inner.setAttribute('x',-margin); inner.setAttribute('y',-margin);
-    inner.setAttribute('width',boxW); inner.setAttribute('height',boxH);
-    inner.setAttribute('preserveAspectRatio','none');
-    const defs=document.createElementNS(NS,'defs');
-    const ids=['qa-corner','qa-edge-h','qa-edge-v'];
-    [...set.querySelectorAll('svg')].forEach((piece,i)=>{{
-      const holder=document.createElementNS(NS,'g'); holder.id=ids[i]+'-'+style;
-      const c=cloneAsset(piece);
-      while(c.firstChild) holder.appendChild(c.firstChild);
-      defs.appendChild(holder);
-    }});
-    inner.appendChild(defs);
-    const place=(id,t)=>{{ const u=document.createElementNS(NS,'use'); u.setAttribute('href','#'+id+'-'+style); u.setAttribute('transform',t); inner.appendChild(u); }};
-    place('qa-corner','translate(0 0)');
-    place('qa-corner',rotate?`matrix(-1 0 0 -1 ${{unitW}} ${{ch}})`:`translate(${{unitW}} 0) scale(-1 1)`);
-    place('qa-corner',rotate?`matrix(-1 0 0 -1 ${{cw}} ${{unitH}})`:`translate(0 ${{unitH}}) scale(1 -1)`);
-    place('qa-corner',rotate?`translate(${{unitW-cw}} ${{unitH-ch}})`:`matrix(-1 0 0 -1 ${{unitW}} ${{unitH}})`);
-    const run=(total,unit)=>{{ const n=Math.max(1,Math.round(total/unit)); return {{n,step:total/n}}; }};
-    const across=run(unitW-2*cw,rh);
-    for(let i=0;i<across.n;i++){{ const x=cw+i*across.step, sc=across.step/rh;
-      place('qa-edge-h',`translate(${{x}} 0) scale(${{sc}} 1)`);
-      place('qa-edge-h',`translate(${{x}} ${{unitH}}) scale(${{sc}} -1)`); }}
-    const down=run(unitH-2*ch,rv);
-    for(let i=0;i<down.n;i++){{ const y=ch+i*down.step, sc=down.step/rv;
-      place('qa-edge-v',`translate(0 ${{y}}) scale(1 ${{sc}})`);
-      place('qa-edge-v',`translate(${{unitW}} ${{y}}) scale(-1 ${{sc}})`); }}
-    return {{node:inner,margin}};
-  }}
   const BASE_VIEWBOX=page.getAttribute('viewBox');
   function dress(){{
     const style=$('#page-style').value, gap=+$('#page-inset').value;
@@ -408,25 +435,37 @@ applyGlobal(); if(document.fonts) document.fonts.ready.then(fitNames);
     $$('#'+overlayId,page).forEach(n=>n.remove());
     page.querySelectorAll('[data-kind="ayah_mark_ornament"]').forEach(p=>{{ p.style.display=''; }});
     const overlay=document.createElementNS(NS,'g'); overlay.id=overlayId;
-    const [vx,vy,W,H]=BASE_VIEWBOX.split(/\s+/).map(Number);
-    const missing=[];
-    if($('#page-frame').checked){{
-      const built=frameFrom(style,W,H,gap);
-      if(built){{
-        overlay.appendChild(built.node);
-        const m=built.margin;   /* the page grows around its text; the border never covers a word */
-        page.setAttribute('viewBox',`${{vx-m}} ${{vy-m}} ${{W+2*m}} ${{H+2*m}}`);
-      }} else missing.push('page frame for this mushaf');
-      if(built&&built.stretched) missing.push('slices for this border — the whole frame is stretched to the page');
+    const [vx,vy,W,H]=BASE_VIEWBOX.split(/\\s+/).map(Number);
+    const wanted=$$('.page-label').filter(i=>i.checked).map(i=>i.value);
+    const framed=$('#page-frame').checked;
+    /* The border, or a bare box of the same air when it is switched off. */
+    const built=framed?qaFrameAround(style,W,H,gap,wanted):{{x:gap,y:gap,width:W+2*gap,height:H+2*gap,inside:[],placed:null}};
+    if(framed){{
+      const holder=document.createElementNS(NS,'g');
+      holder.innerHTML=built.svg.replace('<svg ',`<svg x="${{-built.x}}" y="${{-built.y}}" width="${{built.width}}" height="${{built.height}}" `);
+      overlay.appendChild(holder);
     }}
+    /* Labels that the border has no place for stand outside it, as in the Hafs print:
+       the surah names at the left, the juz at the right, the number below the middle. */
+    const outside=wanted.filter(role=>!built.inside.includes(role));
+    const p=built.placed, left=p?p.x-built.x:-gap, top=p?p.y-built.y:-gap;
+    const w=p?p.width*p.scale:W+2*gap, h=p?p.height*p.scale:H+2*gap, point=Math.min(W/293.2,H/450)*1.12;
+    const over=p?p.over*p.scale:0, under=p?p.under*p.scale:0;
+    const put=(labels,x,y,align,space)=>{{ const r=qaLabelRow(labels,point,space||0), g=document.createElementNS(NS,'g');
+      g.setAttribute('class','labels'); g.setAttribute('transform',`translate(${{x-align*r.width}} ${{y}})`); g.innerHTML=r.markup; overlay.appendChild(g); }};
+    if(outside.includes('surah-name')) put([...LABELS.surah].reverse(),left+5.45*point,top-over-5*point,0,13.61);
+    if(outside.includes('juz-name')) put(LABELS.juz,left+w-5.45*point,top-over-5*point,1);
+    if(outside.includes('page-number')) put(LABELS.number,left+w/2,top+h+under+13*point,.5);
+    const head=outside.some(r=>r!=='page-number')?19*point:0, foot=outside.includes('page-number')?19*point:0;
+    page.setAttribute('viewBox',`${{vx-built.x}} ${{vy-built.y-head}} ${{built.width}} ${{built.height+head+foot}}`);
     if($('#page-headers').checked){{
       const src=assetOf('surah-header',style);
       const slotAttr=src&&src.getAttribute('data-slot');
       const column=boxOf(page.querySelector('#content'));
       page.querySelectorAll('g.surah-name').forEach(name=>{{
         if(!src||!slotAttr) return;
-        const b=boxOf(name), [sx,sy,sw,sh]=slotAttr.split(/\s+/).map(Number);
-        const vbw=Number(src.getAttribute('viewBox').split(/\s+/)[2]);
+        const b=boxOf(name), [sx,sy,sw,sh]=slotAttr.split(/\\s+/).map(Number);
+        const vbw=Number(src.getAttribute('viewBox').split(/\\s+/)[2]);
         /* In the mushaf the header band spans the text column (Qalun: 1007 px of a 1044 px
            column), so size it to the column and let the name sit inside the slot. */
         const scale=column.w/vbw;
@@ -440,16 +479,16 @@ applyGlobal(); if(document.fonts) document.fonts.ready.then(fitNames);
         const ornament=mark.querySelector('[data-kind="ayah_mark_ornament"]'); if(!src||!ornament) return;
         const b=boxOf(ornament);
         ornament.style.display='none';
-        const vbw=Number(src.getAttribute('viewBox').split(/\s+/)[2]);
+        const vbw=Number(src.getAttribute('viewBox').split(/\\s+/)[2]);
         const h=b.h, w=h*vbw/100;
         overlay.appendChild(nested(cloneAsset(src),b.x+b.w/2-w/2,b.y,w,h));
       }});
     }}
     /* ornaments go under the text, the page's own numbers stay on top */
     page.insertBefore(overlay,page.firstChild);
-    note.textContent=missing.length?('no '+missing.join('; ')):'';
+    note.textContent=built.inside.length?'the labels stand in the border':'';
   }}
-  $$('#page-style,#page-markers,#page-headers,#page-frame,#page-inset').forEach(i=>i.addEventListener('input',dress));
+  $$('#page-style,#page-markers,#page-headers,#page-frame,#page-inset,.page-label').forEach(i=>i.addEventListener('input',dress));
   dress();
 }})();
 
