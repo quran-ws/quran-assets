@@ -93,11 +93,12 @@ def test_slot_lies_inside_the_viewbox(asset):
         assert slot["y"] + slot["h"] <= height + 0.01
 
 
-@pytest.mark.parametrize("lineage", ["scan", "font"])
+@pytest.mark.parametrize("lineage", ["scan", "font", "vector"])
 def test_confirmed_licenses_may_be_redistributed_only_with_evidence(lineage):
-    """Evidence is keyed per style for a scan asset and per source family for a font one,
-    so the check has to bite on both."""
-    asset = json.loads(json.dumps(next(a for a in CATALOG["assets"] if a["lineage"] == lineage)))
+    """Evidence is keyed per style for a scan asset or a label set and per source family for a
+    font one, so the check has to bite on each."""
+    everything = CATALOG["assets"] + CATALOG["label_sets"]
+    asset = json.loads(json.dumps(next(a for a in everything if a["lineage"] == lineage)))
     asset["license"] = {"id": "CC-BY-4.0", "status": "confirmed"}
     asset["style"] = "a-style-with-no-evidence-file"
     asset["sources"] = [dict(s, family="A Family With No Evidence File") for s in asset["sources"]]

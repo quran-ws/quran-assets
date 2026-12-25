@@ -1,16 +1,16 @@
 {
-  "_doc": "Redistribution position per licence key, stamped into catalog.json and dist/LICENSES.md. An asset names its key in meta.json; `qa catalog` copies the block verbatim. `status` is the evidence level, not a wish: 'confirmed' needs written permission or the licence file in sources/licenses/, 'provisional' is our own release position while permission is pending, 'pending' means we have nothing yet. `qa validate` refuses a 'confirmed' claim with no evidence file. `qa dist` marks the npm package private while any bundled asset is not 'confirmed'.",
+  "_doc": "Redistribution position per licence key, stamped into catalog.json and dist/LICENSES.md. The key of an asset is its lineage, unless its meta.json names another one; `qa catalog` copies the block verbatim. `status` is the evidence level, not a wish: 'confirmed' needs written permission or the licence file in sources/licenses/, 'provisional' is our own release position while permission is pending, 'pending' means we have nothing yet. `qa validate` refuses a 'confirmed' claim with no evidence file. `qa dist` marks the npm package private while any bundled asset is not 'confirmed'.",
   "scan": {
     "id": "LicenseRef-KFGQPC",
     "status": "confirmed",
     "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-    "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+    "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
   },
-  "kfgqpc-unrecorded": {
+  "vector": {
     "id": "LicenseRef-KFGQPC",
-    "status": "provisional",
-    "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-    "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+    "status": "confirmed",
+    "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+    "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
   },
   "font-ofl": {
     "id": "OFL-1.1",

@@ -236,8 +236,6 @@ def write(job):
         meta["label_layout"] = job["label_layout"]
     if finished.slices:
         meta["slices"] = {"files": {name: f"slices/{name}.svg" for name in job["drawing"]["pieces"]}, "scale": round(scale, 6), **finished.slices}
-    if "license_key" in job:
-        meta["license_key"] = job["license_key"]
     (directory / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n")
     return meta
 

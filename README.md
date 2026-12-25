@@ -19,10 +19,10 @@ Use it when designing a Quran application or website and you need ready-made Mus
 | **Page frames** | drawn at any page size, with whole repeats and one scale |
 | **Margin frames** | the ornament around a juz, hizb or sajdah mark, drawn to the size of its words |
 | **Provenance** | Scan or font recorded in every file |
-| **Licence** | 40 of 47 font markers OFL-1.1 · scan assets by permission of the King Fahd Complex, not for printing |
+| **Licence** | 40 of 47 font markers OFL-1.1 · assets from mushafs by permission of the King Fahd Complex, for all use except printing inside Saudi Arabia |
 
 > [!NOTE]
-> Every asset carries its own licence and status in `catalog.json`. 40 of the 47 font markers are OFL-1.1 and confirmed; 32 of the 36 scan-derived ornaments come from eight mushafs printed by the King Fahd Glorious Qur'an Printing Complex, which permits reuse and republication for any purpose other than printing. [The full position](https://github.com/quran-ws/docs/blob/main/content/en/licensing.md).
+> Every asset carries its own licence and status in `catalog.json`. 40 of the 47 font markers are OFL-1.1 and confirmed. The 36 scan-derived ornaments and the 11 label sets come from mushafs of the King Fahd Glorious Qur'an Printing Complex, which permits all use except printing inside Saudi Arabia. [The full position](https://github.com/quran-ws/docs/blob/main/content/en/licensing.md).
 
 ```sh
 # not published yet — read from assets/ in the repository

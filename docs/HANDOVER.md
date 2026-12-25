@@ -1,5 +1,10 @@
 # Handover
 
+> **Updated 25 Dec 2026, licence.** The Complex answered that it permits all use except printing
+> inside Saudi Arabia. The 36 ornaments and the 11 label sets from its mushafs are `confirmed`,
+> and `sources/licenses/` has a file for each mushaf. Only the 7 font markers of designs 014–020
+> have no confirmed terms.
+
 > **Updated 25 Dec 2026, margin frames.** Every mushaf now has the ornament around its margin marks
 > (`assets/margin-frames/`), drawn like the page frames. `frame()` draws one around words of any
 > size, with a foot or with a second cap. The 1414 mushaf also has its surah header and its ayah
@@ -12,11 +17,8 @@
 > frame, `mushaf-hafs-madinah-mumtaza-1414`, from a 600 dpi scan. The labels around the text are
 > here too: 518 outlines in 11 sets (METHOD §8).
 >
-> Three things are open:
+> Two things are open:
 >
-> * **Licence.** The recorded position of the Complex names eight mushafs. The 1414 ornaments and
->   the label sets are not among them, so they are `provisional`. To confirm one, add
->   `sources/licenses/<style>.txt` and change its key in `qa/licenses.json` or in the asset.
 > * **The headers and markers of eight mushafs are still traces.** They were not part of this
 >   change. The strengths of a drawing (constant lines, gradients, no press noise) would suit
 >   them as well.

@@ -198,8 +198,6 @@ surah headers and one for the ayah markers; inline the sheet in the DOM and
 `<use href="#surah-headers-mushaf-qalon">` — an external `<use>` across files is not portable.
 Frames have no sheet, because `frame()` draws each one at the size it needs.
 
-Check `license.status` before you ship anything. 7 font-derived markers are `pending`. The four
-`mushaf-hafs-madinah-mumtaza-1414` ornaments and the label sets are `provisional`: the recorded
-position of the Complex names eight other mushafs. The npm package is private while any asset
-is not `confirmed`. The other scan-derived assets are `confirmed` for any purpose other than
-printing.
+Check `license.status` before you ship anything. 7 font-derived markers are `pending`, and the npm
+package is private while any asset is not `confirmed`. The ornaments and the label sets from
+mushafs are `confirmed` for all use except printing inside Saudi Arabia.

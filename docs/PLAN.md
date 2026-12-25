@@ -158,6 +158,8 @@ Scan-derived assets (headers, frames, markers): the ornament designs are the pub
 
 *Decided 23 Nov 2026 (Abdullah):* the eight mushafs are prints of the King Fahd Complex, which permits reuse and republication for any purpose other than printing. The scan assets are `confirmed` as `LicenseRef-KFGQPC`. This replaces the provisional position above and in Phase 0.
 
+*Decided 25 Dec 2026:* the Complex answered that it permits all use except printing inside Saudi Arabia. The ornaments of all nine mushafs and the 11 label sets are `confirmed` as `LicenseRef-KFGQPC`. This replaces the decision of 23 Nov 2026, which excluded all printing.
+
 ## 7. Migration mechanics
 
 1. ~~Finish the pending commit in `quran-surah-header`~~ — superseded: this repo starts fresh with the current state; the old folder keeps its own history locally.

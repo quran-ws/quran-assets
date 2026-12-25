@@ -31,11 +31,11 @@ WHAT IS COVERED BY WHAT
 The assets are the exception, and LICENSE.md governs them. They were traced
 from different things and carry different terms: the font-derived ayah markers
 are under the SIL Open Font License 1.1 of the families they came from, and the
-scan-derived ornaments trace mushafs printed by the King Fahd Glorious Qur'an
-Printing Complex, which permits reuse and republication for any purpose other
-than printing. Every asset states its own position in
-catalog.json, keyed to qa/licenses.json and traceable to its source. Read
-LICENSE.md before redistributing anything from assets/.
+ornaments and page labels come from mushafs of the King Fahd Glorious Qur'an
+Printing Complex, which permits all use except printing inside Saudi Arabia.
+Every asset states its own position in catalog.json, keyed to qa/licenses.json
+and traceable to its source. Read LICENSE.md before redistributing anything
+from assets/.
 
 What is licensed above is our own work: the toolchain, the tests, the
 documentation, and the catalogue and provenance metadata we wrote.

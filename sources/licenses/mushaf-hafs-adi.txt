@@ -10,12 +10,14 @@ the Complex's mushaf review committee. The file itself is a copy hosted by archi
 Evidence for `license.status: "confirmed"` on the ornaments traced from this mushaf, see
 qa/common/validate.py. It has two parts.
 
-1. The position of the Complex, as recorded by the owner of quran-ws on 2026-11-23: the
-   Complex permits all reuse and republication, for any purpose other than printing.
+1. The answer of the Complex to the owner of quran-ws, as the owner recorded it on
+   2026-12-25: all use is allowed, except printing inside Saudi Arabia.
+   This replaces the record of 2026-11-23, which excluded all printing.
    No letter from the Complex is held in this repository.
 
-2. The Complex's own published usage rights for Mushaf al-Madinah, in full below. Where the
-   two parts differ on printing, this record follows the narrower one: no printing.
+2. The Complex's own published usage rights for Mushaf al-Madinah, in full below. They
+   also rule out the printing of mushafs inside the Kingdom, and the import of printed mushafs
+   into the Kingdom for sale. This record follows both parts.
 
 ───────────────────────────────────────────────────────────── حقوق الاستخدام ───
 

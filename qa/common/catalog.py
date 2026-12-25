@@ -59,7 +59,7 @@ def label_sets():
         out.append({"id": f"{typ}/{style}", "type": typ, "style": style, "lineage": "vector", "units": "points",
                     "riwayah": m["riwayah"], "index": str(index.relative_to(ROOT)), "count": len(m["labels"]),
                     "kinds": dict(Counter(label["of"] for label in m["labels"])), "sources": m["sources"],
-                    "license": dict(LICENSES[m["license_key"]])})
+                    "license": dict(LICENSES[m.get("license_key", "vector")])})
     return out
 
 
