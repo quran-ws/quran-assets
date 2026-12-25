@@ -71,6 +71,7 @@
           "enum": [
             "surah-headers",
             "page-frames",
+            "margin-frames",
             "ayah-markers"
           ]
         },
@@ -182,6 +183,7 @@
                   "surah-name",
                   "juz-name",
                   "page-number",
+                  "margin-mark",
                   "text-area",
                   "ayah-number"
                 ]
@@ -262,254 +264,14 @@
           ]
         },
         "slices": {
-          "type": "object",
-          "additionalProperties": false,
-          "description": "The pieces of a page frame, in drawing units. See docs/CONVENTIONS.md, Page frame slices.",
-          "required": [
-            "files",
-            "scale",
-            "axis",
-            "repeat",
-            "cut",
-            "outset",
-            "inset",
-            "printed",
-            "solid"
-          ],
-          "properties": {
-            "files": {
-              "type": "object",
-              "additionalProperties": {
-                "$ref": "#/$defs/path"
-              },
-              "required": [
-                "corner",
-                "joint",
-                "edge"
-              ]
+          "oneOf": [
+            {
+              "$ref": "#/$defs/page_slices"
             },
-            "scale": {
-              "type": "number",
-              "exclusiveMinimum": 0,
-              "description": "One drawing unit in the units of the finished file."
-            },
-            "axis": {
-              "type": "number",
-              "exclusiveMinimum": 0,
-              "description": "From the corner of the outer line to the first flower."
-            },
-            "repeat": {
-              "type": "number",
-              "exclusiveMinimum": 0,
-              "description": "From flower to flower."
-            },
-            "repeat_short": {
-              "type": "number",
-              "exclusiveMinimum": 0,
-              "description": "The same for edge-short."
-            },
-            "cut": {
-              "type": "number",
-              "exclusiveMinimum": 0,
-              "description": "Reach of the joint to both sides of a flower."
-            },
-            "outset": {
-              "type": "number",
-              "minimum": 0,
-              "description": "How far the artwork stands out over the outer line."
-            },
-            "inset": {
-              "type": "number",
-              "exclusiveMinimum": 0,
-              "description": "From the outer line to the inner edge of the innermost rule."
-            },
-            "printed": {
-              "type": "object",
-              "additionalProperties": false,
-              "required": [
-                "top",
-                "side",
-                "bottom"
-              ],
-              "properties": {
-                "top": {
-                  "oneOf": [
-                    {
-                      "type": "integer",
-                      "minimum": 1
-                    },
-                    {
-                      "type": "array",
-                      "minItems": 1,
-                      "items": {
-                        "oneOf": [
-                          {
-                            "enum": [
-                              "edge",
-                              "edge-short"
-                            ]
-                          },
-                          {
-                            "type": "object",
-                            "required": [
-                              "plaque"
-                            ],
-                            "additionalProperties": false,
-                            "properties": {
-                              "plaque": {
-                                "type": "number",
-                                "exclusiveMinimum": 0
-                              }
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
-                },
-                "side": {
-                  "oneOf": [
-                    {
-                      "type": "integer",
-                      "minimum": 1
-                    },
-                    {
-                      "type": "array",
-                      "minItems": 1,
-                      "items": {
-                        "oneOf": [
-                          {
-                            "enum": [
-                              "edge",
-                              "edge-short"
-                            ]
-                          },
-                          {
-                            "type": "object",
-                            "required": [
-                              "plaque"
-                            ],
-                            "additionalProperties": false,
-                            "properties": {
-                              "plaque": {
-                                "type": "number",
-                                "exclusiveMinimum": 0
-                              }
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
-                },
-                "bottom": {
-                  "oneOf": [
-                    {
-                      "type": "integer",
-                      "minimum": 1
-                    },
-                    {
-                      "type": "array",
-                      "minItems": 1,
-                      "items": {
-                        "oneOf": [
-                          {
-                            "enum": [
-                              "edge",
-                              "edge-short"
-                            ]
-                          },
-                          {
-                            "type": "object",
-                            "required": [
-                              "plaque"
-                            ],
-                            "additionalProperties": false,
-                            "properties": {
-                              "plaque": {
-                                "type": "number",
-                                "exclusiveMinimum": 0
-                              }
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
-                }
-              }
-            },
-            "plaque": {
-              "type": "object",
-              "additionalProperties": false,
-              "required": [
-                "end",
-                "least",
-                "name",
-                "number",
-                "text",
-                "outset"
-              ],
-              "description": "Places for labels inside the border.",
-              "properties": {
-                "end": {
-                  "type": "number",
-                  "exclusiveMinimum": 0
-                },
-                "least": {
-                  "type": "number",
-                  "exclusiveMinimum": 0
-                },
-                "name": {
-                  "type": "number",
-                  "exclusiveMinimum": 0,
-                  "description": "Printed length for a name."
-                },
-                "number": {
-                  "type": "number",
-                  "exclusiveMinimum": 0,
-                  "description": "Printed length for the page number."
-                },
-                "text": {
-                  "type": "array",
-                  "minItems": 3,
-                  "maxItems": 3,
-                  "items": {
-                    "type": "number"
-                  }
-                },
-                "outset": {
-                  "type": "number",
-                  "exclusiveMinimum": 0
-                }
-              }
-            },
-            "solid": {
-              "type": "object",
-              "additionalProperties": false,
-              "required": [
-                "line",
-                "mono"
-              ],
-              "description": "The layers (data-layer) that are filled, next to the pen lines, in the one-colour variants.",
-              "properties": {
-                "line": {
-                  "type": "array",
-                  "items": {
-                    "type": "integer",
-                    "minimum": 0
-                  }
-                },
-                "mono": {
-                  "type": "array",
-                  "items": {
-                    "type": "integer",
-                    "minimum": 0
-                  }
-                }
-              }
+            {
+              "$ref": "#/$defs/margin_slices"
             }
-          }
+          ]
         },
         "font": {
           "type": "object",
@@ -820,6 +582,394 @@
     },
     "label_layout": {
       "type": "object"
+    },
+    "page_slices": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "The pieces of a page frame, in drawing units. See docs/CONVENTIONS.md, Page frame slices.",
+      "required": [
+        "files",
+        "scale",
+        "axis",
+        "repeat",
+        "cut",
+        "outset",
+        "inset",
+        "printed",
+        "solid"
+      ],
+      "properties": {
+        "files": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/path"
+          },
+          "required": [
+            "corner",
+            "joint",
+            "edge"
+          ]
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "One drawing unit in the units of the finished file."
+        },
+        "axis": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "From the corner of the outer line to the first flower."
+        },
+        "repeat": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "From flower to flower."
+        },
+        "repeat_short": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "The same for edge-short."
+        },
+        "cut": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Reach of the joint to both sides of a flower."
+        },
+        "outset": {
+          "type": "number",
+          "minimum": 0,
+          "description": "How far the artwork stands out over the outer line."
+        },
+        "inset": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "From the outer line to the inner edge of the innermost rule."
+        },
+        "printed": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "top",
+            "side",
+            "bottom"
+          ],
+          "properties": {
+            "top": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "edge",
+                          "edge-short"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "plaque"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "plaque": {
+                            "type": "number",
+                            "exclusiveMinimum": 0
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "side": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "edge",
+                          "edge-short"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "plaque"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "plaque": {
+                            "type": "number",
+                            "exclusiveMinimum": 0
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "bottom": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "enum": [
+                          "edge",
+                          "edge-short"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "plaque"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "plaque": {
+                            "type": "number",
+                            "exclusiveMinimum": 0
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "plaque": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "end",
+            "least",
+            "name",
+            "number",
+            "text",
+            "outset"
+          ],
+          "description": "Places for labels inside the border.",
+          "properties": {
+            "end": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "least": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "name": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Printed length for a name."
+            },
+            "number": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Printed length for the page number."
+            },
+            "text": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "number"
+              }
+            },
+            "outset": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "solid": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "line",
+            "mono"
+          ],
+          "description": "The layers (data-layer) that are filled, next to the pen lines, in the one-colour variants.",
+          "properties": {
+            "line": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "mono": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "margin_slices": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "The pieces of a margin frame, in drawing units. See docs/CONVENTIONS.md, Margin-frame slices.",
+      "required": [
+        "files",
+        "scale",
+        "width",
+        "cap",
+        "foot",
+        "text",
+        "points",
+        "printed",
+        "solid"
+      ],
+      "properties": {
+        "files": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cap",
+            "bar",
+            "foot"
+          ],
+          "properties": {
+            "cap": {
+              "$ref": "#/$defs/path"
+            },
+            "bar": {
+              "$ref": "#/$defs/path"
+            },
+            "foot": {
+              "$ref": "#/$defs/path"
+            }
+          }
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "One drawing unit in the units of the finished file."
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Across all the artwork."
+        },
+        "cap": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "From the tip of the rod to the bar."
+        },
+        "foot": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Length of the closed end."
+        },
+        "text": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "half",
+            "top",
+            "bottom"
+          ],
+          "description": "The free place for the words, on the axis of the frame.",
+          "properties": {
+            "half": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Half its width."
+            },
+            "top": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Blank from the tip of the rod on."
+            },
+            "bottom": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Blank above the edge of the foot."
+            }
+          }
+        },
+        "points": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "One drawing unit in printed points."
+        },
+        "printed": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ends",
+            "length"
+          ],
+          "description": "The mark on the printed page.",
+          "properties": {
+            "ends": {
+              "enum": [
+                1,
+                2
+              ],
+              "description": "1: the foot closes it. 2: a second cap does."
+            },
+            "length": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "From tip to foot, or from tip to tip."
+            }
+          }
+        },
+        "solid": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "line",
+            "mono"
+          ],
+          "description": "The layers (data-layer) that are filled, next to the pen lines, in the one-colour variants.",
+          "properties": {
+            "line": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "mono": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

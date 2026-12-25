@@ -1,6 +1,6 @@
 """One CLI for the whole repo.
 
-    python -m qa build [--lineage font] [--type page-frames] [--style mushaf-qalon] [--to detect]
+    python -m qa build [--lineage font] [--type margin-frames] [--style mushaf-qalon] [--to detect]
     python -m qa catalog          rebuild catalog.json from the meta.json files
     python -m qa optimize         run SVGO over assets/ and refresh path counts
     python -m qa validate         catalog + SVG contract + license checks
@@ -10,11 +10,12 @@
     python -m qa dist             build dist/ for npm and the CDN
     python -m qa labels DIR       compare the page labels with the publisher's page files
 
-`--type` takes the directory name (surah-headers, page-frames, ayah-markers); `--style`
-is the `<lineage>-<name>` style id (`mushaf-qalon`, `font-003-regular`). With no
+`--type` takes the directory name (surah-headers, page-frames, margin-frames, ayah-markers);
+`--style` is the `<lineage>-<name>` style id (`mushaf-qalon`, `font-003-regular`). With no
 `--lineage`, `build` runs both: the scan pipeline over the mushaf PDFs and the font
-one over what is committed in qa/font/. `--to` applies to the scan stages only. Page
-frames are drawings: they are built from their own slices and need no PDF.
+one over what is committed in qa/font/. `--to` applies to the scan stages only. Whatever is
+drawn (both kinds of frame, and all of the 1414 mushaf) is built from its own slices and needs
+no PDF.
 """
 import argparse
 import sys
@@ -68,12 +69,13 @@ def main(argv=None):
             lineage = style_lineage
         if lineage in (None, "scan"):
             from qa.scan.build import build as run_scan
-            mushaf = name if args.style else None
-            if args.type != "page-frames":
-                run_scan(mushaf=mushaf, asset=ASSET_OF_TYPE.get(args.type), to=args.to, force=args.force)
-            if args.type in (None, "page-frames") and args.to == "vectorize":
-                from qa.frame.build import build as run_frames
-                run_frames(mushaf=mushaf)
+            from qa.frame.build import build as run_drawn
+            wanted = {"mushaf": name if args.style else None, "asset": ASSET_OF_TYPE.get(args.type)}
+            done = run_scan(**wanted, to=args.to, force=args.force)
+            if args.to == "vectorize":
+                done += run_drawn(**wanted)
+            if not done:
+                raise SystemExit("no job matches that --type/--style selection")
         if lineage == "font" and args.type not in (None, "ayah-markers"):
             # Say so rather than exiting 0 having built nothing.
             raise SystemExit(f"the font lineage only produces ayah-markers, not {args.type}")

@@ -1,19 +1,21 @@
 /**
- * A page border at any size, from the pieces in `slices/`. No DOM is needed.
+ * A page border at any size, and a margin frame around its words, from the pieces in `slices/`.
+ * No DOM is needed.
  *
- * The ornament never changes its shape: a side is a whole number of repeats, both directions
- * use one scale, and what is left over stays blank around the border. Equal layers of all
- * pieces become one shape, so no joint can show at any zoom.
+ * The ornament never changes its shape: the side of a border is a whole number of repeats, both
+ * directions use one scale, and what is left over stays blank around the border. A margin frame
+ * grows by its bar, which is a run of straight lines. Equal layers of all pieces become one
+ * shape, so no joint can show at any zoom.
  *
- * The same steps as `qa/frame/border.py`, in the same order. `tests/test_frame_js.py` holds
- * the two together: change both or neither.
+ * The same steps as `qa/frame/border.py` and `qa/frame/strip.py`, in the same order.
+ * `tests/test_frame_js.py` holds the two versions together: change both or neither.
  */
 
 const SPARE = 0.01; // a blank strip of 1 % of the short side costs as much as …
 const SCALE = 0.06; // … a scale 6 % off the wanted one, or …
 const LONGER = 0.2; // … a plaque 20 % longer than the printed one, or …
 const SHORTER = 0.1; // … one 10 % shorter: a name has to fit in
-const BAR_LENGTH = 10; // the straight middle of a plaque is drawn this long, and stretched to fit
+const BAR_LENGTH = 10; // a stretch of straight lines that takes up a length is drawn this long, and stretched
 const TOP = ["surah-name", "juz-name"];
 const BOTTOM = ["page-number"];
 
@@ -90,15 +92,41 @@ function fit(g, width, height, scale, top, bottom) {
   return best[1];
 }
 
+/** A margin frame has a cap, a page border has a corner. */
+const isMargin = (slices) => "cap" in slices.files;
+
 /**
- * Where a border and its free places go in a box of `width` x `height`, in any unit.
+ * Where a frame and its free places go, in any unit. `slices` is the `slices` entry of a frame
+ * in the catalog.
  *
- * `slices` is the `slices` entry of a page frame in the catalog. `scale` is the wanted size of
- * one drawing unit; without it the band takes as much of the box as it takes of the printed
+ * Page frame: the border that fills a box of `width` x `height` best. `scale` is the wanted size
+ * of one drawing unit; without it the band takes as much of the box as it takes of the printed
  * page. `labels` asks for places inside the border (`surah-name`, `juz-name`, `page-number`);
  * only a border with plaques has them, see `slices.plaque`.
+ *
+ * Margin frame: the smallest one that is at least `width` wide and `height` high and has room for
+ * `words`, a `[width, height]`. Without `words` and `height` it has the length of the print.
+ * `ends: 2` closes it with a second cap, `ends: 1` with a foot; without it, as in the print.
  */
-export function layout(slices, { width, height, scale, labels = [] }) {
+export function layout(slices, options) {
+  return isMargin(slices) ? aroundWords(slices, options) : aroundPage(slices, options);
+}
+
+function aroundWords(g, { width = 0, height, words, ends = g.printed.ends }) {
+  const { half, top } = g.text;
+  const bottom = ends === 2 ? top : g.text.bottom;
+  const [across, down] = words ?? [0, 0];
+  const scale = Math.max(width / g.width, across / (2 * half));
+  if (!scale) throw new Error("a margin frame needs a width or words");
+  const shortest = g.cap + (ends === 2 ? g.cap : g.foot);
+  const wanted = height === undefined ? (words ? 0 : g.printed.length) : height / scale;
+  const length = Math.max(shortest, wanted, top + down / scale + bottom);
+  const x = (scale * g.width) / 2;
+  const place = { role: "margin-mark", x: x - scale * half, y: scale * top, w: 2 * scale * half, h: scale * (length - top - bottom) };
+  return { scale, x, y: 0, width: g.width, height: length, ends, bar: length - shortest, box: [scale * g.width, scale * length], slots: [place] };
+}
+
+function aroundPage(slices, { width, height, scale, labels = [] }) {
   if (labels.length && !slices.plaque) throw new Error("this border has no plaques for labels");
   const above = TOP.filter((role) => labels.includes(role));
   const below = BOTTOM.filter((role) => labels.includes(role));
@@ -120,13 +148,19 @@ export function layout(slices, { width, height, scale, labels = [] }) {
       at += step(slices, link);
     }
   }
-  return { ...border, x, y, slots };
+  return { ...border, x, y, box: [width, height], slots };
 }
 
 // --- the pieces ------------------------------------------------------------------------------
 
 const times = ([a, b, c, d, e, f], [g, h, i, j, k, l]) =>
   [a * g + c * h, b * g + d * h, a * i + c * j, b * i + d * j, a * k + c * l + e, b * k + d * l + f];
+
+/** `[piece, matrix]` for every piece of a margin frame: a second cap is the first one, turned over. */
+function placedMargin(g, { ends, height, bar }) {
+  const last = ends === 2 ? ["cap", [1, 0, 0, -1, 0, height]] : ["foot", [1, 0, 0, 1, 0, height - g.foot]];
+  return [["cap", [1, 0, 0, 1, 0, 0]], ["bar", [1, 0, 0, bar / BAR_LENGTH, 0, g.cap]], last];
+}
 
 /** `[piece, matrix]` for every piece of the border. The second half of a side mirrors the first. */
 function placed(g, border) {
@@ -262,23 +296,24 @@ function inOneColor(stack, solid) {
       : { ...layer, order: -1, part: "ink", head: INK }));
 }
 
-let drawn = 0; // ids stay unique when several borders are inlined in one document
+let drawn = 0; // ids stay unique when several frames are inlined in one document
 
 /**
- * The border as SVG markup. `files` holds the text of every slice by name; the other options
+ * The frame as SVG markup. `files` holds the text of every slice by name; the other options
  * are those of `layout`. The groups and classes are those of the finished file of the same
- * `variant` (`color`, `mono` or `line`), and `data-slot` is the text area, so everything
+ * `variant` (`color`, `mono` or `line`), and `data-slot` is the first free place, so everything
  * written for the finished files works here too.
  */
 export function markup(slices, files, { variant = "color", id = `qa-frame-${++drawn}`, ...options }) {
-  const border = layout(slices, options);
+  const frame = layout(slices, options);
+  const margin = isMargin(slices);
   const pieces = Object.fromEntries(Object.entries(files).map(([name, text]) => {
     const stack = layers(text);
     return [name, variant === "color" ? stack : inOneColor(stack, slices.solid[variant])];
   }));
   const stack = new Map();
   const defs = [];
-  for (const [name, matrix] of placed(slices, border)) {
+  for (const [name, matrix] of (margin ? placedMargin : placed)(slices, frame)) {
     for (const layer of pieces[name]) {
       const key = `${String(layer.order + 1).padStart(4, "0")} ${layer.part}`;
       if (!stack.has(key)) stack.set(key, { head: layer.head, data: "", shades: "" });
@@ -299,11 +334,11 @@ export function markup(slices, files, { variant = "color", id = `qa-frame-${++dr
     return `<g${head}>${data ? `<path d="${data}"/>` : ""}${shades}</g>`;
   });
   const n = (value) => digits(value, 4);
-  const area = border.slots[0];
+  const area = frame.slots[0];
   const slot = [area.x, area.y, area.w, area.h].map(n);
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n(options.width)} ${n(options.height)}" ` +
-    `data-asset="page-frame" data-variant="${variant}" data-assembled-from="slices" data-slot="${slot.join(" ")}">` +
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${frame.box.map(n).join(" ")}" ` +
+    `data-asset="${margin ? "margin" : "page"}-frame" data-variant="${variant}" data-assembled-from="slices" data-slot="${slot.join(" ")}">` +
     (defs.length ? `<defs>${defs.join("")}</defs>` : "") +
     `<g class="slot" data-part="slot" fill="none"><path d="M${slot[0]} ${slot[1]}h${slot[2]}v${slot[3]}h${n(-area.w)}z"/></g>` +
-    `<g transform="translate(${n(border.x)} ${n(border.y)}) scale(${digits(border.scale, 6)})">${groups.join("")}</g></svg>`;
+    `<g transform="translate(${n(frame.x)} ${n(frame.y)}) scale(${digits(frame.scale, 6)})">${groups.join("")}</g></svg>`;
 }

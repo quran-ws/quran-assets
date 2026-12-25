@@ -54,13 +54,13 @@ What that means in practice:
   `dist/LICENSES.md`.
 * This record does not permit printing. Ask the Complex.
 
-## Not recorded yet — the 1414 frame and the page labels
+## Not recorded yet — the 1414 ornaments and the page labels
 
-`assets/page-frames/mushaf-hafs-madinah-mumtaza-1414` and the label sets
-(`assets/running-heads`, `page-numbers`, `margin-marks`, `margin-medallions`) also come from
-mushafs of the Complex, but the recorded position names eight other mushafs. They carry the
-same licence id with `status: "provisional"`. To confirm one, the owner adds an evidence file
-`sources/licenses/<style>.txt` and sets its licence key.
+The four ornaments of `mushaf-hafs-madinah-mumtaza-1414` (surah header, page frame, margin frame
+and ayah marker) and the label sets (`assets/running-heads`, `page-numbers`, `margin-marks`,
+`margin-medallions`) also come from mushafs of the Complex, but the recorded position names eight
+other mushafs. They carry the same licence id with `status: "provisional"`. To confirm one, the
+owner adds an evidence file `sources/licenses/<style>.txt` and sets its licence key.
 
 `demo/page/604.svg` comes from the separate quran-svg-pipeline repository and is not covered by
 the above; see `demo/page/README.md`.

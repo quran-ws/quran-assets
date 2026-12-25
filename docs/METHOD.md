@@ -3,7 +3,8 @@
 Two lineages produce assets that obey one contract.
 
 * **scan** — traced or drawn from mushaf PDFs. Surah headers and ayah markers are traced:
-  `qa/scan/`, driven by `qa/jobs/<type>.json`, §1–§6 below. Page frames are drawn: `qa/frame/`, §7.
+  `qa/scan/`, driven by `qa/jobs/<type>.json`, §1–§6 below. Both kinds of frame are drawn, and so
+  is every ornament of the 1414 mushaf: `qa/frame/`, §7.
 * **font** — taken from the `U+06DD` glyph of Arabic fonts. `qa/font/`. §F1–§F5 below.
 
 `python -m qa build` runs both; `--lineage scan|font` runs one. Either way `catalog.json` is
@@ -13,7 +14,7 @@ The page labels are neither: they are the publisher's own outlines, §8.
 
 # The scan lineage
 
-For headers and markers, `python -m qa build --lineage scan` executes, per job in
+For traced headers and markers, `python -m qa build --lineage scan` executes, per job in
 `qa/jobs/<type>.json`: **render → detect → clean → symmetry → vectorize → svgout**, then rewrites
 `catalog.json`. Each stage is one module in `qa/scan/`; every stage's parameters can be
 overridden per asset type (`defaults` in the job file) or per job.
@@ -80,7 +81,7 @@ vtracer's per-path translate into coordinates, `data-*` + `<metadata>` provenanc
 viewBox; merges paths; 2-decimal precision). Typical sizes after svgo: header 25–40 KB colour,
 10 KB line, 12 KB mono; marker 5–9 KB.
 
-## 7. page frames (`qa/frame/`) — drawn, not traced
+## 7. frames (`qa/frame/`) — drawn, not traced
 
 A border is one ornament that repeats 16 to 42 times around the page. A trace of one page copies
 the errors of that page: a colour that the press put a pixel beside its line, paper that shrank,
@@ -116,14 +117,29 @@ from a 600 dpi scan.
 
 **The build** (`qa/frame/build.py`) reads the pieces and writes `color.svg`, `line.svg`,
 `mono.svg` and `meta.json`. It takes seconds, and needs no PDF and no network. To correct a
-border, edit a piece and run it again.
+drawing, edit a piece and run it again.
 
-**The assembly** (`qa/frame/border.py`, and `frame.js` for apps) puts the pieces around a page of
-any size. `fit` tries each count of repeats in both directions and takes the cheapest result.
+**The assembly of a border** (`qa/frame/border.py`, and `frame.js` for apps) puts the pieces
+around a page of any size. `fit` tries each count of repeats in both directions and takes the cheapest result.
 The price has three parts, and one unit of each looks equally bad: a blank strip of 1 % of the
 short side, a scale 6 % off the wanted one, and a plaque 20 % longer or 10 % shorter than the
 printed one. The layers of all pieces are joined before they are written, so that no joint can
 show at any zoom.
+
+**Margin frames** are drawn in the same steps, over the mean of the copies that a mushaf prints on
+its pages. Their colours are those of the page border of that mushaf. Four of them are two
+drawings in other colours: Duri uses the ʿĀdī drawing, and Warsh uses the Qalun drawing.
+`tests/test_margin_frames.py` checks that. The Kabir margin frame comes from `juzuamma-2.pdf`, as
+its border does. `qa/jobs/margin-frames.json` has the sources.
+
+The prints close the ornament with a foot or with a second cap, and give each a few fixed lengths.
+**Its assembly** (`qa/frame/strip.py`, and `frame.js` for apps) builds both forms from the same
+pieces, at the length that the words need.
+
+**The 1414 mushaf** has a drawn surah header and a drawn ayah marker too. They come from the same
+scan as its border. One page has one copy of each, so the mean was taken over the halves and
+quarters of that copy. The header has two pieces, `end` and `bar`. The marker is one piece,
+`mark`. `qa/jobs/surah-headers.json` and `qa/jobs/ayah-markers.json` have their numbers.
 
 ## 8. page labels (`qa/labels/`) — the publisher's own outlines
 
@@ -224,8 +240,9 @@ font's names or glyph names — the OFL forbids one naming a modified version.
 
 ## Rebuilding from source
 
-The PDFs are not committed. Fetch them and the 16 headers and markers regenerate. The page
-frames need no PDF: `python -m qa build --type page-frames` builds them from their pieces.
+The PDFs are not committed. Fetch them and the 16 traced headers and markers regenerate. Whatever
+is drawn needs no PDF: `python -m qa build --type page-frames` builds the page borders from their
+pieces, and `--type margin-frames` the margin frames.
 
 ```bash
 bash sources/fetch_mushafs.sh     # ~2 GB from archive.org

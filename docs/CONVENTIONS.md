@@ -1,7 +1,7 @@
 # SVG conventions
 
-Surah headers, page frames and ayah markers share one contract, so an app can treat them
-uniformly. The labels around the text (running heads, page numbers, margin marks) are small
+Surah headers, page frames, margin frames and ayah markers share one contract, so an app can
+treat them uniformly. The labels around the text (running heads, page numbers, margin marks) are small
 files with an index of their own. [Page labels](#page-labels) describes them.
 
 ## Naming — `<lineage>-<name>`
@@ -13,10 +13,11 @@ Every style id is the lineage, a hyphen, and the lineage's own name for the thin
 | scan-derived (mushaf PDFs) | `mushaf-qalon`, `mushaf-hafs-madinah-kabir` |
 | font-derived (OFL fonts) | `font-003-regular`, `font-010-regular-bold` |
 
-One rule, no exceptions, applied to every type — so a mushaf's header, frame and marker still
+One rule, no exceptions, applied to every type — so a mushaf's header, frames and marker still
 share a style id (`surah-headers/mushaf-qalon`, `page-frames/mushaf-qalon`,
-`ayah-markers/mushaf-qalon`), while the 47 font-derived markers sit in the same
-`assets/ayah-markers/` directory without a second naming vocabulary growing beside the first.
+`margin-frames/mushaf-qalon`, `ayah-markers/mushaf-qalon`), while the 47 font-derived markers
+sit in the same `assets/ayah-markers/` directory without a second naming vocabulary growing
+beside the first.
 `qa.style_id` / `qa.split_style` mint and parse it; `catalog.json → lineage` is derived from
 the prefix, never written by hand.
 
@@ -32,8 +33,8 @@ The bare names stay bare where they are not asset ids: `sources/mushafs.json` an
 | `line.svg` | linework only, constant-width strokes, `currentColor` |
 | `meta.json` | palette, slot, viewBox, stroke widths, symmetry, provenance, detection boxes |
 | `source.png` / `source.jpg` | the raw crop from the scan (title / text / number included) |
-| `clean.png` / `clean.jpg` | the cleaned crop that was traced |
-| `slices/` | page frames only: the pieces that the border is drawn from, at any size |
+| `clean.png` / `clean.jpg` | the cleaned crop that was traced, or that the drawing is compared with |
+| `slices/` | drawn assets only: the pieces that the files above are built from |
 
 Not every asset has every file, so read `catalog.json → variants` rather than assuming three.
 A font-derived marker ships `color.svg`, `mono.svg`, `meta.json` and `source.svg` (the extracted
@@ -60,10 +61,10 @@ scan, so no `clean.png`.
 * **viewBox** is normalised to height 100; width = 100 × aspect. No `width`/`height` attributes —
   size it with CSS.
 * **data-slot** = `x y w h` in viewBox units: the empty area the app fills (surah name / page text /
-  ayah number). `catalog.json` also gives `cx, cy`.
+  words of a margin mark / ayah number). `catalog.json` also gives `cx, cy`.
 * **data-symmetry**: `4` (quadrant mirrored both ways), `2` (left/right), `c2` (180° rotation),
-  `1` (whole, no mirroring; every page frame). Mirrored files have `<defs><g id="q-<style>-<asset>-<variant>">…</g></defs>`
-  + `<use>` elements. The id is unique per file, so any number of assets can be inlined into one
+  `1` (whole, no mirroring; every drawn asset). Mirrored files have
+  `<defs><g id="q-<style>-<asset>-<variant>">…</g></defs>` + `<use>` elements. The id is unique per file, so any number of assets can be inlined into one
   document without their `<use>` references crossing — the sprite sheet still namespaces it again.
 * Paths use absolute `M/C/L/Z` (after svgo: relative + `h/v` too) — no transforms except the one
   `scale()` on the quadrant group and the `<use>` matrices.
@@ -83,9 +84,9 @@ scan, so no `clean.png`.
 `mono.svg`: `<g class="slot">` + `<g class="ink" data-part="ink" fill="currentColor">`.
 `line.svg`: `<g class="slot">` + `<g class="line" data-part="line" stroke="currentColor">`.
 
-A page frame adds three things to this:
+A drawn asset (METHOD §7) adds three things to this:
 
-* **A class can occur in several groups.** A border is a stack of layers, and a colour can be
+* **A class can occur in several groups.** A drawing is a stack of layers, and a colour can be
   printed below the vines and again above them. `.c2{fill:…}` recolours all of them.
 * **`s1`, `s2`, … are shades.** Their paths are filled with gradients, so that a petal keeps
   its soft inner colour. Each stop has a class of its own: recolour with
@@ -101,7 +102,7 @@ cover it — measured, not assumed. Those ship the number box as `data-slot` and
 `catalog.json → slots[]` only, and `slots[].r`, the largest circle fitting the interior, for an
 app that wants a round badge instead of a box. `qa validate` requires the group for scan assets
 alone. Every asset carries `data-slot` either way, so placing something in the slot is the same
-code for all 72.
+code for all 83.
 
 Every group carries **both** `class` and `data-part` with the same name — pick whichever your
 tooling prefers (`.c2 {…}`, `[data-part="c2"] {…}`).
@@ -121,7 +122,7 @@ the file must be right on its own.
 `mushaf, asset, page, riwayah, page_px, boxes` (all detections on the page), `pick`, `slot_px`,
 `slot_fill`, `viewBox`, `slot`, `palette[{class, hex, paths, stroke?}]`, `mono_paths`,
 `stroke_widths_px` (in *source* pixels), `symmetry{folds, deskew_deg, axes_px, residual, baseline}`,
-`provenance{…}`, and for a page frame `slices{…}` and, when several prints were used,
+`provenance{…}`, and for a frame `slices{…}` and, when several prints were used,
 `more_sources[]` with the `use` that was made of each.
 `catalog.json` is generated from these and validated against `tests/catalog.schema.json`
 (`python -m qa validate`).
@@ -167,6 +168,40 @@ follow them, and `tests/test_frame_js.py` compares the two:
 4. The counts and the scale that leave the smallest blank strip win. The strip stays outside
    the border, equal on opposite sides.
 
+## Margin-frame slices
+
+A margin frame is the ornament around a margin mark: the words that say where a juz, a hizb or a
+part of one begins, or where a sajdah is. It has three pieces:
+
+| piece | what |
+|---|---|
+| `cap.svg` | the ornament at the top, from the tip of its rod down to the bar |
+| `bar.svg` | the straight lines at the sides of the words, 10 units long |
+| `foot.svg` | the closed end below the bar |
+
+`x = 0` is the axis of the ornament. `y = 0` is the tip of the rod in `cap.svg`, and the start of
+the piece in the other two. The bar is the only piece that changes its length, and it consists of
+straight lines. A frame ends with its foot, or with a second cap that is turned over. Groups with
+the same `data-layer` and `data-part` in different pieces become one shape, as in a border.
+
+`catalog.json → slices` has the numbers, in drawing units:
+
+| key | what |
+|---|---|
+| `files` | the path of each piece |
+| `width` | across all the artwork |
+| `cap`, `foot` | the length of the two ends |
+| `text` | the free place on the axis: `half` its width, and what stays blank from the tip on (`top`) and above the edge of the foot (`bottom`) |
+| `points` | one drawing unit in printed points |
+| `printed` | the mark on the printed page: `ends` (1 for a foot, 2 for a second cap) and `length` |
+| `scale` | drawing units → `viewBox` units of `color.svg` |
+| `solid` | the layers that are filled in `line` and `mono`, next to the pen lines |
+
+`frame()` and `qa/frame/strip.py` choose the size in the same way. The scale is the smallest one
+at which the frame is as wide as asked and its free place is as wide as the words. The length is
+then the largest of three: the two ends without a bar, the height that was asked for, and the
+words with the blank parts above and below them.
+
 ## Page labels
 
 Running heads, page-number digits, margin marks and the medallions behind them are the
@@ -191,5 +226,9 @@ points. `labels.json` is the index of the set:
 `catalog.json → label_sets` lists the sets with their licence. `catalog.json → label_layouts`
 has the measured positions of the labels for five prints: which side the surah name stands on,
 the distance of the baseline from the border, the place of the page number and of the margin
-marks, and the pages that differ. A page frame names its print in `label_layout`: a border without
-running heads of its own takes those of the nearest print.
+marks, and the pages that differ. A frame names its print in `label_layout`: a border without
+running heads of its own takes those of the nearest print, and a margin frame without words of
+its own does the same.
+
+The number of ends of a margin frame follows from the mark. A mark whose medallion has
+`symmetry` 4 has two ends in the print, and one whose medallion has `symmetry` 2 has one.

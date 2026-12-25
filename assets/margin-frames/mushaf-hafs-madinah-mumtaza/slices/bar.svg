@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="mushaf-hafs-madinah-mumtaza" data-lineage="scan" data-mushaf="hafs-madinah-mumtaza" data-asset="margin-frame" data-source-file="hafs-madinah-mumtaza.pdf" data-source-page="6" data-source-box="1593 619 1726 911" data-source-url="https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf" data-variant="color" data-slice="bar" viewBox="-66.61 -.83 133.22 11.66">
+<metadata>{"mushaf": "hafs-madinah-mumtaza", "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)", "file": "hafs-madinah-mumtaza.pdf", "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a", "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf", "url_mirror": null, "archive_item": "20240718_20240718_0417", "archive_url": "https://archive.org/details/20240718_20240718_0417", "pdf_page": 6, "crop_box_px": [1593, 619, 1726, 911], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets e4c7615"}</metadata>
+<g class="c1" data-part="c1" data-layer="1" fill="#ffffff">
+<path d="M59.76-.05l6.02 0 0 10.1-6.02 0zM-65.78-.05l6.02 0 0 10.1-6.02 0z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="2" fill="#e6eee9">
+<path d="M-59.76-.05l119.52 0 0 10.1-119.52 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="10" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.66">
+<path d="M-59.76 0l0 10M59.76 0l0 10M-65.78 0l0 10M65.78 0l0 10"/>
+</g>
+</svg>

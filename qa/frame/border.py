@@ -4,6 +4,16 @@ The ornament never changes its shape. A side is a whole number of repeats, both 
 use one scale, and what is left over stays blank around the border. `fit` looks for the
 counts and the scale that leave the least.
 
+A drawing has its own units: the outer line of the border is y = 0, its corner is (0, 0), and
+x runs along the side. A flower sits at x = `axis`, and again every `repeat` units.
+
+    corner   the corner with both its arms, up to `cut` past the first flower
+    joint    the flower between two edges, `cut` to both sides of it
+    edge     the stretch between two flowers, from `cut` past one to `cut` before the next
+
+A border that has more than that adds pieces with other names. The upright sides are the same
+pieces with x and y swapped, so nothing is drawn twice.
+
 The browser version, `frame.js`, does the same steps in the same order, and
 `tests/test_frame_js.py` holds the two together.
 """
@@ -13,7 +23,6 @@ from dataclasses import dataclass, field
 from qa.frame import path, pieces
 
 EDGE, SHORT, PLAQUE, BAR = "edge", "edge-short", "plaque", "plaque-bar"
-BAR_LENGTH = 10     # the straight middle of a plaque is drawn this long, and stretched to fit
 SPARE = 0.01        # a blank strip of 1 % of the short side costs as much as …
 SCALE = 0.06        # … a scale 6 % off the wanted one, or …
 LONGER = 0.2        # … a plaque 20 % longer than the printed one, or …
@@ -52,28 +61,8 @@ class Drawing:
 
 def reach(layers):
     """`(out, in)`: how far a piece goes beyond the outer line, and how deep into the page."""
-    low, high = 0.0, 0.0
-    for layer in layers:
-        _, y0, _, y1 = path.bounds(layer.paths, layer.width / 2)
-        low, high = min(low, y0), max(high, y1)
-        if layer.kind == "stroke":
-            low = min([low] + [y for _, y in _mitres(layer)])
-    return -low, high
-
-
-def _mitres(layer):
-    """The tips of sharp corners, which stand out more than half a line's width."""
-    unit = lambda p, q: ((q[0] - p[0]) / (math.dist(p, q) or 1), (q[1] - p[1]) / (math.dist(p, q) or 1))
-    for segments, closed in layer.paths:
-        pairs = list(zip(segments, segments[1:])) + ([(segments[-1], segments[0])] if closed else [])
-        for before, after in pairs:
-            a = unit(next((p for p in before[-2::-1] if math.dist(p, before[-1]) > 1e-6), before[-1]), before[-1])
-            b = unit(after[0], next((p for p in after[1:] if math.dist(p, after[0]) > 1e-6), after[0]))
-            half = ((1 + a[0] * b[0] + a[1] * b[1]) / 2) ** 0.5      # sine of half the angle at the tip
-            if 1 / 8 < half < 0.95:
-                out = (a[0] - b[0], a[1] - b[1])
-                size = math.hypot(*out)
-                yield tuple(v + o / size * layer.width / 2 / half for v, o in zip(before[-1], out))
+    _, y0, _, y1 = pieces.extent(layers)
+    return max(-y0, 0.0), max(y1, 0.0)
 
 
 # --- one side --------------------------------------------------------------------------------
@@ -91,7 +80,7 @@ def chain(drawing, links):
         if isinstance(link, tuple):
             end = drawing.plaque["end"]
             out += [(PLAQUE, at, False, 1.0), (PLAQUE, at + step, True, 1.0),
-                    (BAR, at + end, False, (step - 2 * end) / BAR_LENGTH)]
+                    (BAR, at + end, False, (step - 2 * end) / pieces.BAR_LENGTH)]
         else:
             out.append((link, at + step if mirrored else at, mirrored, 1.0))
         at += step
@@ -181,22 +170,7 @@ class Border:
         return out
 
     def layers(self):
-        """The whole border as one stack: equal layers of all pieces are one shape."""
-        shapes, shades = {}, []
-        for name, matrix in self.placed():
-            for layer in self.drawing.pieces[name]:
-                subpaths = path.mapped(layer.paths, matrix, layer.kind != "stroke")
-                if layer.kind == "shade":
-                    shades.append(pieces.Layer(layer.order, layer.part, "shade", layer.color, subpaths,
-                                               gradient=layer.gradient.under(matrix)))
-                    continue
-                key = (layer.order, layer.part, layer.kind, layer.width)
-                shape = shapes.setdefault(key, pieces.Layer(layer.order, layer.part, layer.kind, layer.color, [], layer.width))
-                shape.paths += subpaths
-        for shape in shapes.values():
-            if shape.kind == "stroke":
-                shape.paths = path.strung(shape.paths)
-        return sorted([*shapes.values(), *shades], key=lambda layer: (layer.order, layer.part))
+        return pieces.joined(self.drawing.pieces, self.placed())
 
 
 def printed(drawing):

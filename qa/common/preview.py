@@ -10,6 +10,7 @@ Run:  python -m qa preview
 import json
 from pathlib import Path
 from qa import ROOT
+WITHOUT = {"page-frame": "labels", "margin-frame": "words", "surah-header": "title", "ayah-marker": "number"}
 rows = []
 for meta in sorted((ROOT / "assets").glob("*/*/meta.json")):
     m = json.load(open(meta)); d = Path("..") / "assets" / meta.parent.relative_to(ROOT / "assets")
@@ -25,7 +26,7 @@ for meta in sorted((ROOT / "assets").glob("*/*/meta.json")):
         clean = "clean.jpg" if (meta.parent / "clean.jpg").exists() else "clean.png"
         where = f"{m.get('riwayah','')} · p{m['page']}"
         before = (f'<figure><img src="{d}/{src}"><figcaption>source crop</figcaption></figure>'
-                  f'<figure><img src="{d}/{clean}"><figcaption>{"clean (labels removed)" if m["asset"] == "page-frame" else "clean (title removed)"}</figcaption></figure>')
+                  f'<figure><img src="{d}/{clean}"><figcaption>clean ({WITHOUT[m["asset"]]} removed)</figcaption></figure>')
     rows.append(f"""
 <section data-dir="{d}"><h2>{style} <small>{where} · {m['asset']} · viewBox {m.get('viewBox')}</small></h2>
 <div class="grid">

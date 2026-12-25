@@ -1,42 +1,17 @@
-"""Page frames: the drawings, the border around a page at any size, and the committed files."""
+"""Page frames: the drawings, and the border around a page at any size."""
 import json
 import math
 
 import pytest
 
 from qa import ROOT, style_id
-from qa.frame import border, build, path, pieces
+from qa.frame import border, build, path
 
 CATALOG = {asset["id"]: asset for asset in json.loads((ROOT / "catalog.json").read_text())["assets"]}
-JOBS = {job["mushaf"]: job for job in build.jobs()}
+JOBS = {job["mushaf"]: job for job in build.jobs("page-frame")}
 DRAWINGS = {mushaf: build.load(job) for mushaf, job in JOBS.items()}
 SIZES = [(300, 420), (420, 300), (393, 852), (1024, 1366), (1920, 1080), (2560, 1080), (1000, 1000)]
 frames = pytest.mark.parametrize("mushaf", JOBS)
-
-
-def folder(mushaf):
-    return build.FRAMES / style_id("scan", mushaf)
-
-
-@frames
-def test_reading_and_writing_a_piece_changes_nothing(mushaf):
-    for file in (folder(mushaf) / "slices").glob("*.svg"):
-        layers = pieces.read(file.read_text())
-        again = pieces.read(pieces.root_svg({}, {}, ["<defs>", *pieces.layers_svg(layers, "x", numbered=True)[0], "</defs>",
-                                                     *pieces.layers_svg(layers, "x", numbered=True)[1]]))
-        assert again == layers, file.name
-
-
-@frames
-def test_the_committed_files_are_built_from_the_drawing(mushaf):
-    """`color.svg`, `line.svg` and `mono.svg` are never edited: an edit belongs in slices/."""
-    job, drawing = JOBS[mushaf], DRAWINGS[mushaf]
-    layers = border.printed(drawing).layers()
-    line, mono = (build.ink_first(build.recolored(layers, job["solid"][name], "currentColor")) for name in ("line", "mono"))
-    for variant, stack in (("color", layers), ("line", line), ("mono", mono)):
-        text = (folder(mushaf) / f"{variant}.svg").read_text()
-        for layer in stack[:3] + stack[-3:]:
-            assert path.write(layer.paths) in text, f"{variant}.svg is not up to date: run `qa build --type page-frames`"
 
 
 @frames

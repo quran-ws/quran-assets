@@ -1,0 +1,115 @@
+{
+  "mushaf": "hafs-madinah-kabir",
+  "asset": "margin-frame",
+  "page": 10,
+  "source": "juzuamma-2.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, large)",
+  "generated": "2026-12-25 15:46",
+  "provenance": {
+    "mushaf": "hafs-madinah-kabir",
+    "riwayah": "Hafs 'an 'Asim (Madinah, large)",
+    "file": "juzuamma-2.pdf",
+    "sha256": "5d14f40fe3b52ad31d46b5b4c5df039c2c7a7b4d37deaf907c66461521dce30a",
+    "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/hafs/juzuamma-2.pdf",
+    "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuamma-2/juzuamma-2.pdf",
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 10,
+    "crop_box_px": [
+      2412,
+      652,
+      2623,
+      1092
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets e4c7615"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    2.4,
+    2.43
+  ],
+  "viewBox": "0 0 47.9091 100",
+  "slot": "3.5 60 40.9091 35.1364",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 3.5,
+      "y": 60.0,
+      "w": 40.9091,
+      "h": 35.1364
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 2
+    },
+    {
+      "class": "c2",
+      "hex": "#e8f6fe",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#00a2e7",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#d5007a",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#d30973",
+      "paths": 6,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#323235",
+      "paths": 2,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-1441",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.227273,
+    "width": 210.8,
+    "cap": 295.115,
+    "foot": 11.7,
+    "text": {
+      "half": 90.0,
+      "top": 264.0,
+      "bottom": 21.4
+    },
+    "points": 0.2,
+    "printed": {
+      "ends": 1,
+      "length": 440.0
+    },
+    "solid": {
+      "line": [],
+      "mono": [
+        3
+      ]
+    }
+  }
+}

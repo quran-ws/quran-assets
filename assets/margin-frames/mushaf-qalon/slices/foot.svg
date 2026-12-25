@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="mushaf-qalon" data-lineage="scan" data-mushaf="qalon" data-asset="margin-frame" data-source-file="qalon.pdf" data-source-page="14" data-source-box="1335 1419 1443 1839" data-source-url="https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf" data-variant="color" data-slice="foot" viewBox="-53.83 -.75 107.66 9.18">
+<metadata>{"mushaf": "qalon", "riwayah": "Qalun 'an Nafi'", "file": "qalon.pdf", "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de", "url": "https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf", "url_mirror": null, "archive_item": "quran-qalon", "archive_url": "https://archive.org/details/quran-qalon", "pdf_page": 14, "crop_box_px": [1335, 1419, 1443, 1839], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets e4c7615"}</metadata>
+<g class="c1" data-part="c1" data-layer="1" fill="#ffffff">
+<path d="M-53.08 7.68l0-7.73 4.68 0 0 3.05 96.8 0 0-3.05 4.68 0 0 7.73z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="2" fill="#e1e6ec">
+<path d="M-48.4-.05l96.8 0 0 3.05-96.8 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="8" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.5">
+<path d="M-48.4 0l0 3 96.8 0 0-3M-53.08 0l0 7.68 106.16 0 0-7.68"/>
+</g>
+</svg>

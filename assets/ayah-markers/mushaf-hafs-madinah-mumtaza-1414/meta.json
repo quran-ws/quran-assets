@@ -1,0 +1,71 @@
+{
+  "mushaf": "hafs-madinah-mumtaza-1414",
+  "asset": "ayah-marker",
+  "page": 1,
+  "source": "page-106-all.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+  "generated": "2026-12-25 15:46",
+  "provenance": {
+    "mushaf": "hafs-madinah-mumtaza-1414",
+    "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+    "file": "page-106-all.pdf",
+    "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      3067,
+      4045,
+      3301,
+      4300
+    ],
+    "occurrence": 1,
+    "occurrences_on_page": 3,
+    "pipeline": "quran-assets e4c7615"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    4.37
+  ],
+  "viewBox": "0 0 83.4403 100",
+  "slot": "16.7614 34.4008 49.9176 31.1985",
+  "slots": [
+    {
+      "role": "ayah-number",
+      "x": 16.7614,
+      "y": 34.4008,
+      "w": 49.9176,
+      "h": 31.1985
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#2fbcc0",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#a98a62",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#231f20",
+      "paths": 1,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "license_key": "kfgqpc-unrecorded"
+}

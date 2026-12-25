@@ -48,9 +48,9 @@ def test_every_print_names_label_sets_that_exist():
             assert named and set(named) <= known
 
 
-def test_every_page_frame_names_the_labels_that_go_with_it():
+def test_every_frame_names_the_labels_that_go_with_it():
     for asset in CATALOG["assets"]:
-        if asset["type"] == "page-frames":
+        if asset["type"] in ("page-frames", "margin-frames"):
             assert asset["label_layout"] in CATALOG["label_layouts"], asset["id"]
         else:
             assert "label_layout" not in asset, asset["id"]

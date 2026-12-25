@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="mushaf-hafs-madinah-mumtaza-1414" data-lineage="scan" data-mushaf="hafs-madinah-mumtaza-1414" data-asset="margin-frame" data-source-file="page-106-all.pdf" data-source-page="1" data-source-box="39 2889 365 3717" data-variant="color" data-slice="bar" viewBox="-76.67 -.75 153.34 11.5">
+<metadata>{"mushaf": "hafs-madinah-mumtaza-1414", "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)", "file": "page-106-all.pdf", "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512", "url": null, "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 1, "crop_box_px": [39, 2889, 365, 3717], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets e4c7615"}</metadata>
+<g class="c2" data-part="c2" data-layer="1" fill="#a98a62">
+<path d="M69.95-.05l5.97 0 0 10.1-5.97 0zM-75.92-.05l5.97 0 0 10.1-5.97 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="5" stroke="#231f20" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.5">
+<path d="M-69.95 0l0 10M69.95 0l0 10M-75.92 0l0 10M75.92 0l0 10"/>
+</g>
+</svg>

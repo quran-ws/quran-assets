@@ -1,5 +1,7 @@
-/* Page frames in the demo. `frame.js` runs above this in the same scope: layout(), markup().
-   Data: FRAMES = { style: { name, slices, files, palette, sheet } }, LABELS = the label outlines. */
+/* The frames in the demo. `frame.js` runs above this in the same scope: layout(), markup().
+   Data: FRAMES = { "page-frame": { style: { slices, files, viewBox, sheet } },
+                    "margin-frame": { style: { slices, files, marks } }, marks: { print: { id: words } } },
+         LABELS = the label outlines. */
 
 const SHAPES = { print: "Printed page", phone: "Phone", tablet: "Tablet", laptop: "Laptop", wide: "Ultrawide" };
 const SIZES = { phone: [393, 852], tablet: [1024, 1366], laptop: [1440, 900], wide: [2560, 1080] };
@@ -31,25 +33,49 @@ function inPlaques(slots) {
   }).join("");
 }
 
-/* ---- one panel per border: any variant, any shape, every label place on or off ---- */
-for (const panel of all(".p-page-frame")) {
-  const frame = FRAMES[panel.dataset.m];
+const NUMBERS = { juz: 23, hizb: 45, thumn: 3 }; // the numbers that the demo writes in a mark
+
+/** The words of a mark with their numbers, in the free place of its frame: half way down, and
+    as far beside the axis as in the print, if there is room. */
+function inMargin(mark, { x, y, w, h }) {
+  const [width, height] = mark.view_box;
+  const room = (w - width) / 2, beside = Math.max(-room, Math.min(room, mark.offset));
+  const numbers = mark.numbers.map((slot) => {
+    const digits = [...String(NUMBERS[slot.number])].map((digit) => LABELS.digits[digit]);
+    const set = row(digits, slot.scale, slot.digit_spacing / slot.scale);
+    return `<g transform="translate(${slot.center_x - set.width / 2} ${slot.baseline})">${set.markup}</g>`;
+  });
+  return `<g transform="translate(${x + room + beside} ${y + (h - height) / 2})">` +
+    `<g class="ink" fill="currentColor">${mark.art}</g>${numbers.join("")}</g>`;
+}
+
+/* ---- one panel per frame: any variant, any shape or words, every label place on or off ---- */
+for (const panel of all(".p-drawn")) {
+  const margin = panel.dataset.asset === "margin-frame";
+  const frame = FRAMES[panel.dataset.asset][panel.dataset.m];
   const state = { variant: "color", shape: "print", labels: [], colors: {} };
   const stage = pick(".drawn", panel);
-  function size() {
+  const chosen = () => FRAMES.marks[frame.marks][pick("[data-mark]", panel).value];
+  /** What `layout` takes. One unit of a margin frame is a printed point, as in its words. */
+  function wanted() {
+    if (margin) {
+      const { medallion: [width, height], view_box: words, ends } = chosen();
+      return { width, height, words, ends };
+    }
     const [, , w, h] = frame.viewBox;
-    return state.shape === "print" ? [w * 10, h * 10] : SIZES[state.shape];
+    const [width, height] = state.shape === "print" ? [w * 10, h * 10] : SIZES[state.shape];
+    return { width, height, labels: state.labels };
   }
   function draw() {
-    const [width, height] = size();
-    const options = { width, height, labels: state.labels, variant: state.variant };
+    const options = { ...wanted(), variant: state.variant };
+    const { box: [width, height], slots } = layout(frame.slices, options);
     stage.innerHTML = markup(frame.slices, frame.files, options);
     const svg = stage.firstElementChild;
     for (const [part, color] of Object.entries(state.colors)) {
       for (const group of all(`g.${part}`, svg)) group.setAttribute(part === "line" ? "stroke" : "fill", color);
     }
-    if (state.labels.length) svg.insertAdjacentHTML("beforeend", `<g class="labels">${inPlaques(layout(frame.slices, options).slots)}</g>`);
-    stage.style.maxWidth = `${Math.round(Math.min(860, 620 * (width / height)))}px`;
+    svg.insertAdjacentHTML("beforeend", `<g class="labels">${margin ? inMargin(chosen(), slots[0]) : inPlaques(slots)}</g>`);
+    stage.style.maxWidth = `${Math.round(margin ? 4.6 * width : Math.min(860, 620 * (width / height)))}px`;
     stage.style.color = state.variant === "color" ? "" : pick("[data-one]", panel).value;
   }
   function choose(group, name, value) {
@@ -72,6 +98,7 @@ for (const panel of all(".p-page-frame")) {
     choose(target.parentElement, "shape", state.shape);
     draw();
   });
+  pick("[data-mark]", panel)?.addEventListener("input", draw);
   for (const box of all("[data-label]", panel)) {
     box.addEventListener("change", () => {
       state.labels = all("[data-label]", panel).filter((b) => b.checked).map((b) => b.dataset.label);
@@ -115,7 +142,7 @@ for (const panel of all(".p-page-frame")) {
  * size of the border's box, where the text goes in it, and the size of one printed point.
  */
 function frameAround(style, W, H, gap, labels) {
-  const { slices, sheet, viewBox } = FRAMES[style];
+  const { slices, files, sheet, viewBox } = FRAMES["page-frame"][style];
   const wanted = labels.filter((role) => slices.plaque && ROLES[role]);
   const band = slices.inset + slices.outset;
   const across = viewBox[2] / viewBox[3] * sheet.height;            // the printed border in drawing units
@@ -129,7 +156,7 @@ function frameAround(style, W, H, gap, labels) {
   const options = { width, height, scale: scale * grow, labels: wanted };
   const placed = layout(slices, options);
   const [area] = placed.slots;
-  let svg = markup(slices, FRAMES[style].files, options);
+  let svg = markup(slices, files, options);
   if (wanted.length) svg = svg.replace("</svg>", `<g class="labels">${inPlaques(placed.slots)}</g></svg>`);
   return { svg, width, height, x: area.x + (area.w - W) / 2, y: area.y + (area.h - H) / 2, placed, inside: wanted };
 }

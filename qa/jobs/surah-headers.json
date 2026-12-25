@@ -1,5 +1,5 @@
 {
-  "_doc": "Jobs for `python -m qa build`. One job = one (mushaf, asset type). 'page' is the PDF page (1-based). 'pick' = which detected occurrence becomes the canonical asset (0 = top-most). 'box' = manual [x0,y0,x1,y1] in page pixels to bypass detection. Per-job 'detect'/'clean'/'vectorize' dicts override the defaults below.",
+  "_doc": "Jobs for `python -m qa build`. One job = one (mushaf, asset type). 'page' is the PDF page (1-based). 'pick' = which detected occurrence becomes the canonical asset (0 = top-most). 'box' = manual [x0,y0,x1,y1] in page pixels to bypass detection. Per-job 'detect'/'clean'/'vectorize' dicts override the defaults below. A job with a 'drawing' is not traced: `qa.frame` builds it from the pieces in its slices/ folder. end = length of the end piece, length = the printed band, slot = the free place [x, y, width, height], in drawing units; 'solid' as in page-frames.json.",
   "asset": "surah-header",
   "defaults": {
     "detector": "surah_header",
@@ -55,6 +55,37 @@
     {
       "mushaf": "shubah",
       "page": 607
+    },
+    {
+      "mushaf": "hafs-madinah-mumtaza-1414",
+      "license_key": "kfgqpc-unrecorded",
+      "drawing": {
+        "pieces": [
+          "end",
+          "bar"
+        ],
+        "end": 456.362,
+        "length": 1423.6,
+        "slot": [452.0, -81.0, 519.6, 162.0]
+      },
+      "solid": {
+        "line": [5],
+        "mono": [1, 5]
+      },
+      "provenance": {
+        "mushaf": "hafs-madinah-mumtaza-1414",
+        "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+        "file": "page-106-all.pdf",
+        "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [1113, 2723, 3959, 3104],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      }
     }
   ]
 }

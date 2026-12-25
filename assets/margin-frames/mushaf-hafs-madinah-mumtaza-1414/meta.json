@@ -1,0 +1,112 @@
+{
+  "mushaf": "hafs-madinah-mumtaza-1414",
+  "asset": "margin-frame",
+  "page": 1,
+  "source": "page-106-all.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+  "generated": "2026-12-25 15:46",
+  "provenance": {
+    "mushaf": "hafs-madinah-mumtaza-1414",
+    "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+    "file": "page-106-all.pdf",
+    "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      39,
+      2889,
+      365,
+      3717
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets e4c7615"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    3.04
+  ],
+  "viewBox": "0 0 38.8329 100",
+  "slot": "3.1689 62.8627 32.4952 32.7853",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 3.1689,
+      "y": 62.8627,
+      "w": 32.4952,
+      "h": 32.7853
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#7acdcd",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#a98a62",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#fb5a3c",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#231f20",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#231f20",
+      "paths": 1,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-1441",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.241779,
+    "width": 160.61,
+    "cap": 268.65,
+    "foot": 25.8,
+    "text": {
+      "half": 67.2,
+      "top": 260.0,
+      "bottom": 18.0
+    },
+    "points": 0.24,
+    "printed": {
+      "ends": 1,
+      "length": 413.6
+    },
+    "solid": {
+      "line": [
+        4
+      ],
+      "mono": [
+        1,
+        4
+      ]
+    }
+  },
+  "license_key": "kfgqpc-unrecorded"
+}

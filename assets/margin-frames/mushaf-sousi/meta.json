@@ -1,0 +1,122 @@
+{
+  "mushaf": "sousi",
+  "asset": "margin-frame",
+  "page": 16,
+  "source": "sousi.pdf",
+  "riwayah": "al-Susi 'an Abi 'Amr",
+  "generated": "2026-12-25 15:46",
+  "provenance": {
+    "mushaf": "sousi",
+    "riwayah": "al-Susi 'an Abi 'Amr",
+    "file": "sousi.pdf",
+    "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
+    "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/sousi-1.pdf",
+    "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/sousi-1/sousi-1.pdf",
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 16,
+    "crop_box_px": [
+      1289,
+      347,
+      1428,
+      635
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets e4c7615"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    1.4,
+    3.2
+  ],
+  "viewBox": "0 0 48.331 100",
+  "slot": "6.7107 63.2823 34.9096 27.886",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 6.7107,
+      "y": 63.2823,
+      "w": 34.9096,
+      "h": 27.886
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#d3d6dc",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#ffcbba",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#bec4cd",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#003e73",
+      "paths": 1
+    },
+    {
+      "class": "c6",
+      "hex": "#323235",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#323235",
+      "paths": 2,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "duri-1443",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.347705,
+    "width": 139.0,
+    "cap": 197.1,
+    "foot": 19.6,
+    "text": {
+      "half": 50.2,
+      "top": 182.0,
+      "bottom": 25.4
+    },
+    "points": 0.25,
+    "printed": {
+      "ends": 1,
+      "length": 287.6
+    },
+    "solid": {
+      "line": [
+        6
+      ],
+      "mono": [
+        4,
+        6
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="mushaf-douri" data-lineage="scan" data-mushaf="douri" data-asset="margin-frame" data-source-file="douri.pdf" data-source-page="16" data-source-box="1293 344 1430 628" data-source-url="https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf" data-variant="color" data-slice="foot" viewBox="-68.65 -1.3 137.3 19.25">
+<metadata>{"mushaf": "douri", "riwayah": "al-Duri 'an Abi 'Amr", "file": "douri.pdf", "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0", "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf", "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf", "archive_item": null, "archive_url": null, "pdf_page": 16, "crop_box_px": [1293, 344, 1430, 628], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets e4c7615"}</metadata>
+<g class="c1" data-part="c1" data-layer="1" fill="#ffffff">
+<path d="M-59.2 8.5l0-8.55 5.5 0 0 3.05 107.4 0 0-3.05 5.5 0 0 8.55z"/>
+</g>
+<g class="c3" data-part="c3" data-layer="2" fill="#c2b6b4">
+<path d="M-67.35 16.65l0-16.7 8.15 0 0 8.55 118.4 0 0-8.55 8.15 0 0 16.7z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="3" fill="#e6e3e2">
+<path d="M-53.7-.05l107.4 0 0 3.05-107.4 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="9" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.45">
+<path d="M-53.7 0l0 3 107.4 0 0-3M-59.2 0l0 8.5 118.4 0 0-8.5"/>
+</g>
+<g class="line" data-part="line" data-layer="11" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="2.6">
+<path d="M-67.35 0l0 16.65 134.7 0 0-16.65"/>
+</g>
+</svg>

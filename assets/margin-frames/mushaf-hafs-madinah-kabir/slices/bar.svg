@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="mushaf-hafs-madinah-kabir" data-lineage="scan" data-mushaf="hafs-madinah-kabir" data-asset="margin-frame" data-source-file="juzuamma-2.pdf" data-source-page="10" data-source-box="2412 652 2623 1092" data-source-url="https://qurancomplex.gov.sa/wp-content/uploads/isdarat/hafs/juzuamma-2.pdf" data-variant="color" data-slice="bar" viewBox="-105.4 -1.2 210.8 12.4">
+<metadata>{"mushaf": "hafs-madinah-kabir", "riwayah": "Hafs 'an 'Asim (Madinah, large)", "file": "juzuamma-2.pdf", "sha256": "5d14f40fe3b52ad31d46b5b4c5df039c2c7a7b4d37deaf907c66461521dce30a", "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/hafs/juzuamma-2.pdf", "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuamma-2/juzuamma-2.pdf", "archive_item": null, "archive_url": null, "pdf_page": 10, "crop_box_px": [2412, 652, 2623, 1092], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets e4c7615"}</metadata>
+<g class="c1" data-part="c1" data-layer="1" fill="#ffffff">
+<path d="M96.7-.05l7.5 0 0 10.1-7.5 0zM-104.2-.05l7.5 0 0 10.1-7.5 0z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="2" fill="#e8f6fe">
+<path d="M-96.7-.05l193.4 0 0 10.1-193.4 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="7" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="2.4">
+<path d="M-96.7 0l0 10M96.7 0l0 10M-104.2 0l0 10M104.2 0l0 10"/>
+</g>
+</svg>
