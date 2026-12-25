@@ -165,7 +165,7 @@
         "archive_item": null,
         "archive_url": null,
         "pdf_page": 1,
-        "crop_box_px": [3067, 4045, 3301, 4300],
+        "crop_box_px": [3035, 4002, 3333, 4343],
         "occurrence": 1,
         "occurrences_on_page": 3
       }

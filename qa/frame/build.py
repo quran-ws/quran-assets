@@ -17,6 +17,7 @@ from qa import ROOT, TYPE_DIR, git_rev, load_jobs, style_id
 from qa.frame import border, path, pieces, strip
 
 SLOT_ROLES = {("top", 2): ("surah-name", "juz-name"), ("top", 1): ("surah-name",), ("bottom", 1): ("page-number",)}
+MARKER_EDGE = 0.12                                  # blank on each side of an ayah marker, of the height of its box
 
 
 @dataclass
@@ -113,9 +114,13 @@ def surah_header(job):
 
 
 def ayah_marker(job):
+    """The traced markers of the other mushafs have a blank edge in their boxes, and this one gets the
+    same. So a page that takes another mushaf's marker at the same height keeps its size."""
     mark = read_slices(job)
     x0, y0, x1, y1 = pieces.extent(mark["mark"])
-    return Finished(mark["mark"], (x0, y0, x1 - x0, y1 - y0), [("ayah-number", *job["drawing"]["slot"])])
+    edge = (y1 - y0) * MARKER_EDGE / (1 - 2 * MARKER_EDGE)
+    return Finished(mark["mark"], (x0 - edge, y0 - edge, x1 - x0 + 2 * edge, y1 - y0 + 2 * edge),
+                    [("ayah-number", *job["drawing"]["slot"])])
 
 
 FINISH = {"page-frame": page_frame, "margin-frame": margin_frame, "surah-header": surah_header, "ayah-marker": ayah_marker}

@@ -16,31 +16,31 @@
     "archive_url": null,
     "pdf_page": 1,
     "crop_box_px": [
-      3067,
-      4045,
-      3301,
-      4300
+      3035,
+      4002,
+      3333,
+      4343
     ],
     "occurrence": 1,
     "occurrences_on_page": 3,
-    "pipeline": "quran-assets e4c7615"
+    "pipeline": "quran-assets 6b412e6"
   },
   "more_sources": [],
   "symmetry": {
     "folds": 1
   },
   "stroke_widths_px": [
-    4.37
+    4.04
   ],
-  "viewBox": "0 0 83.4403 100",
-  "slot": "16.7614 34.4008 49.9176 31.1985",
+  "viewBox": "0 0 87.4147 100",
+  "slot": "24.7387 38.1446 37.9373 23.7108",
   "slots": [
     {
       "role": "ayah-number",
-      "x": 16.7614,
-      "y": 34.4008,
-      "w": 49.9176,
-      "h": 31.1985
+      "x": 24.7387,
+      "y": 38.1446,
+      "w": 37.9373,
+      "h": 23.7108
     }
   ],
   "palette": [

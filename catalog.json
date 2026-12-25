@@ -4400,8 +4400,8 @@
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
-      "viewBox": "0 0 83.4403 100",
-      "aspect": 0.834403,
+      "viewBox": "0 0 87.4147 100",
+      "aspect": 0.874147,
       "variants": {
         "color": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/color.svg",
         "mono": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/mono.svg",
@@ -4428,17 +4428,17 @@
         }
       ],
       "stroke_widths_px": [
-        4.37
+        4.04
       ],
       "slots": [
         {
           "role": "ayah-number",
-          "x": 16.7614,
-          "y": 34.4008,
-          "w": 49.9176,
-          "h": 31.1985,
-          "cx": 41.7202,
-          "cy": 50.000049999999995
+          "x": 24.7387,
+          "y": 38.1446,
+          "w": 37.9373,
+          "h": 23.7108,
+          "cx": 43.707350000000005,
+          "cy": 50.0
         }
       ],
       "symmetry": 1,
@@ -4455,10 +4455,10 @@
           "archive_url": null,
           "pdf_page": 1,
           "crop_box_px": [
-            3067,
-            4045,
-            3301,
-            4300
+            3035,
+            4002,
+            3333,
+            4343
           ],
           "occurrence": 1,
           "occurrences_on_page": 3
@@ -4470,7 +4470,7 @@
         "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
         "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
       },
-      "pipeline_commit": "quran-assets e4c7615"
+      "pipeline_commit": "quran-assets 6b412e6"
     },
     {
       "id": "ayah-markers/mushaf-qalon",

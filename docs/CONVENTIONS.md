@@ -59,7 +59,9 @@ scan, so no `clean.png`.
   present on scan assets only: a font-derived asset has no mushaf. Select on `data-style` unless
   you specifically mean a mushaf.
 * **viewBox** is normalised to height 100; width = 100 × aspect. No `width`/`height` attributes —
-  size it with CSS.
+  size it with CSS. An ayah marker has a blank edge in its box: 10 to 17 units on each side in the
+  markers of the mushafs, so one height gives them all about the same size, and about 5 units in the
+  font markers.
 * **data-slot** = `x y w h` in viewBox units: the empty area the app fills (surah name / page text /
   words of a margin mark / ayah number). `catalog.json` also gives `cx, cy`.
 * **data-symmetry**: `4` (quadrant mirrored both ways), `2` (left/right), `c2` (180° rotation),

@@ -76,7 +76,7 @@ The margin frames, and the two other drawings of the 1414 mushaf:
 | margin-frames/mushaf-sousi | 0.87 |
 | margin-frames/mushaf-warsh | 0.78 |
 | surah-headers/mushaf-hafs-madinah-mumtaza-1414 | 0.87 |
-| ayah-markers/mushaf-hafs-madinah-mumtaza-1414 | 0.75 |
+| ayah-markers/mushaf-hafs-madinah-mumtaza-1414 | 0.94 |
 
 These ornaments are open at some places, so more of their lines stand between a fill and bare
 paper. Such a line counts as uncovered. The 1414 margin frame has the most of them (0.41), because
