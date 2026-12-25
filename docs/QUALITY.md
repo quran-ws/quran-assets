@@ -42,7 +42,7 @@ measurements are in `work/baseline-quality-v2`. The original handover's visual r
 were provisional: enlarged review exposed broken marker outlines and detached scan
 marks that were not evident at app size.
 
-## Page frames
+## Drawn assets
 
 A page frame is a drawing of the repeating ornament (METHOD §7), so its score is not that of a
 trace. The overlay against one printed page contains the errors of that page: the press puts the
@@ -62,7 +62,29 @@ look at the sheets.
 | mushaf-sousi | 0.72 | 0.55 |
 | mushaf-warsh | 0.68 | 0.82 |
 
-`tests/test_frames.py` holds the geometry: the pieces meet at the same depth with the same pen,
+The margin frames, and the two other drawings of the 1414 mushaf:
+
+| asset | ink IoU at 1000 px |
+|---|---|
+| margin-frames/mushaf-douri | 0.84 |
+| margin-frames/mushaf-hafs-adi | 0.87 |
+| margin-frames/mushaf-hafs-madinah-kabir | 0.88 |
+| margin-frames/mushaf-hafs-madinah-mumtaza | 0.91 |
+| margin-frames/mushaf-hafs-madinah-mumtaza-1414 | 0.89 |
+| margin-frames/mushaf-qalon | 0.91 |
+| margin-frames/mushaf-shubah | 0.87 |
+| margin-frames/mushaf-sousi | 0.87 |
+| margin-frames/mushaf-warsh | 0.78 |
+| surah-headers/mushaf-hafs-madinah-mumtaza-1414 | 0.87 |
+| ayah-markers/mushaf-hafs-madinah-mumtaza-1414 | 0.94 |
+
+These ornaments are open at some places, so more of their lines stand between a fill and bare
+paper. Such a line counts as uncovered. The 1414 margin frame has the most of them (0.41), because
+the place for its words has no tint.
+
+`tests/test_drawings.py` checks every drawn asset: the committed files come from the pieces, and no
+line crosses the free place. `tests/test_margin_frames.py` checks that the pieces of a margin frame
+meet, and that the words of its print fit in. `tests/test_frames.py` holds the geometry of a border: the pieces meet at the same depth with the same pen,
 the border fills a box of any shape without stretching, the blank strip stays under 3.2 % of the
 short side, and each label place is optional. `tests/test_frame_js.py` checks that `frame.js`
 gives the same layout and the same pixels as the Python code.

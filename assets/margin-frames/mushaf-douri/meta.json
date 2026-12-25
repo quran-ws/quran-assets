@@ -1,0 +1,151 @@
+{
+  "mushaf": "douri",
+  "asset": "margin-frame",
+  "page": 16,
+  "source": "douri.pdf",
+  "riwayah": "al-Duri 'an Abi 'Amr",
+  "generated": "2026-12-25 15:46",
+  "provenance": {
+    "mushaf": "douri",
+    "riwayah": "al-Duri 'an Abi 'Amr",
+    "file": "douri.pdf",
+    "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
+    "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf",
+    "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf",
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 16,
+    "crop_box_px": [
+      1293,
+      344,
+      1430,
+      628
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets e4c7615"
+  },
+  "more_sources": [
+    {
+      "use": "drawing",
+      "mushaf": "hafs-adi",
+      "riwayah": "Hafs 'an 'Asim (al-'Adi)",
+      "file": "hafs-adi.pdf",
+      "sha256": "1cd2a1544860791a0b795e904680f4ad51bee0f692c35c1f764dc833bd1fe5f8",
+      "url": "https://dn720703.ca.archive.org/0/items/quran-pdf-download-hafs/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A.pdf",
+      "url_mirror": null,
+      "archive_item": "quran-pdf-download-hafs",
+      "archive_url": "https://archive.org/details/quran-pdf-download-hafs",
+      "pdf_page": 8,
+      "crop_box_px": [
+        1207,
+        342,
+        1344,
+        625
+      ],
+      "occurrence": 0,
+      "occurrences_on_page": 1
+    }
+  ],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    1.45,
+    2.41,
+    2.59
+  ],
+  "viewBox": "0 0 48.3451 100",
+  "slot": "6.2148 62.5 35.9155 29.1549",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 6.2148,
+      "y": 62.5,
+      "w": 35.9155,
+      "h": 29.1549
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 2
+    },
+    {
+      "class": "c2",
+      "hex": "#e6e3e2",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#c2b6b4",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#74402d",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#5e3425",
+      "paths": 1
+    },
+    {
+      "class": "c6",
+      "hex": "#323235",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#0299e2",
+      "paths": 2,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#323235",
+      "paths": 3,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "duri-1443",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.352113,
+    "width": 137.3,
+    "cap": 196.21,
+    "foot": 17.95,
+    "text": {
+      "half": 51.0,
+      "top": 177.5,
+      "bottom": 23.7
+    },
+    "points": 0.25,
+    "printed": {
+      "ends": 1,
+      "length": 284.0
+    },
+    "solid": {
+      "line": [
+        8
+      ],
+      "mono": [
+        4,
+        5,
+        8
+      ]
+    }
+  }
+}

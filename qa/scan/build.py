@@ -2,8 +2,8 @@
 """Scan lineage: render -> detect -> clean -> symmetry -> vectorize -> svgout.
 
 Driven by `python -m qa build` (see `python -m qa build --help`); one job per
-(mushaf, asset type) in qa/jobs/<type>.json. Page frames are not made here: they are
-drawings, see qa/frame/build.py.
+(mushaf, asset type) in qa/jobs/<type>.json. A job with a `drawing` is not made here, see
+qa/frame/build.py: the frames, and the header and the marker of the 1414 mushaf.
 
 Outputs land in assets/<type>/<style>/  (type = surah-headers | ayah-markers,
 style = `mushaf-<mushaf id>` -- the `<lineage>-<name>` rule, see qa.style_id):
@@ -130,12 +130,8 @@ def run_job(job, cfg, src, to="vectorize", force=False, log=print):
 
 def build(mushaf=None, asset=None, to="vectorize", force=False):
     cfg, src = load()
-    # A type with its own builder (page frames, qa/frame/) is drawn, not traced.
-    traced = {name for name, defaults in cfg["asset_types"].items() if "builder" not in defaults}
-    jobs = [j for j in cfg["jobs"] if j["asset"] in traced
+    jobs = [j for j in cfg["jobs"] if "drawing" not in j
             and (not mushaf or j["mushaf"] == mushaf) and (not asset or j["asset"] == asset)]
-    if not jobs:
-        raise SystemExit("no jobs match that --mushaf/--asset selection")
     for j in jobs:
         print(f"[{j['mushaf']} / {j['asset']} p{j['page']}]")
         t = time.time(); run_job(j, cfg, src, to=to, force=force); print(f"  {time.time()-t:.1f}s")

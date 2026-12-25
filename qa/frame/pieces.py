@@ -1,19 +1,13 @@
-"""The drawing of a page frame: a handful of pieces, each a stack of layers.
+"""A drawing: a handful of pieces, each a stack of layers.
 
-A drawing has its own units: the outer line of the border is y = 0, its corner is (0, 0), and
-x runs along the side. A flower sits at x = `axis`, and again every `repeat` units.
+`border.py` puts the pieces of a page border together, `strip.py` those of a margin frame or of
+the band around a surah name. An ayah marker is one piece.
 
-    corner   the corner with both its arms, up to `cut` past the first flower
-    joint    the flower between two edges, `cut` to both sides of it
-    edge     the stretch between two flowers, from `cut` past one to `cut` before the next
-
-A border that has more than that adds pieces with other names (`border.Drawing`). The upright
-sides are the same pieces with x and y swapped, so nothing is drawn twice.
-
-Every layer has a number, its place in the painting order. It is the same in all pieces, so a
-border joins equal layers of all its pieces into one shape, and no cut can show.
+Every layer has a number, its place in the painting order. It is the same in all pieces of a
+drawing, so equal layers of all pieces become one shape (`joined`), and no cut can show.
 """
 import json
+import math
 import re
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field, replace
@@ -21,6 +15,7 @@ from dataclasses import dataclass, field, replace
 from qa.frame import path
 
 NS = "{http://www.w3.org/2000/svg}"
+BAR_LENGTH = 10     # a stretch of straight lines that takes up a length is drawn this long, and stretched
 
 
 @dataclass(frozen=True)
@@ -46,6 +41,47 @@ class Layer:
     paths: list = field(default_factory=list)           # subpaths, see qa.frame.path
     width: float = 0.0
     gradient: Gradient = None
+
+
+def joined(drawing, placed):
+    """One stack for `[(piece, matrix)]`: equal layers of all pieces are one shape."""
+    shapes, shades = {}, []
+    for name, matrix in placed:
+        for layer in drawing[name]:
+            subpaths = path.mapped(layer.paths, matrix, layer.kind != "stroke")
+            if layer.kind == "shade":
+                shades.append(Layer(layer.order, layer.part, "shade", layer.color, subpaths, gradient=layer.gradient.under(matrix)))
+                continue
+            key = (layer.order, layer.part, layer.kind, layer.width)
+            shape = shapes.setdefault(key, Layer(layer.order, layer.part, layer.kind, layer.color, [], layer.width))
+            shape.paths += subpaths
+    for shape in shapes.values():
+        if shape.kind == "stroke":
+            shape.paths = path.strung(shape.paths)
+    return sorted([*shapes.values(), *shades], key=lambda layer: (layer.order, layer.part))
+
+
+def extent(layers):
+    """`(x0, y0, x1, y1)` of the artwork: half a pen's width around every line, and the tips of its corners."""
+    boxes = [path.bounds(layer.paths, layer.width / 2) for layer in layers]
+    tips = [(x, y, x, y) for layer in layers if layer.kind == "stroke" for x, y in _mitres(layer)]
+    x0, y0, x1, y1 = zip(*boxes, *tips)
+    return min(x0), min(y0), max(x1), max(y1)
+
+
+def _mitres(layer):
+    """The tips of sharp corners, which stand out more than half a line's width."""
+    unit = lambda p, q: ((q[0] - p[0]) / (math.dist(p, q) or 1), (q[1] - p[1]) / (math.dist(p, q) or 1))
+    for segments, closed in layer.paths:
+        pairs = list(zip(segments, segments[1:])) + ([(segments[-1], segments[0])] if closed else [])
+        for before, after in pairs:
+            a = unit(next((p for p in before[-2::-1] if math.dist(p, before[-1]) > 1e-6), before[-1]), before[-1])
+            b = unit(after[0], next((p for p in after[1:] if math.dist(p, after[0]) > 1e-6), after[0]))
+            half = ((1 + a[0] * b[0] + a[1] * b[1]) / 2) ** 0.5      # sine of half the angle at the tip
+            if 1 / 8 < half < 0.95:
+                out = (a[0] - b[0], a[1] - b[1])
+                size = math.hypot(*out)
+                yield tuple(v + o / size * layer.width / 2 / half for v, o in zip(before[-1], out))
 
 
 # --- writing -------------------------------------------------------------------------------

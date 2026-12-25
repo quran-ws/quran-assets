@@ -1,0 +1,136 @@
+{
+  "mushaf": "warsh",
+  "asset": "margin-frame",
+  "page": 14,
+  "source": "warsh.pdf",
+  "riwayah": "Warsh 'an Nafi'",
+  "generated": "2026-12-25 15:46",
+  "provenance": {
+    "mushaf": "warsh",
+    "riwayah": "Warsh 'an Nafi'",
+    "file": "warsh.pdf",
+    "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
+    "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/warsh39-1.pdf",
+    "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/warsh39-1/warsh39-1.pdf",
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 14,
+    "crop_box_px": [
+      1335,
+      1419,
+      1443,
+      1839
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets e4c7615"
+  },
+  "more_sources": [
+    {
+      "use": "drawing",
+      "mushaf": "qalon",
+      "riwayah": "Qalun 'an Nafi'",
+      "file": "qalon.pdf",
+      "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
+      "url": "https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf",
+      "url_mirror": null,
+      "archive_item": "quran-qalon",
+      "archive_url": "https://archive.org/details/quran-qalon",
+      "pdf_page": 14,
+      "crop_box_px": [
+        1335,
+        1419,
+        1443,
+        1839
+      ],
+      "occurrence": 0,
+      "occurrences_on_page": 1
+    }
+  ],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    1.45,
+    1.5
+  ],
+  "viewBox": "0 0 25.5907 100",
+  "slot": "1.9563 40.3613 21.6782 19.2774",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 1.9563,
+      "y": 40.3613,
+      "w": 21.6782,
+      "h": 19.2774
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 2
+    },
+    {
+      "class": "c2",
+      "hex": "#f5e4e9",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#d9d9d9",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#e8afbf",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#00b8ff",
+      "paths": 10,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#323235",
+      "paths": 2,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "warsh-1442",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.237699,
+    "width": 107.66,
+    "cap": 161.425,
+    "foot": 8.43,
+    "text": {
+      "half": 45.6,
+      "top": 169.8,
+      "bottom": 13.9
+    },
+    "points": 0.25,
+    "printed": {
+      "ends": 2,
+      "length": 420.7
+    },
+    "solid": {
+      "line": [],
+      "mono": [
+        3
+      ]
+    }
+  }
+}

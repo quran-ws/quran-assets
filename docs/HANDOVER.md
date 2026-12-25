@@ -1,18 +1,27 @@
 # Handover
 
+> **Updated 25 Dec 2026, licence.** The Complex answered that it permits all use except printing
+> inside Saudi Arabia. The 36 ornaments and the 11 label sets from its mushafs are `confirmed`,
+> and `sources/licenses/` has a file for each mushaf. Only the 7 font markers of designs 014–020
+> have no confirmed terms.
+
+> **Updated 25 Dec 2026, margin frames.** Every mushaf now has the ornament around its margin marks
+> (`assets/margin-frames/`), drawn like the page frames. `frame()` draws one around words of any
+> size, with a foot or with a second cap. The 1414 mushaf also has its surah header and its ayah
+> marker, so all nine mushafs have the same four ornaments. All drawings share one builder,
+> `qa/frame/build.py`.
+
 > **Updated 25 Dec 2026.** The page frames are new. Each one is now a drawing of its ornament
 > (METHOD §7), and `frame()` draws it at any size with whole repeats and one scale. The Kabir
 > border has places for a surah name, a juz and a page number, each optional. There is a ninth
 > frame, `mushaf-hafs-madinah-mumtaza-1414`, from a 600 dpi scan. The labels around the text are
 > here too: 518 outlines in 11 sets (METHOD §8).
 >
-> Three things are open:
+> Two things are open:
 >
-> * **Licence.** The recorded position of the Complex names eight mushafs. The 1414 frame and the
->   label sets are not among them, so they are `provisional`. To confirm one, add
->   `sources/licenses/<style>.txt` and change its key in `qa/licenses.json` or in the asset.
-> * **Headers and markers are still traces.** They were not part of this change. The strengths
->   of a drawing (constant lines, gradients, no press noise) would suit them as well.
+> * **The headers and markers of eight mushafs are still traces.** They were not part of this
+>   change. The strengths of a drawing (constant lines, gradients, no press noise) would suit
+>   them as well.
 > * **`demo/index.html` is a generated file.** `python -m qa demo` rebuilds it.
 
 > **Updated 11 Sep 2026.** The font lineage is merged: `quranpedia/ayah-markers` is in, its 47
@@ -52,8 +61,8 @@ came from"*.
 
 ## 1. State of the repo
 
-* 72 assets: 8 surah headers, 9 page frames, 55 ayah markers (8 traced, 47 from fonts), and 11
-  sets of page labels. `demo/index.html` shows the assets beside their scans and on a real page;
+* 83 assets: 9 surah headers, 9 page frames, 9 margin frames, 56 ayah markers (9 from scans, 47
+  from fonts), and 11 sets of page labels. `demo/index.html` shows the assets beside their scans and on a real page;
   open it and look before reading on.
 * Everything is reproducible: `sources/fetch_mushafs.sh`, then `python -m qa build`,
   `qa optimize`, `qa catalog`, `qa demo`, `qa dist`. Set `QA_SOURCES_DIR` if the PDFs live

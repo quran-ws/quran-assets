@@ -66,6 +66,33 @@ border closes where a plaque is left out. The other borders have no plaques: `la
 and `asset.slices.plaque` is undefined. Put the labels outside those borders, as the prints do.
 `labelLayouts` has the measured distances.
 
+## Margin frame
+
+The ornament in the margin, around the words that say where a juz, a hizb or a part of one begins,
+or where a sajdah is. `frame()` draws it around words of any size:
+
+```js
+const mark = { width: 34.4, words: [22, 18], ends: 2 };   // any unit; here printed points
+const svg = await frame(get("margin-frames", "mushaf-hafs-adi"), mark);
+const { box, slots } = frameLayout("margin-frames/mushaf-hafs-adi", mark);
+// box: its [width, height]. slots[0]: { role: "margin-mark", x, y, w, h }, for the words
+```
+
+The cap and the foot keep their shape. The straight lines between them take up the length.
+
+| option | what |
+|---|---|
+| `width` | the frame is at least this wide |
+| `height` | the frame is at least this high |
+| `words` | `[width, height]` of the words that have to fit in |
+| `ends` | `1` closes the frame with a foot, `2` with a second cap. Without it, as in the print. |
+| `variant` | as for a page frame |
+
+Give `width` or `words`, or both. The words of the prints are in `assets/margin-marks/`. Each one
+names its medallion, and the `view_box` of the medallion is the size that the print gives to the
+mark. The medallions are plain silhouettes from the page files; the margin frames are the full
+ornament in colour.
+
 ## Page labels
 
 The surah names, juz and hizb names, page-number digits and margin marks of the King Fahd
@@ -96,8 +123,7 @@ for (const figure of String(298)) {
 Surah 1 has no running head: it fills an opening page, and none of the prints puts a label there.
 
 ## Ayah marker
-55 of them: 8 traced from mushaf scans (`mushaf-qalon`…, one per riwāyah) and 47 taken from the
-`U+06DD` glyph of OFL fonts (`font-003-regular`…, a design number and a weight). Same contract,
+56 of them: 9 from mushaf scans (`mushaf-qalon`…) and 47 taken from the `U+06DD` glyph of OFL fonts (`font-003-regular`…, a design number and a weight). Same contract,
 same units; `ofType("ayah-markers", "scan" | "font")` separates them.
 
 `data-slot` is where the number goes. Draw it centred at `cx, cy` from `catalog.json`
@@ -152,6 +178,7 @@ qalonHeader.sources[0]       // {kind:'mushaf-scan', mushaf, riwayah, file, sha2
 qalonHeader.license          // {id:'LicenseRef-KFGQPC', status:'confirmed', …}
 const frame = cat.assets.find(a => a.id === 'page-frames/mushaf-qalon');
 frame.slices                 // {files:{corner,joint,edge}, axis, repeat, cut, outset, inset, scale, printed, solid}
+                             // of a margin frame: {files:{cap,bar,foot}, width, cap, foot, text, points, scale, printed, solid}
 cat.label_sets               // [{id:'running-heads/mushaf-hafs-1441', index:'assets/…/labels.json', count, kinds, license, …}]
 cat.label_layouts            // {'hafs-1441':{running_head, page_number, margin_mark, sets, exceptions, …}, …}
 frame.label_layout           // 'qalun-1443': the entry of label_layouts that goes with this border
@@ -169,10 +196,8 @@ frameMarkup, frameLayout, labelSets, labelLayouts, labelSet, labels } from "@qur
 (`dist/index.d.ts` has the types). `dist/sprites/<type>.svg` has one `<symbol>` sheet for the
 surah headers and one for the ayah markers; inline the sheet in the DOM and
 `<use href="#surah-headers-mushaf-qalon">` — an external `<use>` across files is not portable.
-Page frames have no sheet, because `frame()` draws each one at the size it needs.
+Frames have no sheet, because `frame()` draws each one at the size it needs.
 
-Check `license.status` before you ship anything. 7 font-derived markers are `pending`. The
-`mushaf-hafs-madinah-mumtaza-1414` frame and the label sets are `provisional`: the recorded
-position of the Complex names eight other mushafs. The npm package is private while any asset
-is not `confirmed`. The other scan-derived assets are `confirmed` for any purpose other than
-printing.
+Check `license.status` before you ship anything. 7 font-derived markers are `pending`, and the npm
+package is private while any asset is not `confirmed`. The ornaments and the label sets from
+mushafs are `confirmed` for all use except printing inside Saudi Arabia.

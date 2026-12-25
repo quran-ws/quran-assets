@@ -22,6 +22,11 @@ for (const frame of assets.ofType("page-frames")) {
   const svg = await assets.frameMarkup(frame.id, { width: 800, height: 1200, labels });
   seen[frame.id] = { size: svg.length, slots: assets.frameLayout(frame.id, { width: 800, height: 1200, labels }).slots.map((s) => s.role) };
 }
+for (const frame of assets.ofType("margin-frames")) {
+  const options = { width: 34.4, words: [22, 18], ends: 2 };
+  const svg = await assets.frameMarkup(frame.id, options);
+  seen[frame.id] = { size: svg.length, slots: assets.frameLayout(frame.id, options).slots.map((s) => s.role) };
+}
 for (const asset of assets.assets) if (!existsSync(fileURLToPath(assets.url(asset)))) throw new Error(`missing ${asset.id}`);
 for (const set of assets.labelSets) {
   const labels = await assets.labels(set);
@@ -42,8 +47,9 @@ def test_an_app_can_use_the_package(tmp_path, monkeypatch):
     assert not found.returncode, found.stderr
     seen = json.loads(found.stdout)
     catalog = json.loads((ROOT / "catalog.json").read_text())
-    frames = [asset for asset in catalog["assets"] if asset["type"] == "page-frames"]
+    frames = [asset for asset in catalog["assets"] if asset["type"] in ("page-frames", "margin-frames")]
     assert {frame["id"] for frame in frames} | {labels["id"] for labels in catalog["label_sets"]} == set(seen)
     for frame in frames:
-        wanted = ["text-area", "surah-name", "page-number"] if "plaque" in frame["slices"] else ["text-area"]
-        assert seen[frame["id"]]["slots"] == wanted and seen[frame["id"]]["size"] > 100_000
+        margin = frame["type"] == "margin-frames"
+        wanted = ["margin-mark"] if margin else ["text-area", "surah-name", "page-number"] if "plaque" in frame["slices"] else ["text-area"]
+        assert seen[frame["id"]]["slots"] == wanted and seen[frame["id"]]["size"] > (10_000 if margin else 100_000)

@@ -10,7 +10,7 @@ from pathlib import Path
 
 from qa import ROOT, PKG, split_style
 
-SLOT_ROLE = {"surah-headers": "surah-name", "page-frames": "text-area", "ayah-markers": "ayah-number"}
+SLOT_ROLE = {"surah-headers": "surah-name", "page-frames": "text-area", "margin-frames": "margin-mark", "ayah-markers": "ayah-number"}
 LICENSES = {k: v for k, v in json.loads((PKG / "licenses.json").read_text()).items() if not k.startswith("_")}
 
 
@@ -21,8 +21,8 @@ def aspect(view_box):
 
 
 def slices(geometry, directory):
-    """The pieces of a page frame. Their numbers are in drawing units; `scale` turns one into
-    a unit of the finished file."""
+    """The pieces of a frame. Their numbers are in drawing units; `scale` turns one into a unit
+    of the finished file."""
     return {**geometry, "files": {name: f"{directory}/{relative}" for name, relative in geometry["files"].items()}}
 
 
@@ -59,7 +59,7 @@ def label_sets():
         out.append({"id": f"{typ}/{style}", "type": typ, "style": style, "lineage": "vector", "units": "points",
                     "riwayah": m["riwayah"], "index": str(index.relative_to(ROOT)), "count": len(m["labels"]),
                     "kinds": dict(Counter(label["of"] for label in m["labels"])), "sources": m["sources"],
-                    "license": dict(LICENSES[m["license_key"]])})
+                    "license": dict(LICENSES[m.get("license_key", "vector")])})
     return out
 
 

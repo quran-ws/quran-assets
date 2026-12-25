@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw
 from scipy.spatial import cKDTree
 from svgpathtools import parse_path
 
-from qa import ROOT
+from qa import ROOT, TYPE_DIR
 from qa.font.svgout import VAR_FILL
 NS = "{http://www.w3.org/2000/svg}"
 ET.register_namespace("", NS[1:-1])
@@ -194,7 +194,7 @@ def main(argv=None):
     parser.add_argument("--out", type=Path, default=ROOT / "work/quality")
     parser.add_argument("--baseline", type=Path)
     parser.add_argument("--style")
-    parser.add_argument("--type", choices=["surah-headers", "ayah-markers", "page-frames"])
+    parser.add_argument("--type", choices=sorted(TYPE_DIR.values()))
     parser.add_argument("--widths", nargs="+", type=int, default=[360, 1000, 4000])
     parser.add_argument("--tolerance", type=float, default=0.02)
     args = parser.parse_args(argv)

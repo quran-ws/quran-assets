@@ -1,4 +1,4 @@
-# License — two lineages, two positions
+# License — fonts and mushafs, two positions
 
 The toolchain (`qa/`, `sources/*.sh|py`, `tests/`) is © quran.ws; a code license will be chosen
 alongside the asset license.
@@ -29,13 +29,20 @@ explicitly not OFL) have terms that are **not recorded upstream and have not bee
 No licence is asserted for them. They ship in the repository and in `dist/` as
 `status: "pending"`; `qa dist --exclude-unconfirmed` leaves them out.
 
-## Scan-derived assets — `assets/*/mushaf-*`
+## Assets from mushafs — `assets/*/mushaf-*`
 
-These are vector drawings and tracings of ornaments in eight mushafs printed by the King Fahd
-Glorious Qur'an Printing Complex. The designs belong to the Complex. **The Complex permits reuse and
-republication for any purpose other than printing.** The owner of quran-ws recorded this
-position on 2026-11-23. Each of the eight mushafs has an evidence file in `sources/licenses/`,
-and the catalogue gives the licence as `LicenseRef-KFGQPC`, status `confirmed`.
+These come from mushafs of the King Fahd Glorious Qur'an Printing Complex, and the designs belong
+to the Complex. There are two kinds:
+
+* the ornaments of nine printed mushafs, as vector drawings and tracings;
+* the page labels (`assets/running-heads`, `page-numbers`, `margin-marks` and
+  `margin-medallions`), as outlines from the Illustrator files that the Complex published.
+
+**The Complex permits all use except printing inside Saudi Arabia.** It gave this answer to the
+owner of quran-ws, who recorded it on 2026-12-25. The usage rights that the Complex publishes
+also rule out the import of printed mushafs into the Kingdom for sale. Each mushaf has an
+evidence file in `sources/licenses/`, with the published rights in full. The catalogue gives the
+licence as `LicenseRef-KFGQPC`, status `confirmed`.
 
 What that means in practice:
 
@@ -43,24 +50,16 @@ What that means in practice:
   license status is not `confirmed`, and the release workflow refuses to publish it. The 7
   unverified font markers keep it private; `qa dist --exclude-unconfirmed` leaves them out.
 * `python -m qa validate` refuses to let an asset claim `confirmed` without an evidence file in
-  `sources/licenses/` — `<style>.txt` for a scan asset, since permission is per mushaf, and one
-  file per source family for a font one, since one OFL text covers every weight taken from that
-  family. Every source family must be covered, so one unverified family in a multi-source
-  outline cannot hide behind a verified sibling.
+  `sources/licenses/` — `<style>.txt` for an asset from a mushaf, since permission is per mushaf,
+  and one file per source family for a font one, since one OFL text covers every weight taken
+  from that family. Every source family must be covered, so one unverified family in a
+  multi-source outline cannot hide behind a verified sibling.
 * Each asset records its source (mushaf, archive.org item, PDF sha256, page, crop box) in
   `meta.json`, in the SVG `<metadata>` and in `catalog.json`, so the decision can be made per
   source rather than for the whole set.
 * Attribution is the Complex and the mushaf, listed per asset in the generated
   `dist/LICENSES.md`.
-* This record does not permit printing. Ask the Complex.
-
-## Not recorded yet — the 1414 frame and the page labels
-
-`assets/page-frames/mushaf-hafs-madinah-mumtaza-1414` and the label sets
-(`assets/running-heads`, `page-numbers`, `margin-marks`, `margin-medallions`) also come from
-mushafs of the Complex, but the recorded position names eight other mushafs. They carry the
-same licence id with `status: "provisional"`. To confirm one, the owner adds an evidence file
-`sources/licenses/<style>.txt` and sets its licence key.
+* To print inside Saudi Arabia, ask the Complex.
 
 `demo/page/604.svg` comes from the separate quran-svg-pipeline repository and is not covered by
 the above; see `demo/page/README.md`.

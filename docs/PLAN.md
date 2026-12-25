@@ -32,17 +32,18 @@ quran-assets/
 │   ├── surah-headers/<style>/    color.svg mono.svg line.svg meta.json preview.png
 │   ├── ayah-markers/<style>/     color.svg mono.svg meta.json preview.png
 │   ├── page-frames/<style>/      color.svg  mono.svg  line.svg  slices/{corner,joint,edge,...}.svg meta.json
+│   ├── margin-frames/<style>/    color.svg  mono.svg  line.svg  slices/{cap,bar,foot}.svg meta.json
 │   └── {running-heads,page-numbers,margin-marks,margin-medallions}/<style>/   labels.json and one SVG per label
 ├── sources/                      inputs, NOT committed (manifest + fetchers only)
 │   ├── mushafs.json  fetch_mushafs.sh
 │   └── fonts.json    fetch_fonts.py            (from ayah-markers)
 ├── pipeline/                     python package `qa`
 │   ├── scan/    render detect clean symmetry vectorize strokes
-│   ├── frame/   path pieces border build frame.js
+│   ├── frame/   path pieces border strip build frame.js
 │   ├── labels/  check
 │   ├── font/    extract layer number_box build_font                    (from ayah-markers)
 │   ├── common/  svgout catalog validate preview license
-│   └── jobs/    surah-headers.json ayah-markers.json page-frames.json
+│   └── jobs/    surah-headers.json ayah-markers.json page-frames.json margin-frames.json
 ├── dist/                         build output for consumers (generated, committed on release)
 │   ├── fonts/AyahMarkers.{otf,ttf} + font-map.json
 │   ├── sprites/<type>.svg        one <symbol> sheet per type
@@ -95,11 +96,11 @@ it — so normalising cost nothing and spared every consumer a branch on `units`
 the OTF/TTF build needs (`upem`, `advance`, `upem_scale`, `codepoint`) are kept in `meta.json`
 and in the catalog's `font` block; `upem` is the source font's and is 1000, 2048 or 3000.
 
-**Slots — one shape.** `data-slot="x y w h"` and the font repo's `number:{cx,cy,width,height,r}` are the same idea. Catalog form: `slots: [{ role: "surah-name" | "ayah-number" | "text-area", x, y, w, h, cx, cy, r? }]` (already emitted), also as `data-slot-*` attributes on the SVG root.
+**Slots — one shape.** `data-slot="x y w h"` and the font repo's `number:{cx,cy,width,height,r}` are the same idea. Catalog form: `slots: [{ role: "surah-name" | "ayah-number" | "margin-mark" | "text-area", x, y, w, h, cx, cy, r? }]` (already emitted), also as `data-slot-*` attributes on the SVG root.
 
 **Catalog schema (`catalog.json`)** — *done*: one entry per style × type with `id, type, style,
 lineage, units, viewBox, aspect, variants{color,mono,line}, palette[], slots[], symmetry,
-slices{…} (page frames), sources[{kind:"mushaf-scan"|"font", …}], license{id,status,…},
+slices{…} (both kinds of frame), sources[{kind:"mushaf-scan"|"font", …}], license{id,status,…},
 pipeline_commit`. `tests/catalog.schema.json` validates every entry (`python -m qa validate`, in
 CI and in `tests/test_catalog.py`), together with the SVG contract and license traceability.
 *Done:* font-derived entries use `sources[].kind = "font"`, one per source font, each with its
@@ -121,6 +122,9 @@ and two repeat units, and stretched the units to fit. Since 25 Dec 2026 each bor
 in pieces (`qa/frame/`, METHOD §7): a side is a whole number of repeats at one scale, all nine
 frames work at any size, and the Kabir border has optional places for labels.
 `frame(asset, {width, height, labels})` in `dist/index.js` draws one.
+
+*Margin frames* — **done**, for all nine mushafs: the ornament around the margin marks, drawn at the
+size of its words (`qa/frame/strip.py`, METHOD §7).
 
 *Page labels* — **done**. Running heads, page-number digits, margin marks and medallions of the
 Complex, as outlines from its Illustrator files (`qa/labels/`, METHOD §8).
@@ -153,6 +157,8 @@ produces a publishable 40-asset package today.
 Scan-derived assets (headers, frames, markers): the ornament designs are the publishers' (KFGQPC and others); the traced SVGs are derivative works. Options, roughly in order of safety: (a) ask the publishers; (b) release under a clearly non-commercial license (CC BY-NC-SA) with attribution to each mushaf and the archive.org item, said so per asset in the catalog; (c) keep scan assets in the repo but out of npm until (a) resolves. Suggested: (b)+(a) in parallel. Not legal advice — check with the non-profit's counsel, since this ships under the quran.ws name.
 
 *Decided 23 Nov 2026 (Abdullah):* the eight mushafs are prints of the King Fahd Complex, which permits reuse and republication for any purpose other than printing. The scan assets are `confirmed` as `LicenseRef-KFGQPC`. This replaces the provisional position above and in Phase 0.
+
+*Decided 25 Dec 2026:* the Complex answered that it permits all use except printing inside Saudi Arabia. The ornaments of all nine mushafs and the 11 label sets are `confirmed` as `LicenseRef-KFGQPC`. This replaces the decision of 23 Nov 2026, which excluded all printing.
 
 ## 7. Migration mechanics
 
@@ -192,7 +198,7 @@ markers at `assets/ayah-markers/font-*`, `qa/font/` with the 9 upstream scripts 
 repackaged, `qa build --lineage font`, and `dist/fonts/AyahMarkers.{otf,ttf}` from `qa dist`.
 No new CLI verb: `qa font` was dropped in favour of `--lineage`, so the eight documented
 commands still cover everything. `collection.json` is gone — the catalog is the catalog.
-Still not started: juz/hizb/sajdah marks, basmala, a surah-header font.
+Still not started: basmala, a surah-header font.
 
 ## 9. Open questions
 

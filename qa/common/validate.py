@@ -93,7 +93,7 @@ def check_svg(asset, problems):
 
 
 def check_slices(asset, problems):
-    """Every piece of a page frame is there and says what it is."""
+    """Every piece of a frame is there and says what it is."""
     for name, relative in (asset.get("slices") or {}).get("files", {}).items():
         path = ROOT / relative
         if not path.exists():

@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-25",
   "schema": "quran-assets/catalog@1",
-  "count": 72,
+  "count": 83,
   "assets": [
     {
       "id": "ayah-markers/font-001-regular",
@@ -4110,7 +4110,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -4207,7 +4207,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -4300,7 +4300,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -4389,9 +4389,88 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
+    },
+    {
+      "id": "ayah-markers/mushaf-hafs-madinah-mumtaza-1414",
+      "type": "ayah-markers",
+      "style": "mushaf-hafs-madinah-mumtaza-1414",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+      "viewBox": "0 0 87.4147 100",
+      "aspect": 0.874147,
+      "variants": {
+        "color": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/color.svg",
+        "mono": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/mono.svg",
+        "line": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/line.svg"
+      },
+      "source_crop": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#2fbcc0"
+        },
+        {
+          "name": "c2",
+          "hex": "#a98a62"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        4.04
+      ],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 24.7387,
+          "y": 38.1446,
+          "w": 37.9373,
+          "h": 23.7108,
+          "cx": 43.707350000000005,
+          "cy": 50.0
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-madinah-mumtaza-1414",
+          "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+          "file": "page-106-all.pdf",
+          "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            3035,
+            4002,
+            3333,
+            4343
+          ],
+          "occurrence": 1,
+          "occurrences_on_page": 3
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 6b412e6"
     },
     {
       "id": "ayah-markers/mushaf-qalon",
@@ -4473,7 +4552,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -4570,7 +4649,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -4660,7 +4739,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -4753,9 +4832,1196 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
+    },
+    {
+      "id": "margin-frames/mushaf-douri",
+      "type": "margin-frames",
+      "style": "mushaf-douri",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "al-Duri 'an Abi 'Amr",
+      "viewBox": "0 0 48.3451 100",
+      "aspect": 0.483451,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-douri/color.svg",
+        "mono": "assets/margin-frames/mushaf-douri/mono.svg",
+        "line": "assets/margin-frames/mushaf-douri/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-douri/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "c2",
+          "hex": "#e6e3e2"
+        },
+        {
+          "name": "c3",
+          "hex": "#c2b6b4"
+        },
+        {
+          "name": "c4",
+          "hex": "#74402d"
+        },
+        {
+          "name": "c5",
+          "hex": "#5e3425"
+        },
+        {
+          "name": "c6",
+          "hex": "#323235"
+        },
+        {
+          "name": "s1",
+          "hex": "#0299e2",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#323235",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.45,
+        2.41,
+        2.59
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 6.2148,
+          "y": 62.5,
+          "w": 35.9155,
+          "h": 29.1549,
+          "cx": 24.17255,
+          "cy": 77.07745
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-douri/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-douri/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-douri/slices/foot.svg"
+        },
+        "scale": 0.352113,
+        "width": 137.3,
+        "cap": 196.21,
+        "foot": 17.95,
+        "text": {
+          "half": 51.0,
+          "top": 177.5,
+          "bottom": 23.7
+        },
+        "points": 0.25,
+        "printed": {
+          "ends": 1,
+          "length": 284.0
+        },
+        "solid": {
+          "line": [
+            8
+          ],
+          "mono": [
+            4,
+            5,
+            8
+          ]
+        }
+      },
+      "label_layout": "duri-1443",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "douri",
+          "riwayah": "al-Duri 'an Abi 'Amr",
+          "file": "douri.pdf",
+          "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
+          "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf",
+          "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf",
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 16,
+          "crop_box_px": [
+            1293,
+            344,
+            1430,
+            628
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        },
+        {
+          "kind": "mushaf-scan",
+          "use": "drawing",
+          "mushaf": "hafs-adi",
+          "riwayah": "Hafs 'an 'Asim (al-'Adi)",
+          "file": "hafs-adi.pdf",
+          "sha256": "1cd2a1544860791a0b795e904680f4ad51bee0f692c35c1f764dc833bd1fe5f8",
+          "url": "https://dn720703.ca.archive.org/0/items/quran-pdf-download-hafs/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A.pdf",
+          "url_mirror": null,
+          "archive_item": "quran-pdf-download-hafs",
+          "archive_url": "https://archive.org/details/quran-pdf-download-hafs",
+          "pdf_page": 8,
+          "crop_box_px": [
+            1207,
+            342,
+            1344,
+            625
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
+    },
+    {
+      "id": "margin-frames/mushaf-hafs-adi",
+      "type": "margin-frames",
+      "style": "mushaf-hafs-adi",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (al-'Adi)",
+      "viewBox": "0 0 48.3451 100",
+      "aspect": 0.483451,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-hafs-adi/color.svg",
+        "mono": "assets/margin-frames/mushaf-hafs-adi/mono.svg",
+        "line": "assets/margin-frames/mushaf-hafs-adi/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-hafs-adi/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "c2",
+          "hex": "#e0e9db"
+        },
+        {
+          "name": "c3",
+          "hex": "#bed3b4"
+        },
+        {
+          "name": "c4",
+          "hex": "#62a62a"
+        },
+        {
+          "name": "c5",
+          "hex": "#508622"
+        },
+        {
+          "name": "c6",
+          "hex": "#323235"
+        },
+        {
+          "name": "s1",
+          "hex": "#df007d",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#323235",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.45,
+        2.41,
+        2.59
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 6.2148,
+          "y": 62.5,
+          "w": 35.9155,
+          "h": 29.1549,
+          "cx": 24.17255,
+          "cy": 77.07745
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-hafs-adi/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-hafs-adi/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-hafs-adi/slices/foot.svg"
+        },
+        "scale": 0.352113,
+        "width": 137.3,
+        "cap": 196.21,
+        "foot": 17.95,
+        "text": {
+          "half": 51.0,
+          "top": 177.5,
+          "bottom": 23.7
+        },
+        "points": 0.25,
+        "printed": {
+          "ends": 1,
+          "length": 284.0
+        },
+        "solid": {
+          "line": [
+            8
+          ],
+          "mono": [
+            4,
+            5,
+            8
+          ]
+        }
+      },
+      "label_layout": "hafs-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-adi",
+          "riwayah": "Hafs 'an 'Asim (al-'Adi)",
+          "file": "hafs-adi.pdf",
+          "sha256": "1cd2a1544860791a0b795e904680f4ad51bee0f692c35c1f764dc833bd1fe5f8",
+          "url": "https://dn720703.ca.archive.org/0/items/quran-pdf-download-hafs/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A.pdf",
+          "url_mirror": null,
+          "archive_item": "quran-pdf-download-hafs",
+          "archive_url": "https://archive.org/details/quran-pdf-download-hafs",
+          "pdf_page": 8,
+          "crop_box_px": [
+            1207,
+            342,
+            1344,
+            625
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
+    },
+    {
+      "id": "margin-frames/mushaf-hafs-madinah-kabir",
+      "type": "margin-frames",
+      "style": "mushaf-hafs-madinah-kabir",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, large)",
+      "viewBox": "0 0 47.9091 100",
+      "aspect": 0.479091,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-hafs-madinah-kabir/color.svg",
+        "mono": "assets/margin-frames/mushaf-hafs-madinah-kabir/mono.svg",
+        "line": "assets/margin-frames/mushaf-hafs-madinah-kabir/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-hafs-madinah-kabir/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "c2",
+          "hex": "#e8f6fe"
+        },
+        {
+          "name": "c3",
+          "hex": "#00a2e7"
+        },
+        {
+          "name": "c4",
+          "hex": "#d5007a"
+        },
+        {
+          "name": "s1",
+          "hex": "#d30973",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#323235",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        2.4,
+        2.43
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 3.5,
+          "y": 60.0,
+          "w": 40.9091,
+          "h": 35.1364,
+          "cx": 23.95455,
+          "cy": 77.5682
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-hafs-madinah-kabir/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-hafs-madinah-kabir/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-hafs-madinah-kabir/slices/foot.svg"
+        },
+        "scale": 0.227273,
+        "width": 210.8,
+        "cap": 295.115,
+        "foot": 11.7,
+        "text": {
+          "half": 90.0,
+          "top": 264.0,
+          "bottom": 21.4
+        },
+        "points": 0.2,
+        "printed": {
+          "ends": 1,
+          "length": 440.0
+        },
+        "solid": {
+          "line": [],
+          "mono": [
+            3
+          ]
+        }
+      },
+      "label_layout": "hafs-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-madinah-kabir",
+          "riwayah": "Hafs 'an 'Asim (Madinah, large)",
+          "file": "juzuamma-2.pdf",
+          "sha256": "5d14f40fe3b52ad31d46b5b4c5df039c2c7a7b4d37deaf907c66461521dce30a",
+          "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/hafs/juzuamma-2.pdf",
+          "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuamma-2/juzuamma-2.pdf",
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 10,
+          "crop_box_px": [
+            2412,
+            652,
+            2623,
+            1092
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
+    },
+    {
+      "id": "margin-frames/mushaf-hafs-madinah-mumtaza",
+      "type": "margin-frames",
+      "style": "mushaf-hafs-madinah-mumtaza",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+      "viewBox": "0 0 45.6233 100",
+      "aspect": 0.456233,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-hafs-madinah-mumtaza/color.svg",
+        "mono": "assets/margin-frames/mushaf-hafs-madinah-mumtaza/mono.svg",
+        "line": "assets/margin-frames/mushaf-hafs-madinah-mumtaza/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-hafs-madinah-mumtaza/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "c2",
+          "hex": "#e6eee9"
+        },
+        {
+          "name": "c3",
+          "hex": "#feec8e"
+        },
+        {
+          "name": "c4",
+          "hex": "#ffe75f"
+        },
+        {
+          "name": "c5",
+          "hex": "#76b695"
+        },
+        {
+          "name": "c6",
+          "hex": "#d46c60"
+        },
+        {
+          "name": "c7",
+          "hex": "#d1411d"
+        },
+        {
+          "name": "c8",
+          "hex": "#323235"
+        },
+        {
+          "name": "line",
+          "hex": "#323235",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.46,
+        1.66
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 6.7158,
+          "y": 62.3288,
+          "w": 32.1918,
+          "h": 32.0548,
+          "cx": 22.811700000000002,
+          "cy": 78.3562
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-hafs-madinah-mumtaza/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-hafs-madinah-mumtaza/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-hafs-madinah-mumtaza/slices/foot.svg"
+        },
+        "scale": 0.342466,
+        "width": 133.22,
+        "cap": 207.98,
+        "foot": 9.85,
+        "text": {
+          "half": 47.0,
+          "top": 182.0,
+          "bottom": 16.4
+        },
+        "points": 0.25,
+        "printed": {
+          "ends": 1,
+          "length": 292.0
+        },
+        "solid": {
+          "line": [
+            8
+          ],
+          "mono": [
+            3,
+            8
+          ]
+        }
+      },
+      "label_layout": "hafs-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-madinah-mumtaza",
+          "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+          "file": "hafs-madinah-mumtaza.pdf",
+          "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
+          "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
+          "url_mirror": null,
+          "archive_item": "20240718_20240718_0417",
+          "archive_url": "https://archive.org/details/20240718_20240718_0417",
+          "pdf_page": 6,
+          "crop_box_px": [
+            1593,
+            619,
+            1726,
+            911
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
+    },
+    {
+      "id": "margin-frames/mushaf-hafs-madinah-mumtaza-1414",
+      "type": "margin-frames",
+      "style": "mushaf-hafs-madinah-mumtaza-1414",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+      "viewBox": "0 0 38.8329 100",
+      "aspect": 0.388329,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/color.svg",
+        "mono": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/mono.svg",
+        "line": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#7acdcd"
+        },
+        {
+          "name": "c2",
+          "hex": "#a98a62"
+        },
+        {
+          "name": "c3",
+          "hex": "#fb5a3c"
+        },
+        {
+          "name": "c4",
+          "hex": "#231f20"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        3.04
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 3.1689,
+          "y": 62.8627,
+          "w": 32.4952,
+          "h": 32.7853,
+          "cx": 19.4165,
+          "cy": 79.25534999999999
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/slices/foot.svg"
+        },
+        "scale": 0.241779,
+        "width": 160.61,
+        "cap": 268.65,
+        "foot": 25.8,
+        "text": {
+          "half": 67.2,
+          "top": 260.0,
+          "bottom": 18.0
+        },
+        "points": 0.24,
+        "printed": {
+          "ends": 1,
+          "length": 413.6
+        },
+        "solid": {
+          "line": [
+            4
+          ],
+          "mono": [
+            1,
+            4
+          ]
+        }
+      },
+      "label_layout": "hafs-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-madinah-mumtaza-1414",
+          "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+          "file": "page-106-all.pdf",
+          "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            39,
+            2889,
+            365,
+            3717
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
+    },
+    {
+      "id": "margin-frames/mushaf-qalon",
+      "type": "margin-frames",
+      "style": "mushaf-qalon",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Qalun 'an Nafi'",
+      "viewBox": "0 0 25.5907 100",
+      "aspect": 0.255907,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-qalon/color.svg",
+        "mono": "assets/margin-frames/mushaf-qalon/mono.svg",
+        "line": "assets/margin-frames/mushaf-qalon/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-qalon/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "c2",
+          "hex": "#e1e6ec"
+        },
+        {
+          "name": "c3",
+          "hex": "#d3d2d3"
+        },
+        {
+          "name": "c4",
+          "hex": "#00659c"
+        },
+        {
+          "name": "s1",
+          "hex": "#e00272",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#323235",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.45,
+        1.5
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 1.9563,
+          "y": 40.3613,
+          "w": 21.6782,
+          "h": 19.2774,
+          "cx": 12.7954,
+          "cy": 50.0
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-qalon/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-qalon/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-qalon/slices/foot.svg"
+        },
+        "scale": 0.237699,
+        "width": 107.66,
+        "cap": 161.425,
+        "foot": 8.43,
+        "text": {
+          "half": 45.6,
+          "top": 169.8,
+          "bottom": 13.9
+        },
+        "points": 0.25,
+        "printed": {
+          "ends": 2,
+          "length": 420.7
+        },
+        "solid": {
+          "line": [],
+          "mono": [
+            3
+          ]
+        }
+      },
+      "label_layout": "qalun-1443",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "qalon",
+          "riwayah": "Qalun 'an Nafi'",
+          "file": "qalon.pdf",
+          "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
+          "url": "https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf",
+          "url_mirror": null,
+          "archive_item": "quran-qalon",
+          "archive_url": "https://archive.org/details/quran-qalon",
+          "pdf_page": 14,
+          "crop_box_px": [
+            1335,
+            1419,
+            1443,
+            1839
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
+    },
+    {
+      "id": "margin-frames/mushaf-shubah",
+      "type": "margin-frames",
+      "style": "mushaf-shubah",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Shu'bah 'an 'Asim",
+      "viewBox": "0 0 48.8548 100",
+      "aspect": 0.488548,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-shubah/color.svg",
+        "mono": "assets/margin-frames/mushaf-shubah/mono.svg",
+        "line": "assets/margin-frames/mushaf-shubah/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-shubah/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "c2",
+          "hex": "#e8dbdb"
+        },
+        {
+          "name": "c3",
+          "hex": "#d0b4b4"
+        },
+        {
+          "name": "c4",
+          "hex": "#9c2d25"
+        },
+        {
+          "name": "c5",
+          "hex": "#7f241e"
+        },
+        {
+          "name": "c6",
+          "hex": "#323235"
+        },
+        {
+          "name": "s1",
+          "hex": "#ffa225",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#323235",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.45,
+        2.42,
+        2.6
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 6.1256,
+          "y": 61.5769,
+          "w": 36.6036,
+          "h": 30.4674,
+          "cx": 24.4274,
+          "cy": 76.81060000000001
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-shubah/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-shubah/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-shubah/slices/foot.svg"
+        },
+        "scale": 0.356761,
+        "width": 136.94,
+        "cap": 189.01,
+        "foot": 17.47,
+        "text": {
+          "half": 51.3,
+          "top": 172.6,
+          "bottom": 22.3
+        },
+        "points": 0.25,
+        "printed": {
+          "ends": 1,
+          "length": 280.3
+        },
+        "solid": {
+          "line": [
+            8
+          ],
+          "mono": [
+            4,
+            5,
+            8
+          ]
+        }
+      },
+      "label_layout": "shubah-1443",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "shubah",
+          "riwayah": "Shu'bah 'an 'Asim",
+          "file": "shubah.pdf",
+          "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
+          "url": "https://dn721608.ca.archive.org/0/items/20240908_20240908_1247/%D9%85%D8%B5%D8%AD%D9%81%20%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%B4%D8%B9%D8%A8%D8%A9%20%D8%B9%D9%86%20%D8%B9%D8%A7%D8%B5%D9%85%20%D8%B9%D9%86%20%D8%B2%D8%B1%20%20%D8%B9%D9%86%20%D8%B9%D9%84%D9%8A%20%D9%88%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D8%B5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20%D8%B9%D9%84%D9%8A%D9%87%20%D9%88%D8%B3%D9%84%D9%85.pdf",
+          "url_mirror": null,
+          "archive_item": "20240908_20240908_1247",
+          "archive_url": "https://archive.org/details/20240908_20240908_1247",
+          "pdf_page": 8,
+          "crop_box_px": [
+            1292,
+            467,
+            1429,
+            747
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
+    },
+    {
+      "id": "margin-frames/mushaf-sousi",
+      "type": "margin-frames",
+      "style": "mushaf-sousi",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "al-Susi 'an Abi 'Amr",
+      "viewBox": "0 0 48.331 100",
+      "aspect": 0.48331,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-sousi/color.svg",
+        "mono": "assets/margin-frames/mushaf-sousi/mono.svg",
+        "line": "assets/margin-frames/mushaf-sousi/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-sousi/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "c2",
+          "hex": "#d3d6dc"
+        },
+        {
+          "name": "c3",
+          "hex": "#ffcbba"
+        },
+        {
+          "name": "c4",
+          "hex": "#bec4cd"
+        },
+        {
+          "name": "c5",
+          "hex": "#003e73"
+        },
+        {
+          "name": "c6",
+          "hex": "#323235"
+        },
+        {
+          "name": "line",
+          "hex": "#323235",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.4,
+        3.2
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 6.7107,
+          "y": 63.2823,
+          "w": 34.9096,
+          "h": 27.886,
+          "cx": 24.165499999999998,
+          "cy": 77.2253
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-sousi/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-sousi/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-sousi/slices/foot.svg"
+        },
+        "scale": 0.347705,
+        "width": 139.0,
+        "cap": 197.1,
+        "foot": 19.6,
+        "text": {
+          "half": 50.2,
+          "top": 182.0,
+          "bottom": 25.4
+        },
+        "points": 0.25,
+        "printed": {
+          "ends": 1,
+          "length": 287.6
+        },
+        "solid": {
+          "line": [
+            6
+          ],
+          "mono": [
+            4,
+            6
+          ]
+        }
+      },
+      "label_layout": "duri-1443",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "sousi",
+          "riwayah": "al-Susi 'an Abi 'Amr",
+          "file": "sousi.pdf",
+          "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
+          "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/sousi-1.pdf",
+          "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/sousi-1/sousi-1.pdf",
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 16,
+          "crop_box_px": [
+            1289,
+            347,
+            1428,
+            635
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
+    },
+    {
+      "id": "margin-frames/mushaf-warsh",
+      "type": "margin-frames",
+      "style": "mushaf-warsh",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Warsh 'an Nafi'",
+      "viewBox": "0 0 25.5907 100",
+      "aspect": 0.255907,
+      "variants": {
+        "color": "assets/margin-frames/mushaf-warsh/color.svg",
+        "mono": "assets/margin-frames/mushaf-warsh/mono.svg",
+        "line": "assets/margin-frames/mushaf-warsh/line.svg"
+      },
+      "source_crop": "assets/margin-frames/mushaf-warsh/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "c2",
+          "hex": "#f5e4e9"
+        },
+        {
+          "name": "c3",
+          "hex": "#d9d9d9"
+        },
+        {
+          "name": "c4",
+          "hex": "#e8afbf"
+        },
+        {
+          "name": "s1",
+          "hex": "#00b8ff",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#323235",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.45,
+        1.5
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 1.9563,
+          "y": 40.3613,
+          "w": 21.6782,
+          "h": 19.2774,
+          "cx": 12.7954,
+          "cy": 50.0
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/mushaf-warsh/slices/cap.svg",
+          "bar": "assets/margin-frames/mushaf-warsh/slices/bar.svg",
+          "foot": "assets/margin-frames/mushaf-warsh/slices/foot.svg"
+        },
+        "scale": 0.237699,
+        "width": 107.66,
+        "cap": 161.425,
+        "foot": 8.43,
+        "text": {
+          "half": 45.6,
+          "top": 169.8,
+          "bottom": 13.9
+        },
+        "points": 0.25,
+        "printed": {
+          "ends": 2,
+          "length": 420.7
+        },
+        "solid": {
+          "line": [],
+          "mono": [
+            3
+          ]
+        }
+      },
+      "label_layout": "warsh-1442",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "warsh",
+          "riwayah": "Warsh 'an Nafi'",
+          "file": "warsh.pdf",
+          "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
+          "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/warsh39-1.pdf",
+          "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/warsh39-1/warsh39-1.pdf",
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 14,
+          "crop_box_px": [
+            1335,
+            1419,
+            1443,
+            1839
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        },
+        {
+          "kind": "mushaf-scan",
+          "use": "drawing",
+          "mushaf": "qalon",
+          "riwayah": "Qalun 'an Nafi'",
+          "file": "qalon.pdf",
+          "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
+          "url": "https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf",
+          "url_mirror": null,
+          "archive_item": "quran-qalon",
+          "archive_url": "https://archive.org/details/quran-qalon",
+          "pdf_page": 14,
+          "crop_box_px": [
+            1335,
+            1419,
+            1443,
+            1839
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
     },
     {
       "id": "page-frames/mushaf-douri",
@@ -4884,7 +6150,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -5036,7 +6302,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -5238,7 +6504,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -5381,7 +6647,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -5506,9 +6772,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -5631,7 +6897,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -5763,7 +7029,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -5914,7 +7180,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -6059,7 +7325,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 078b087"
     },
@@ -6161,7 +7427,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -6257,7 +7523,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -6350,7 +7616,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -6463,9 +7729,100 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
+    },
+    {
+      "id": "surah-headers/mushaf-hafs-madinah-mumtaza-1414",
+      "type": "surah-headers",
+      "style": "mushaf-hafs-madinah-mumtaza-1414",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+      "viewBox": "0 0 748.082 100",
+      "aspect": 7.48082,
+      "variants": {
+        "color": "assets/surah-headers/mushaf-hafs-madinah-mumtaza-1414/color.svg",
+        "mono": "assets/surah-headers/mushaf-hafs-madinah-mumtaza-1414/mono.svg",
+        "line": "assets/surah-headers/mushaf-hafs-madinah-mumtaza-1414/line.svg"
+      },
+      "source_crop": "assets/surah-headers/mushaf-hafs-madinah-mumtaza-1414/source.png",
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#aee0d9"
+        },
+        {
+          "name": "c2",
+          "hex": "#2fbcc0"
+        },
+        {
+          "name": "c3",
+          "hex": "#a98a62"
+        },
+        {
+          "name": "c4",
+          "hex": "#fb5a3c"
+        },
+        {
+          "name": "c5",
+          "hex": "#231f20"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        3.2
+      ],
+      "slots": [
+        {
+          "role": "surah-name",
+          "x": 237.5197,
+          "y": 7.4356,
+          "w": 273.0426,
+          "h": 85.1287,
+          "cx": 374.041,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-madinah-mumtaza-1414",
+          "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+          "file": "page-106-all.pdf",
+          "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            1113,
+            2723,
+            3959,
+            3104
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets e4c7615"
     },
     {
       "id": "surah-headers/mushaf-qalon",
@@ -6559,7 +7916,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -6660,7 +8017,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -6750,7 +8107,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     },
@@ -6848,7 +8205,7 @@
         "id": "LicenseRef-KFGQPC",
         "status": "confirmed",
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
-        "note": "The Complex permits reuse and republication for any purpose other than printing. The evidence is in sources/licenses/, one file per mushaf. Printing is not permitted by this record: ask the Complex."
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 3011d73"
     }
@@ -6880,9 +8237,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -6917,9 +8274,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -6952,9 +8309,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -6988,9 +8345,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -7020,9 +8377,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -7051,9 +8408,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -7083,9 +8440,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -7111,9 +8468,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -7140,9 +8497,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -7169,9 +8526,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     },
     {
@@ -7198,9 +8555,9 @@
       ],
       "license": {
         "id": "LicenseRef-KFGQPC",
-        "status": "provisional",
-        "attribution": "From a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each entry's `sources`).",
-        "note": "The recorded position of the Complex (reuse and republication for any purpose other than printing, sources/licenses/) names eight mushafs. This edition is not one of them, so its status stays provisional until the owner records it."
+        "status": "confirmed",
+        "attribution": "Outlines from the page files of a mushaf of the King Fahd Glorious Qur'an Printing Complex; the design belongs to the Complex. Name the Complex and the mushaf (both in each set's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       }
     }
   ],

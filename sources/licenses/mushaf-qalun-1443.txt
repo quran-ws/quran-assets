@@ -1,0 +1,78 @@
+Mushaf: qalun-1443 (Qalun 'an Nafi'), the digital mushaf of 1443 AH
+Publisher: King Fahd Glorious Qur'an Printing Complex, Madinah
+
+Source file: https://dm.qurancomplex.gov.sa/Download/1443-qalon.zip
+sha256: 08ebd0b0ecbc5822da1eaa13a77e93a920383ee652a3b72bec09ec59de35f2da
+The archive holds one Illustrator file for each page. Address and sha256 are the ones recorded
+in quran-ws/kfgqpc-resources at commit 925b9434, under resources/dm/1443-qalon. The pages that
+were read are named in the index of each label set (`labels.json`).
+The archive is no longer on the Complex's site. The copy that was read was recovered from the
+Wayback Machine.
+
+Evidence for `license.status: "confirmed"` on the labels taken from this mushaf, see
+qa/common/validate.py. It has two parts.
+
+1. The answer of the Complex to the owner of quran-ws, as the owner recorded it on
+   2026-12-25: all use is allowed, except printing inside Saudi Arabia.
+   No letter from the Complex is held in this repository.
+
+2. The Complex's own published usage rights for Mushaf al-Madinah, in full below. Illustrator
+   files are the first format that they name. They also rule out the printing of mushafs
+   inside the Kingdom, and the import of printed mushafs into the Kingdom for sale. This
+   record follows both parts.
+
+───────────────────────────────────────────────────────────── حقوق الاستخدام ───
+
+بناء على موافقة معالي وزير الشؤون الإسلامية والدعوة والإرشاد، المشرف العام على
+مجمع الملك فهد لطباعة المصحف الشريف، يتشـرَّف المجمع بإتاحة نسخة رقمية كاملة من
+مصحف المدينة النبوية المطبوع في المجمع، وذلك بالصيغ التالية:
+
+رسم المتجهات Illustrator
+وثيقة بي دي إف PDF
+صور ذات جودة عالية Images
+خط حاسوبي True Type Font
+
+ويمكن استخدام النسخة المذكورة مجاناً في المجالات الشخصية والأعمال الفردية كافة،
+وأعمال الجهات الحكومية والجهات والمؤسسات الخاصة والأهلية، وأعمال الطباعة
+الورقية*، والنشـر المكتبي والإعلامي، ومواقع الإنترنت والبرامج الحاسوبية وغيرها،
+وذلك داخل المملكة العربية السعودية وخارجها.
+
+نسأل الله أن ينفع المسلمين بهذا العمل المبارك.
+
+والحمد لله رب العالمين
+
+* أعمال طباعة المصاحف داخل المملكة واستيرادها من الخارج لغرض البيع التجاري
+تخضع للأمر السامي الكريم ذي الرقم 136/8 المؤرخ في 1/2/1406هـ وأكّد على ذلك
+الأمر السامي الكريم رقم 9/ب/46356 بتاريخ 28/9/1424هـ. والذي وجه بمنع طباعة
+المصاحف في الداخل في غير المجمع، وكذلك منع استيرادها من الخارج لغرض البيع
+التجاري.
+
+
+──────────────────────────────────────────────────────────────── Copyright ────
+
+Based on the approval of His Excellency the Minister of Islamic Affairs,
+Endowments, Da'wah and Guidance, General Supervisor of the King Fahd Qur'an
+Printing Complex.
+
+The Qur'an Printing Complex is honored to present to the Muslim public a
+complete free digital copy of Mus'haf al-Madinah published by the Complex, in
+the following formats:
+
+  • Adobe Illustrator files
+  • PDF files
+  • High quality images
+  • True Type Font
+
+Mus'haf al-Madinah in these previous formats can be used for free in all
+personal, individual businesses, in works of governmental departments &
+agencies, in the publications of both private and national institutions, also
+suitable for Qur'an printing,* digital publishing, & for media use, can be used
+also in websites, software, and other similar intermediates.
+
+We ask Allah that He renders this blessed project beneficial to all Muslims.
+
+* Printing of Qur'anic copies in the Kingdom, and their import from outside for
+sale are subject to the Royal Decree No 136/8 dated 1/2/1406 AH which has been
+reiterated by the Royal Decree No 9/B/46356 dated 28/9/1424 AH which prohibit
+printing of Qur'anic copies in the Kingdom except in the Complex, likewise
+their import from outside for sale.

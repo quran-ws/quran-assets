@@ -1,0 +1,132 @@
+{
+  "mushaf": "hafs-madinah-mumtaza",
+  "asset": "margin-frame",
+  "page": 6,
+  "source": "hafs-madinah-mumtaza.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+  "generated": "2026-12-25 15:46",
+  "provenance": {
+    "mushaf": "hafs-madinah-mumtaza",
+    "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+    "file": "hafs-madinah-mumtaza.pdf",
+    "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
+    "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
+    "url_mirror": null,
+    "archive_item": "20240718_20240718_0417",
+    "archive_url": "https://archive.org/details/20240718_20240718_0417",
+    "pdf_page": 6,
+    "crop_box_px": [
+      1593,
+      619,
+      1726,
+      911
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets e4c7615"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    1.46,
+    1.66
+  ],
+  "viewBox": "0 0 45.6233 100",
+  "slot": "6.7158 62.3288 32.1918 32.0548",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 6.7158,
+      "y": 62.3288,
+      "w": 32.1918,
+      "h": 32.0548
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#e6eee9",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#feec8e",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#ffe75f",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#76b695",
+      "paths": 1
+    },
+    {
+      "class": "c6",
+      "hex": "#d46c60",
+      "paths": 1
+    },
+    {
+      "class": "c7",
+      "hex": "#d1411d",
+      "paths": 1
+    },
+    {
+      "class": "c8",
+      "hex": "#323235",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#323235",
+      "paths": 2,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-1441",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.342466,
+    "width": 133.22,
+    "cap": 207.98,
+    "foot": 9.85,
+    "text": {
+      "half": 47.0,
+      "top": 182.0,
+      "bottom": 16.4
+    },
+    "points": 0.25,
+    "printed": {
+      "ends": 1,
+      "length": 292.0
+    },
+    "solid": {
+      "line": [
+        8
+      ],
+      "mono": [
+        3,
+        8
+      ]
+    }
+  }
+}

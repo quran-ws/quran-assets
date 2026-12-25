@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="mushaf-warsh" data-lineage="scan" data-mushaf="warsh" data-asset="margin-frame" data-source-file="warsh.pdf" data-source-page="14" data-source-box="1335 1419 1443 1839" data-source-url="https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/warsh39-1.pdf" data-variant="color" data-slice="bar" viewBox="-53.83 -.75 107.66 11.5">
+<metadata>{"mushaf": "warsh", "riwayah": "Warsh 'an Nafi'", "file": "warsh.pdf", "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074", "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/warsh39-1.pdf", "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/warsh39-1/warsh39-1.pdf", "archive_item": null, "archive_url": null, "pdf_page": 14, "crop_box_px": [1335, 1419, 1443, 1839], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets e4c7615"}</metadata>
+<g class="c1" data-part="c1" data-layer="1" fill="#ffffff">
+<path d="M48.4-.05l4.68 0 0 10.1-4.68 0zM-53.08-.05l4.68 0 0 10.1-4.68 0z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="2" fill="#f5e4e9">
+<path d="M-48.4-.05l96.8 0 0 10.1-96.8 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="8" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.5">
+<path d="M-48.4 0l0 10M48.4 0l0 10M-53.08 0l0 10M53.08 0l0 10"/>
+</g>
+</svg>

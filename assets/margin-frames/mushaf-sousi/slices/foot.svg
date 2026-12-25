@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="mushaf-sousi" data-lineage="scan" data-mushaf="sousi" data-asset="margin-frame" data-source-file="sousi.pdf" data-source-page="16" data-source-box="1289 347 1428 635" data-source-url="https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/sousi-1.pdf" data-variant="color" data-slice="foot" viewBox="-69.5 -1.6 139 21.2">
+<metadata>{"mushaf": "sousi", "riwayah": "al-Susi 'an Abi 'Amr", "file": "sousi.pdf", "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a", "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/sousi-1.pdf", "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/sousi-1/sousi-1.pdf", "archive_item": null, "archive_url": null, "pdf_page": 16, "crop_box_px": [1289, 347, 1428, 635], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets e4c7615"}</metadata>
+<g class="c1" data-part="c1" data-layer="1" fill="#ffffff">
+<path d="M-59.52 9.62l0-9.67 6.62 0 0 3.05 105.8 0 0-3.05 6.62 0 0 9.67z"/>
+</g>
+<g class="c4" data-part="c4" data-layer="2" fill="#bec4cd">
+<path d="M-67.9 18l0-18.05 8.38 0 0 9.67 119.04 0 0-9.67 8.38 0 0 18.05z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="3" fill="#d3d6dc">
+<path d="M-52.9-.05l105.8 0 0 3.05-105.8 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="7" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.4">
+<path d="M-52.9 0l0 3 105.8 0 0-3M-59.52 0l0 9.62 119.04 0 0-9.62"/>
+</g>
+<g class="line" data-part="line" data-layer="8" stroke="#323235" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="3.2">
+<path d="M-67.9 0l0 18 135.8 0 0-18"/>
+</g>
+</svg>

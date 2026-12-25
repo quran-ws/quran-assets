@@ -11,9 +11,9 @@
     "(their closing pages name it), but these files are not the ones it publishes online. qalon here is cbbb52b2.. against the published",
     "57386a90.., and shubah is bb74604d.. against 51cc438e.. -- different files, so",
     "citing these files to the Complex's site would be false.",
-    "Two page frames have another source, which is not fetched here: hafs-madinah-kabir was",
-    "drawn from the Complex's juzuamma-2.pdf, and hafs-madinah-mumtaza-1414 from a 600 dpi",
-    "scan without a public address. qa/jobs/page-frames.json has the sha256 of both."
+    "Two sources are not fetched here. Both frames of hafs-madinah-kabir were drawn from the",
+    "Complex's juzuamma-2.pdf, and all four ornaments of hafs-madinah-mumtaza-1414 from a",
+    "600 dpi scan without a public address. qa/jobs/*.json has the sha256 of both."
   ],
   "sources": [
     {"id": "qalon",          "riwayah": "Qalun 'an Nafi'",             "file": "qalon.pdf",          "header_page": 607, "url": "https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf"},
