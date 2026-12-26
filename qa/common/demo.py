@@ -227,7 +227,7 @@ for asset, title, blurb in TYPES:
         place = html.escape(f'{pv.get("file") or ""} p.{pv.get("pdf_page")}')
         url = pv.get("archive_url") or pv.get("url")
         srcline = (f'<a href="{html.escape(url)}" target="_blank" rel="noopener">{place}</a>' if url else place)
-        source = next(d / name for name in ("source.jpg", "source.png") if (d / name).exists())
+        source = next(d / name for name in ("source.jpg", "source.png", "clean.jpg", "clean.png") if (d / name).exists())
         panels.append(frame_panel(asset, m, meta, chips, orig_data_uri(source), srcline))
         continue
     color = load_svg(d / "color.svg", f"c-{uid}")

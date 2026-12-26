@@ -75,7 +75,7 @@ def write_catalog():
         items.append({"id": f"{typ}/{style}", "type": typ, "style": style, "lineage": lineage, "units": "normalized-100",
                       "riwayah": m.get("riwayah"), "viewBox": m.get("viewBox"), "aspect": aspect(m.get("viewBox")),
                       "variants": {k: f"{d}/{k}.svg" for k in ("color", "mono", "line") if (meta.parent / f"{k}.svg").exists()},
-                      "source_crop": f"{d}/{crop}",
+                      **({"source_crop": f"{d}/{crop}"} if (meta.parent / crop).exists() else {}),   # a print we may not show has none
                       "palette": [{"name": p["class"], "hex": p["hex"], **{k: True for k in ("stroke", "shade") if p.get(k)}} for p in m.get("palette", [])],
                       "stroke_widths_px": m.get("stroke_widths_px"),
                       "slots": slots(m, typ),
