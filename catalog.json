@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "schema": "quran-assets/catalog@1",
   "count": 83,
   "assets": [
@@ -6665,7 +6665,6 @@
         "mono": "assets/page-frames/mushaf-hafs-madinah-mumtaza-1414/mono.svg",
         "line": "assets/page-frames/mushaf-hafs-madinah-mumtaza-1414/line.svg"
       },
-      "source_crop": "assets/page-frames/mushaf-hafs-madinah-mumtaza-1414/source.jpg",
       "palette": [
         {
           "name": "slot",
