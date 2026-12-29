@@ -87,7 +87,7 @@ for (const panel of all(".p-drawn")) {
     choose(target.parentElement, "v", variant);
     const print = variant === "orig";
     stage.hidden = print;
-    pick(".v-orig", panel).hidden = !print;
+    if (pick(".v-orig", panel)) pick(".v-orig", panel).hidden = !print;
     pick(".shapes", panel).hidden = print;
     for (const name of ["color", "one"]) pick(`.chips-${name}`, panel).hidden = print || (name === "color") !== (variant === "color");
     if (!print) { state.variant = variant; draw(); }

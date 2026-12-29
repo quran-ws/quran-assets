@@ -33,7 +33,7 @@ The bare names stay bare where they are not asset ids: `sources/mushafs.json` an
 | `line.svg` | linework only, constant-width strokes, `currentColor` |
 | `meta.json` | palette, slot, viewBox, stroke widths, symmetry, provenance, detection boxes |
 | `source.png` / `source.jpg` | the raw crop from the scan (title / text / number included); absent when the scan is not published |
-| `clean.png` / `clean.jpg` | the cleaned crop that was traced, or that the drawing is compared with |
+| `clean.png` / `clean.jpg` | the cleaned crop that was traced, or that the drawing is compared with; absent when the scan is not published |
 | `slices/` | drawn assets only: the pieces that the files above are built from |
 
 Not every asset has every file, so read `catalog.json → variants` rather than assuming three.

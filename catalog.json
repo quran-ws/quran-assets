@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-29",
   "schema": "quran-assets/catalog@1",
   "count": 83,
   "assets": [
@@ -4407,7 +4407,6 @@
         "mono": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/mono.svg",
         "line": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/line.svg"
       },
-      "source_crop": "assets/ayah-markers/mushaf-hafs-madinah-mumtaza-1414/source.png",
       "palette": [
         {
           "name": "slot",
@@ -5395,7 +5394,6 @@
         "mono": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/mono.svg",
         "line": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/line.svg"
       },
-      "source_crop": "assets/margin-frames/mushaf-hafs-madinah-mumtaza-1414/source.png",
       "palette": [
         {
           "name": "slot",
@@ -7746,7 +7744,6 @@
         "mono": "assets/surah-headers/mushaf-hafs-madinah-mumtaza-1414/mono.svg",
         "line": "assets/surah-headers/mushaf-hafs-madinah-mumtaza-1414/line.svg"
       },
-      "source_crop": "assets/surah-headers/mushaf-hafs-madinah-mumtaza-1414/source.png",
       "palette": [
         {
           "name": "slot",

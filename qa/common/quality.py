@@ -207,6 +207,9 @@ def main(argv=None):
         if args.type and meta.parent.parent.name != args.type:
             continue
         asset = meta.parent.relative_to(args.assets).as_posix()
+        if not any((meta.parent / name).exists() for name in ("clean.png", "clean.jpg", "source.svg")):
+            print(f"{asset}: no published crop to compare with, skipped", flush=True)
+            continue
         report["assets"][asset] = review_asset(meta.parent, args.out / asset, args.widths)
         print(asset, flush=True)
     if not report["assets"]:
