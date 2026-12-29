@@ -71,6 +71,14 @@ def orig_data_uri(path, max_h=900):
     return "data:image/png;base64," + base64.b64encode(raw).decode()
 
 
+def original(directory):
+    """The crop of the print, or nothing for an asset whose print is not published."""
+    for name in ("source.jpg", "source.png"):
+        if (directory / name).exists():
+            return orig_data_uri(directory / name)
+    return ""
+
+
 # --- live mushaf page ---------------------------------------------------------
 # A real typeset page (quran-svg-pipeline, KFGQPC Hafs, page 604) with its ayah-mark
 # ornaments replaced by ours, our header frame placed behind each surah name, and a
@@ -198,9 +206,9 @@ def frame_panel(asset, m, meta, chips, orig, srcline):
 <section class="panel p-{asset} p-drawn" data-m="{m}" data-asset="{asset}" data-lineage="scan">
   <header class="ph">
     <div><h2>{NAMES[m]}</h2><p class="meta">{html.escape(meta['riwayah'])} · {len(slices['files'])} pieces · {len(meta['palette'])} groups</p><p class="meta src">{srcline}</p></div>
-    <div class="seg variants" role="group" aria-label="Variant"><button class="on" data-v="color">Colour</button><button data-v="mono">Mono</button><button data-v="line">Line</button><button data-v="orig">Original</button></div>
+    <div class="seg variants" role="group" aria-label="Variant"><button class="on" data-v="color">Colour</button><button data-v="mono">Mono</button><button data-v="line">Line</button>{'<button data-v="orig">Original</button>' if orig else ''}</div>
   </header>
-  <div class="stage"><div class="drawn"></div><div class="v-orig" hidden><img src="{orig}" alt="the print that the frame was drawn from"></div></div>
+  <div class="stage"><div class="drawn"></div>{f'<div class="v-orig" hidden><img src="{orig}" alt="the print that the frame was drawn from"></div>' if orig else ''}</div>
   <div class="ctl">
     <div class="shapes">{choice}</div>
     <div class="chips chips-color">{chips}<button class="reset" type="button">Reset colours</button></div>
@@ -227,15 +235,14 @@ for asset, title, blurb in TYPES:
         place = html.escape(f'{pv.get("file") or ""} p.{pv.get("pdf_page")}')
         url = pv.get("archive_url") or pv.get("url")
         srcline = (f'<a href="{html.escape(url)}" target="_blank" rel="noopener">{place}</a>' if url else place)
-        source = next(d / name for name in ("source.jpg", "source.png", "clean.jpg", "clean.png") if (d / name).exists())
-        panels.append(frame_panel(asset, m, meta, chips, orig_data_uri(source), srcline))
+        panels.append(frame_panel(asset, m, meta, chips, original(d), srcline))
         continue
     color = load_svg(d / "color.svg", f"c-{uid}")
     mono = load_svg(d / "mono.svg", f"m-{uid}")
     line = load_svg(d / "line.svg", f"l-{uid}") if (d / "line.svg").exists() else ""
     # A font marker has no constant-width linework and no scan to show beside it: its
     # "original" is the outline, which is what the colour variant already draws.
-    orig = orig_data_uri(d / ("source.jpg" if (d / "source.jpg").exists() else "source.png")) if lineage == "scan" else ""
+    orig = original(d) if lineage == "scan" else ""
     pal = [p for p in meta["palette"]]
     chips = "".join(
         f'<label class="chip" data-cls="{p["class"]}"><input type="color" value="{"#ffffff" if p["hex"]=="none" else p["hex"]}" data-cls="{p["class"]}" data-default="{p["hex"]}">'
@@ -274,7 +281,7 @@ for asset, title, blurb in TYPES:
     <div class="v v-color">{color}</div>
     <div class="v v-mono" hidden>{mono}</div>
     <div class="v v-line" hidden>{line}</div>
-    <div class="v v-orig" hidden><img src="{orig}" alt="original scan crop"></div>
+    {f'<div class="v v-orig" hidden><img src="{orig}" alt="original scan crop"></div>' if orig else ''}
     <div class="name" style="left:{sx/vbw*100:.3f}%;top:{sy:.2f}%;width:{sw/vbw*100:.3f}%;height:{sh:.2f}%">{slot_html}</div>
   </div>
   <div class="ctl">
@@ -395,7 +402,7 @@ $$('.panel:not(.p-drawn)').forEach(p=>{{
   $$('.seg button',p).forEach(b=>b.addEventListener('click',()=>{{
     $$('.seg button',p).forEach(x=>x.classList.toggle('on',x===b));
     const v=b.dataset.v;
-    for(const k of ['color','mono','line','orig']){{ $('.v-'+k,p).hidden=(k!==v); $('.chips-'+k,p).hidden=(k!==v); }}
+    for(const k of ['color','mono','line','orig']) for(const e of $$('.v-'+k+',.chips-'+k,p)) e.hidden=(k!==v);
     $('.name',p).style.visibility = v==='orig' ? 'hidden' : '';
   }}));
   $$('.chips-color input[type=color]',p).forEach(i=>i.addEventListener('input',e=>{{
@@ -410,7 +417,7 @@ $$('.panel:not(.p-drawn)').forEach(p=>{{
     $('[data-lslot]',p).addEventListener('input',e=>{{ setFill(svgL,'slot',e.target.value); const sw=e.target.parentElement.querySelector('.sw'); sw.style.background=e.target.value; sw.style.backgroundImage='none'; e.target.parentElement.querySelector('code').textContent=e.target.value; }}); }}
   $('[data-mslot]',p).addEventListener('input',e=>{{ setFill(svgM,'slot',e.target.value); const sw=e.target.parentElement.querySelector('.sw'); sw.style.background=e.target.value; sw.style.backgroundImage='none'; e.target.parentElement.querySelector('code').textContent=e.target.value; }});
   $('.copy',p).addEventListener('click',async()=>{{
-    if($('.v-orig',p).hidden===false){{ return; }}
+    if($('.v-orig',p)?.hidden===false){{ return; }}
     const mono=$('.v-mono',p).hidden===false, lineV=$('.v-line',p).hidden===false; const src=lineV?svgL:(mono?svgM:svgC); const c=src.cloneNode(true); c.removeAttribute('id');
     if(mono){{ const ink=$('.v-mono',p).style.color; if(ink) $$('g.ink',c).forEach(g=>g.setAttribute('fill',ink)); }}
     if(lineV){{ const ink=$('.v-line',p).style.color; if(ink) $$('g.line',c).forEach(g=>g.setAttribute('stroke',ink)); }}

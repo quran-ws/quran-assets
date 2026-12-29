@@ -26,8 +26,8 @@ for meta in sorted((ROOT / "assets").glob("*/*/meta.json")):
         clean = "clean.jpg" if (meta.parent / "clean.jpg").exists() else "clean.png"
         where = f"{m.get('riwayah','')} · p{m['page']}"
         shown = f'<figure><img src="{d}/{src}"><figcaption>source crop</figcaption></figure>' if (meta.parent / src).exists() else ""
-        before = (f'{shown}'
-                  f'<figure><img src="{d}/{clean}"><figcaption>clean ({WITHOUT[m["asset"]]} removed)</figcaption></figure>')
+        cleaned = f'<figure><img src="{d}/{clean}"><figcaption>clean ({WITHOUT[m["asset"]]} removed)</figcaption></figure>' if (meta.parent / clean).exists() else ""
+        before = shown + cleaned
     rows.append(f"""
 <section data-dir="{d}"><h2>{style} <small>{where} · {m['asset']} · viewBox {m.get('viewBox')}</small></h2>
 <div class="grid">
