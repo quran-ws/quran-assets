@@ -71,12 +71,12 @@ for (const panel of all(".p-drawn")) {
     const { box: [width, height], slots } = layout(frame.slices, options);
     stage.innerHTML = markup(frame.slices, frame.files, options);
     const svg = stage.firstElementChild;
-    for (const [part, color] of Object.entries(state.colors)) {
+    for (const [part, color] of Object.entries(state.variant === "grey" ? {} : state.colors)) {
       for (const group of all(`g.${part}`, svg)) group.setAttribute(part === "line" ? "stroke" : "fill", color);
     }
     svg.insertAdjacentHTML("beforeend", `<g class="labels">${margin ? inMargin(chosen(), slots[0]) : inPlaques(slots)}</g>`);
     stage.style.maxWidth = `${Math.round(margin ? 4.6 * width : Math.min(860, 620 * (width / height)))}px`;
-    stage.style.color = state.variant === "color" ? "" : pick("[data-one]", panel).value;
+    stage.style.color = state.variant === "color" || state.variant === "grey" ? "" : pick("[data-one]", panel).value;
   }
   function choose(group, name, value) {
     for (const button of all("button", group)) button.classList.toggle("on", button.dataset[name] === value);
@@ -89,7 +89,8 @@ for (const panel of all(".p-drawn")) {
     stage.hidden = print;
     if (pick(".v-orig", panel)) pick(".v-orig", panel).hidden = !print;
     pick(".shapes", panel).hidden = print;
-    for (const name of ["color", "one"]) pick(`.chips-${name}`, panel).hidden = print || (name === "color") !== (variant === "color");
+    pick(".chips-color", panel).hidden = variant !== "color";
+    pick(".chips-one", panel).hidden = variant !== "mono" && variant !== "line";
     if (!print) { state.variant = variant; draw(); }
   });
   pick(".shapes", panel).addEventListener("click", ({ target }) => {

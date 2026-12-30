@@ -1,0 +1,69 @@
+{
+  "_doc": "Jobs of the closing ornament of a print. The words in it are not drawn.",
+  "asset": "end-piece",
+  "defaults": {
+    "builder": "sheet"
+  },
+  "jobs": [
+    {
+      "mushaf": "hafs-kfqc-1441",
+      "sheet": {
+        "box": [
+          587,
+          668,
+          972,
+          1399
+        ],
+        "parts": {
+          "medallion-end": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "medallion-end"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              823,
+              1117,
+              500,
+              500
+            ]
+          }
+        ]
+      },
+      "left_out": [
+        {
+          "page": 1,
+          "circle": [
+            1073,
+            1367,
+            247
+          ]
+        }
+      ],
+      "provenance": {
+        "mushaf": "hafs-kfqc-1441",
+        "riwayah": "Hafs 'an 'Asim",
+        "file": "MushafMadinaHafsGreen1441HQ.pdf",
+        "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+        "pdf_page": 639,
+        "crop_box_px": [
+          587,
+          668,
+          1559,
+          2067
+        ],
+        "occurrence": 1,
+        "occurrences_on_page": 1,
+        "url": "https://archive.org/details/MushafMadinaHafsGreen1441"
+      },
+      "_note": "The medallion of the closing page. Its words are left out: they are a text area, not part of the ornament. The border of that page is the page frame of the same print (page-frames). Raster PDF, traced with the curve step of the mushaf tracing (setting A)."
+    }
+  ]
+}

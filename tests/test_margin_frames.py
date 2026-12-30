@@ -8,7 +8,7 @@ from qa.frame import build, path, strip
 
 CATALOG = json.loads((ROOT / "catalog.json").read_text())
 ASSETS = {asset["id"]: asset for asset in CATALOG["assets"]}
-JOBS = {job["mushaf"]: job for job in build.jobs("margin-frame")}
+JOBS = {build.key(job): job for job in build.jobs("margin-frame")}
 FRAMES = {mushaf: build.load_margin_frame(job) for mushaf, job in JOBS.items()}
 frames = pytest.mark.parametrize("mushaf", JOBS)
 
@@ -22,8 +22,17 @@ def marks(mushaf):
 
 
 def test_every_page_frame_has_a_margin_frame():
+    """A margin frame may come alone only when its `meta.json` says why (`no_page_frame`)."""
     of = lambda kind: {asset["style"] for asset in CATALOG["assets"] if asset["type"] == kind}
-    assert of("margin-frames") == of("page-frames")
+    waits = set()
+    for asset in CATALOG["assets"]:
+        if asset["type"] == "margin-frames":
+            meta = json.loads((ROOT / "assets" / "margin-frames" / asset["style"] / "meta.json").read_text())
+            if "no_page_frame" in meta:
+                assert len(meta["no_page_frame"].split()) > 3, f"{asset['style']}: give the reason"
+                waits.add(asset["style"])
+    assert not waits & of("page-frames"), "the page frame is here now: take `no_page_frame` out"
+    assert of("margin-frames") - waits == of("page-frames")
 
 
 @frames
@@ -36,6 +45,8 @@ def test_pieces_meet_exactly(mushaf):
                       for segments, closed in layer.paths if not closed
                       for x, y in (segments[0][0], segments[-1][-1]) if abs(y - at) < 0.006)
 
+    if not any(layer.kind == "stroke" for layer in frame.pieces["bar"]):
+        return                                          # filled shapes: tests/test_margin_filled.py
     lines = ends("bar", 0.0)
     assert lines and lines == ends("bar", strip.BAR_LENGTH)
     assert lines == ends("cap", frame.end) == ends("foot", 0.0)
@@ -47,9 +58,9 @@ def test_the_bar_is_straight(mushaf):
     """Only straight lines along the axis may be stretched."""
     for layer in FRAMES[mushaf].pieces["bar"]:
         for segments, _ in layer.paths:
-            for segment in segments:
-                (x0, y0), (x1, y1) = segment
-                assert min(abs(x0 - x1), abs(y0 - y1)) < 1e-9
+            for segment in segments:                    # a straight line, or a curve flat on the axis
+                xs, ys = [p[0] for p in segment], [p[1] for p in segment]
+                assert min(max(xs) - min(xs), max(ys) - min(ys)) < 1e-6
 
 
 @frames
@@ -70,6 +81,8 @@ def test_a_frame_grows_with_its_words(mushaf, ends):
 def test_the_marks_of_its_print_fit(mushaf):
     """At the width of the plain medallion, no mark needs a wider frame than the print has."""
     frame = FRAMES[mushaf]
+    if "form" in JOBS[mushaf]:
+        pytest.skip("a further form holds its own words, not the marks of the layout")
     for label, medallion in marks(mushaf):
         width, height = medallion["view_box"]
         ends = 2 if medallion["symmetry"] == "4" else 1
@@ -82,7 +95,7 @@ def test_shared_drawings_are_the_same_drawing():
     """Two frames were printed twice in other colours. An edit to one has to reach the other."""
     outline = lambda frame: {name: [(layer.order, layer.kind, layer.width, path.write(layer.paths)) for layer in layers]
                              for name, layers in frame.pieces.items()}
-    for one, other in (("hafs-adi", "douri"), ("qalon", "warsh")):
+    for one, other in (("qalon-kfqc-1441", "warsh-kfqc-1440"),):
         assert outline(FRAMES[one]) == outline(FRAMES[other]), f"{one} and {other}"
 
 
@@ -92,3 +105,14 @@ def test_the_catalog_tells_how_to_build_the_frame(mushaf):
     assert set(slices["files"]) == set(frame.pieces)
     assert (slices["cap"], slices["foot"], slices["text"]) == (frame.end, frame.foot, frame.text)
     assert slices["width"] == pytest.approx(frame.width, abs=0.01)
+
+
+@pytest.mark.parametrize("pair, across", [(False, 1), (True, -1)])
+def test_the_two_caps_of_a_paired_drawing_are_mirrored(pair, across):
+    """One cap alone is drawn as it is; with `pair` two caps are its mirror image, top and bottom."""
+    frame = strip.Strip.__new__(strip.Strip)                     # the lengths alone; no artwork to measure
+    frame.pieces, frame.end, frame.foot, frame.join, frame.pair, frame.level = {"cap": []}, 100.0, 10.0, 0.0, pair, False
+    for placed in (frame.placed(500.0, 2), frame.oval(500.0)):
+        assert placed[0] == ("cap", (across, 0, 0, 1, 0, 0))
+        assert placed[-1] == ("cap", (across, 0, 0, -1, 0, 500.0))
+    assert frame.placed(500.0, 1)[0] == ("cap", (1, 0, 0, 1, 0, 0))

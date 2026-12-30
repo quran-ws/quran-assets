@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfqc-1441" data-lineage="scan" data-mushaf="hafs-kfqc-1441" data-asset="surah-header" data-source-file="MushafMadinaHafsGreen1441HQ.pdf" data-source-page="53" data-source-box="451 358 1696 497" data-variant="color" data-slice="bar" viewBox="0 -69.57 10 139.15">
+<metadata>{"mushaf": "hafs-kfqc-1441", "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)", "file": "MushafMadinaHafsGreen1441HQ.pdf", "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5", "url": null, "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 53, "crop_box_px": [451, 358, 1696, 497], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets fe237dd"}</metadata>
+<g class="c2" data-part="c2" data-layer="3" fill="#ddedd2">
+<path d="M0 59.54l0-119.06 9.01.06.99 0 0 118.94-.99 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="12" fill="#231f20">
+<path d="M10 69.58l-10 0 0-3.45 10 0zM10-69.57l0 3.45-10 0 0-3.45zM10 58.57l0 2-1 0-9-.06 0-1.88 9-.06zM10-60.56l0 2-1 0-9-.06 0-1.88 9-.06z"/>
+</g>
+</svg>

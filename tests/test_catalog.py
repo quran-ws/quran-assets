@@ -41,6 +41,73 @@ def test_every_surah_that_has_a_running_head_is_there():
             assert numbers == {"digit": list(range(10))}
 
 
+# Names that are wrong in label sets as main publishes them. Each set is corrected in the release of its own
+# mushaf, not in that of another. An entry is one label with its wrong name: any other wrong name fails.
+KNOWN_HEAD_NAMES = {
+    # qalon-kfqc-1443: the index these heads were named from had the hamzas wrong
+    ("running-heads/qalon-kfqc-1443", 14, "سورة ابراهيم"), ("running-heads/qalon-kfqc-1443", 76, "سورة الانسان"),
+    ("running-heads/qalon-kfqc-1443", 82, "سورة الإنفطار"), ("running-heads/qalon-kfqc-1443", 84, "سورة الإنشقاق"),
+    # warsh-kfqc-1442: the same index
+    ("running-heads/warsh-kfqc-1442", 14, "سورة ابراهيم"), ("running-heads/warsh-kfqc-1442", 82, "سورة الإنفطار"),
+    ("running-heads/warsh-kfqc-1442", 84, "سورة الإنشقاق"),
+}
+
+
+def test_running_heads_spell_the_names_as_the_print_does():
+    """The hamzas that the index data once had wrong. Warsh reads surah 76 by naql and draws none."""
+    want = {14: "إبراهيم", 76: "الإنسان", 82: "الانفطار", 84: "الانشقاق"}
+    wrong = []
+    for label_set in CATALOG["label_sets"]:
+        if label_set["type"] != "running-heads":
+            continue
+        index = ROOT / label_set["index"]
+        for label in json.loads(index.read_text())["labels"]:
+            number = label.get("number")
+            if label["of"] != "surah" or number not in want:
+                continue
+            warsh = label_set["style"] == "warsh-kfqc-1442" and number == 76
+            text = "سورة " + ("الانسان" if warsh else want[number])
+            if label["text"] != text and (label_set["id"], number, label["text"]) not in KNOWN_HEAD_NAMES:
+                wrong.append((label_set["id"], number, label["text"]))
+            svg = (index.parent / label["file"]).read_text()
+            assert f'"{label["text"]}"' in svg, f"{label_set['id']}/{label['file']}: the metadata differs from the index"
+    assert not wrong
+
+
+def test_written_sets_are_complete_and_sane():
+    """The names, numbers and signs of the text block: nothing missing, no two names alike."""
+    for label_set in CATALOG["label_sets"]:
+        kind = label_set["type"]
+        if kind not in ("surah-names", "ayah-numbers", "basmalas", "text-signs"):
+            continue
+        labels = json.loads((ROOT / label_set["index"]).read_text())["labels"]
+        numbers = {of: [label.get("number") for label in labels if label["of"] == of] for of in label_set["kinds"]}
+        if kind == "surah-names":
+            assert numbers == {"surah": list(range(1, 115))}, label_set["id"]
+        if kind == "ayah-numbers":
+            assert numbers["digit"] == list(range(10)), label_set["id"]
+            assert numbers["number"] == list(range(1, len(numbers["number"]) + 1)) and len(numbers["number"]) >= 285, label_set["id"]
+        if kind == "basmalas":
+            # al-Fatihah's basmalah is its first ayah, and at-Tawbah has none. A print that sets the one on the
+            # opening page of al-Baqarah by itself (shorter, no long stroke after the ba) has that drawing too.
+            own = [2] if any(label["id"] == "basmala_opening_page" for label in labels) else []
+            assert sorted(n for label in labels for n in label["before_surahs"]) == own + [n for n in range(3, 115) if n != 9]
+        if kind == "text-signs":
+            assert {"hizb_star", "sajdah_sign"} <= set(numbers), label_set["id"]
+        drawn = {}
+        for label in labels:
+            width, height = label["view_box"]
+            # the 1405 writing stretches the stroke after the ba of its basmalah to about 204 points
+            limit = 210 if kind == "basmalas" else 170
+            assert 0.5 < width < limit and 0.4 < height < 30, f"{label_set['id']}/{label['id']}: {width} x {height}"
+            svg = (ROOT / label_set["index"]).parent / label["file"]
+            ink = svg.read_text().split('<g class="ink"')[1]
+            # a figure and the one-figure number are the same outline; nothing else may repeat
+            key = (label["of"], ink)
+            assert key not in drawn, f"{label_set['id']}: {label['id']} is drawn like {drawn.get(key)}"
+            drawn[key] = label["id"]
+
+
 def test_every_print_names_label_sets_that_exist():
     known = {label_set["id"] for label_set in CATALOG["label_sets"]}
     for layout in CATALOG["label_layouts"].values():
@@ -50,7 +117,7 @@ def test_every_print_names_label_sets_that_exist():
 
 def test_every_frame_names_the_labels_that_go_with_it():
     for asset in CATALOG["assets"]:
-        if asset["type"] in ("page-frames", "margin-frames"):
+        if asset["type"] in ("page-frames", "margin-frames") and "form" not in asset:    # a further form holds its own words
             assert asset["label_layout"] in CATALOG["label_layouts"], asset["id"]
         else:
             assert "label_layout" not in asset, asset["id"]

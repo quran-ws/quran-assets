@@ -1548,7 +1548,7 @@
         }
       }
     },
-    "ayah-markers/mushaf-douri": {
+    "ayah-markers/douri-kfqc-1443": {
       "sizes": {
         "360": {
           "ink_iou": 0.3409090909090909,
@@ -1597,56 +1597,7 @@
         "isolated_ends": 13
       }
     },
-    "ayah-markers/mushaf-hafs-adi": {
-      "sizes": {
-        "360": {
-          "ink_iou": 0.34676142787917946,
-          "palette_distance": 0.010342946188216136,
-          "palette_area_delta": {
-            "c1": 0.013296564697834468,
-            "c2": 0.02761923085145044,
-            "c3": 0.002387111025602656,
-            "c4": 0.001524900774564085,
-            "c5": 0.0019168145250361614,
-            "c6": 0.00030640529582362454,
-            "line": 0.020457897774642478
-          }
-        },
-        "1000": {
-          "ink_iou": 0.3501860408914963,
-          "palette_distance": 0.011158792340024485,
-          "palette_area_delta": {
-            "c1": 0.014774643091463258,
-            "c2": 0.03093714847819607,
-            "c3": 0.002723126085997632,
-            "c4": 0.0015622678629596718,
-            "c5": 0.0020679517311828835,
-            "c6": 0.00031651380803022306,
-            "line": 0.022832364874903227
-          },
-          "interior_line_pixels": 41216,
-          "uncovered_line_fraction": 0.00048524844720496894
-        },
-        "4000": {
-          "ink_iou": 0.0,
-          "palette_distance": 0.0,
-          "palette_area_delta": {
-            "c1": 0.0,
-            "c2": 0.0,
-            "c3": 0.0,
-            "c4": 0.0,
-            "c5": 0.0,
-            "c6": 0.0,
-            "line": 0.0
-          }
-        }
-      },
-      "continuity": {
-        "open_ends": 50,
-        "isolated_ends": 11
-      }
-    },
-    "ayah-markers/mushaf-hafs-madinah-kabir": {
+    "ayah-markers/hafs-kfqc-1440-large": {
       "sizes": {
         "360": {
           "ink_iou": 0.39881555611857106,
@@ -1692,7 +1643,7 @@
         "isolated_ends": 15
       }
     },
-    "ayah-markers/mushaf-hafs-madinah-mumtaza": {
+    "ayah-markers/hafs-kfqc-1443-premium": {
       "sizes": {
         "360": {
           "ink_iou": 0.355920890856079,
@@ -1735,7 +1686,7 @@
         "isolated_ends": 16
       }
     },
-    "ayah-markers/mushaf-hafs-madinah-mumtaza-1414": {
+    "ayah-markers/hafs-kfqc-1414": {
       "sizes": {
         "360": {
           "ink_iou": 0.9458114199849738,
@@ -1772,7 +1723,7 @@
         "isolated_ends": 0
       }
     },
-    "ayah-markers/mushaf-qalon": {
+    "ayah-markers/qalon-kfqc-1441": {
       "sizes": {
         "360": {
           "ink_iou": 0.8089420862125699,
@@ -1812,7 +1763,7 @@
         "isolated_ends": 4
       }
     },
-    "ayah-markers/mushaf-shubah": {
+    "ayah-markers/shubah-kfqc-1442": {
       "sizes": {
         "360": {
           "ink_iou": 0.3005988450844799,
@@ -1861,7 +1812,7 @@
         "isolated_ends": 10
       }
     },
-    "ayah-markers/mushaf-sousi": {
+    "ayah-markers/sousi-kfqc-1437": {
       "sizes": {
         "360": {
           "ink_iou": 0.28261284291655536,
@@ -1904,7 +1855,7 @@
         "isolated_ends": 13
       }
     },
-    "ayah-markers/mushaf-warsh": {
+    "ayah-markers/warsh-kfqc-1440": {
       "sizes": {
         "360": {
           "ink_iou": 0.7825495803835154,
@@ -1950,7 +1901,7 @@
         "isolated_ends": 6
       }
     },
-    "margin-frames/mushaf-douri": {
+    "margin-frames/douri-kfqc-1443": {
       "sizes": {
         "360": {
           "ink_iou": 0.8696319821313278,
@@ -2002,59 +1953,7 @@
         "isolated_ends": 48
       }
     },
-    "margin-frames/mushaf-hafs-adi": {
-      "sizes": {
-        "360": {
-          "ink_iou": 0.8628922358104879,
-          "palette_distance": 0.009036473639108608,
-          "palette_area_delta": {
-            "c1": 0.033121043398672834,
-            "c2": 0.012561017466249713,
-            "c3": 0.009691289756692839,
-            "c4": 0.0038898634734192694,
-            "c5": 0.02397795744031729,
-            "c6": 0.009185988864312405,
-            "s1": 3.336892685531362e-05,
-            "line": 0.0
-          }
-        },
-        "1000": {
-          "ink_iou": 0.8657896628567321,
-          "palette_distance": 0.011410310618388889,
-          "palette_area_delta": {
-            "c1": 0.04376556877940774,
-            "c2": 0.012581674311019725,
-            "c3": 0.019490629077537458,
-            "c4": 0.004899223043770509,
-            "c5": 0.03499453857103317,
-            "c6": 0.018519433790676526,
-            "s1": 0.00011738365426436186,
-            "line": 0.0
-          },
-          "interior_line_pixels": 221829,
-          "uncovered_line_fraction": 0.11597221283060376
-        },
-        "4000": {
-          "ink_iou": 0.0,
-          "palette_distance": 0.0,
-          "palette_area_delta": {
-            "c1": 0.0,
-            "c2": 0.0,
-            "c3": 0.0,
-            "c4": 0.0,
-            "c5": 0.0,
-            "c6": 0.0,
-            "s1": 0.0,
-            "line": 0.0
-          }
-        }
-      },
-      "continuity": {
-        "open_ends": 56,
-        "isolated_ends": 48
-      }
-    },
-    "margin-frames/mushaf-hafs-madinah-kabir": {
+    "margin-frames/hafs-kfqc-1440-large": {
       "sizes": {
         "360": {
           "ink_iou": 0.8562084875526036,
@@ -2100,7 +1999,7 @@
         "isolated_ends": 38
       }
     },
-    "margin-frames/mushaf-hafs-madinah-mumtaza": {
+    "margin-frames/hafs-kfqc-1443-premium": {
       "sizes": {
         "360": {
           "ink_iou": 0.927750518655119,
@@ -2155,7 +2054,7 @@
         "isolated_ends": 50
       }
     },
-    "margin-frames/mushaf-hafs-madinah-mumtaza-1414": {
+    "margin-frames/hafs-kfqc-1414": {
       "sizes": {
         "360": {
           "ink_iou": 0.8882015420476959,
@@ -2198,7 +2097,7 @@
         "isolated_ends": 72
       }
     },
-    "margin-frames/mushaf-qalon": {
+    "margin-frames/qalon-kfqc-1441": {
       "sizes": {
         "360": {
           "ink_iou": 0.9123849353867941,
@@ -2244,7 +2143,7 @@
         "isolated_ends": 72
       }
     },
-    "margin-frames/mushaf-shubah": {
+    "margin-frames/shubah-kfqc-1442": {
       "sizes": {
         "360": {
           "ink_iou": 0.8837314193826725,
@@ -2296,7 +2195,7 @@
         "isolated_ends": 36
       }
     },
-    "margin-frames/mushaf-sousi": {
+    "margin-frames/sousi-kfqc-1437": {
       "sizes": {
         "360": {
           "ink_iou": 0.8804071246819338,
@@ -2345,7 +2244,7 @@
         "isolated_ends": 52
       }
     },
-    "margin-frames/mushaf-warsh": {
+    "margin-frames/warsh-kfqc-1440": {
       "sizes": {
         "360": {
           "ink_iou": 0.8123374549436511,
@@ -2391,7 +2290,7 @@
         "isolated_ends": 72
       }
     },
-    "page-frames/mushaf-douri": {
+    "page-frames/douri-kfqc-1443": {
       "sizes": {
         "360": {
           "ink_iou": 0.7603987472983106,
@@ -2443,59 +2342,7 @@
         "isolated_ends": 1524
       }
     },
-    "page-frames/mushaf-hafs-adi": {
-      "sizes": {
-        "360": {
-          "ink_iou": 0.7649005141962888,
-          "palette_distance": 0.03133376252811623,
-          "palette_area_delta": {
-            "c1": 0.09766247804350764,
-            "c2": 0.015619510876908521,
-            "c3": 0.059883799486555894,
-            "c4": 0.01694365626266721,
-            "c5": 0.15119578435346576,
-            "c6": 0.12344277800297257,
-            "s1": 0.011349817592217266,
-            "line": 0.0
-          }
-        },
-        "1000": {
-          "ink_iou": 0.8826253016550649,
-          "palette_distance": 0.008023949526967108,
-          "palette_area_delta": {
-            "c1": 0.00757056936919831,
-            "c2": 0.020009628489479854,
-            "c3": 0.012683161670475118,
-            "c4": 0.0019460397751544303,
-            "c5": 0.0006170370018782345,
-            "c6": 0.00042039883644451326,
-            "s1": 0.00273937306328359,
-            "line": 0.0
-          },
-          "interior_line_pixels": 31922,
-          "uncovered_line_fraction": 0.0
-        },
-        "4000": {
-          "ink_iou": 0.9069014597906649,
-          "palette_distance": 0.0167894643854782,
-          "palette_area_delta": {
-            "c1": 0.04891721009100666,
-            "c2": 0.023448422040028505,
-            "c3": 0.01839525213987428,
-            "c4": 0.004354159338330124,
-            "c5": 0.047318505289931534,
-            "c6": 0.0355661083601663,
-            "s1": 0.0003247016803311978,
-            "line": 0.0
-          }
-        }
-      },
-      "continuity": {
-        "open_ends": 1652,
-        "isolated_ends": 1524
-      }
-    },
-    "page-frames/mushaf-hafs-madinah-kabir": {
+    "page-frames/hafs-kfqc-1440-large": {
       "sizes": {
         "360": {
           "ink_iou": 0.8554314571123153,
@@ -2544,7 +2391,7 @@
         "isolated_ends": 1740
       }
     },
-    "page-frames/mushaf-hafs-madinah-mumtaza": {
+    "page-frames/hafs-kfqc-1443-premium": {
       "sizes": {
         "360": {
           "ink_iou": 0.7780043617412977,
@@ -2605,7 +2452,7 @@
         "isolated_ends": 1892
       }
     },
-    "page-frames/mushaf-hafs-madinah-mumtaza-1414": {
+    "page-frames/hafs-kfqc-1414": {
       "sizes": {
         "360": {
           "ink_iou": 0.820463526647442,
@@ -2654,7 +2501,7 @@
         "isolated_ends": 6408
       }
     },
-    "page-frames/mushaf-qalon": {
+    "page-frames/qalon-kfqc-1441": {
       "sizes": {
         "360": {
           "ink_iou": 0.7994593603958582,
@@ -2703,7 +2550,7 @@
         "isolated_ends": 2864
       }
     },
-    "page-frames/mushaf-shubah": {
+    "page-frames/shubah-kfqc-1442": {
       "sizes": {
         "360": {
           "ink_iou": 0.7231778609580687,
@@ -2755,7 +2602,7 @@
         "isolated_ends": 1508
       }
     },
-    "page-frames/mushaf-sousi": {
+    "page-frames/sousi-kfqc-1437": {
       "sizes": {
         "360": {
           "ink_iou": 0.5233652786023238,
@@ -2807,7 +2654,7 @@
         "isolated_ends": 1524
       }
     },
-    "page-frames/mushaf-warsh": {
+    "page-frames/warsh-kfqc-1440": {
       "sizes": {
         "360": {
           "ink_iou": 0.737705777498165,
@@ -2856,7 +2703,7 @@
         "isolated_ends": 2864
       }
     },
-    "surah-headers/mushaf-douri": {
+    "surah-headers/douri-kfqc-1443": {
       "sizes": {
         "360": {
           "ink_iou": 0.7754172989377845,
@@ -2908,56 +2755,7 @@
         "isolated_ends": 14
       }
     },
-    "surah-headers/mushaf-hafs-adi": {
-      "sizes": {
-        "360": {
-          "ink_iou": 0.8133978763272954,
-          "palette_distance": 0.03344571134752902,
-          "palette_area_delta": {
-            "c1": 0.104014598540146,
-            "c2": 0.12540551500405514,
-            "c3": 0.00223033252230332,
-            "c4": 0.005677210056772096,
-            "c5": 0.013686131386861311,
-            "c6": 0.18227899432278996,
-            "line": 0.19343065693430656
-          }
-        },
-        "1000": {
-          "ink_iou": 0.8356954849159749,
-          "palette_distance": 0.018740177406312696,
-          "palette_area_delta": {
-            "c1": 0.0025930774999682327,
-            "c2": 0.03603615055102896,
-            "c3": 0.029540745636892886,
-            "c4": 0.004385351654358022,
-            "c5": 0.012673030722883921,
-            "c6": 0.010359598835657374,
-            "line": 0.03132030862706717
-          },
-          "interior_line_pixels": 8831,
-          "uncovered_line_fraction": 0.0020382742611255804
-        },
-        "4000": {
-          "ink_iou": 0.8358201172241652,
-          "palette_distance": 0.019615289551046036,
-          "palette_area_delta": {
-            "c1": 0.02482314410480349,
-            "c2": 0.010447598253275125,
-            "c3": 0.014934497816593888,
-            "c4": 0.008255458515283844,
-            "c5": 0.04225327510917029,
-            "c6": 0.026237991266375535,
-            "line": 0.007200873362445431
-          }
-        }
-      },
-      "continuity": {
-        "open_ends": 308,
-        "isolated_ends": 31
-      }
-    },
-    "surah-headers/mushaf-hafs-madinah-kabir": {
+    "surah-headers/hafs-kfqc-1440-large": {
       "sizes": {
         "360": {
           "ink_iou": 0.8392814656197953,
@@ -3003,7 +2801,7 @@
         "isolated_ends": 39
       }
     },
-    "surah-headers/mushaf-hafs-madinah-mumtaza": {
+    "surah-headers/hafs-kfqc-1443-premium": {
       "sizes": {
         "360": {
           "ink_iou": 0.7237569060773481,
@@ -3064,7 +2862,7 @@
         "isolated_ends": 20
       }
     },
-    "surah-headers/mushaf-hafs-madinah-mumtaza-1414": {
+    "surah-headers/hafs-kfqc-1414": {
       "sizes": {
         "360": {
           "ink_iou": 0.8747022884953919,
@@ -3110,7 +2908,7 @@
         "isolated_ends": 484
       }
     },
-    "surah-headers/mushaf-qalon": {
+    "surah-headers/qalon-kfqc-1441": {
       "sizes": {
         "360": {
           "ink_iou": 0.7900749063670413,
@@ -3159,7 +2957,7 @@
         "isolated_ends": 23
       }
     },
-    "surah-headers/mushaf-shubah": {
+    "surah-headers/shubah-kfqc-1442": {
       "sizes": {
         "360": {
           "ink_iou": 0.8189366351056082,
@@ -3211,7 +3009,7 @@
         "isolated_ends": 27
       }
     },
-    "surah-headers/mushaf-sousi": {
+    "surah-headers/sousi-kfqc-1437": {
       "sizes": {
         "360": {
           "ink_iou": 0.8380160550458715,
@@ -3254,7 +3052,7 @@
         "isolated_ends": 32
       }
     },
-    "surah-headers/mushaf-warsh": {
+    "surah-headers/warsh-kfqc-1440": {
       "sizes": {
         "360": {
           "ink_iou": 0.617704280155642,

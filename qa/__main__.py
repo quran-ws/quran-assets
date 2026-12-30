@@ -1,7 +1,8 @@
 """One CLI for the whole repo.
 
-    python -m qa build [--lineage font] [--type margin-frames] [--style mushaf-qalon] [--to detect]
+    python -m qa build [--lineage font] [--type margin-frames] [--style qalon-kfqc-1441] [--to detect]
     python -m qa catalog          rebuild catalog.json from the meta.json files
+    python -m qa variants         make grey.svg from color.svg, list what else is missing
     python -m qa optimize         run SVGO over assets/ and refresh path counts
     python -m qa validate         catalog + SVG contract + license checks
     python -m qa quality [...]    raster review sheets and the regression gate
@@ -11,7 +12,7 @@
     python -m qa labels DIR       compare the page labels with the publisher's page files
 
 `--type` takes the directory name (surah-headers, page-frames, margin-frames, ayah-markers);
-`--style` is the `<lineage>-<name>` style id (`mushaf-qalon`, `font-003-regular`). With no
+`--style` is the `<lineage>-<name>` style id (`qalon-kfqc-1441`, `font-003-regular`). With no
 `--lineage`, `build` runs both: the scan pipeline over the mushaf PDFs and the font
 one over what is committed in qa/font/. `--to` applies to the scan stages only. Whatever is
 drawn (both kinds of frame, and all of the 1414 mushaf) is built from its own slices and needs
@@ -30,12 +31,13 @@ def main(argv=None):
     build = sub.add_parser("build", help="run the scan pipeline for the selected jobs")
     build.add_argument("--type", choices=sorted(TYPE_DIR.values()))
     build.add_argument("--lineage", choices=["scan", "font"], help="build one lineage only")
-    build.add_argument("--style", help="style id, e.g. mushaf-qalon")
+    build.add_argument("--style", help="style id, e.g. qalon-kfqc-1441")
     build.add_argument("--to", default="vectorize", choices=["render", "detect", "clean", "vectorize"], help="stop after this stage")
     build.add_argument("--force", action="store_true", help="ignore cached page renders")
     build.add_argument("--no-catalog", action="store_true", help="skip the catalog rebuild afterwards")
 
     sub.add_parser("catalog", help="rebuild catalog.json")
+    sub.add_parser("variants", help="make the grey variants and list the missing ones")
     sub.add_parser("optimize", help="optimize the SVGs in place")
     sub.add_parser("preview", help="write demo/review.html")
     sub.add_parser("demo", help="write demo/index.html")
@@ -74,6 +76,8 @@ def main(argv=None):
             done = run_scan(**wanted, to=args.to, force=args.force)
             if args.to == "vectorize":
                 done += run_drawn(**wanted)
+                from qa.sheet import build as run_sheets
+                done += run_sheets(**wanted)
             if not done:
                 raise SystemExit("no job matches that --type/--style selection")
         if lineage == "font" and args.type not in (None, "ayah-markers"):
@@ -82,6 +86,9 @@ def main(argv=None):
         if lineage in (None, "font") and args.type in (None, "ayah-markers"):
             from qa.font.build import build as run_font
             print(f"font: {run_font(style=args.style)} markers")
+        if args.to == "vectorize":
+            from qa.common.variants import make
+            make()
         if not args.no_catalog and args.to == "vectorize":
             print(f"catalog: {write_catalog()} assets -> catalog.json")
         return 0
@@ -89,6 +96,9 @@ def main(argv=None):
         from qa.common.catalog import write_catalog
         print(f"catalog: {write_catalog()} assets -> catalog.json")
         return 0
+    if args.command == "variants":
+        from qa.common.variants import main as variants
+        return variants()
     if args.command == "optimize":
         from qa.common.optimize import main as optimize
         optimize()

@@ -1,0 +1,178 @@
+{
+  "mushaf": "hafs-kfqc-1443-premium",
+  "asset": "page-frame",
+  "page": 301,
+  "source": "hafs-kfqc-1443-premium.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+  "generated": "2026-12-25 04:28",
+  "provenance": {
+    "mushaf": "hafs-kfqc-1443-premium",
+    "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+    "file": "hafs-kfqc-1443-premium.pdf",
+    "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
+    "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
+    "url_mirror": null,
+    "archive_item": "20240718_20240718_0417",
+    "archive_url": "https://archive.org/details/20240718_20240718_0417",
+    "pdf_page": 301,
+    "crop_box_px": [
+      237,
+      216,
+      1726,
+      2394
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 078b087"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    1.7
+  ],
+  "viewBox": "0 0 70.253 100",
+  "slot": "8.4387 8.4387 53.3755 83.1225",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 8.4387,
+      "y": 8.4387,
+      "w": 53.3755,
+      "h": 83.1225
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#d8e7de",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#ffe75f",
+      "paths": 2
+    },
+    {
+      "class": "c4",
+      "hex": "#76b695",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#dc8121",
+      "paths": 1
+    },
+    {
+      "class": "c6",
+      "hex": "#d6675a",
+      "paths": 1
+    },
+    {
+      "class": "c7",
+      "hex": "#467e62",
+      "paths": 1
+    },
+    {
+      "class": "c8",
+      "hex": "#323235",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#589b79",
+      "paths": 300,
+      "shade": true
+    },
+    {
+      "class": "s2",
+      "hex": "#d35543",
+      "paths": 136,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#323235",
+      "paths": 1,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfqc-1441",
+  "slices": {
+    "files": {
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
+    },
+    "scale": 0.045931,
+    "outset": 61.8,
+    "inset": 121.92,
+    "solid": {
+      "line": [
+        10
+      ],
+      "mono": [
+        2,
+        3,
+        4,
+        10
+      ]
+    },
+    "axis": 271.2,
+    "repeat": 215.88,
+    "cut": 25.0,
+    "printed": {
+      "top": 4,
+      "side": 7,
+      "bottom": 4
+    }
+  },
+  "grey": {
+    "#323235": "#323232",
+    "#467e62": "#737373",
+    "#53a87d": "#9e9e9e",
+    "#54a67c": "#9c9c9c",
+    "#54a77c": "#9d9d9d",
+    "#55a67c": "#9c9c9c",
+    "#56a57b": "#9b9b9b",
+    "#57a47b": "#9a9a9a",
+    "#589b79": "#909090",
+    "#5aa079": "#969696",
+    "#5b9b7b": "#909090",
+    "#5b9c7b": "#929292",
+    "#5b9f79": "#959595",
+    "#5c9a7a": "#8f8f8f",
+    "#5c9b7b": "#919191",
+    "#5c9e78": "#949494",
+    "#5d9a7a": "#909090",
+    "#5f9779": "#8d8d8d",
+    "#5f9879": "#8e8e8e",
+    "#5f9979": "#8f8f8f",
+    "#76b695": "#b3b3b3",
+    "#c55149": "#767676",
+    "#c75249": "#787878",
+    "#c95248": "#787878",
+    "#cb5247": "#797979",
+    "#cc5247": "#7a7a7a",
+    "#cd5247": "#7a7a7a",
+    "#d15444": "#7c7c7c",
+    "#d35543": "#7e7e7e",
+    "#d6675a": "#888888",
+    "#d8e7de": "#d1d1d1",
+    "#dc8121": "#9d9d9d",
+    "#ffe75f": "#e8e8e8",
+    "#ffffff": "#ffffff"
+  }
+}

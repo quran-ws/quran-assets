@@ -15,8 +15,8 @@
   },
   "jobs": [
     {
-      "mushaf": "hafs-madinah-mumtaza-1414",
-      "label_layout": "hafs-1441",
+      "mushaf": "hafs-kfqc-1414",
+      "label_layout": "hafs-kfqc-1441",
       "drawing": {
         "pieces": [
           "cap",
@@ -37,11 +37,16 @@
         }
       },
       "solid": {
-        "line": [4],
-        "mono": [1, 4]
+        "line": [
+          4
+        ],
+        "mono": [
+          1,
+          4
+        ]
       },
       "provenance": {
-        "mushaf": "hafs-madinah-mumtaza-1414",
+        "mushaf": "hafs-kfqc-1414",
         "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
         "file": "page-106-all.pdf",
         "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -50,14 +55,19 @@
         "archive_item": null,
         "archive_url": null,
         "pdf_page": 1,
-        "crop_box_px": [39, 2889, 365, 3717],
+        "crop_box_px": [
+          39,
+          2889,
+          365,
+          3717
+        ],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
     },
     {
-      "mushaf": "hafs-madinah-mumtaza",
-      "label_layout": "hafs-1441",
+      "mushaf": "hafs-kfqc-1443-premium",
+      "label_layout": "hafs-kfqc-1441",
       "drawing": {
         "pieces": [
           "cap",
@@ -78,27 +88,37 @@
         }
       },
       "solid": {
-        "line": [8],
-        "mono": [3, 8]
+        "line": [
+          8
+        ],
+        "mono": [
+          3,
+          8
+        ]
       },
       "provenance": {
-        "mushaf": "hafs-madinah-mumtaza",
+        "mushaf": "hafs-kfqc-1443-premium",
         "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
-        "file": "hafs-madinah-mumtaza.pdf",
+        "file": "hafs-kfqc-1443-premium.pdf",
         "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
         "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
         "url_mirror": null,
         "archive_item": "20240718_20240718_0417",
         "archive_url": "https://archive.org/details/20240718_20240718_0417",
         "pdf_page": 6,
-        "crop_box_px": [1593, 619, 1726, 911],
+        "crop_box_px": [
+          1593,
+          619,
+          1726,
+          911
+        ],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
     },
     {
-      "mushaf": "hafs-madinah-kabir",
-      "label_layout": "hafs-1441",
+      "mushaf": "hafs-kfqc-1440-large",
+      "label_layout": "hafs-kfqc-1441",
       "drawing": {
         "pieces": [
           "cap",
@@ -120,10 +140,12 @@
       },
       "solid": {
         "line": [],
-        "mono": [3]
+        "mono": [
+          3
+        ]
       },
       "provenance": {
-        "mushaf": "hafs-madinah-kabir",
+        "mushaf": "hafs-kfqc-1440-large",
         "riwayah": "Hafs 'an 'Asim (Madinah, large)",
         "file": "juzuamma-2.pdf",
         "sha256": "5d14f40fe3b52ad31d46b5b4c5df039c2c7a7b4d37deaf907c66461521dce30a",
@@ -132,55 +154,19 @@
         "archive_item": null,
         "archive_url": null,
         "pdf_page": 10,
-        "crop_box_px": [2412, 652, 2623, 1092],
-        "occurrence": 0,
-        "occurrences_on_page": 1
-      }
-    },
-    {
-      "mushaf": "hafs-adi",
-      "label_layout": "hafs-1441",
-      "drawing": {
-        "pieces": [
-          "cap",
-          "bar",
-          "foot"
+        "crop_box_px": [
+          2412,
+          652,
+          2623,
+          1092
         ],
-        "cap": 196.21,
-        "foot": 17.95,
-        "text": {
-          "half": 51.0,
-          "top": 177.5,
-          "bottom": 23.7
-        },
-        "points": 0.25,
-        "printed": {
-          "ends": 1,
-          "length": 284.0
-        }
-      },
-      "solid": {
-        "line": [8],
-        "mono": [4, 5, 8]
-      },
-      "provenance": {
-        "mushaf": "hafs-adi",
-        "riwayah": "Hafs 'an 'Asim (al-'Adi)",
-        "file": "hafs-adi.pdf",
-        "sha256": "1cd2a1544860791a0b795e904680f4ad51bee0f692c35c1f764dc833bd1fe5f8",
-        "url": "https://dn720703.ca.archive.org/0/items/quran-pdf-download-hafs/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A.pdf",
-        "url_mirror": null,
-        "archive_item": "quran-pdf-download-hafs",
-        "archive_url": "https://archive.org/details/quran-pdf-download-hafs",
-        "pdf_page": 8,
-        "crop_box_px": [1207, 342, 1344, 625],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
     },
     {
-      "mushaf": "shubah",
-      "label_layout": "shubah-1443",
+      "mushaf": "shubah-kfqc-1442",
+      "label_layout": "shubah-kfqc-1443",
       "drawing": {
         "pieces": [
           "cap",
@@ -201,11 +187,17 @@
         }
       },
       "solid": {
-        "line": [8],
-        "mono": [4, 5, 8]
+        "line": [
+          8
+        ],
+        "mono": [
+          4,
+          5,
+          8
+        ]
       },
       "provenance": {
-        "mushaf": "shubah",
+        "mushaf": "shubah-kfqc-1442",
         "riwayah": "Shu'bah 'an 'Asim",
         "file": "shubah.pdf",
         "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
@@ -214,14 +206,19 @@
         "archive_item": "20240908_20240908_1247",
         "archive_url": "https://archive.org/details/20240908_20240908_1247",
         "pdf_page": 8,
-        "crop_box_px": [1292, 467, 1429, 747],
+        "crop_box_px": [
+          1292,
+          467,
+          1429,
+          747
+        ],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
     },
     {
-      "mushaf": "warsh",
-      "label_layout": "warsh-1442",
+      "mushaf": "warsh-kfqc-1440",
+      "label_layout": "warsh-kfqc-1442",
       "drawing": {
         "pieces": [
           "cap",
@@ -243,16 +240,18 @@
       },
       "solid": {
         "line": [],
-        "mono": [3]
+        "mono": [
+          3
+        ]
       },
       "more_sources": [
         {
           "use": "drawing",
-          "of": "qalon"
+          "of": "qalon-kfqc-1441"
         }
       ],
       "provenance": {
-        "mushaf": "warsh",
+        "mushaf": "warsh-kfqc-1440",
         "riwayah": "Warsh 'an Nafi'",
         "file": "warsh.pdf",
         "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
@@ -261,14 +260,19 @@
         "archive_item": null,
         "archive_url": null,
         "pdf_page": 14,
-        "crop_box_px": [1335, 1419, 1443, 1839],
+        "crop_box_px": [
+          1335,
+          1419,
+          1443,
+          1839
+        ],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
     },
     {
-      "mushaf": "qalon",
-      "label_layout": "qalun-1443",
+      "mushaf": "qalon-kfqc-1441",
+      "label_layout": "qalon-kfqc-1443",
       "drawing": {
         "pieces": [
           "cap",
@@ -290,10 +294,12 @@
       },
       "solid": {
         "line": [],
-        "mono": [3]
+        "mono": [
+          3
+        ]
       },
       "provenance": {
-        "mushaf": "qalon",
+        "mushaf": "qalon-kfqc-1441",
         "riwayah": "Qalun 'an Nafi'",
         "file": "qalon.pdf",
         "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
@@ -302,14 +308,19 @@
         "archive_item": "quran-qalon",
         "archive_url": "https://archive.org/details/quran-qalon",
         "pdf_page": 14,
-        "crop_box_px": [1335, 1419, 1443, 1839],
+        "crop_box_px": [
+          1335,
+          1419,
+          1443,
+          1839
+        ],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
     },
     {
-      "mushaf": "douri",
-      "label_layout": "duri-1443",
+      "mushaf": "douri-kfqc-1443",
+      "label_layout": "douri-kfqc-1443",
       "drawing": {
         "pieces": [
           "cap",
@@ -330,17 +341,39 @@
         }
       },
       "solid": {
-        "line": [8],
-        "mono": [4, 5, 8]
+        "line": [
+          8
+        ],
+        "mono": [
+          4,
+          5,
+          8
+        ]
       },
       "more_sources": [
         {
           "use": "drawing",
-          "of": "hafs-adi"
+          "mushaf": "hafs-adi",
+          "riwayah": "Hafs 'an 'Asim (al-'Adi)",
+          "file": "hafs-adi.pdf",
+          "sha256": "1cd2a1544860791a0b795e904680f4ad51bee0f692c35c1f764dc833bd1fe5f8",
+          "url": "https://dn720703.ca.archive.org/0/items/quran-pdf-download-hafs/%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A.pdf",
+          "url_mirror": null,
+          "archive_item": "quran-pdf-download-hafs",
+          "archive_url": "https://archive.org/details/quran-pdf-download-hafs",
+          "pdf_page": 8,
+          "crop_box_px": [
+            1207,
+            342,
+            1344,
+            625
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
         }
       ],
       "provenance": {
-        "mushaf": "douri",
+        "mushaf": "douri-kfqc-1443",
         "riwayah": "al-Duri 'an Abi 'Amr",
         "file": "douri.pdf",
         "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
@@ -349,14 +382,19 @@
         "archive_item": null,
         "archive_url": null,
         "pdf_page": 16,
-        "crop_box_px": [1293, 344, 1430, 628],
+        "crop_box_px": [
+          1293,
+          344,
+          1430,
+          628
+        ],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
     },
     {
-      "mushaf": "sousi",
-      "label_layout": "duri-1443",
+      "mushaf": "sousi-kfqc-1437",
+      "label_layout": "douri-kfqc-1443",
       "drawing": {
         "pieces": [
           "cap",
@@ -377,11 +415,16 @@
         }
       },
       "solid": {
-        "line": [6],
-        "mono": [4, 6]
+        "line": [
+          6
+        ],
+        "mono": [
+          4,
+          6
+        ]
       },
       "provenance": {
-        "mushaf": "sousi",
+        "mushaf": "sousi-kfqc-1437",
         "riwayah": "al-Susi 'an Abi 'Amr",
         "file": "sousi.pdf",
         "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
@@ -390,10 +433,79 @@
         "archive_item": null,
         "archive_url": null,
         "pdf_page": 16,
-        "crop_box_px": [1289, 347, 1428, 635],
+        "crop_box_px": [
+          1289,
+          347,
+          1428,
+          635
+        ],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
+    },
+    {
+      "mushaf": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfqc-1441",
+      "drawing": {
+        "pieces": [
+          "cap",
+          "bar",
+          "foot"
+        ],
+        "cap": 194.01,
+        "foot": 17.47,
+        "text": {
+          "half": 51.3,
+          "top": 177.6,
+          "bottom": 22.3
+        },
+        "points": 0.25,
+        "printed": {
+          "ends": 1,
+          "length": 282.16
+        }
+      },
+      "solid": {
+        "line": [
+          8
+        ],
+        "mono": [
+          4,
+          5,
+          8
+        ]
+      },
+      "more_sources": [
+        {
+          "use": "drawing",
+          "of": "shubah-kfqc-1442"
+        },
+        {
+          "use": "drawing",
+          "of": "sousi-kfqc-1437"
+        }
+      ],
+      "provenance": {
+        "mushaf": "hafs-kfqc-1441",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
+        "file": "MushafMadinaHafsGreen1441HQ.pdf",
+        "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          1615,
+          571,
+          1788,
+          927
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "pointed": true,
+      "one_outline": true
     }
   ]
 }

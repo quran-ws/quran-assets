@@ -1,0 +1,126 @@
+{
+  "mushaf": "warsh-kfqc-1440",
+  "asset": "surah-header",
+  "page": 607,
+  "source": "warsh.pdf",
+  "riwayah": "Warsh 'an Nafi'",
+  "generated": "2026-09-10 02:10",
+  "page_px": [
+    1531,
+    2189
+  ],
+  "boxes": [
+    [
+      341,
+      300,
+      1348,
+      416
+    ],
+    [
+      342,
+      735,
+      1349,
+      851
+    ],
+    [
+      342,
+      1270,
+      1349,
+      1386
+    ]
+  ],
+  "pick": 0,
+  "provenance": {
+    "mushaf": "warsh-kfqc-1440",
+    "riwayah": "Warsh 'an Nafi'",
+    "file": "warsh.pdf",
+    "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
+    "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/warsh39-1.pdf",
+    "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/warsh39-1/warsh39-1.pdf",
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 607,
+    "crop_box_px": [
+      341,
+      300,
+      1348,
+      416
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 3,
+    "pipeline": "quran-assets 3011d73",
+    "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
+    "extracted": "2026-09-10T02:10:07+0300"
+  },
+  "slot_px": [
+    211,
+    10,
+    796,
+    107
+  ],
+  "slot_fill": "#f5e4e9",
+  "symmetry": {
+    "folds": 4,
+    "deskew_deg": 0.0,
+    "axes_px": [
+      503.6666666666667,
+      58.333333333333336
+    ],
+    "residual": {
+      "lr": 2.97,
+      "ud": 10.89,
+      "both": 11.79
+    },
+    "baseline": 61.74
+  },
+  "stroke_widths_px": [
+    1.46,
+    2.67
+  ],
+  "viewBox": "0 0 863.429 100",
+  "slot": "180.8571 8.5714 501.4286 83.1429",
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 3
+    },
+    {
+      "class": "c2",
+      "hex": "#ecd6dd",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#a6dbf9",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#e9b1c2",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#b4b5b7",
+      "paths": 1
+    },
+    {
+      "class": "c6",
+      "hex": "#54bbf0",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#4c454a",
+      "paths": 9,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 2
+}

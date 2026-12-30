@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfqc-1441" data-lineage="scan" data-mushaf="hafs-kfqc-1441" data-asset="margin-frame" data-source-file="MushafMadinaHafsGreen1441HQ.pdf" data-source-page="8" data-source-box="1615 571 1788 927" data-variant="color" data-slice="foot" viewBox="-68.96 -1.3 137.92 18.77">
+<metadata>{"mushaf": "hafs-kfqc-1441", "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)", "file": "MushafMadinaHafsGreen1441HQ.pdf", "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5", "url": null, "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 8, "crop_box_px": [1615, 571, 1788, 927], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets fe237dd"}</metadata>
+<g class="c3" data-part="c3" data-layer="2" fill="#b7d9a4">
+<path d="M-67.66 16.17l0-16.22 8.36 0 0 8.45 118.6 0 0-8.45 8.36 0 0 16.22z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="3" fill="#dcecd1">
+<path d="M-53.86-.05l107.72 0 0 3.05-107.72 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="9" stroke="#231f20" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.45">
+<path d="M-53.86 0l0 3 107.72 0 0-3M-59.3 0l0 8.4 118.6 0 0-8.4"/>
+</g>
+<g class="line" data-part="line" data-layer="10" stroke="#231f20" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="2.6">
+<path d="M-67.66 0l0 16.17 135.32 0 0-16.17"/>
+</g>
+</svg>

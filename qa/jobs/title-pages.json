@@ -1,0 +1,229 @@
+{
+  "_doc": "Jobs of the leaves before al-Fatihah, one job for each print, its pages in reading order. Every part is one drawing in slices/. A written title is a part of its own; no Quran text and no running text is drawn, `places` names where such text stood.",
+  "asset": "title-page",
+  "defaults": {
+    "builder": "sheet"
+  },
+  "jobs": [
+    {
+      "mushaf": "hafs-kfqc-1441",
+      "sheet": {
+        "box": [
+          186,
+          160,
+          1484,
+          2416
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "panels": {
+            "mirror": [
+              927.5,
+              1367.62
+            ]
+          },
+          "corners": {
+            "mirror": [
+              927.5,
+              1367.62
+            ]
+          },
+          "axis": {
+            "mirror": null
+          },
+          "medallion": {
+            "mirror": null
+          },
+          "rosette": {
+            "mirror": null
+          },
+          "title-mushaf": {
+            "mirror": null
+          },
+          "title-complex": {
+            "mirror": null
+          },
+          "frame-gift": {
+            "mirror": null
+          },
+          "medallion-gift": {
+            "mirror": null
+          },
+          "title-quran": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "panels",
+            "corners",
+            "frame",
+            "axis",
+            "medallion"
+          ],
+          [
+            "panels",
+            "corners",
+            "frame",
+            "axis",
+            "rosette",
+            "title-mushaf",
+            "title-complex"
+          ],
+          [
+            "frame-gift",
+            "medallion-gift",
+            "title-quran"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              606,
+              1046,
+              643,
+              643
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              590,
+              292,
+              678,
+              144
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              584,
+              2294,
+              690,
+              172
+            ]
+          },
+          {
+            "page": 2,
+            "role": "text-area",
+            "box": [
+              540,
+              280,
+              776,
+              180
+            ]
+          },
+          {
+            "page": 2,
+            "role": "text-area",
+            "box": [
+              540,
+              2286,
+              776,
+              180
+            ]
+          },
+          {
+            "page": 3,
+            "role": "text-area",
+            "box": [
+              609,
+              1049,
+              637,
+              637
+            ]
+          },
+          {
+            "page": 3,
+            "role": "text-area",
+            "box": [
+              560,
+              230,
+              735,
+              250
+            ]
+          },
+          {
+            "page": 3,
+            "role": "text-area",
+            "box": [
+              560,
+              2290,
+              735,
+              220
+            ]
+          }
+        ]
+      },
+      "left_out": [
+        {
+          "page": 1,
+          "circle": [
+            927,
+            1367,
+            318
+          ]
+        },
+        {
+          "page": 1,
+          "box": [
+            590,
+            292,
+            678,
+            144
+          ]
+        },
+        {
+          "page": 1,
+          "box": [
+            584,
+            2294,
+            690,
+            172
+          ]
+        },
+        {
+          "page": 3,
+          "box": [
+            560,
+            230,
+            735,
+            250
+          ]
+        },
+        {
+          "page": 3,
+          "box": [
+            560,
+            2290,
+            735,
+            220
+          ]
+        }
+      ],
+      "provenance": {
+        "mushaf": "hafs-kfqc-1441",
+        "riwayah": "Hafs 'an 'Asim",
+        "file": "MushafMadinaHafsGreen1441HQ.pdf",
+        "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+        "pdf_page": 1,
+        "crop_box_px": [
+          186,
+          160,
+          1670,
+          2576
+        ],
+        "occurrence": 1,
+        "occurrences_on_page": 1,
+        "url": "https://archive.org/details/MushafMadinaHafsGreen1441"
+      },
+      "_note": "PDF pages 1-3. The verses of page 1, the royal lines and the gift inscription of page 3 are left out: they are text areas, not part of the ornament. Raster PDF, traced with the curve step of the mushaf tracing (setting A)."
+    }
+  ]
+}

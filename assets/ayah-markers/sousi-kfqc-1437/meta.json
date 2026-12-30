@@ -1,0 +1,128 @@
+{
+  "mushaf": "sousi-kfqc-1437",
+  "asset": "ayah-marker",
+  "page": 300,
+  "source": "sousi.pdf",
+  "riwayah": "al-Susi 'an Abi 'Amr",
+  "generated": "2026-09-10 02:05",
+  "page_px": [
+    1532,
+    2189
+  ],
+  "boxes": [
+    [
+      181,
+      1806,
+      254,
+      1895
+    ],
+    [
+      510,
+      1703,
+      583,
+      1792
+    ],
+    [
+      354,
+      1377,
+      427,
+      1466
+    ],
+    [
+      909,
+      629,
+      982,
+      719
+    ],
+    [
+      617,
+      950,
+      689,
+      1039
+    ]
+  ],
+  "pick": 0,
+  "provenance": {
+    "mushaf": "sousi-kfqc-1437",
+    "riwayah": "al-Susi 'an Abi 'Amr",
+    "file": "sousi.pdf",
+    "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
+    "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/sousi-1.pdf",
+    "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/sousi-1/sousi-1.pdf",
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 300,
+    "crop_box_px": [
+      181,
+      1806,
+      254,
+      1895
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 5,
+    "pipeline": "quran-assets 3011d73",
+    "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
+    "extracted": "2026-09-10T02:05:56+0300"
+  },
+  "slot_px": [
+    13,
+    31,
+    60,
+    64
+  ],
+  "slot_fill": "#d3d6dc",
+  "symmetry": {
+    "folds": 2,
+    "deskew_deg": -0.281,
+    "axes_px": [
+      36.5,
+      47.333333333333336
+    ],
+    "residual": {
+      "lr": 7.81,
+      "ud": 19.19,
+      "both": 18.98
+    },
+    "baseline": 64.0
+  },
+  "stroke_widths_px": [
+    1.4,
+    2.33
+  ],
+  "viewBox": "0 0 77.113 100",
+  "slot": "13.7324 32.7465 49.6479 34.8592",
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#fcd0bf",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#edc3b4",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#013e70",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#6b6a6b",
+      "paths": 4,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1
+}

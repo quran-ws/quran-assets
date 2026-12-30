@@ -130,7 +130,7 @@ def run_job(job, cfg, src, to="vectorize", force=False, log=print):
 
 def build(mushaf=None, asset=None, to="vectorize", force=False):
     cfg, src = load()
-    jobs = [j for j in cfg["jobs"] if "drawing" not in j
+    jobs = [j for j in cfg["jobs"] if "drawing" not in j and "kept" not in j
             and (not mushaf or j["mushaf"] == mushaf) and (not asset or j["asset"] == asset)]
     for j in jobs:
         print(f"[{j['mushaf']} / {j['asset']} p{j['page']}]")
