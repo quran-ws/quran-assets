@@ -2,41 +2,64 @@
 
 <img src=".github/banner.svg" alt="Quran Assets — Pages & Assets, Beta" width="820">
 
-**A library of Mushaf visual elements: surah headers, page frames, margin frames, ayah markers, and the labels around the text, sourced from printed Mushafs and Arabic fonts and provided as recolourable SVGs.**
+**The ornaments of printed Mushafs as recolourable SVGs: page frames, opening pages, surah headers, margin frames, ayah markers, and the labels around the text.**
 
 </div>
 
-Use it when designing a Quran application or website and you need ready-made Mushaf-style visual elements instead of recreating them yourself.
+Use it when you design a Quran application or website and need Mushaf ornaments that are ready to use.
 
-> مكتبة لعناصر المصحف البصرية، مثل عناوين السور، وأُطر الصفحات، وزخارف الهوامش، وعلامات الآيات، مستخرجة من مصاحف مطبوعة وخطوط عربية ومتاحة بصيغة SVG قابلة للتلوين.
+> زخارف المصاحف المطبوعة بصيغة SVG قابلة للتلوين: أُطر الصفحات، والصفحات الافتتاحية، وعناوين السور، وزخارف الهوامش، وعلامات الآيات، والكتابات المحيطة بالنص.
 >
-> استخدمها عندما تصمم تطبيقًا أو موقعًا قرآنيًا وتحتاج عناصر مصحفية جاهزة ومتناسقة بدل إعادة رسمها من الصفر.
+> استخدمها عندما تصمم تطبيقًا أو موقعًا قرآنيًا وتحتاج إلى زخارف مصحفية جاهزة.
 
-| | |
-|---|---|
-| **Assets** | 83 ornaments: 9 surah headers, 9 page frames, 9 margin frames, 56 ayah markers |
-| **Page labels** | 518 outlines: surah, juz and hizb names, page-number digits, margin marks |
-| **Page frames** | drawn at any page size, with whole repeats and one scale |
-| **Margin frames** | the ornament around a juz, hizb or sajdah mark, drawn to the size of its words |
-| **Provenance** | Scan or font recorded in every file |
-| **Licence** | 40 of 47 font markers OFL-1.1 · assets from mushafs by permission of the King Fahd Complex, for all use except printing inside Saudi Arabia |
+## Mushafs
 
-> [!NOTE]
-> Every asset carries its own licence and status in `catalog.json`. 40 of the 47 font markers are OFL-1.1 and confirmed. The 36 scan-derived ornaments and the 11 label sets come from mushafs of the King Fahd Glorious Qur'an Printing Complex, which permits all use except printing inside Saudi Arabia. [The full position](https://github.com/quran-ws/docs/blob/main/content/en/licensing.md).
+| Mushaf | Name | Page frame | Margin frame | Surah header | Ayah marker | Opening pages | Title and end pages |
+|---|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Hafs 'an 'Asim, 1441H | `hafs-kfqc-1441` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Hafs 'an 'Asim (premium), 1414H | `hafs-kfqc-1414` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Hafs 'an 'Asim (large), 1440H | `hafs-kfqc-1440-large` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Hafs 'an 'Asim (premium), 1443H | `hafs-kfqc-1443-premium` | ✓ | ✓ | ✓ | ✓ |  |  |
+| al-Duri 'an Abi 'Amr, 1443H | `douri-kfqc-1443` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Qalun 'an Nafi', 1441H | `qalon-kfqc-1441` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Shu'bah 'an 'Asim, 1442H | `shubah-kfqc-1442` | ✓ | ✓ | ✓ | ✓ |  |  |
+| al-Susi 'an Abi 'Amr, 1437H | `sousi-kfqc-1437` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Warsh 'an Nafi', 1440H | `warsh-kfqc-1440` | ✓ | ✓ | ✓ | ✓ |  |  |
 
-```sh
-# not published yet — read from assets/ in the repository
+Labels (surah names, ayah numbers, basmalahs, page heads) are there for `hafs-kfqc-1441`. There are also 47 ayah markers from Arabic fonts.
+
+Every coloured drawing comes in four variants: `color`, `grey`, `mono` (one ink) and `line` (outlines only).
+
+## Get the files
+
+Download the package from the [latest release](https://github.com/quran-ws/quran-assets/releases/latest) and unzip it into a folder named `quran-assets`.
+
+## Example
+
+Draw a page frame at the size you need. Change `mushaf` to any name in the table. Open the page from a web server.
+
+```html
+<div id="page" style="max-width: 420px"></div>
+<script type="module">
+  import { get, frame, url } from './quran-assets/index.js'
+
+  const mushaf = 'hafs-kfqc-1441'
+  const page = document.querySelector('#page')
+  page.append(await frame(get('page-frames', mushaf), { width: 210, height: 297 }))
+
+  const header = new Image()
+  header.src = url(get('surah-headers', mushaf), 'color')
+  header.style.width = '100%'
+  page.append(header)
+</script>
 ```
 
-## What is in here
+## More
 
-| | |
-|---|---|
-| `assets/` | the SVGs: `surah-headers/`, `page-frames/`, `margin-frames/`, `ayah-markers/`, and the labels: `running-heads/`, `page-numbers/`, `margin-marks/`, `margin-medallions/` |
-| `catalog.json` | one entry per asset — the contract every consumer reads |
-| `sources/` | the scans and fonts each asset was traced from |
-| `qa/` | the audits that keep the catalogue honest |
-| `tests/` | the gates that must stay green |
-| `docs/` | how to work on this repository, including rebuilding from source |
+- [Using the assets](docs/USAGE.md): recolouring, slots for text, frames at any size
+- [Format](docs/CONVENTIONS.md)
+- [How each drawing was made](docs/METHOD.md)
 
-Issues and pull requests are welcome here. Everything that is not about *changing* this repository is on the site.
+## Licence
+
+Every asset has its own licence in [`catalog.json`](catalog.json). The King Fahd Glorious Qur'an Printing Complex permits all use of the Mushaf ornaments except printing inside Saudi Arabia. Font markers are under OFL-1.1, except for 7 whose terms are not confirmed; those are not in the package.

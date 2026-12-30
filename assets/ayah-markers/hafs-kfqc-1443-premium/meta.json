@@ -1,0 +1,145 @@
+{
+  "mushaf": "hafs-kfqc-1443-premium",
+  "asset": "ayah-marker",
+  "page": 300,
+  "source": "hafs-kfqc-1443-premium.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+  "generated": "2026-09-10 02:05",
+  "page_px": [
+    1816,
+    2609
+  ],
+  "boxes": [
+    [
+      727,
+      555,
+      806,
+      652
+    ],
+    [
+      916,
+      908,
+      995,
+      1005
+    ],
+    [
+      800,
+      1260,
+      879,
+      1358
+    ],
+    [
+      289,
+      1730,
+      368,
+      1828
+    ],
+    [
+      963,
+      1611,
+      1042,
+      1708
+    ],
+    [
+      289,
+      2084,
+      368,
+      2181
+    ],
+    [
+      579,
+      1966,
+      658,
+      2063
+    ],
+    [
+      466,
+      672,
+      545,
+      770
+    ]
+  ],
+  "pick": 0,
+  "provenance": {
+    "mushaf": "hafs-kfqc-1443-premium",
+    "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+    "file": "hafs-kfqc-1443-premium.pdf",
+    "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
+    "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
+    "archive_item": "20240718_20240718_0417",
+    "archive_url": "https://archive.org/details/20240718_20240718_0417",
+    "pdf_page": 300,
+    "crop_box_px": [
+      727,
+      555,
+      806,
+      652
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 8,
+    "pipeline": "quran-assets 3011d73",
+    "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
+    "extracted": "2026-09-10T02:05:57+0300"
+  },
+  "slot_px": [
+    13,
+    34,
+    65,
+    69
+  ],
+  "slot_fill": "#e9f1ed",
+  "symmetry": {
+    "folds": 2,
+    "deskew_deg": -0.26,
+    "axes_px": [
+      39.5,
+      51.5
+    ],
+    "residual": {
+      "lr": 14.01,
+      "ud": 35.75,
+      "both": 35.53
+    },
+    "baseline": 96.18
+  },
+  "stroke_widths_px": [
+    1.33,
+    2.33
+  ],
+  "viewBox": "0 0 76.699 100",
+  "slot": "12.6214 33.0097 50.4854 33.9806",
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#72b895",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#cf3d19",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#aa2e11",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#606c68",
+      "paths": 5,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1
+}

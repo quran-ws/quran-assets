@@ -1,5 +1,5 @@
 {
-  "_doc": "Jobs for `python -m qa build`. One job = one (mushaf, asset type). 'page' is the PDF page (1-based). 'pick' = which detected occurrence becomes the canonical asset (0 = top-most). 'box' = manual [x0,y0,x1,y1] in page pixels to bypass detection. Per-job 'detect'/'clean'/'vectorize' dicts override the defaults below. A job with a 'drawing' is not traced: `qa.frame` builds it from the pieces in its slices/ folder. end = length of the end piece, length = the printed band, slot = the free place [x, y, width, height], in drawing units; 'solid' as in page-frames.json.",
+  "_doc": "Jobs for `python -m qa build`. One job = one (mushaf, asset type). 'page' is the PDF page (1-based). 'pick' = which detected occurrence becomes the canonical asset (0 = top-most). 'box' = manual [x0,y0,x1,y1] in page pixels to bypass detection. Per-job 'detect'/'clean'/'vectorize' dicts override the defaults below. A job with a 'drawing' is not traced: `qa.frame` builds it from the pieces in its slices/ folder. end = length of the end piece, length = the printed band, slot = the free place [x, y, width, height], in drawing units; 'solid' as in page-frames.json. A job with 'kept' was drawn outside the pipeline: its files in assets/ are the drawing and `build` leaves them alone.",
   "asset": "surah-header",
   "defaults": {
     "detector": "surah_header",
@@ -12,15 +12,11 @@
   },
   "jobs": [
     {
-      "mushaf": "qalon",
+      "mushaf": "qalon-kfqc-1441",
       "page": 607
     },
     {
-      "mushaf": "hafs-adi",
-      "page": 607
-    },
-    {
-      "mushaf": "hafs-madinah-kabir",
+      "mushaf": "hafs-kfqc-1440-large",
       "page": 605,
       "vectorize": {
         "k": 12,
@@ -33,15 +29,15 @@
       "_note": "150 dpi JPEG source with navy (saturated) outlines; heavier smoothing"
     },
     {
-      "mushaf": "sousi",
+      "mushaf": "sousi-kfqc-1437",
       "page": 607
     },
     {
-      "mushaf": "warsh",
+      "mushaf": "warsh-kfqc-1440",
       "page": 607
     },
     {
-      "mushaf": "hafs-madinah-mumtaza",
+      "mushaf": "hafs-kfqc-1443-premium",
       "page": 605,
       "vectorize": {
         "k": 12,
@@ -49,15 +45,15 @@
       }
     },
     {
-      "mushaf": "douri",
+      "mushaf": "douri-kfqc-1443",
       "page": 607
     },
     {
-      "mushaf": "shubah",
+      "mushaf": "shubah-kfqc-1442",
       "page": 607
     },
     {
-      "mushaf": "hafs-madinah-mumtaza-1414",
+      "mushaf": "hafs-kfqc-1414",
       "drawing": {
         "pieces": [
           "end",
@@ -65,14 +61,24 @@
         ],
         "end": 456.362,
         "length": 1423.6,
-        "slot": [452.0, -81.0, 519.6, 162.0]
+        "slot": [
+          452.0,
+          -81.0,
+          519.6,
+          162.0
+        ]
       },
       "solid": {
-        "line": [5],
-        "mono": [1, 5]
+        "line": [
+          5
+        ],
+        "mono": [
+          1,
+          5
+        ]
       },
       "provenance": {
-        "mushaf": "hafs-madinah-mumtaza-1414",
+        "mushaf": "hafs-kfqc-1414",
         "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
         "file": "page-106-all.pdf",
         "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -81,10 +87,63 @@
         "archive_item": null,
         "archive_url": null,
         "pdf_page": 1,
-        "crop_box_px": [1113, 2723, 3959, 3104],
+        "crop_box_px": [
+          1113,
+          2723,
+          3959,
+          3104
+        ],
         "occurrence": 0,
         "occurrences_on_page": 1
       }
+    },
+    {
+      "mushaf": "hafs-kfqc-1441",
+      "drawing": {
+        "pieces": [
+          "end",
+          "bar"
+        ],
+        "end": 461.0,
+        "length": 1245.21,
+        "slot": [
+          394.3,
+          -55.4,
+          456.6,
+          111.0
+        ]
+      },
+      "solid": {
+        "line": [
+          12
+        ],
+        "mono": [
+          5,
+          6,
+          12,
+          11
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfqc-1441",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
+        "file": "MushafMadinaHafsGreen1441HQ.pdf",
+        "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 53,
+        "crop_box_px": [
+          451,
+          358,
+          1696,
+          497
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "one_outline": true
     }
   ]
 }

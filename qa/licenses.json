@@ -21,6 +21,12 @@
   "font-unverified": {
     "id": "unverified",
     "status": "pending",
-    "note": "From fonts.quran.ws. Terms are not recorded upstream and have not been confirmed, so no licence is asserted. Designs 014-020. They ship in the repository and in dist/ with that status stated; `status: pending` is what keeps the npm package private, and `qa dist --exclude-unconfirmed` leaves them out."
+    "note": "From fonts.quran.ws. Terms are not recorded upstream and have not been confirmed, so no licence is asserted. Designs 014-020. They stay in the repository with that status stated; `qa dist` never puts them into the package."
+  },
+  "scan-pending": {
+    "id": "LicenseRef-KFGQPC",
+    "status": "pending",
+    "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex.",
+    "note": "No record in sources/licenses/ covers this print yet. The owner of quran-ws has to confirm that the Complex's permission applies to it before it is published."
   }
 }

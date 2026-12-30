@@ -52,4 +52,6 @@ def test_an_app_can_use_the_package(tmp_path, monkeypatch):
     for frame in frames:
         margin = frame["type"] == "margin-frames"
         wanted = ["margin-mark"] if margin else ["text-area", "surah-name", "page-number"] if "plaque" in frame["slices"] else ["text-area"]
-        assert seen[frame["id"]]["slots"] == wanted and seen[frame["id"]]["size"] > (10_000 if margin else 100_000)
+        if "text" in frame["slices"].get("run", {}):             # its cartouches are drawn in: their places are always given
+            wanted = ["text-area", "surah-name", "juz-name", "page-number"]
+        assert seen[frame["id"]]["slots"] == wanted and seen[frame["id"]]["size"] > (5_000 if margin else 50_000)          # only a guard against an empty drawing

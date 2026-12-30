@@ -1,0 +1,74 @@
+{
+  "_doc": "Jobs of the design of the pages after an-Nas: index tables, rules and dividers. The border of these pages is the page frame of the same print. No running text is drawn.",
+  "asset": "back-matter",
+  "defaults": {
+    "builder": "sheet"
+  },
+  "jobs": [
+    {
+      "mushaf": "hafs-kfqc-1441",
+      "sheet": {
+        "box": [
+          259,
+          370,
+          1163,
+          1975
+        ],
+        "parts": {
+          "table": {
+            "mirror": null
+          },
+          "title-index": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "table",
+            "title-index"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              259,
+              521,
+              1163,
+              1822
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              440,
+              370,
+              800,
+              135
+            ]
+          }
+        ]
+      },
+      "left_out": [],
+      "provenance": {
+        "mushaf": "hafs-kfqc-1441",
+        "riwayah": "Hafs 'an 'Asim",
+        "file": "MushafMadinaHafsGreen1441HQ.pdf",
+        "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+        "pdf_page": 634,
+        "crop_box_px": [
+          259,
+          370,
+          1422,
+          2345
+        ],
+        "occurrence": 1,
+        "occurrences_on_page": 4,
+        "url": "https://archive.org/details/MushafMadinaHafsGreen1441"
+      },
+      "_note": "The index of surahs, PDF pages 634-637 (one design). Rules and row tints are true boxes, measured on page 634; the heading is traced. The names and numbers of the table are not drawn. The border of these pages is the page frame of the same print (page-frames), not repeated here."
+    }
+  ]
+}

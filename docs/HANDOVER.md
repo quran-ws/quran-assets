@@ -14,7 +14,7 @@
 > **Updated 25 Dec 2026.** The page frames are new. Each one is now a drawing of its ornament
 > (METHOD §7), and `frame()` draws it at any size with whole repeats and one scale. The Kabir
 > border has places for a surah name, a juz and a page number, each optional. There is a ninth
-> frame, `mushaf-hafs-madinah-mumtaza-1414`, from a 600 dpi scan. The labels around the text are
+> frame, `hafs-kfqc-1414`, from a 600 dpi scan. The labels around the text are
 > here too: 518 outlines in 11 sets (METHOD §8).
 >
 > Two things are open:
@@ -87,12 +87,13 @@ Scale: ✅ ship-quality after a glance · ◐ usable, visible flaws · ✗ needs
 |---|---|---|---|---|---|---|
 | qalon | ✅ | ✅ | ✅ | ✅ | ✅ | flower petals flattened to one pink (gradient absorbed) |
 | warsh | ✅ | ✅ | ✅ | ◐ | ✅ | frame unsymmetrised (600 KB); same publisher layout as qalon |
-| hafs-adi | ✅ | ✅ | ✅ | ✅ | ✅ | dark-green outlines; white-line ornament |
 | shubah | ✅ | ✅ | ✅ | ✅ | ✅ | |
 | douri | ✅ | ✅ | ✅ | ✅ | ✅ | |
 | sousi | ✅ | ✅ | ✅ | ✅ | ✅ | navy is a fill, must stay one (erosion rule) |
-| hafs-madinah-mumtaza | ◐ | ◐ | ✅ | ◐ | ✅ | fine detail; one stray stroke in the frame; unsymmetrised frame (670 KB); petal gradient |
-| hafs-madinah-kabir | ◐ | ◐ | ◐ | ◐ | ◐ | 150-dpi JPEG source; softest of all; healed cartouches look right |
+| hafs-kfqc-1443-premium | ◐ | ◐ | ✅ | ◐ | ✅ | fine detail; one stray stroke in the frame; unsymmetrised frame (670 KB); petal gradient |
+| hafs-kfqc-1440-large | ◐ | ◐ | ◐ | ◐ | ◐ | 150-dpi JPEG source; softest of all; healed cartouches look right |
+
+Notes: hafs-adi: replaced by hafs-kfqc-1441, the same print.
 
 ## 3. Known defects and where they come from (start here)
 

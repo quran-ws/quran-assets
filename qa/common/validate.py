@@ -13,6 +13,7 @@ import xml.etree.ElementTree as ET
 from jsonschema import Draft202012Validator
 
 from qa import ROOT
+from qa.common.variants import problems_of as variant_problems
 from qa.labels import TYPES as LABEL_TYPES
 
 NS = "{http://www.w3.org/2000/svg}"
@@ -81,14 +82,15 @@ def check_svg(asset, problems):
         # it. Those ship the number box as data-slot and catalog slots[] only.
         if asset["lineage"] == "scan" and "slot" not in classes and asset["slots"]:
             problems.append(f"{asset['id']}/{variant}: no slot group")
-        if variant == "color":
+        if variant.split("-")[0] in ("color", "grey"):
             expected = {p["name"] for p in asset["palette"]}
             found = {c for c in classes if c in expected or re.fullmatch(r"[cs][0-9]+", c)}
-            if found != expected:
-                problems.append(f"{asset['id']}/color: groups {sorted(found)} do not match palette {sorted(expected)}")
-        if variant == "mono" and "ink" not in classes:
+            paged = any(slot.get("page", 1) > 1 for slot in asset["slots"])     # the palette is all pages' together
+            if found != expected and not (paged and found <= expected):
+                problems.append(f"{asset['id']}/{variant}: groups {sorted(found)} do not match palette {sorted(expected)}")
+        if variant.split("-")[0] == "mono" and "ink" not in classes:
             problems.append(f"{asset['id']}/mono: no ink group")
-        if variant == "line" and "line" not in classes:
+        if variant.split("-")[0] == "line" and "line" not in classes:
             problems.append(f"{asset['id']}/line: no line group")
 
 
@@ -105,6 +107,22 @@ def check_slices(asset, problems):
         for group in root.findall(NS + "g"):
             if group.get("class") != group.get("data-part") or not (group.get("data-layer") or "").isdigit():
                 problems.append(f"{asset['id']}: a group of {relative} has no part or no layer")
+
+
+def check_parts(asset, problems):
+    """Every part of a sheet is there, and every page is made of parts that it has."""
+    parts = asset.get("parts") or {}
+    for name, part in parts.items():
+        path = ROOT / part["file"]
+        if not path.exists():
+            problems.append(f"{asset['id']}: missing {part['file']}")
+            continue
+        for group in ET.parse(path).getroot().findall(NS + "g"):
+            if group.get("class") != group.get("data-part") or not (group.get("data-layer") or "").isdigit():
+                problems.append(f"{asset['id']}: a group of {part['file']} has no part or no layer")
+    for page in asset.get("pages", []):
+        if not set(page) <= set(parts):
+            problems.append(f"{asset['id']}: a page names a part that is not there: {page}")
 
 
 def check_label_set(label_set, problems):
@@ -127,7 +145,7 @@ def check_label_set(label_set, problems):
             problems.append(f"{where}: viewBox differs from the index")
         if _classes(root) != ["ink"] or root.find(NS + "g").get("fill") != "currentColor":
             problems.append(f"{where}: a label is one ink group in currentColor")
-        if (root.get("data-style"), root.get("data-lineage")) != (label_set["style"], "vector"):
+        if (root.get("data-style"), root.get("data-lineage")) != (label_set["style"], label_set["lineage"]):
             problems.append(f"{where}: root does not name its set")
 
 
@@ -158,16 +176,41 @@ def check_license(asset, problems):
         problems.append(f"{asset['id']}: no source recorded, so the license cannot be traced")
 
 
+# every key of meta.json, of its `slices` and of the objects in them: each is described in docs/CONVENTIONS.md
+META = set("""mushaf riwayah asset style variant form lineage source provenance more_sources page pages page_px boxes pick slot_px
+    slot_fill viewBox slot slots slot_circle palette mono_classes mono_paths source_parts stroke_widths_px symmetry ground
+    differences notes note redraw parts slices grey label_layout no_page_frame license_key generated font left_out left_out_note""".split())
+SLICES = set("""files scale solid holes printed outset inset axis axis_side repeat repeat_short repeat_side lengths cut run plaque
+    stretch width cap foot join pair text points pointed one_outline""".split())
+INNER = {"run": set("top side bottom steps axis_side spare after drop even text over".split()),
+         "plaque": set("end least name number text outset".split()),
+         "printed": set("top side bottom ends length sajdah two".split())}
+
+
+def check_keys(problems):
+    for path in sorted([*(ROOT / "assets").glob("*/*/meta.json"), *(ROOT / "assets").glob("*/*/*/meta.json")]):
+        meta = json.loads(path.read_text())
+        slices = meta.get("slices") or {}
+        unknown = [*(set(meta) - META), *(f"slices.{k}" for k in set(slices) - SLICES),
+                   *(f"slices.{name}.{k}" for name, keys in INNER.items() if isinstance(slices.get(name), dict)
+                     for k in set(slices[name]) - keys)]
+        if unknown:
+            problems.append(f"{path.parent.relative_to(ROOT / 'assets')}: meta.json keys that docs/CONVENTIONS.md does not describe: {sorted(unknown)}")
+
+
 def main():
     catalog = json.loads((ROOT / "catalog.json").read_text())
     problems = []
     check_catalog(catalog, problems)
+    check_keys(problems)
     for asset in catalog.get("assets", []):
         if (ROOT / asset.get("source_crop", "")).exists() is False:
             problems.append(f"{asset['id']}: missing {asset.get('source_crop')}")
         check_svg(asset, problems)
         check_slices(asset, problems)
+        check_parts(asset, problems)
         check_license(asset, problems)
+    problems += variant_problems()
     for label_set in catalog.get("label_sets", []):
         check_label_set(label_set, problems)
         check_license(label_set, problems)

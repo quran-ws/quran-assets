@@ -8,7 +8,7 @@ from qa.frame import build, path, pieces
 
 JOBS = build.jobs()
 SIZES = {asset["id"]: asset for asset in json.loads((ROOT / "catalog.json").read_text())["assets"]}
-drawn = pytest.mark.parametrize("job", JOBS, ids=lambda job: f"{job['asset']}/{job['mushaf']}")
+drawn = pytest.mark.parametrize("job", JOBS, ids=lambda job: f"{job['asset']}/{build.key(job)}")
 
 
 @drawn
@@ -61,7 +61,29 @@ def test_no_line_crosses_a_free_place(job):
 
 @drawn
 def test_the_catalog_has_the_finished_size(job):
-    finished, asset = build.FINISH[job["asset"]](job), SIZES[f"{TYPE_DIR[job['asset']]}/{style_id('scan', job['mushaf'])}"]
+    name = style_id('scan', build.style_name(job)) + (f"/{job['form']}" if "form" in job else "")
+    finished, asset = build.FINISH[job["asset"]](job), SIZES[f"{TYPE_DIR[job['asset']]}/{name}"]
     _, _, w, h = finished.box
+    if finished.printed_box:                            # registered on the page: the drawing has the source box's shape
+        x0, y0, x1, y1 = job["provenance"]["crop_box_px"]
+        w, h = x1 - x0, y1 - y0
+    if finished.printed_box:                            # registered on the page: the drawing has the source box's shape
+        x0, y0, x1, y1 = job["provenance"]["crop_box_px"]
+        w, h = x1 - x0, y1 - y0
+    if finished.printed_box:                            # registered on the page: the drawing has the source box's shape
+        x0, y0, x1, y1 = job["provenance"]["crop_box_px"]
+        w, h = x1 - x0, y1 - y0
+    if finished.printed_box:                            # registered on the page: the drawing has the source box's shape
+        x0, y0, x1, y1 = job["provenance"]["crop_box_px"]
+        w, h = x1 - x0, y1 - y0
+    if finished.printed_box:                            # registered on the page: the drawing has the source box's shape
+        x0, y0, x1, y1 = job["provenance"]["crop_box_px"]
+        w, h = x1 - x0, y1 - y0
+    if finished.printed_box:                            # registered on the page: the drawing has the source box's shape
+        x0, y0, x1, y1 = job["provenance"]["crop_box_px"]
+        w, h = x1 - x0, y1 - y0
+    if finished.printed_box:                            # registered on the page: the drawing has the source box's shape
+        x0, y0, x1, y1 = job["provenance"]["crop_box_px"]
+        w, h = x1 - x0, y1 - y0
     assert asset["aspect"] == pytest.approx(w / h, abs=1e-4)
     assert [slot["role"] for slot in asset["slots"]] == [role for role, *_ in finished.places]

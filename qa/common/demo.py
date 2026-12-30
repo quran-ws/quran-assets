@@ -14,14 +14,14 @@ out_full = ROOT / "demo" / "index.html"         # the standalone file
 out_body.parent.mkdir(parents=True, exist_ok=True)
 GLYPH = (Path(__file__).resolve().parent / "surah_name_glyph.txt").read_text().strip()
 # Reading order for the scan lineage, by mushaf; ORDER/NAMES are keyed by style id
-# (`mushaf-qalon`), which is what the directories and the catalog use.
-MUSHAFS = ["hafs-madinah-mumtaza-1414", "hafs-madinah-mumtaza", "hafs-madinah-kabir", "hafs-adi", "shubah", "warsh", "qalon", "douri", "sousi"]
+# (`qalon-kfqc-1441`), which is what the directories and the catalog use.
+MUSHAFS = ["hafs-kfqc-1414", "hafs-kfqc-1443-premium", "hafs-kfqc-1440-large", "hafs-kfqc-1441", "shubah-kfqc-1442", "warsh-kfqc-1440", "qalon-kfqc-1441", "douri-kfqc-1443", "sousi-kfqc-1437"]
 ORDER = [style_id("scan", m) for m in MUSHAFS]
 NAMES = {style_id("scan", k): v for k, v in
-         {"hafs-madinah-mumtaza-1414": "Hafs · Madinah (Mumtaza 1414)",
-          "hafs-madinah-mumtaza": "Hafs · Madinah (Mumtaza)", "hafs-madinah-kabir": "Hafs · Madinah (Kabir)",
-          "hafs-adi": "Hafs · ʿĀdī", "shubah": "Shuʿbah", "warsh": "Warsh", "qalon": "Qālūn",
-          "douri": "al-Dūrī", "sousi": "al-Sūsī"}.items()}
+         {"hafs-kfqc-1414": "Hafs · Madinah (Mumtaza 1414)",
+          "hafs-kfqc-1443-premium": "Hafs · Madinah (Mumtaza)", "hafs-kfqc-1440-large": "Hafs · Madinah (Kabir)",
+          "hafs-kfqc-1441": "Hafs · Madinah (1441)", "shubah-kfqc-1442": "Shuʿbah", "warsh-kfqc-1440": "Warsh", "qalon-kfqc-1441": "Qālūn",
+          "douri-kfqc-1443": "al-Dūrī", "sousi-kfqc-1437": "al-Sūsī"}.items()}
 
 FONT_WEIGHTS = {"thin": "Thin", "extralight": "ExtraLight", "light": "Light", "regular": "Regular",
                 "medium": "Medium", "semibold": "SemiBold", "bold": "Bold", "extrabold": "ExtraBold",
@@ -62,7 +62,11 @@ import base64, io
 try:
     from PIL import Image
 except Exception: Image = None
+
+
 def orig_data_uri(path, max_h=900):
+    if not path or not path.exists():
+        return ""
     raw = path.read_bytes()
     if Image is not None and len(raw) > 60_000:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
@@ -129,7 +133,7 @@ def page_labels(number=604):
         spans = [span.split("-") for span in entry.get("pages", [])]
         return any(int(span[0]) <= number <= int(span[-1]) for span in spans)
 
-    heads, digits = (A / kind / "mushaf-hafs-1441" for kind in ("running-heads", "page-numbers"))
+    heads, digits = (A / kind / "hafs-kfqc-1441" for kind in ("running-heads", "page-numbers"))
     names = json.loads((heads / "labels.json").read_text())["labels"]
     figures = {entry["number"]: entry for entry in json.loads((digits / "labels.json").read_text())["labels"]}
     return {"surah": [label(heads, e) for e in names if e["of"] == "surah" and on_page(e)],
@@ -175,7 +179,16 @@ def frame_data():
         box = [float(v) for v in meta["viewBox"].split()]
         rows = slices["printed"]["side"]
         rows = ["edge"] * rows if isinstance(rows, int) else rows
-        tall = 2 * slices["axis"] + sum(slices["repeat" if link == "edge" else "repeat_short"] for link in rows)
+        run = slices.get("run") or {}
+        def step(link):
+            if isinstance(link, dict):
+                return link["plaque"]
+            if run:
+                return run["steps"][link]
+            own = slices.get("lengths", {}).get(link)
+            return own or (slices.get("repeat_side") or slices["repeat"] if link == "edge" else slices["repeat_short"])
+        start = run["axis_side"] if run and "mid-side" in rows else slices.get("axis_side") or slices["axis"]
+        tall = 2 * start + sum(step(link) for link in rows)
         tops = [slices["printed"][side] for side in ("top", "bottom")]
         outsets = [slices["plaque"]["outset"] if "plaque" in slices and any(isinstance(k, dict) for k in (row if isinstance(row, list) else []))
                    else slices["outset"] for row in tops]
@@ -206,7 +219,7 @@ def frame_panel(asset, m, meta, chips, orig, srcline):
 <section class="panel p-{asset} p-drawn" data-m="{m}" data-asset="{asset}" data-lineage="scan">
   <header class="ph">
     <div><h2>{NAMES[m]}</h2><p class="meta">{html.escape(meta['riwayah'])} · {len(slices['files'])} pieces · {len(meta['palette'])} groups</p><p class="meta src">{srcline}</p></div>
-    <div class="seg variants" role="group" aria-label="Variant"><button class="on" data-v="color">Colour</button><button data-v="mono">Mono</button><button data-v="line">Line</button>{'<button data-v="orig">Original</button>' if orig else ''}</div>
+    <div class="seg variants" role="group" aria-label="Variant"><button class="on" data-v="color">Colour</button><button data-v="grey">Grey</button><button data-v="mono">Mono</button><button data-v="line">Line</button>{'<button data-v="orig">Original</button>' if orig else ''}</div>
   </header>
   <div class="stage"><div class="drawn"></div>{f'<div class="v-orig" hidden><img src="{orig}" alt="the print that the frame was drawn from"></div>' if orig else ''}</div>
   <div class="ctl">
@@ -238,6 +251,7 @@ for asset, title, blurb in TYPES:
         panels.append(frame_panel(asset, m, meta, chips, original(d), srcline))
         continue
     color = load_svg(d / "color.svg", f"c-{uid}")
+    grey = load_svg(d / "grey.svg", f"g-{uid}") if (d / "grey.svg").exists() else ""
     mono = load_svg(d / "mono.svg", f"m-{uid}")
     line = load_svg(d / "line.svg", f"l-{uid}") if (d / "line.svg").exists() else ""
     # A font marker has no constant-width linework and no scan to show beside it: its
@@ -275,10 +289,11 @@ for asset, title, blurb in TYPES:
 <section class="panel p-{asset}" data-m="{m}" data-asset="{asset}" data-lineage="{lineage}" data-slot="{meta['slot']}">
   <header class="ph">
     <div><h2>{NAMES.get(m) or font_name(m)}</h2><p class="meta">{html.escape(meta.get('riwayah') or '')}{' · ' if meta.get('riwayah') else ''}viewBox {meta['viewBox']} · {len(pal)} groups · {folds_txt}</p><p class="meta src">{srcline}</p></div>
-    <div class="seg" role="group" aria-label="Variant"><button class="on" data-v="color">Colour</button><button data-v="mono">Mono</button>{'<button data-v="line">Line</button>' if line else ''}{'<button data-v="orig">Original</button>' if orig else ''}</div>
+    <div class="seg" role="group" aria-label="Variant"><button class="on" data-v="color">Colour</button>{'<button data-v="grey">Grey</button>' if grey else ''}<button data-v="mono">Mono</button>{'<button data-v="line">Line</button>' if line else ''}{'<button data-v="orig">Original</button>' if orig else ''}</div>
   </header>
   <div class="stage">
     <div class="v v-color">{color}</div>
+    <div class="v v-grey" hidden>{grey}</div>
     <div class="v v-mono" hidden>{mono}</div>
     <div class="v v-line" hidden>{line}</div>
     {f'<div class="v v-orig" hidden><img src="{orig}" alt="original scan crop"></div>' if orig else ''}
@@ -286,6 +301,7 @@ for asset, title, blurb in TYPES:
   </div>
   <div class="ctl">
     <div class="chips chips-color">{chips}<button class="reset" type="button">Reset colours</button></div>
+    <div class="chips chips-grey" hidden><span class="hint">the colour drawing in neutral greys of the same lightness</span></div>
     <div class="chips chips-mono" hidden><label class="chip"><input type="color" value="#1d3f6e" data-mono><span class="sw" style="background:#1d3f6e"></span><span class="cn">ink</span><code>currentColor</code></label>
       <label class="chip"><input type="color" value="#ffffff" data-mslot data-default="none"><span class="sw" style="background:transparent"></span><span class="cn">slot</span><code>none</code></label></div>
     <div class="chips chips-orig" hidden><span class="hint">source scan crop, title included — what the pipeline started from</span></div>
@@ -402,7 +418,7 @@ $$('.panel:not(.p-drawn)').forEach(p=>{{
   $$('.seg button',p).forEach(b=>b.addEventListener('click',()=>{{
     $$('.seg button',p).forEach(x=>x.classList.toggle('on',x===b));
     const v=b.dataset.v;
-    for(const k of ['color','mono','line','orig']) for(const e of $$('.v-'+k+',.chips-'+k,p)) e.hidden=(k!==v);
+    for(const k of ['color','grey','mono','line','orig']) for(const e of $$('.v-'+k+',.chips-'+k,p)) e.hidden=(k!==v);
     $('.name',p).style.visibility = v==='orig' ? 'hidden' : '';
   }}));
   $$('.chips-color input[type=color]',p).forEach(i=>i.addEventListener('input',e=>{{

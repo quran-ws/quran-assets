@@ -57,7 +57,7 @@ GRID = 600  # raster samples across the longer viewBox axis
 
 # ---------------------------------------------------------------- path parsing
 
-TOKEN = re.compile(r"([MmLlHhVvCcQqSsTtZz])|(-?\d*\.?\d+(?:[eE][-+]?\d+)?)")
+TOKEN = re.compile(r"([A-DF-Za-df-z])|(-?\d*\.?\d+(?:[eE][-+]?\d+)?)")
 
 
 def _flatten_quad(p0, p1, p2, n=16):

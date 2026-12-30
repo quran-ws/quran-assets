@@ -61,12 +61,12 @@ Current state vs this layout: in place — `assets/<type>/<style>/` (page frames
 font lineage brings (`sources/fonts.json`, `dist/fonts/`), and per-asset `preview.png`
 (`qa preview` writes one review sheet instead).
 
-`<style>` is the thing an app picks: for scan assets it's the mushaf id (`qalon`, `warsh`, `hafs-madinah-mumtaza`…); for font assets it's the design number (`001`, `012-black`). A style directory is the unit of provenance and of licensing.
+`<style>` is the thing an app picks: for scan assets it's the mushaf id (`qalon`, `warsh`, `hafs-kfqc-1443-premium`…); for font assets it's the design number (`001`, `012-black`). A style directory is the unit of provenance and of licensing.
 
 ## 3. Conventions to unify (the real work)
 
 **Naming — decided 11 Sep 2026: `style = <lineage>-<name>`, every type, no exceptions.**
-`mushaf-qalon`, `font-003-regular`. The merge put 8 riwāyah-named markers and 47
+`qalon-kfqc-1441`, `font-003-regular`. The merge put 8 riwāyah-named markers and 47
 design-numbered ones in one directory; without the prefix that is two naming vocabularies side
 by side and a consumer has to know which kind of name a style has before reading one. Applied to
 all three types rather than only to markers, so a mushaf's header, frame and marker still share

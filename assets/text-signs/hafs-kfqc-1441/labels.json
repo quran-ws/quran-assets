@@ -1,0 +1,101 @@
+{
+ "type": "text-signs",
+ "style": "hafs-kfqc-1441",
+ "mushaf": "hafs-kfqc-1441",
+ "riwayah": "Hafs 'an 'Asim",
+ "units": "points",
+ "sources": [
+  {
+   "kind": "mushaf-vector",
+   "mushaf": "hafs-kfqc-1441",
+   "riwayah": "Hafs 'an 'Asim",
+   "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
+   "pages_read": 2
+  }
+ ],
+ "license_key": "vector",
+ "labels": [
+  {
+   "id": "hizb_star",
+   "of": "hizb_star",
+   "text": "۞",
+   "file": "hizb-star.svg",
+   "view_box": [
+    5.57,
+    5.44
+   ],
+   "baseline": 2.45,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "005___Hafs39__DM.ai",
+    "sha256": "289f3eac1f0c2de2b4b58e69d521dc1526f36eb993c2b7698f139838357e9e9a",
+    "page": 5,
+    "box": [
+     66.609,
+     166.187,
+     72.179,
+     171.627
+    ],
+    "origin": [
+     66.6087,
+     166.1867
+    ]
+   }
+  },
+  {
+   "id": "sajdah_sign",
+   "of": "sajdah_sign",
+   "text": "۩",
+   "file": "sajdah-sign.svg",
+   "view_box": [
+    6.169,
+    8.338
+   ],
+   "baseline": 2.95,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "176___Hafs39__DM.ai",
+    "sha256": "dca038837b4a03d8cac694e12fc9c7e5a4a789703482be3c8bd0059c33f03849",
+    "page": 176,
+    "box": [
+     106.048,
+     459.07,
+     112.217,
+     467.408
+    ],
+    "origin": [
+     106.0483,
+     459.0697
+    ]
+   }
+  },
+  {
+   "id": "sajdah_line",
+   "of": "sajdah_line",
+   "text": "خط السجدة",
+   "file": "sajdah-line.svg",
+   "view_box": [
+    38.069,
+    0.649
+   ],
+   "baseline": 0.649,
+   "note": "the length follows the words under it",
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "176___Hafs39__DM.ai",
+    "sha256": "dca038837b4a03d8cac694e12fc9c7e5a4a789703482be3c8bd0059c33f03849",
+    "page": 176,
+    "box": [
+     113.988,
+     451.307,
+     152.057,
+     451.956
+    ],
+    "origin": [
+     113.9883,
+     451.3067
+    ]
+   }
+  }
+ ]
+}

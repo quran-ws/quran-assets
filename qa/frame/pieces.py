@@ -41,6 +41,8 @@ class Layer:
     paths: list = field(default_factory=list)           # subpaths, see qa.frame.path
     width: float = 0.0
     gradient: Gradient = None
+    patch: bool = False                                 # a further path of the same layer: painted over it, never one winding with it
+    rule: str = ""                                      # "evenodd", when the path says so
 
 
 def joined(drawing, placed):
@@ -49,16 +51,43 @@ def joined(drawing, placed):
     for name, matrix in placed:
         for layer in drawing[name]:
             subpaths = path.mapped(layer.paths, matrix, layer.kind != "stroke")
+            if path.ONE_OUTLINE and layer.kind != "stroke" and subpaths and sum(path.signed_area(one) for one, _ in subpaths) < 0:
+                # a unit drawn or stored mirrored runs the other way round: all pieces are to run alike
+                subpaths = [(path.turned_round(one), closed) for one, closed in subpaths]
             if layer.kind == "shade":
                 shades.append(Layer(layer.order, layer.part, "shade", layer.color, subpaths, gradient=layer.gradient.under(matrix)))
                 continue
-            key = (layer.order, layer.part, layer.kind, layer.width)
-            shape = shapes.setdefault(key, Layer(layer.order, layer.part, layer.kind, layer.color, [], layer.width))
+            key = (layer.order, layer.part, layer.kind, layer.width, layer.patch, layer.rule)
+            shape = shapes.setdefault(key, Layer(layer.order, layer.part, layer.kind, layer.color, [], layer.width, patch=layer.patch, rule=layer.rule))
             shape.paths += subpaths
     for shape in shapes.values():
         if shape.kind == "stroke":
             shape.paths = path.strung(shape.paths)
     return sorted([*shapes.values(), *shades], key=lambda layer: (layer.order, layer.part))
+
+
+def welded(layers):
+    """A finished stack with one outline wherever units of one paint meet (see `path.welded`).
+
+    Shades that are next to each other with the very same gradient are one paint too. Only for a job with
+    `one_outline`: the files of the other jobs stay as they are until their drawings are released again.
+    """
+    if not path.ONE_OUTLINE:
+        return layers
+    out = []
+    for layer in layers:
+        if layer.kind == "stroke":
+            out.append(layer)
+            continue
+        last = out[-1] if out else None
+        if layer.kind == "shade" and last and last.kind == "shade" and (last.order, last.part, last.gradient, last.rule) == (layer.order, layer.part, layer.gradient, layer.rule):
+            shapes, joints = path.welded(last.paths + layer.paths, evenodd=layer.rule == "evenodd")
+            if joints:
+                out[-1] = replace(last, paths=shapes)
+                continue
+        shapes, joints = path.welded(layer.paths, evenodd=layer.rule == "evenodd")
+        out.append(replace(layer, paths=shapes) if joints else layer)
+    return out
 
 
 def extent(layers):
@@ -108,7 +137,7 @@ def gradient_svg(gradient, name, part):
     return f'<{tag} id="{name}" gradientUnits="userSpaceOnUse" {place}>{stops}</{tag}>'
 
 
-def layers_svg(layers, prefix, numbered=False, digits=2):
+def layers_svg(layers, prefix, numbered=False, digits=2, show_tint=False):
     """`(defs, groups)` for a stack of layers, one recolourable group per part.
 
     `numbered` gives every layer a group with its place in the painting order (the slices).
@@ -137,8 +166,12 @@ def layers_svg(layers, prefix, numbered=False, digits=2):
             open_group(layer.part, "", ("shade", layer.order, layer.part))
             out.append(f'<path fill="url(#{name})" d="{data}"/>')
         elif layer.kind == "fill":
-            open_group(layer.part, f' fill="{layer.color}"', ("fill", layer.order))
-            out.append(f'<path d="{data}"/>')
+            hidden = ' display="none"' if layer.part == "tint" and not show_tint else ""     # a tint the book prints behind writing: off unless the job says `tint_on`
+            key = ("fill", layer.order, layer.part)
+            if not (layer.patch and group == key):
+                open_group(layer.part, f' fill="{layer.color}"{hidden}', key)
+            rule = f' fill-rule="{layer.rule}"' if layer.rule else ""
+            out.append(f'<path{rule} d="{data}"/>')
         elif numbered:
             open_group("line", f'{PEN % layer.color} stroke-width="{number(layer.width)}"', ("line", layer.order))
             out.append(f'<path d="{data}"/>')
@@ -164,7 +197,30 @@ def _floats(text):
     return [float(v) for v in re.findall(r"-?(?:\d+\.?\d*|\.\d+)(?:e-?\d+)?", text or "")]
 
 
-def _gradient(element):
+def _transform(text):
+    """A transform list as one matrix."""
+    out = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
+    for name, args in re.findall(r"(\w+)\s*\(([^)]*)\)", text):
+        v = _floats(args)
+        if name == "translate":
+            step = (1.0, 0.0, 0.0, 1.0, v[0], v[1] if len(v) > 1 else 0.0)
+        elif name == "scale":
+            step = (v[0], 0.0, 0.0, v[1] if len(v) > 1 else v[0], 0.0, 0.0)
+        elif name == "rotate" and len(v) == 1:
+            turn = math.radians(v[0])
+            step = (math.cos(turn), math.sin(turn), -math.sin(turn), math.cos(turn), 0.0, 0.0)
+        elif name == "matrix":
+            step = tuple(v)
+        else:
+            raise ValueError(f"transform not handled: {name}({args})")
+        out = path.times(out, step)
+    return out
+
+
+def _gradient(element, box=None):
+    units = element.get("gradientUnits")
+    if units != "userSpaceOnUse" and (units or element.tag != NS + "radialGradient" or set(element.keys()) - {"id"}):
+        raise ValueError(f"shade not handled: {element.attrib}")
     if element.tag == NS + "linearGradient":
         x1, y1, x2, y2 = (float(element.get(k, 0)) for k in ("x1", "y1", "x2", "y2"))
         matrix = (x2 - x1, y2 - y1, y1 - y2, x2 - x1, x1, y1)
@@ -172,16 +228,36 @@ def _gradient(element):
     else:
         cx, cy, r = (float(element.get(k, 0)) for k in ("cx", "cy", "r"))
         matrix, kind = (r, 0.0, 0.0, r, cx, cy), "radial"
+        if not units:                                   # the default: the circle inside the box of the shape it fills
+            x0, y0, x1, y1 = box
+            matrix = ((x1 - x0) / 2, 0.0, 0.0, (y1 - y0) / 2, (x0 + x1) / 2, (y0 + y1) / 2)
     if element.get("gradientTransform"):
-        matrix = path.times(tuple(_floats(element.get("gradientTransform"))), matrix)
+        matrix = path.times(_transform(element.get("gradientTransform")), matrix)
     stops = tuple((float(s.get("offset")), s.get("stop-color"), float(s.get("stop-opacity", 1))) for s in element.iter(NS + "stop"))
     return Gradient(kind, matrix, stops)
+
+
+HANDLED = {                                             # everything `read` draws; anything else must stop it
+    "svg": None, "metadata": None, "defs": set(),
+    "linearGradient": {"id", "gradientUnits", "gradientTransform", "x1", "y1", "x2", "y2"},
+    "radialGradient": {"id", "gradientUnits", "gradientTransform", "cx", "cy", "r"},
+    "stop": {"class", "offset", "stop-color", "stop-opacity"},
+    "g": {"class", "data-part", "data-layer", "fill", "display", "stroke", "stroke-width", "stroke-linejoin",
+          "stroke-linecap", "stroke-miterlimit"},
+    "path": {"d", "fill", "fill-rule"},                 # evenodd is kept
+}
 
 
 def read(text):
     """The layers of one piece, bottom first."""
     root = ET.fromstring(text)
-    gradients = {e.get("id"): _gradient(e) for kind in ("linearGradient", "radialGradient") for e in root.iter(NS + kind)}
+    for element in root.iter():
+        name = element.tag.removeprefix(NS)
+        if name not in HANDLED:
+            raise ValueError(f"element not handled: {name}")
+        if HANDLED[name] is not None and set(element.keys()) - HANDLED[name]:
+            raise ValueError(f"attribute not handled on {name}: {sorted(set(element.keys()) - HANDLED[name])}")
+    gradients = {e.get("id"): e for kind in ("linearGradient", "radialGradient") for e in root.iter(NS + kind)}
     out = []
     for group in root.findall(NS + "g"):
         part, order = group.get("data-part"), int(group.get("data-layer"))
@@ -189,11 +265,16 @@ def read(text):
             subpaths = [s for p in group.iter(NS + "path") for s in path.read(p.get("d"))]
             out.append(Layer(order, part, "stroke", group.get("stroke"), subpaths, float(group.get("stroke-width"))))
         elif group.get("fill"):
-            subpaths = [s for p in group.iter(NS + "path") for s in path.read(p.get("d"))]
-            out.append(Layer(order, part, "fill", group.get("fill"), subpaths))
+            for number_, p in enumerate(group.iter(NS + "path")):
+                if p.get("fill") not in (None, group.get("fill")):
+                    raise ValueError(f"a path with its own colour in a group of one colour: {p.get('fill')}")
+                out.append(Layer(order, part, "fill", group.get("fill"), path.read(p.get("d")),
+                                 patch=number_ > 0, rule=p.get("fill-rule") or ""))
         else:
             for p in group.iter(NS + "path"):
-                gradient = gradients[re.match(r"url\(#(.+)\)", p.get("fill"))[1]]
+                subpaths = path.read(p.get("d"))
+                gradient = _gradient(gradients[re.match(r"url\(#(.+)\)", p.get("fill"))[1]], path.bounds(subpaths))
                 strongest = max(gradient.stops, key=lambda s: s[2])[1]
-                out.append(Layer(order, part, "shade", strongest, path.read(p.get("d")), gradient=gradient))
+                out.append(Layer(order, part, "shade", strongest, subpaths, gradient=gradient))
     return out
+

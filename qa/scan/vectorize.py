@@ -20,6 +20,9 @@ def _bake_translate(d, dx, dy):
     """vtracer emits absolute M/C/L/Z data at the origin plus transform=translate(dx,dy);
     fold the offset into the coordinates so every path is self-contained."""
     toks = re.findall(r'[A-Za-z]|-?\d+(?:\.\d+)?', d)
+    unknown = {tok for tok in toks if tok[0].isalpha()} - set("MCLZmclz")
+    if unknown:
+        raise ValueError(f"path command not handled: {unknown}")
     out, i = [], 0
     for tok in toks:
         if tok[0].isalpha():

@@ -1,0 +1,85 @@
+{
+  "_doc": "Jobs for the frames of mushaf pages 1 and 2. Each page is one whole drawing in slices/ (page-1, page-2); `box` is the box both stand in, `places` the free places of each page. color.svg, line.svg and mono.svg are page 1, the files ending in -2 page 2. The drawings hold no Quran text, no ayah markers and no surah name. `solid` as in page-frames.json; `nested` {layer: layer cut out of it} is for fields that lie one inside the other.",
+  "asset": "opening-frame",
+  "defaults": {
+    "builder": "drawing"
+  },
+  "jobs": [
+    {
+      "mushaf": "hafs-kfqc-1441",
+      "drawing": {
+        "pieces": [
+          "page-1",
+          "page-2"
+        ],
+        "box": [
+          0,
+          0,
+          4587.0,
+          7434.0
+        ],
+        "places": {
+          "page-1": {
+            "text-area": [
+              868.4,
+              2889.2,
+              1860.3,
+              1718.6
+            ],
+            "surah-name": [
+              1525.0,
+              1885.0,
+              567,
+              301
+            ]
+          },
+          "page-2": {
+            "text-area": [
+              1858.4,
+              2889.2,
+              1860.3,
+              1718.6
+            ],
+            "surah-name": [
+              2495.0,
+              1885.0,
+              567,
+              301
+            ]
+          }
+        }
+      },
+      "solid": {
+        "line": [
+          115
+        ],
+        "mono": [
+          4,
+          7,
+          115
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfqc-1441",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
+        "file": "MushafMadinaHafsGreen1441HQ.pdf",
+        "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+        "url": "https://archive.org/details/MushafMadinaHafsGreen1441",
+        "url_mirror": null,
+        "archive_item": "MushafMadinaHafsGreen1441",
+        "archive_url": "https://archive.org/details/MushafMadinaHafsGreen1441",
+        "pdf_page": 4,
+        "crop_box_px": [
+          29,
+          0,
+          1717,
+          2735
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "The frame of pages 4 and 5 of the green 1441 print. Lines and colours are the mean of four pictures: pages 1 and 2 (mirrored), each also upside down, wherever they show the same drawing. The faint white pattern behind the text is not drawn. Page 2 is the mirror of page 1. Each shade is one ink in 10 steps of strength.",
+      "one_outline": true
+    }
+  ]
+}

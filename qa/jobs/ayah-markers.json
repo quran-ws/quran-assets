@@ -15,7 +15,7 @@
   },
   "jobs": [
     {
-      "mushaf": "qalon",
+      "mushaf": "qalon-kfqc-1441",
       "page": 300,
       "vectorize": {
         "line_mode": "auto",
@@ -31,7 +31,7 @@
       }
     },
     {
-      "mushaf": "hafs-adi",
+      "mushaf": "hafs-kfqc-1440-large",
       "page": 300,
       "vectorize": {
         "line_mode": "threshold",
@@ -47,7 +47,7 @@
       }
     },
     {
-      "mushaf": "hafs-madinah-kabir",
+      "mushaf": "sousi-kfqc-1437",
       "page": 300,
       "vectorize": {
         "line_mode": "threshold",
@@ -63,23 +63,7 @@
       }
     },
     {
-      "mushaf": "sousi",
-      "page": 300,
-      "vectorize": {
-        "line_mode": "threshold",
-        "line_dark": 165,
-        "line_s_max": 110,
-        "stroke_prune_factor": 0.75,
-        "min_frac": 0.01,
-        "k": 6,
-        "min_px": 30,
-        "smooth": 1.2,
-        "median": 3,
-        "open_px": 2
-      }
-    },
-    {
-      "mushaf": "warsh",
+      "mushaf": "warsh-kfqc-1440",
       "page": 300,
       "vectorize": {
         "line_mode": "auto",
@@ -95,7 +79,7 @@
       }
     },
     {
-      "mushaf": "hafs-madinah-mumtaza",
+      "mushaf": "hafs-kfqc-1443-premium",
       "page": 300,
       "vectorize": {
         "line_mode": "auto",
@@ -111,7 +95,7 @@
       }
     },
     {
-      "mushaf": "douri",
+      "mushaf": "douri-kfqc-1443",
       "page": 300,
       "vectorize": {
         "line_mode": "threshold",
@@ -127,7 +111,7 @@
       }
     },
     {
-      "mushaf": "shubah",
+      "mushaf": "shubah-kfqc-1442",
       "page": 300,
       "vectorize": {
         "line_mode": "threshold",
@@ -143,19 +127,27 @@
       }
     },
     {
-      "mushaf": "hafs-madinah-mumtaza-1414",
+      "mushaf": "hafs-kfqc-1414",
       "drawing": {
         "pieces": [
           "mark"
         ],
-        "slot": [-32.0, -20.0, 64.0, 40.0]
+        "slot": [
+          -32.0,
+          -20.0,
+          64.0,
+          40.0
+        ]
       },
       "solid": {
         "line": [],
-        "mono": [1, 2]
+        "mono": [
+          1,
+          2
+        ]
       },
       "provenance": {
-        "mushaf": "hafs-madinah-mumtaza-1414",
+        "mushaf": "hafs-kfqc-1414",
         "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
         "file": "page-106-all.pdf",
         "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -164,10 +156,69 @@
         "archive_item": null,
         "archive_url": null,
         "pdf_page": 1,
-        "crop_box_px": [3035, 4002, 3333, 4343],
+        "crop_box_px": [
+          3035,
+          4002,
+          3333,
+          4343
+        ],
         "occurrence": 1,
         "occurrences_on_page": 3
       }
+    },
+    {
+      "mushaf": "hafs-kfqc-1441",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -18.379,
+          -7.321,
+          36.758,
+          21.315
+        ]
+      },
+      "solid": {
+        "line": [
+          1
+        ],
+        "mono": [
+          1
+        ]
+      },
+      "holes": {
+        "line": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "mono": [
+          2,
+          3
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfqc-1441",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
+        "file": "MushafMadinaHafsGreen1441HQ.pdf",
+        "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 6,
+        "crop_box_px": [
+          0,
+          0,
+          1913,
+          2735
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "one_outline": true
     }
   ]
 }

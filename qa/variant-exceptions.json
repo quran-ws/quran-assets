@@ -1,0 +1,10 @@
+{
+  "_doc": "Items with colours that may lack one of color, grey, mono, line. `match` is a pattern over <type>/<style>. `qa validate` refuses a missing variant that no rule here covers.",
+  "exceptions": [
+    {
+      "match": "ayah-markers/font-*",
+      "variants": ["line"],
+      "reason": "a font glyph has filled shapes and no pen linework; an outline of them would draw every line twice, so a line version would be a new drawing"
+    }
+  ]
+}

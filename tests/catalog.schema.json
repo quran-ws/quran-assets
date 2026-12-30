@@ -65,14 +65,19 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^[a-z-]+/[a-z0-9-]+$"
+          "pattern": "^[a-z-]+/[a-z0-9-]+(/[a-z0-9-]+)?$"
         },
         "type": {
           "enum": [
             "surah-headers",
             "page-frames",
             "margin-frames",
-            "ayah-markers"
+            "ayah-markers",
+            "opening-frames",
+            "title-pages",
+            "covers",
+            "end-pieces",
+            "back-matter"
           ]
         },
         "style": {
@@ -118,6 +123,30 @@
             },
             "line": {
               "$ref": "#/$defs/path"
+            },
+            "color-2": {
+              "$ref": "#/$defs/path"
+            },
+            "mono-2": {
+              "$ref": "#/$defs/path"
+            },
+            "line-2": {
+              "$ref": "#/$defs/path"
+            },
+            "grey": {
+              "$ref": "#/$defs/path"
+            },
+            "grey-2": {
+              "$ref": "#/$defs/path"
+            },
+            "color-3": {
+              "$ref": "#/$defs/path"
+            },
+            "mono-3": {
+              "$ref": "#/$defs/path"
+            },
+            "line-3": {
+              "$ref": "#/$defs/path"
             }
           }
         },
@@ -137,7 +166,7 @@
             "properties": {
               "name": {
                 "type": "string",
-                "pattern": "^(slot|line|ink|[cs][0-9]+)$"
+                "pattern": "^(slot|line|ink|tint|lace|[cs][0-9]+)$"
               },
               "hex": {
                 "type": "string",
@@ -207,6 +236,14 @@
               },
               "cy": {
                 "type": "number"
+              },
+              "page": {
+                "enum": [
+                  1,
+                  2,
+                  3
+                ],
+                "description": "An opening frame or a sheet with several pages: the page whose drawing this place is in."
               },
               "r": {
                 "type": "number",
@@ -310,6 +347,40 @@
         "label_layout": {
           "type": "string",
           "description": "Page frames: the entry of label_layouts whose running heads and page number go with the border."
+        },
+        "form": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "parts": {
+          "type": "object",
+          "description": "A sheet (title page, cover, end piece, back matter): its parts, each one drawing. A mirrored part holds its upper left quarter.",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "file",
+              "mirrored"
+            ],
+            "properties": {
+              "file": {
+                "$ref": "#/$defs/path"
+              },
+              "mirrored": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "description": "A sheet: the parts of each of its pages, bottom first."
         }
       }
     },
@@ -515,7 +586,11 @@
             "running-heads",
             "page-numbers",
             "margin-marks",
-            "margin-medallions"
+            "margin-medallions",
+            "surah-names",
+            "ayah-numbers",
+            "basmalas",
+            "text-signs"
           ]
         },
         "style": {
@@ -523,7 +598,10 @@
           "pattern": "^[a-z0-9-]+$"
         },
         "lineage": {
-          "const": "vector"
+          "enum": [
+            "vector",
+            "scan"
+          ]
         },
         "units": {
           "const": "points"
@@ -604,10 +682,22 @@
           "additionalProperties": {
             "$ref": "#/$defs/path"
           },
-          "required": [
-            "corner",
-            "joint",
-            "edge"
+          "anyOf": [
+            {
+              "required": [
+                "corner",
+                "joint",
+                "edge"
+              ]
+            },
+            {
+              "required": [
+                "corner",
+                "rail",
+                "mid",
+                "mid-side"
+              ]
+            }
           ]
         },
         "scale": {
@@ -624,6 +714,16 @@
           "type": "number",
           "exclusiveMinimum": 0,
           "description": "From flower to flower."
+        },
+        "axis_side": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "`axis` of the upright sides, when it is not the same."
+        },
+        "repeat_side": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "`repeat` of the upright sides, when it is not the same."
         },
         "repeat_short": {
           "type": "number",
@@ -644,6 +744,85 @@
           "type": "number",
           "exclusiveMinimum": 0,
           "description": "From the outer line to the inner edge of the innermost rule."
+        },
+        "run": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "A border without a repeating tile: the units of each half side from the corner to the middle. See docs/CONVENTIONS.md.",
+          "required": [
+            "axis_side",
+            "top",
+            "side",
+            "steps",
+            "spare",
+            "drop"
+          ],
+          "properties": {
+            "axis_side": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "top": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "side": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "steps": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "spare": {
+              "type": "object"
+            },
+            "after": {
+              "type": "object"
+            },
+            "drop": {
+              "type": "object"
+            },
+            "even": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              },
+              "description": "A single knot that goes before the spare one, so that a side also grows by one knot."
+            },
+            "bottom": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Units of the bottom half side, where they are not those of the top."
+            },
+            "text": {
+              "type": "object",
+              "description": "Room for writing in a unit: piece name to [x0, y0, x1, y1] in the piece's own units.",
+              "additionalProperties": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "over": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "number"
+              }
+            }
+          }
         },
         "printed": {
           "type": "object",
@@ -666,10 +845,8 @@
                   "items": {
                     "oneOf": [
                       {
-                        "enum": [
-                          "edge",
-                          "edge-short"
-                        ]
+                        "type": "string",
+                        "pattern": "^(edge|edge-short|mid|mid-side|mid-bottom|centre|edge-bottom|[us][0-9]+)$"
                       },
                       {
                         "type": "object",
@@ -701,10 +878,8 @@
                   "items": {
                     "oneOf": [
                       {
-                        "enum": [
-                          "edge",
-                          "edge-short"
-                        ]
+                        "type": "string",
+                        "pattern": "^(edge|edge-short|mid|mid-side|mid-bottom|centre|edge-bottom|[us][0-9]+)$"
                       },
                       {
                         "type": "object",
@@ -736,10 +911,8 @@
                   "items": {
                     "oneOf": [
                       {
-                        "enum": [
-                          "edge",
-                          "edge-short"
-                        ]
+                        "type": "string",
+                        "pattern": "^(edge|edge-short|mid|mid-side|mid-bottom|centre|edge-bottom|[us][0-9]+)$"
                       },
                       {
                         "type": "object",
@@ -830,6 +1003,40 @@
               }
             }
           }
+        },
+        "stretch": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "The tiles are stretched along the side by this much: a recoloured drawing on a print of another proportion."
+        },
+        "pointed": {
+          "type": "boolean",
+          "description": "Two lines that meet in a point sharper than 53 degrees are not joined."
+        },
+        "one_outline": {
+          "type": "boolean"
+        },
+        "holes": {
+          "type": "object"
+        },
+        "lengths": {
+          "type": "object",
+          "description": "other links of a side: name to length",
+          "additionalProperties": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "grey": {
+          "type": "object",
+          "description": "The colours of the pieces and their greys, for the grey variant.",
+          "propertyNames": {
+            "pattern": "^#[0-9a-f]{6}$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#([0-9a-f]{2})\\1\\1$"
+          }
         }
       }
     },
@@ -866,6 +1073,18 @@
             },
             "foot": {
               "$ref": "#/$defs/path"
+            },
+            "cap2": {
+              "$ref": "#/$defs/path",
+              "description": "The cap of a frame with two caps, where the print draws it differently."
+            },
+            "ring": {
+              "$ref": "#/$defs/path",
+              "description": "An oval between two caps, in place of the bar."
+            },
+            "oval": {
+              "$ref": "#/$defs/path",
+              "description": "A whole oval in one piece, without caps."
             }
           }
         },
@@ -913,6 +1132,28 @@
               "type": "number",
               "exclusiveMinimum": 0,
               "description": "Blank above the edge of the foot."
+            },
+            "end": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Blank from the tip on, at both ends of a frame with two caps, if it differs from top."
+            },
+            "ring": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "half",
+                "height"
+              ],
+              "properties": {
+                "half": {
+                  "type": "number"
+                },
+                "height": {
+                  "type": "number"
+                }
+              },
+              "description": "The free place in the oval."
             }
           }
         },
@@ -941,6 +1182,16 @@
               "type": "number",
               "exclusiveMinimum": 0,
               "description": "From tip to foot, or from tip to tip."
+            },
+            "two": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Length of the mark with two caps, if the print has one next to its mark with a foot."
+            },
+            "sajdah": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Length of the sajdah mark."
             }
           }
         },
@@ -967,6 +1218,54 @@
                 "minimum": 0
               }
             }
+          }
+        },
+        "pair": {
+          "type": "boolean",
+          "description": "a frame with two caps has both mirrored left to right"
+        },
+        "join": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Where the side lines start under a cap2."
+        },
+        "pointed": {
+          "type": "boolean",
+          "description": "Two lines that meet in a point sharper than 53 degrees are not joined."
+        },
+        "one_outline": {
+          "type": "boolean"
+        },
+        "holes": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "The layers that are cut out of the ink silhouette in the one-colour variants.",
+          "properties": {
+            "line": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "mono": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "grey": {
+          "type": "object",
+          "description": "The colours of the pieces and their greys, for the grey variant.",
+          "propertyNames": {
+            "pattern": "^#[0-9a-f]{6}$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#([0-9a-f]{2})\\1\\1$"
           }
         }
       }
