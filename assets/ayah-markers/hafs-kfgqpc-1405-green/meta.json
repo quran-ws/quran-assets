@@ -1,0 +1,80 @@
+{
+  "mushaf": "hafs-kfgqpc-1405-green",
+  "asset": "ayah-marker",
+  "page": 1,
+  "source": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+  "generated": "2026-12-29 14:14",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405-green",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+    "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+    "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      1262,
+      672,
+      1524,
+      940
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 23,
+    "drawn_by": "Quran.ws",
+    "note": "Redrawn by Quran.ws with smooth curves along the lines of the print.",
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 105.6123 100",
+  "slot": "32.8698 39.896 39.8726 28.9135",
+  "slots": [
+    {
+      "role": "ayah-number",
+      "x": 32.8698,
+      "y": 39.896,
+      "w": 39.8726,
+      "h": 28.9135
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#575854",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#c9dfd0",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#85c29c",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#badec7",
+      "paths": 1
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#575854": "#585858",
+    "#85c29c": "#b5b5b5",
+    "#badec7": "#d5d5d5",
+    "#c9dfd0": "#ececec"
+  }
+}

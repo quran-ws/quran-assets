@@ -1,0 +1,111 @@
+{
+  "mushaf": "hafs-kfgqpc-1405",
+  "asset": "page-frame",
+  "page": 8,
+  "source": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+  "generated": "2026-12-28 17:17",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+    "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+    "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+    "url": "https://quranpedia.net/book/20275",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 8,
+    "crop_box_px": [
+      27,
+      125,
+      668,
+      1050
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    4.33
+  ],
+  "viewBox": "0 0 69.2187 100",
+  "slot": "3.4748 3.463 62.2691 93.074",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 3.4748,
+      "y": 3.463,
+      "w": 62.2691,
+      "h": 93.074
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#cce2bf",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#5b9e65",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#93773c",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#93773c",
+      "paths": 1,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
+    },
+    "scale": 0.013564,
+    "outset": 17.25,
+    "inset": 238.93,
+    "solid": {
+      "line": [
+        4
+      ],
+      "mono": [
+        2,
+        3,
+        4
+      ]
+    },
+    "axis": 239.82,
+    "repeat": 254.944,
+    "cut": 112.0,
+    "printed": {
+      "top": 18,
+      "side": 27,
+      "bottom": 18
+    },
+    "one_outline": true,
+    "stretch": 0.9966
+  },
+  "grey": {
+    "#5b9e65": "#8f8f8f",
+    "#93773c": "#7b7b7b",
+    "#cce2bf": "#dbdbdb"
+  }
+}

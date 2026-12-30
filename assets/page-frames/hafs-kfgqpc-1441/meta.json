@@ -1,0 +1,258 @@
+{
+  "mushaf": "hafs-kfgqpc-1441",
+  "asset": "page-frame",
+  "page": 8,
+  "source": "MushafMadinaHafsGreen1441HQ.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
+  "generated": "2026-12-28 18:12",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1441",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
+    "file": "MushafMadinaHafsGreen1441HQ.pdf",
+    "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 8,
+    "crop_box_px": [
+      107,
+      241,
+      1575,
+      2495
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 0b2e309"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 65.0839 100",
+  "slot": "4.1258 4.3424 56.8324 91.3151",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 4.1258,
+      "y": 4.3424,
+      "w": 56.8324,
+      "h": 91.3151
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#231f20",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#d8eacd",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#b8d9a4",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#43a336",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#39852d",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#f4bde0",
+      "paths": 180,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
+    },
+    "scale": 0.044373,
+    "outset": 0.0,
+    "inset": 92.98,
+    "solid": {
+      "line": [
+        1
+      ],
+      "mono": [
+        1
+      ]
+    },
+    "axis": 283.76,
+    "repeat": 224.81,
+    "cut": 56.2,
+    "printed": {
+      "top": 4,
+      "side": 7,
+      "bottom": 4
+    },
+    "holes": {
+      "line": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mono": [
+        2,
+        3,
+        4
+      ]
+    },
+    "one_outline": true,
+    "stretch": 1.05252
+  },
+  "notes": [
+    "The print keeps one weave of the crown's two rings along the whole side; ours mirrors it at the middle of the side, so on one half the rings cross the other way."
+  ],
+  "grey": {
+    "#231f20": "#202020",
+    "#39852d": "#757575",
+    "#43a336": "#8f8f8f",
+    "#a81d6d": "#5a5a5a",
+    "#ab1e6f": "#5c5c5c",
+    "#b62273": "#626262",
+    "#b8d9a4": "#cfcfcf",
+    "#c92482": "#6d6d6d",
+    "#ca2482": "#6d6d6d",
+    "#cb2483": "#6e6e6e",
+    "#cc187d": "#6c6c6c",
+    "#cd187d": "#6c6c6c",
+    "#cf71a7": "#909090",
+    "#d0358b": "#757575",
+    "#d23588": "#767676",
+    "#d2358d": "#767676",
+    "#d32386": "#727272",
+    "#d33589": "#767676",
+    "#d53891": "#797979",
+    "#d53992": "#797979",
+    "#d61582": "#717171",
+    "#d8eacd": "#e6e6e6",
+    "#d93790": "#7a7a7a",
+    "#d97baf": "#999999",
+    "#da3790": "#7b7b7b",
+    "#df0085": "#747474",
+    "#df0b84": "#747474",
+    "#e00088": "#757575",
+    "#e03797": "#7e7e7e",
+    "#e10a84": "#757575",
+    "#e33598": "#7f7f7f",
+    "#e50586": "#777777",
+    "#e50a8f": "#787878",
+    "#e50b8d": "#787878",
+    "#e5349a": "#808080",
+    "#e6349a": "#808080",
+    "#e80289": "#797979",
+    "#e82a99": "#7f7f7f",
+    "#e9008a": "#797979",
+    "#e90288": "#797979",
+    "#e960ae": "#929292",
+    "#e961af": "#939393",
+    "#ea0191": "#7a7a7a",
+    "#ea1b97": "#7d7d7d",
+    "#ea1b98": "#7d7d7d",
+    "#ea299a": "#808080",
+    "#eb0397": "#7b7b7b",
+    "#eb2899": "#808080",
+    "#ec008e": "#7b7b7b",
+    "#ec039b": "#7c7c7c",
+    "#ed008e": "#7b7b7b",
+    "#ed2e9f": "#828282",
+    "#ed2ea0": "#828282",
+    "#ed3ca5": "#868686",
+    "#ed3da6": "#878787",
+    "#ed3da7": "#878787",
+    "#ed53ae": "#8e8e8e",
+    "#ee0193": "#7c7c7c",
+    "#ee3ba4": "#868686",
+    "#ee3ca5": "#878787",
+    "#ee3ca6": "#878787",
+    "#ee3ea6": "#878787",
+    "#ee43a6": "#898989",
+    "#ee53af": "#8f8f8f",
+    "#ee54af": "#8f8f8f",
+    "#ee57af": "#909090",
+    "#ef0194": "#7d7d7d",
+    "#ef44a8": "#8a8a8a",
+    "#ef4aab": "#8c8c8c",
+    "#ef4aac": "#8c8c8c",
+    "#ef53af": "#8f8f8f",
+    "#ef54b0": "#909090",
+    "#ef6eba": "#9c9c9c",
+    "#f00298": "#7e7e7e",
+    "#f00299": "#7e7e7e",
+    "#f04bad": "#8d8d8d",
+    "#f053b0": "#909090",
+    "#f054b0": "#909090",
+    "#f06cba": "#9b9b9b",
+    "#f06fba": "#9c9c9c",
+    "#f06fbb": "#9d9d9d",
+    "#f083c4": "#a7a7a7",
+    "#f084c4": "#a8a8a8",
+    "#f086c6": "#a9a9a9",
+    "#f169ba": "#9a9a9a",
+    "#f169bb": "#9a9a9a",
+    "#f16aba": "#9b9b9b",
+    "#f16cba": "#9b9b9b",
+    "#f185c6": "#a9a9a9",
+    "#f186c6": "#a9a9a9",
+    "#f268ba": "#9a9a9a",
+    "#f269ba": "#9a9a9a",
+    "#f26bbb": "#9b9b9b",
+    "#f288c8": "#ababab",
+    "#f368ba": "#9a9a9a",
+    "#f380c5": "#a7a7a7",
+    "#f39fd4": "#b9b9b9",
+    "#f3bdde": "#cdcdcd",
+    "#f481c5": "#a8a8a8",
+    "#f482c5": "#a8a8a8",
+    "#f484c6": "#a9a9a9",
+    "#f485c6": "#aaaaaa",
+    "#f485c7": "#aaaaaa",
+    "#f49bd0": "#b7b7b7",
+    "#f49bd1": "#b7b7b7",
+    "#f49cd1": "#b7b7b7",
+    "#f49dd2": "#b8b8b8",
+    "#f4bcdf": "#cccccc",
+    "#f4bde0": "#cdcdcd",
+    "#f5a5d6": "#bdbdbd",
+    "#f69cd2": "#b8b8b8",
+    "#f69dd2": "#b9b9b9",
+    "#f6a0d3": "#bbbbbb",
+    "#f6a1d3": "#bbbbbb",
+    "#f6a1d4": "#bbbbbb",
+    "#f6a2d3": "#bcbcbc",
+    "#f6a4d6": "#bdbdbd",
+    "#f6a5d7": "#bebebe",
+    "#f6b4dc": "#c7c7c7",
+    "#f6b7de": "#cacaca",
+    "#f6bee2": "#cecece",
+    "#f6bfe2": "#cfcfcf",
+    "#f7b5dc": "#c8c8c8",
+    "#f7b7de": "#cacaca",
+    "#f7bbe0": "#cccccc",
+    "#fab8e3": "#cccccc"
+  }
+}

@@ -6,6 +6,7 @@ quarter; the finished files mirror it with `<use>`. A page lists its parts, bott
 is `sheet`, not `drawing`: nothing is put together at another size.
 """
 import json
+from dataclasses import replace
 import time
 
 from qa import ROOT, TYPE_DIR, git_rev, load_jobs, style_id
@@ -23,8 +24,20 @@ def folder(job):
     return ROOT / "assets" / TYPE_DIR[job["asset"]] / style_id("scan", job["mushaf"])
 
 
+def one_shape(layers):
+    """In a part of a sheet the paths of one group are one shape, holes included (in a frame's piece a
+    further path is painted over the first)."""
+    out = []
+    for layer in layers:
+        if layer.patch:
+            out[-1] = replace(out[-1], paths=out[-1].paths + layer.paths)
+        else:
+            out.append(layer)
+    return out
+
+
 def read_parts(job):
-    return {name: pieces.read((folder(job) / "slices" / f"{name}.svg").read_text()) for name in job["sheet"]["parts"]}
+    return {name: one_shape(pieces.read((folder(job) / "slices" / f"{name}.svg").read_text())) for name in job["sheet"]["parts"]}
 
 
 def dark(colour):
@@ -59,6 +72,8 @@ def page_svg(job, drawn, number, variant, attributes, provenance):
     for part in geometry["pages"][number - 1]:
         if variant != "color" and part in geometry.get("flat", []):
             continue                                  # the flat colour of a binding: not part of the line drawing
+        if variant not in geometry.get("only", {}).get(part, variant):
+            continue                                  # a part made for one drawing: the line form of shapes that have no black line
         layers = drawn[part] if variant == "color" else one_colour(drawn[part], variant)
         if job.get("one_outline"):                           # a sheet that asks for it; others overlap on purpose at their mirror joints
             path.ONE_OUTLINE = True

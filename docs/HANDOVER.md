@@ -14,7 +14,7 @@
 > **Updated 25 Dec 2026.** The page frames are new. Each one is now a drawing of its ornament
 > (METHOD §7), and `frame()` draws it at any size with whole repeats and one scale. The Kabir
 > border has places for a surah name, a juz and a page number, each optional. There is a ninth
-> frame, `hafs-kfqc-1414`, from a 600 dpi scan. The labels around the text are
+> frame, `hafs-kfgqpc-1414`, from a 600 dpi scan. The labels around the text are
 > here too: 518 outlines in 11 sets (METHOD §8).
 >
 > Two things are open:
@@ -85,15 +85,15 @@ Scale: ✅ ship-quality after a glance · ◐ usable, visible flaws · ✗ needs
 
 | style | header colour | header line | header mono | frame | marker | notes |
 |---|---|---|---|---|---|---|
-| qalon | ✅ | ✅ | ✅ | ✅ | ✅ | flower petals flattened to one pink (gradient absorbed) |
-| warsh | ✅ | ✅ | ✅ | ◐ | ✅ | frame unsymmetrised (600 KB); same publisher layout as qalon |
+| qalun | ✅ | ✅ | ✅ | ✅ | ✅ | flower petals flattened to one pink (gradient absorbed) |
+| warsh | ✅ | ✅ | ✅ | ◐ | ✅ | frame unsymmetrised (600 KB); same publisher layout as qalun |
 | shubah | ✅ | ✅ | ✅ | ✅ | ✅ | |
-| douri | ✅ | ✅ | ✅ | ✅ | ✅ | |
-| sousi | ✅ | ✅ | ✅ | ✅ | ✅ | navy is a fill, must stay one (erosion rule) |
-| hafs-kfqc-1443-premium | ◐ | ◐ | ✅ | ◐ | ✅ | fine detail; one stray stroke in the frame; unsymmetrised frame (670 KB); petal gradient |
-| hafs-kfqc-1440-large | ◐ | ◐ | ◐ | ◐ | ◐ | 150-dpi JPEG source; softest of all; healed cartouches look right |
+| duri | ✅ | ✅ | ✅ | ✅ | ✅ | |
+| susi | ✅ | ✅ | ✅ | ✅ | ✅ | navy is a fill, must stay one (erosion rule) |
+| hafs-kfgqpc-1443-premium | ◐ | ◐ | ✅ | ◐ | ✅ | fine detail; one stray stroke in the frame; unsymmetrised frame (670 KB); petal gradient |
+| hafs-kfgqpc-1440-large | ◐ | ◐ | ◐ | ◐ | ◐ | 150-dpi JPEG source; softest of all; healed cartouches look right |
 
-Notes: hafs-adi: replaced by hafs-kfqc-1441, the same print.
+Notes: hafs-adi: replaced by hafs-kfgqpc-1441, the same print.
 
 ## 3. Known defects and where they come from (start here)
 
@@ -110,14 +110,14 @@ classes), 7 (Kabir is source-limited), 8, 9, 10.
 
 **The original list:**
 
-1. **Gradient flattening loses design intent in flowers** (qalon/warsh petals pink→blue-gray;
+1. **Gradient flattening loses design intent in flowers** (qalun/warsh petals pink→blue-gray;
    mumtaza). `min_frac` absorbs the shade into the nearest colour by ΔE, which is sometimes the
    wrong neighbour. Options: absorb into the *spatially adjacent* cluster (shared boundary
    length) instead of the nearest colour; or keep two shades when the minor one is a coherent
    blob rather than an edge ring. `vectorize.quantize`.
 2. **Light-cluster crumbs near slots** — small fragments of the cartouche-fill colour (`c2`)
    survive around the slot outline (`light_min_px`, `_reassign_ring`). Visible as pale slivers
-   in qalon/warsh headers at high zoom.
+   in qalun/warsh headers at high zoom.
 3. **Stroke quality at junctions** — round caps hide most gaps, but T-junctions and crossings
    are two chain ends meeting, not one path. Consider merging chains through degree-3 nodes when
    the tangents agree, and a final Ramer–Douglas–Peucker pass on the Bézier control polygon.

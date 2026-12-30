@@ -284,7 +284,7 @@ def test_a_broken_line_is_found():
 
 
 # -- fills against their outlines (o1441) ---------------------------------------------------------
-INKED = ("douri-kfqc-1443", "shubah-kfqc-1442", "hafs-kfqc-1441", "sousi-kfqc-1437")   # frames drawn with ink between white and colour
+INKED = ("duri-kfgqpc-1443", "shubah-kfgqpc-1442", "hafs-kfgqpc-1441", "susi-kfgqpc-1437")   # frames drawn with ink between white and colour
 
 
 def bare(svg, height=6000):
@@ -318,7 +318,7 @@ def test_no_colour_touches_white_without_a_line(mushaf):
 
 
 def test_a_fill_across_its_line_is_found():
-    svg = composed("douri-kfqc-1443")
+    svg = composed("duri-kfgqpc-1443")
     assert bare(re.sub(r'(<g class="c4"[^>]*)>', r'\1 transform="translate(1.2 0)">', svg))
 
 
@@ -326,15 +326,15 @@ def test_a_fill_across_its_line_is_found():
 # By layer and flat colour, and where: anything else beside white is a fault, as is one of these elsewhere.
 # `where` takes the distance of a spot from the nearest edge of the picture, in pixels at a height of 6000.
 PRINTED_SO = {
-    "hafs-kfqc-1405": {
+    "hafs-kfgqpc-1405": {
         ("c2", "#cce2bf"): (lambda d: d <= 200, "units printed without outline, on bare paper between the two rules"),
         ("c3", "#5b9e65"): (lambda d: d <= 200, "units printed without outline, on bare paper between the two rules"),
         ("c4", "#93773c"): (lambda d: d <= 200, "units printed without outline, on bare paper between the two rules"),
     },
-    "hafs-kfqc-1443-premium": {
+    "hafs-kfgqpc-1443-premium": {
         ("c6", "#d6675a"): (lambda d: True, "the red drop of each bud and petal lies in the white with no line"),
     },
-    "hafs-kfqc-1414": {
+    "hafs-kfgqpc-1414": {
         ("c4", "#b09068"): (lambda d: d <= 135, "gold finials outside the outer rule, on bare paper"),
         ("c3", "#2fbcc0"): (lambda d: d <= 135, "the knots of the finials"),
         ("c1", "#fbd3c2"): (lambda d: d <= 135, "the dot inside a knot"),
@@ -392,7 +392,7 @@ def chips(mushaf, svg):
 # chip more or less, or another colour is tested like any other.
 KNOWN_CHIPS = {
     # mumtaza-1414 on main: the paper field c4 shows at the joins of the pieces along the whole border
-    "hafs-kfqc-1414": ("1450aadf45d2c682eb93dd28e3b27f190ac69d8386ef591ac168f5a55913228d", 247, ("c4", "#a98a62")),
+    "hafs-kfgqpc-1414": ("1f0954c2d94bcfec433e4a10ef8de702b4362e6962702de2e3828e46bc4f8093", 247, ("c4", "#a98a62")),
 }
 
 
@@ -412,7 +412,7 @@ def test_white_touches_colour_only_as_printed(mushaf):
 @pytest.mark.parametrize("mushaf", PRINTED_SO)
 def test_a_chip_where_the_print_has_none_is_found(mushaf):
     # planted: a small square of one of the allowed colours in the middle of the page, away from its place
-    part, colour = next(iter(PRINTED_SO[mushaf])) if mushaf != "hafs-kfqc-1443-premium" else ("c4", "#76b695")
+    part, colour = next(iter(PRINTED_SO[mushaf])) if mushaf != "hafs-kfgqpc-1443-premium" else ("c4", "#76b695")
     svg = composed(mushaf)
     width = float(re.search(r'viewBox="0 0 ([\d.]+) ', svg)[1])
     square = f'<g class="{part}" data-part="{part}" fill="{colour}"><path d="M{width / 2} 50h1v1h-1z"/></g></svg>'

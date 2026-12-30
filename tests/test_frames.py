@@ -157,7 +157,7 @@ def test_the_band_keeps_the_weight_of_the_print(mushaf):
 @pytest.mark.parametrize("counts", [(0, 1), (1, 0), (2, 0), (1, 1), (2, 1)])
 @pytest.mark.parametrize("size", SIZES, ids=str)
 def test_every_label_place_is_optional(size, counts):
-    drawing = DRAWINGS["hafs-kfqc-1440-large"]
+    drawing = DRAWINGS["hafs-kfgqpc-1440-large"]
     frame, scale, _, _ = border.fit(drawing, *size, plaques=counts)
     assert [side for side, *_ in frame.plaques()] == ["top"] * counts[0] + ["bottom"] * counts[1]
     for side, x, y, w, h in frame.plaques():
@@ -175,7 +175,7 @@ def test_shared_drawings_are_the_same_drawing():
     # al-Susi was once the same drawing as al-Duri; it is now fitted to its own print, which has its own spacing.
     outline = lambda drawing: {name: sorted((layer.kind, layer.width, path.write(layer.paths)) for layer in layers if layer.kind == "stroke")
                                for name, layers in drawing.pieces.items()}
-    for one, other in (("qalon-kfqc-1441", "warsh-kfqc-1440"),):
+    for one, other in (("qalun-kfgqpc-1441", "warsh-kfgqpc-1440"),):
         assert outline(DRAWINGS[one]) == outline(DRAWINGS[other]), f"{one} and {other}"
 
 

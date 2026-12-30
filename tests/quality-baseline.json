@@ -1548,7 +1548,7 @@
         }
       }
     },
-    "ayah-markers/douri-kfqc-1443": {
+    "ayah-markers/duri-kfgqpc-1443": {
       "sizes": {
         "360": {
           "ink_iou": 0.3409090909090909,
@@ -1597,7 +1597,7 @@
         "isolated_ends": 13
       }
     },
-    "ayah-markers/hafs-kfqc-1440-large": {
+    "ayah-markers/hafs-kfgqpc-1440-large": {
       "sizes": {
         "360": {
           "ink_iou": 0.39881555611857106,
@@ -1643,7 +1643,7 @@
         "isolated_ends": 15
       }
     },
-    "ayah-markers/hafs-kfqc-1443-premium": {
+    "ayah-markers/hafs-kfgqpc-1443-premium": {
       "sizes": {
         "360": {
           "ink_iou": 0.355920890856079,
@@ -1686,7 +1686,7 @@
         "isolated_ends": 16
       }
     },
-    "ayah-markers/hafs-kfqc-1414": {
+    "ayah-markers/hafs-kfgqpc-1414": {
       "sizes": {
         "360": {
           "ink_iou": 0.9458114199849738,
@@ -1723,7 +1723,7 @@
         "isolated_ends": 0
       }
     },
-    "ayah-markers/qalon-kfqc-1441": {
+    "ayah-markers/qalun-kfgqpc-1441": {
       "sizes": {
         "360": {
           "ink_iou": 0.8089420862125699,
@@ -1763,7 +1763,7 @@
         "isolated_ends": 4
       }
     },
-    "ayah-markers/shubah-kfqc-1442": {
+    "ayah-markers/shubah-kfgqpc-1442": {
       "sizes": {
         "360": {
           "ink_iou": 0.3005988450844799,
@@ -1812,7 +1812,7 @@
         "isolated_ends": 10
       }
     },
-    "ayah-markers/sousi-kfqc-1437": {
+    "ayah-markers/susi-kfgqpc-1437": {
       "sizes": {
         "360": {
           "ink_iou": 0.28261284291655536,
@@ -1855,7 +1855,7 @@
         "isolated_ends": 13
       }
     },
-    "ayah-markers/warsh-kfqc-1440": {
+    "ayah-markers/warsh-kfgqpc-1440": {
       "sizes": {
         "360": {
           "ink_iou": 0.7825495803835154,
@@ -1901,7 +1901,7 @@
         "isolated_ends": 6
       }
     },
-    "margin-frames/douri-kfqc-1443": {
+    "margin-frames/duri-kfgqpc-1443": {
       "sizes": {
         "360": {
           "ink_iou": 0.8696319821313278,
@@ -1953,7 +1953,7 @@
         "isolated_ends": 48
       }
     },
-    "margin-frames/hafs-kfqc-1440-large": {
+    "margin-frames/hafs-kfgqpc-1440-large": {
       "sizes": {
         "360": {
           "ink_iou": 0.8562084875526036,
@@ -1999,7 +1999,7 @@
         "isolated_ends": 38
       }
     },
-    "margin-frames/hafs-kfqc-1443-premium": {
+    "margin-frames/hafs-kfgqpc-1443-premium": {
       "sizes": {
         "360": {
           "ink_iou": 0.927750518655119,
@@ -2054,7 +2054,7 @@
         "isolated_ends": 50
       }
     },
-    "margin-frames/hafs-kfqc-1414": {
+    "margin-frames/hafs-kfgqpc-1414": {
       "sizes": {
         "360": {
           "ink_iou": 0.8882015420476959,
@@ -2097,7 +2097,7 @@
         "isolated_ends": 72
       }
     },
-    "margin-frames/qalon-kfqc-1441": {
+    "margin-frames/qalun-kfgqpc-1441": {
       "sizes": {
         "360": {
           "ink_iou": 0.9123849353867941,
@@ -2143,7 +2143,7 @@
         "isolated_ends": 72
       }
     },
-    "margin-frames/shubah-kfqc-1442": {
+    "margin-frames/shubah-kfgqpc-1442": {
       "sizes": {
         "360": {
           "ink_iou": 0.8837314193826725,
@@ -2195,7 +2195,7 @@
         "isolated_ends": 36
       }
     },
-    "margin-frames/sousi-kfqc-1437": {
+    "margin-frames/susi-kfgqpc-1437": {
       "sizes": {
         "360": {
           "ink_iou": 0.8804071246819338,
@@ -2244,7 +2244,7 @@
         "isolated_ends": 52
       }
     },
-    "margin-frames/warsh-kfqc-1440": {
+    "margin-frames/warsh-kfgqpc-1440": {
       "sizes": {
         "360": {
           "ink_iou": 0.8123374549436511,
@@ -2290,7 +2290,7 @@
         "isolated_ends": 72
       }
     },
-    "page-frames/douri-kfqc-1443": {
+    "page-frames/duri-kfgqpc-1443": {
       "sizes": {
         "360": {
           "ink_iou": 0.7603987472983106,
@@ -2342,7 +2342,7 @@
         "isolated_ends": 1524
       }
     },
-    "page-frames/hafs-kfqc-1440-large": {
+    "page-frames/hafs-kfgqpc-1440-large": {
       "sizes": {
         "360": {
           "ink_iou": 0.8554314571123153,
@@ -2391,7 +2391,7 @@
         "isolated_ends": 1740
       }
     },
-    "page-frames/hafs-kfqc-1443-premium": {
+    "page-frames/hafs-kfgqpc-1443-premium": {
       "sizes": {
         "360": {
           "ink_iou": 0.7780043617412977,
@@ -2452,7 +2452,7 @@
         "isolated_ends": 1892
       }
     },
-    "page-frames/hafs-kfqc-1414": {
+    "page-frames/hafs-kfgqpc-1414": {
       "sizes": {
         "360": {
           "ink_iou": 0.820463526647442,
@@ -2501,7 +2501,7 @@
         "isolated_ends": 6408
       }
     },
-    "page-frames/qalon-kfqc-1441": {
+    "page-frames/qalun-kfgqpc-1441": {
       "sizes": {
         "360": {
           "ink_iou": 0.7994593603958582,
@@ -2550,7 +2550,7 @@
         "isolated_ends": 2864
       }
     },
-    "page-frames/shubah-kfqc-1442": {
+    "page-frames/shubah-kfgqpc-1442": {
       "sizes": {
         "360": {
           "ink_iou": 0.7231778609580687,
@@ -2602,7 +2602,7 @@
         "isolated_ends": 1508
       }
     },
-    "page-frames/sousi-kfqc-1437": {
+    "page-frames/susi-kfgqpc-1437": {
       "sizes": {
         "360": {
           "ink_iou": 0.5233652786023238,
@@ -2654,7 +2654,7 @@
         "isolated_ends": 1524
       }
     },
-    "page-frames/warsh-kfqc-1440": {
+    "page-frames/warsh-kfgqpc-1440": {
       "sizes": {
         "360": {
           "ink_iou": 0.737705777498165,
@@ -2703,7 +2703,7 @@
         "isolated_ends": 2864
       }
     },
-    "surah-headers/douri-kfqc-1443": {
+    "surah-headers/duri-kfgqpc-1443": {
       "sizes": {
         "360": {
           "ink_iou": 0.7754172989377845,
@@ -2755,7 +2755,7 @@
         "isolated_ends": 14
       }
     },
-    "surah-headers/hafs-kfqc-1440-large": {
+    "surah-headers/hafs-kfgqpc-1440-large": {
       "sizes": {
         "360": {
           "ink_iou": 0.8392814656197953,
@@ -2801,7 +2801,7 @@
         "isolated_ends": 39
       }
     },
-    "surah-headers/hafs-kfqc-1443-premium": {
+    "surah-headers/hafs-kfgqpc-1443-premium": {
       "sizes": {
         "360": {
           "ink_iou": 0.7237569060773481,
@@ -2862,7 +2862,7 @@
         "isolated_ends": 20
       }
     },
-    "surah-headers/hafs-kfqc-1414": {
+    "surah-headers/hafs-kfgqpc-1414": {
       "sizes": {
         "360": {
           "ink_iou": 0.8747022884953919,
@@ -2908,7 +2908,7 @@
         "isolated_ends": 484
       }
     },
-    "surah-headers/qalon-kfqc-1441": {
+    "surah-headers/qalun-kfgqpc-1441": {
       "sizes": {
         "360": {
           "ink_iou": 0.7900749063670413,
@@ -2957,7 +2957,7 @@
         "isolated_ends": 23
       }
     },
-    "surah-headers/shubah-kfqc-1442": {
+    "surah-headers/shubah-kfgqpc-1442": {
       "sizes": {
         "360": {
           "ink_iou": 0.8189366351056082,
@@ -3009,7 +3009,7 @@
         "isolated_ends": 27
       }
     },
-    "surah-headers/sousi-kfqc-1437": {
+    "surah-headers/susi-kfgqpc-1437": {
       "sizes": {
         "360": {
           "ink_iou": 0.8380160550458715,
@@ -3052,7 +3052,7 @@
         "isolated_ends": 32
       }
     },
-    "surah-headers/warsh-kfqc-1440": {
+    "surah-headers/warsh-kfgqpc-1440": {
       "sizes": {
         "360": {
           "ink_iou": 0.617704280155642,

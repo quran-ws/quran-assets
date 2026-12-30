@@ -1,0 +1,73 @@
+{
+ "ayah-markers/hafs-kfgqpc-1405/color.svg": {
+  "print": 0.76034
+ },
+ "ayah-markers/hafs-kfgqpc-1405-coloured/color.svg": {
+  "print": 0.76792
+ },
+ "ayah-markers/hafs-kfgqpc-1405-green/color.svg": {
+  "print": 1.07366
+ },
+ "ayah-markers/hafs-kfgqpc-1405-green-black-lines/color.svg": {
+  "print": 1.08392
+ },
+ "ayah-markers/hafs-kfgqpc-1405-green-black-lines-grey-fill/color.svg": {
+  "print": 1.07717
+ },
+ "ayah-markers/hafs-kfgqpc-1405-green-thick-black-lines/color.svg": {
+  "print": 1.07712
+ },
+ "ayah-markers/hafs-kfgqpc-1414/color.svg": {
+  "print": 0.83905
+ },
+ "ayah-markers/hafs-kfgqpc-1441/color.svg": {
+  "print": 0.75437
+ },
+ "margin-frames/hafs-kfgqpc-1405/slices/cap.svg": {
+  "print": 0.68436
+ },
+ "margin-frames/hafs-kfgqpc-1405-coloured/slices/cap.svg": {
+  "print": 0.67636
+ },
+ "margin-frames/hafs-kfgqpc-1405-green/slices/cap.svg": {
+  "print": 0.6177,
+  "note": "-0.22, spread 0.31 over 10 copies"
+ },
+ "margin-frames/hafs-kfgqpc-1414/slices/cap.svg": {
+  "print": 0.60054
+ },
+ "margin-frames/hafs-kfgqpc-1441/slices/cap.svg": {
+  "print": 0.70889
+ },
+ "page-frames/hafs-kfgqpc-1405/color.svg": {
+  "print": 0.69233
+ },
+ "page-frames/hafs-kfgqpc-1405-green/color.svg": {
+  "print": 0.63985
+ },
+ "page-frames/hafs-kfgqpc-1414/color.svg": {
+  "print": 0.70127,
+  "note": "+0.25 at the fit, spread 0.10 over 8 pages"
+ },
+ "page-frames/hafs-kfgqpc-1441/color.svg": {
+  "print": 0.65096
+ },
+ "surah-headers/hafs-kfgqpc-1405/color.svg": {
+  "print": 8.29659,
+  "note": "-0.18, spread 0.15 over 3 copies"
+ },
+ "surah-headers/hafs-kfgqpc-1405-coloured/color.svg": {
+  "print": 8.26109,
+  "note": "+0.25, one copy"
+ },
+ "surah-headers/hafs-kfgqpc-1405-green/color.svg": {
+  "print": 8.14246,
+  "note": "-0.15, spread 0.21 over 5 copies"
+ },
+ "surah-headers/hafs-kfgqpc-1414/color.svg": {
+  "print": 7.50659
+ },
+ "surah-headers/hafs-kfgqpc-1441/color.svg": {
+  "print": 8.94828
+ }
+}

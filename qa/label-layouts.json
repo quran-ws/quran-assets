@@ -7,8 +7,8 @@
   "sets: which label set the print uses, in order of preference. exceptions: pages that do it differently, or a label drawn a second time."
  ],
  "layouts": {
-  "hafs-kfqc-1441": {
-   "style": "hafs-kfqc-1441",
+  "hafs-kfgqpc-1441": {
+   "style": "hafs-kfgqpc-1441",
    "riwayah": "Hafs 'an 'Asim",
    "sheet": [
     382.677,
@@ -27,16 +27,16 @@
    },
    "sets": {
     "running-heads": [
-     "running-heads/hafs-kfqc-1441"
+     "running-heads/hafs-kfgqpc-1441"
     ],
     "page-numbers": [
-     "page-numbers/hafs-kfqc-1441"
+     "page-numbers/hafs-kfgqpc-1441"
     ],
     "margin-marks": [
-     "margin-marks/hafs-kfqc-1441"
+     "margin-marks/hafs-kfgqpc-1441"
     ],
     "margin-medallions": [
-     "margin-medallions/hafs-kfqc-1441"
+     "margin-medallions/hafs-kfgqpc-1441"
     ]
    },
    "border": {
@@ -491,8 +491,8 @@
     }
    ]
   },
-  "shubah-kfqc-1443": {
-   "style": "shubah-kfqc-1443",
+  "shubah-kfgqpc-1443": {
+   "style": "shubah-kfgqpc-1443",
    "riwayah": "Shu'bah 'an 'Asim",
    "sheet": [
     382.677,
@@ -506,16 +506,16 @@
    },
    "sets": {
     "running-heads": [
-     "running-heads/hafs-kfqc-1441"
+     "running-heads/hafs-kfgqpc-1441"
     ],
     "page-numbers": [
-     "page-numbers/hafs-kfqc-1441"
+     "page-numbers/hafs-kfgqpc-1441"
     ],
     "margin-marks": [
-     "margin-marks/hafs-kfqc-1441"
+     "margin-marks/hafs-kfgqpc-1441"
     ],
     "margin-medallions": [
-     "margin-medallions/hafs-kfqc-1441"
+     "margin-medallions/hafs-kfgqpc-1441"
     ]
    },
    "border": {
@@ -639,7 +639,7 @@
       "193",
       "445"
      ],
-     "what": "the same other drawings as in hafs-kfqc-1441"
+     "what": "the same other drawings as in hafs-kfgqpc-1441"
     },
     {
      "pages": [
@@ -650,8 +650,8 @@
     }
    ]
   },
-  "douri-kfqc-1443": {
-   "style": "douri-kfqc-1443",
+  "duri-kfgqpc-1443": {
+   "style": "duri-kfgqpc-1443",
    "riwayah": "al-Duri 'an Abi 'Amr",
    "sheet": [
     382.677,
@@ -665,17 +665,17 @@
    },
    "sets": {
     "running-heads": [
-     "running-heads/hafs-kfqc-1441"
+     "running-heads/hafs-kfgqpc-1441"
     ],
     "page-numbers": [
-     "page-numbers/hafs-kfqc-1441"
+     "page-numbers/hafs-kfgqpc-1441"
     ],
     "margin-marks": [
-     "margin-marks/douri-kfqc-1443",
-     "margin-marks/hafs-kfqc-1441"
+     "margin-marks/duri-kfgqpc-1443",
+     "margin-marks/hafs-kfgqpc-1441"
     ],
     "margin-medallions": [
-     "margin-medallions/hafs-kfqc-1441"
+     "margin-medallions/hafs-kfgqpc-1441"
     ]
    },
    "border": {
@@ -793,7 +793,7 @@
       "193",
       "445"
      ],
-     "what": "the same other drawings as in hafs-kfqc-1441"
+     "what": "the same other drawings as in hafs-kfgqpc-1441"
     },
     {
      "pages": [
@@ -817,18 +817,18 @@
      "pages": [
       "522"
      ],
-     "what": "juz: the numbers are set at 0.567, as in hafs-kfqc-1441, not at 0.708"
+     "what": "juz: the numbers are set at 0.567, as in hafs-kfgqpc-1441, not at 0.708"
     },
     {
      "pages": [
       "106"
      ],
-     "what": "a quarter begins on another page than in hafs-kfqc-1441"
+     "what": "a quarter begins on another page than in hafs-kfgqpc-1441"
     }
    ]
   },
-  "warsh-kfqc-1442": {
-   "style": "warsh-kfqc-1442",
+  "warsh-kfgqpc-1442": {
+   "style": "warsh-kfgqpc-1442",
    "riwayah": "Warsh 'an Nafi'",
    "sheet": [
     382.677,
@@ -837,7 +837,7 @@
    "pages_read": 172,
    "complete": false,
    "medallion_ink": {
-    "name": "warsh-kfqc-1440",
+    "name": "warsh-kfgqpc-1440",
     "cmyk": [
      0.11,
      0.33,
@@ -847,16 +847,16 @@
    },
    "sets": {
     "running-heads": [
-     "running-heads/warsh-kfqc-1442"
+     "running-heads/warsh-kfgqpc-1442"
     ],
     "page-numbers": [
-     "page-numbers/hafs-kfqc-1441"
+     "page-numbers/hafs-kfgqpc-1441"
     ],
     "margin-marks": [
-     "margin-marks/warsh-kfqc-1442"
+     "margin-marks/warsh-kfgqpc-1442"
     ],
     "margin-medallions": [
-     "margin-medallions/warsh-kfqc-1442"
+     "margin-medallions/warsh-kfgqpc-1442"
     ]
    },
    "border": {
@@ -1004,12 +1004,12 @@
       "584",
       "585"
      ],
-     "what": "a quarter begins on another page than in hafs-kfqc-1441"
+     "what": "a quarter begins on another page than in hafs-kfgqpc-1441"
     }
    ]
   },
-  "qalon-kfqc-1443": {
-   "style": "qalon-kfqc-1443",
+  "qalun-kfgqpc-1443": {
+   "style": "qalun-kfgqpc-1443",
    "riwayah": "Qalun 'an Nafi'",
    "sheet": [
     382.677,
@@ -1028,16 +1028,16 @@
    },
    "sets": {
     "running-heads": [
-     "running-heads/qalon-kfqc-1443"
+     "running-heads/qalun-kfgqpc-1443"
     ],
     "page-numbers": [
-     "page-numbers/hafs-kfqc-1441"
+     "page-numbers/hafs-kfgqpc-1441"
     ],
     "margin-marks": [
-     "margin-marks/qalon-kfqc-1443"
+     "margin-marks/qalun-kfgqpc-1443"
     ],
     "margin-medallions": [
-     "margin-medallions/qalon-kfqc-1443"
+     "margin-medallions/qalun-kfgqpc-1443"
     ]
    },
    "border": {
@@ -1186,7 +1186,7 @@
       "586",
       "587"
      ],
-     "what": "a quarter begins on another page than in hafs-kfqc-1441"
+     "what": "a quarter begins on another page than in hafs-kfgqpc-1441"
     }
    ]
   }

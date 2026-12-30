@@ -1,0 +1,135 @@
+{
+  "mushaf": "hafs-kfgqpc-1405",
+  "asset": "margin-frame",
+  "page": 8,
+  "source": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+  "generated": "2026-12-28 17:56",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+    "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+    "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+    "url": "https://quranpedia.net/book/20275",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 8,
+    "crop_box_px": [
+      688,
+      497,
+      759,
+      643
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    1.7
+  ],
+  "viewBox": "0 0 45.6016 100",
+  "slot": "6.8973 63.403 31.8069 32.9303",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 6.8973,
+      "y": 63.403,
+      "w": 31.8069,
+      "h": 32.9303
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#231f19",
+      "paths": 2
+    },
+    {
+      "class": "c2",
+      "hex": "#68a56f",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#9c834c",
+      "paths": 2
+    },
+    {
+      "class": "s1",
+      "hex": "#e4eed2",
+      "paths": 8,
+      "shade": true
+    },
+    {
+      "class": "s2",
+      "hex": "#cdb884",
+      "paths": 7,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "cap2": "slices/cap2.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg",
+      "ring": "slices/ring.svg"
+    },
+    "scale": 0.087864,
+    "width": 519.0,
+    "cap": 745.448,
+    "foot": 74.719,
+    "join": 636.152,
+    "pair": true,
+    "text": {
+      "half": 181.0,
+      "top": 721.602,
+      "bottom": 41.731,
+      "end": 667.948,
+      "ring": {
+        "half": 165.0,
+        "height": 298.08
+      }
+    },
+    "points": 0.08697,
+    "printed": {
+      "ends": 1,
+      "length": 1138.119,
+      "two": 1646.803,
+      "sajdah": 917.838
+    },
+    "solid": {
+      "line": [
+        3
+      ],
+      "mono": [
+        1,
+        3
+      ]
+    },
+    "holes": {
+      "line": [],
+      "mono": []
+    },
+    "one_outline": true
+  },
+  "grey": {
+    "#231f19": "#202020",
+    "#68a56f": "#9b9b9b",
+    "#9c834c": "#868686",
+    "#cdb884": "#bcbcbc",
+    "#e4eed2": "#ebebeb"
+  }
+}

@@ -15,21 +15,77 @@
   },
   "jobs": [
     {
-      "mushaf": "hafs-kfqc-1414",
-      "label_layout": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1414",
+      "label_layout": "hafs-kfgqpc-1441",
       "drawing": {
         "pieces": [
-          "edge",
-          "joint",
-          "corner"
+          "corner",
+          "rail",
+          "mid",
+          "mid-side",
+          "u1",
+          "u2",
+          "s1",
+          "s2",
+          "s4"
         ],
-        "axis": 328.42,
+        "axis": 402.42,
         "repeat": 435.0,
-        "cut": 74.0,
+        "cut": 0.001,
+        "run": {
+          "axis_side": 402.42,
+          "top": [
+            "u1"
+          ],
+          "side": [
+            "s1",
+            "s2"
+          ],
+          "even": {
+            "top": "u2",
+            "side": "s4"
+          },
+          "steps": {
+            "u2": 287.0,
+            "s4": 287.0,
+            "u1": 435.0,
+            "s1": 435.0,
+            "s2": 435.0,
+            "mid": 287.0,
+            "mid-side": 287.0
+          },
+          "spare": {
+            "top": "u1",
+            "side": "s2"
+          },
+          "drop": {
+            "top": [
+              "u1"
+            ],
+            "side": [
+              "s2",
+              "s1"
+            ]
+          }
+        },
         "printed": {
-          "top": 3,
-          "side": 5,
-          "bottom": 3
+          "top": [
+            "u1",
+            "mid",
+            "u1"
+          ],
+          "side": [
+            "s1",
+            "s2",
+            "mid-side",
+            "s2",
+            "s1"
+          ],
+          "bottom": [
+            "u1",
+            "mid",
+            "u1"
+          ]
         }
       },
       "solid": {
@@ -44,7 +100,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1414",
+        "mushaf": "hafs-kfgqpc-1414",
         "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
         "file": "page-106-all.pdf",
         "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -61,11 +117,12 @@
         ],
         "occurrence": 0,
         "occurrences_on_page": 1
-      }
+      },
+      "one_outline": true
     },
     {
-      "mushaf": "hafs-kfqc-1443-premium",
-      "label_layout": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1443-premium",
+      "label_layout": "hafs-kfgqpc-1441",
       "drawing": {
         "pieces": [
           "edge",
@@ -93,9 +150,9 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1443-premium",
+        "mushaf": "hafs-kfgqpc-1443-premium",
         "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
-        "file": "hafs-kfqc-1443-premium.pdf",
+        "file": "hafs-kfgqpc-1443-premium.pdf",
         "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
         "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
         "url_mirror": null,
@@ -113,8 +170,8 @@
       }
     },
     {
-      "mushaf": "hafs-kfqc-1440-large",
-      "label_layout": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1440-large",
+      "label_layout": "hafs-kfgqpc-1441",
       "drawing": {
         "pieces": [
           "corner",
@@ -170,7 +227,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1440-large",
+        "mushaf": "hafs-kfgqpc-1440-large",
         "riwayah": "Hafs 'an 'Asim (Madinah, large)",
         "file": "juzuamma-2.pdf",
         "sha256": "5d14f40fe3b52ad31d46b5b4c5df039c2c7a7b4d37deaf907c66461521dce30a",
@@ -191,9 +248,9 @@
       "more_sources": [
         {
           "use": "layout",
-          "mushaf": "hafs-kfqc-1440-large",
+          "mushaf": "hafs-kfgqpc-1440-large",
           "riwayah": "Hafs 'an 'Asim (Madinah, large)",
-          "file": "hafs-kfqc-1440-large.pdf",
+          "file": "hafs-kfgqpc-1440-large.pdf",
           "sha256": "369fc3ef1df33320a53554c25a6ba1b860a3882e63b12ed00bcf215d68e07cb3",
           "url": "https://dn721901.ca.archive.org/0/items/20240716_20240716_0926/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A8%D8%AD%D8%AC%D9%85%20%D9%83%D8%A8%D9%8A%D8%B1.pdf",
           "archive_item": "20240716_20240716_0926",
@@ -209,8 +266,8 @@
       ]
     },
     {
-      "mushaf": "shubah-kfqc-1442",
-      "label_layout": "shubah-kfqc-1443",
+      "mushaf": "shubah-kfgqpc-1442",
+      "label_layout": "shubah-kfgqpc-1443",
       "drawing": {
         "pieces": [
           "edge",
@@ -237,7 +294,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "shubah-kfqc-1442",
+        "mushaf": "shubah-kfgqpc-1442",
         "riwayah": "Shu'bah 'an 'Asim",
         "file": "shubah.pdf",
         "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
@@ -257,8 +314,8 @@
       }
     },
     {
-      "mushaf": "warsh-kfqc-1440",
-      "label_layout": "warsh-kfqc-1442",
+      "mushaf": "warsh-kfgqpc-1440",
+      "label_layout": "warsh-kfgqpc-1442",
       "drawing": {
         "pieces": [
           "edge",
@@ -282,7 +339,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "warsh-kfqc-1440",
+        "mushaf": "warsh-kfgqpc-1440",
         "riwayah": "Warsh 'an Nafi'",
         "file": "warsh.pdf",
         "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
@@ -303,13 +360,13 @@
       "more_sources": [
         {
           "use": "drawing",
-          "of": "qalon-kfqc-1441"
+          "of": "qalun-kfgqpc-1441"
         }
       ]
     },
     {
-      "mushaf": "qalon-kfqc-1441",
-      "label_layout": "qalon-kfqc-1443",
+      "mushaf": "qalun-kfgqpc-1441",
+      "label_layout": "qalun-kfgqpc-1443",
       "drawing": {
         "pieces": [
           "edge",
@@ -332,7 +389,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "qalon-kfqc-1441",
+        "mushaf": "qalun-kfgqpc-1441",
         "riwayah": "Qalun 'an Nafi'",
         "file": "qalon.pdf",
         "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
@@ -352,8 +409,8 @@
       }
     },
     {
-      "mushaf": "douri-kfqc-1443",
-      "label_layout": "douri-kfqc-1443",
+      "mushaf": "duri-kfgqpc-1443",
+      "label_layout": "duri-kfgqpc-1443",
       "drawing": {
         "pieces": [
           "edge",
@@ -380,7 +437,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "douri-kfqc-1443",
+        "mushaf": "duri-kfgqpc-1443",
         "riwayah": "al-Duri 'an Abi 'Amr",
         "file": "douri.pdf",
         "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
@@ -400,8 +457,8 @@
       }
     },
     {
-      "mushaf": "sousi-kfqc-1437",
-      "label_layout": "douri-kfqc-1443",
+      "mushaf": "susi-kfgqpc-1437",
+      "label_layout": "duri-kfgqpc-1443",
       "drawing": {
         "pieces": [
           "edge",
@@ -428,7 +485,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "sousi-kfqc-1437",
+        "mushaf": "susi-kfgqpc-1437",
         "riwayah": "al-Susi 'an Abi 'Amr",
         "file": "sousi.pdf",
         "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
@@ -449,13 +506,112 @@
       "more_sources": [
         {
           "use": "drawing",
-          "of": "douri-kfqc-1443"
+          "of": "duri-kfgqpc-1443"
         }
       ]
     },
     {
-      "mushaf": "hafs-kfqc-1441",
-      "label_layout": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1405",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "edge",
+          "joint",
+          "corner"
+        ],
+        "axis": 239.82,
+        "repeat": 254.944,
+        "cut": 112.0,
+        "printed": {
+          "top": 18,
+          "side": 27,
+          "bottom": 18
+        },
+        "stretch": 0.9966
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          2,
+          3,
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          27,
+          125,
+          668,
+          1050
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-green",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "edge",
+          "joint",
+          "corner"
+        ],
+        "axis": 296.0,
+        "repeat": 140.0,
+        "cut": 35.0,
+        "printed": {
+          "top": 22,
+          "side": 37,
+          "bottom": 22
+        },
+        "stretch": 0.9946
+      },
+      "solid": {
+        "line": [
+          6
+        ],
+        "mono": [
+          3,
+          6
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-green",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+        "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          0,
+          0,
+          4418,
+          6526
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "drawing": {
         "pieces": [
           "edge",
@@ -497,7 +653,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1441",
+        "mushaf": "hafs-kfgqpc-1441",
         "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
         "file": "MushafMadinaHafsGreen1441HQ.pdf",
         "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",

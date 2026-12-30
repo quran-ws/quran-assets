@@ -1,0 +1,128 @@
+{
+  "mushaf": "hafs-kfgqpc-1405-coloured",
+  "asset": "opening-frame",
+  "page": 6,
+  "source": "01. مصحف المدينة ملون القديم - 1405_1984.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH, coloured copy printed in 1406 AH)",
+  "generated": "2026-12-29 00:55",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405-coloured",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH, coloured copy printed in 1406 AH)",
+    "file": "01. مصحف المدينة ملون القديم - 1405_1984.pdf",
+    "sha256": "2199245a98a64ad0782d35adeb14ac2e03f63505e96581eaecaa041daa1a3775",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 6,
+    "crop_box_px": [
+      2,
+      36,
+      906,
+      1378
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 67.7585 100",
+  "slot": "16.6388 38.3044 22.8987 23.3034",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 16.6388,
+      "y": 38.3044,
+      "w": 22.8987,
+      "h": 23.3034,
+      "page": 1
+    },
+    {
+      "role": "surah-name",
+      "x": 22.8431,
+      "y": 26.4611,
+      "w": 10.3618,
+      "h": 4.3674,
+      "page": 1
+    },
+    {
+      "role": "text-area",
+      "x": 28.2209,
+      "y": 38.3044,
+      "w": 22.8987,
+      "h": 23.3034,
+      "page": 2
+    },
+    {
+      "role": "surah-name",
+      "x": 34.5536,
+      "y": 26.4611,
+      "w": 10.3618,
+      "h": 4.3674,
+      "page": 2
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#1c1816",
+      "paths": 2
+    },
+    {
+      "class": "c2",
+      "hex": "#60c1d4",
+      "paths": 2
+    },
+    {
+      "class": "c3",
+      "hex": "#294db3",
+      "paths": 2
+    },
+    {
+      "class": "c4",
+      "hex": "#b99b76",
+      "paths": 2
+    },
+    {
+      "class": "c5",
+      "hex": "#50a548",
+      "paths": 2
+    },
+    {
+      "class": "c6",
+      "hex": "#f27622",
+      "paths": 2
+    },
+    {
+      "class": "c7",
+      "hex": "#997e50",
+      "paths": 2
+    },
+    {
+      "class": "c8",
+      "hex": "#36812c",
+      "paths": 2
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#1c1816": "#191919",
+    "#294db3": "#555555",
+    "#36812c": "#717171",
+    "#50a548": "#9b9b9b",
+    "#60c1d4": "#dcdcdc",
+    "#997e50": "#868686",
+    "#b99b76": "#c6c6c6",
+    "#f27622": "#b0b0b0"
+  },
+  "notes": "The rays (c7, c8) are redrawn by kind on the average of the copies. Not drawn: four marks left undrawn, unclear whether ink or edge fringe (drawing units, 3165 wide): page 6 near (524,259); page 7 near (274,562), (282,600), (383,3404). The break above the bead is in the print: average of 8 copies returns to 13 grey levels below paper (stem 80 to 88), three copies reach paper."
+}

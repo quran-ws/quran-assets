@@ -110,6 +110,9 @@ def paints(text):
     return flat, stops
 
 
+TINT_SHOWN = re.compile(r'(<g class="tint" data-part="tint"(?![^>]*display=)[^>]*)>')
+
+
 def grey_svg(text, colours, name):
     """color.svg as grey.svg: paints replaced, the variant and the ids renamed."""
     old = name.replace("grey", "color")
@@ -117,6 +120,7 @@ def grey_svg(text, colours, name):
     for i in range(0, len(parts), 2):                   # metadata is a record, not a drawing
         part = PAINT.sub(lambda m: f'{m[1]}="{colours[full(m[2])]}"', parts[i])
         part = part.replace(f'data-variant="{old}"', f'data-variant="{name}"')
+        part = TINT_SHOWN.sub(r'\1 display="none">', part)     # a printed tint is for the colour drawing only
         for ident in re.findall(r'\bid="([^"]+)"', parts[i]):
             new = ident.replace("-color", "-grey") if "-color" in ident else f"{ident}-grey"
             part = re.sub(rf'(id="|url\(#|href="#){re.escape(ident)}(?=["\)])', rf"\g<1>{new}", part)

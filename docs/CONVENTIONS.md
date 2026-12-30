@@ -4,28 +4,54 @@ Surah headers, page frames, margin frames and ayah markers share one contract, s
 treat them uniformly. The labels around the text (running heads, page numbers, margin marks) are small
 files with an index of their own. [Page labels](#page-labels) describes them.
 
-## Naming — `<lineage>-<name>`
+## Naming
 
-Every style id is the lineage, a hyphen, and the lineage's own name for the thing:
+A style id of a printed mushaf is `<riwayah>-kfgqpc-<year>[-word]`, the id that
+[quran-text](https://github.com/quran-ws/quran-text) gives it in `data/mushafs.json`. The riwayah is
+`hafs`, `shubah`, `warsh`, `qalun`, `duri` or `susi`. A font-derived style keeps the prefix `font-`.
 
 | | |
 |---|---|
-| scan-derived (mushaf PDFs) | `qalon-kfqc-1441`, `hafs-kfqc-1440-large` |
+| scan-derived (mushaf PDFs) | `qalun-kfgqpc-1441`, `hafs-kfgqpc-1440-large` |
 | font-derived (OFL fonts) | `font-003-regular`, `font-010-regular-bold` |
 
+The ids with a suffix after `1405` (`-coloured`, `-green`, `-thin-lines` and so on) are colour or line
+variants of this library and are not in quran-text's list.
+
+### Names before 0.2.0
+
+The package resolves the old ids in 0.2.0. Folder paths, sprite symbol ids and `data-` attributes use
+the new names only.
+
+<!-- old names -->
+| old | new |
+|---|---|
+| `douri-kfqc-1443` | `duri-kfgqpc-1443` |
+| `hafs-kfqc-1414` | `hafs-kfgqpc-1414` |
+| `hafs-kfqc-1440-large` | `hafs-kfgqpc-1440-large` |
+| `hafs-kfqc-1441` | `hafs-kfgqpc-1441` |
+| `hafs-kfqc-1443-premium` | `hafs-kfgqpc-1443-premium` |
+| `qalon-kfqc-1441` | `qalun-kfgqpc-1441` |
+| `qalon-kfqc-1443` | `qalun-kfgqpc-1443` |
+| `shubah-kfqc-1442` | `shubah-kfgqpc-1442` |
+| `sousi-kfqc-1437` | `susi-kfgqpc-1437` |
+| `warsh-kfqc-1440` | `warsh-kfgqpc-1440` |
+| `warsh-kfqc-1442` | `warsh-kfgqpc-1442` |
+<!-- /old names -->
+
 One rule, no exceptions, applied to every type — so a mushaf's header, frames and marker still
-share a style id (`surah-headers/qalon-kfqc-1441`, `page-frames/qalon-kfqc-1441`,
-`margin-frames/qalon-kfqc-1441`, `ayah-markers/qalon-kfqc-1441`), while the 47 font-derived markers
+share a style id (`surah-headers/qalun-kfgqpc-1441`, `page-frames/qalun-kfgqpc-1441`,
+`margin-frames/qalun-kfgqpc-1441`, `ayah-markers/qalun-kfgqpc-1441`), while the 47 font-derived markers
 sit in the same `assets/ayah-markers/` directory without a second naming vocabulary growing
 beside the first.
 `qa.style_id` / `qa.split_style` mint and parse it; `catalog.json → lineage` is derived from
 the prefix, never written by hand.
 
 The bare names stay bare where they are not asset ids: `sources/mushafs.json` and
-`qa/jobs/<type>.json` describe mushafs, not assets, and key on `qalon`.
+`qa/jobs/<type>.json` describe mushafs, not assets, and key on `qalun`.
 
 A further drawing that Quran.ws makes of a print's ornament (one ink, greys, another line weight) is
-a style of its own, `mushaf-<print>-<variant>` (`hafs-kfqc-1405-thin-lines`). Its job names
+a style of its own, `<print>-<variant>` (`hafs-kfgqpc-1405-thin-lines`). Its job names
 the print in `mushaf` and the drawing in `variant`, `data-mushaf` stays the print, and its source
 notes (`provenance.note`) say that it is not a printed form.
 
@@ -66,7 +92,7 @@ scan, so no `clean.png`.
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 <w> 100"
-     data-style="qalon-kfqc-1441" data-lineage="scan" data-mushaf="qalon-kfqc-1441"
+     data-style="qalun-kfgqpc-1441" data-lineage="scan" data-mushaf="qalun-kfgqpc-1441"
      data-asset="surah-header" data-variant="color"
      data-symmetry="4" data-slot="181.9 8.6 504.3 83.6"
      data-source-file="qalon.pdf" data-source-page="607" data-source-box="341 300 1348 416"
@@ -187,7 +213,7 @@ it and show the border at the counts of the printed page. Every frame has these 
 | `corner.svg` | the top-left corner, from the corner point to the first joint on both sides |
 | `edge.svg` | the ornament between two joints |
 | `joint.svg` | the flower on the axis between two repeats, `cut` units to both sides |
-| `edge-short.svg` | a second, shorter edge; `hafs-kfqc-1440-large` only |
+| `edge-short.svg` | a second, shorter edge; `hafs-kfgqpc-1440-large` only |
 | `centre.svg`, `edge-bottom.svg` | other links of a side with a length of their own (`lengths`), where the print draws them; the rub' Yasin, juz' Tabarak and juz' Qad Sami books |
 | `joint-<link>.svg`, `plaque-<link>.svg`, `plaque-bar-<link>.svg` | the joint, the plaque end or the plaque lines as the print draws them beside `<link>`; a joint of this kind is drawn with the link on its right |
 | `plaque.svg`, `plaque-bar.svg` | the left end of a label plaque, and the straight lines between its ends |
@@ -240,7 +266,7 @@ key has the second.
 | `repeat_side` | the length of `edge` on an upright side; absent: `repeat` |
 | `lengths` | the length of every other link, by name |
 
-Example, `hafs-kfqc-1440-large`: `axis` 40.17, `lengths` `{"edge-bottom": 393.33}`, `repeat_short`
+Example, `hafs-kfgqpc-1440-large`: `axis` 40.17, `lengths` `{"edge-bottom": 393.33}`, `repeat_short`
 255.1. The bottom is `["edge-bottom", {"plaque": 255.1}, "edge-bottom"]`: 40.17 + 393.33 + 255.1 + 393.33
 + 40.17 = 1122.1. The top, `[{"plaque": 393.33}, "edge-short", {"plaque": 393.33}]`, is as long.
 
@@ -261,14 +287,14 @@ piece `rail` is stretched from corner to corner.
 | `run.text` | for a unit or middle piece with a cartouche, its free place `[x0, y0, x1, y1]` in the piece |
 | `run.over` | how far a piece stands out over the outer line, for the pieces that do |
 
-Example, `mushaf-hafs-wasat`: `run.side` `["s2","s2","s2"]`, `axis_side` 831, `steps.s2` 604,
+Example, `hafs-kfgqpc-1440-medium`: `run.side` `["s2","s2","s2"]`, `axis_side` 831, `steps.s2` 604,
 `steps.mid-side` 1208. The printed side is `s2 s2 s2 mid-side s2 s2 s2`, so it is
 2 x 831 + 6 x 604 + 1208 = 6494 long. `spare.side` is `s2`: the next longer side has one more
 `s2` in each half, 7702 long.
 
 ### A side that is not a repeating tile
 
-`hafs-kfqc-1405-coloured` is drawn by hand along each half side: the units of the vine
+`hafs-kfgqpc-1405-coloured` is drawn by hand along each half side: the units of the vine
 differ in length and in small ways, top and bottom are mirror images, so are left and right, and
 the upright sides differ from the top. Its pieces are:
 
@@ -291,7 +317,7 @@ unit along a path where the two drawings agree. So every join of a longer side i
 print. It is `u2r` after `u2` at the top and `s3r` after `s3` at the sides. There are no joints,
 and the straight lines are never cut.
 
-`mushaf-hafs-jaib` has the same kind of drawing, with three more fields. `run.bottom` lists the
+`hafs-kfgqpc-1441-pocket` has the same kind of drawing, with three more fields. `run.bottom` lists the
 units of a half bottom where the bottom differs from the top (its middle piece is `mid-bottom.svg`);
 without it the bottom is the top. `run.text` gives, for a unit that holds a cartouche, the free place
 inside it as `[x0, y0, x1, y1]` in the units of that piece; these become the label places. Every
@@ -299,7 +325,7 @@ join of a run piece reaches a quarter of a unit over its neighbour, so no pale s
 them; both sides of a join carry the same ink there (`tests/test_run_joins.py`).
 
 A run grows only by whole units of the print. On a box whose shape it cannot reach that way, a
-blank strip stays outside the border (4.1 % of the short side on a square box for `hafs-jaib`).
+blank strip stays outside the border (4.1 % of the short side on a square box for `hafs-kfgqpc-1441-pocket`).
 That is wanted: no unit is stretched.
 
 ## Margin-frame slices
@@ -402,7 +428,7 @@ of the mushaf tracing (setting A); straight rules of a table are true boxes.
 Running heads, page-number digits, margin marks and the medallions behind them are the
 publisher's own outlines, taken from its Illustrator page files. One folder holds one set:
 `assets/<type>/<style>/`, with `type` one of `running-heads`, `page-numbers`, `margin-marks`,
-`margin-medallions` (and the written sets below), and a style id that ends in the year of the print (`hafs-kfqc-1441`).
+`margin-medallions` (and the written sets below), and a style id that ends in the year of the print (`hafs-kfgqpc-1441`).
 
 Each file is one label: `<g class="ink" fill="currentColor">` in a tight `viewBox`, in printed
 points. `labels.json` is the index of the set:
@@ -418,23 +444,25 @@ points. `labels.json` is the index of the set:
 | `slot` | medallions: the free space inside |
 | `source` | the page file, its sha256, and the place of the label on that page |
 
+Some numbers do not stand on the baseline of their slot. `digit_offsets` of a number slot maps such a
+number to one value for each digit, left to right, in points, to add to the baseline (down is
+positive). In `hafs-kfgqpc-1441` these are hizb 30, juz 20 and juz 30: their zero stands lower.
+
 ### Written parts and scan-traced sets
 
 Four more types hold writing that stands in the text block: `surah-names` (the name above a surah),
 `ayah-numbers` (the figures of the ayah markers and how they sit), `basmalas` and `text-signs`
 (hizb star, sajdah sign and line, saktah). A set whose print has no vector original has
 `"lineage": "scan"` in `labels.json` and in every file; its `source` names a scan that is not
-distributed. `running-heads` of `hafs-kfqc-1405` also holds four `surah_name` entries:
-the names that pages 603 and 604 print without the word سورة. The margin words of this writing are
-under `hafs-kfqc-1414` and are of the 1414 print; the 1405 and coloured 1405 prints
-write them differently and have no set. `hafs-kfqc-1405-coloured` differs from the 1405
-running heads only in juz 2, 11, 12 and 22, which that print writes with two dots under the ya (juz 2
-also places two other signs elsewhere and has one comma less); its other files are the 1405 drawings.
+distributed. The side writing (page heads, page numbers, margin words) and the surah names of the
+1405 and 1414 mushafs come in a later release.
+The index tables of the 1405 and 1414 mushafs and the Complex's two lines on the 1414 title page come
+in a later release too; that panel of the title page is empty.
 
 Running heads, page-number digits, margin marks and the medallions behind them are the
 publisher's own outlines, taken from its Illustrator page files. One folder holds one set:
 `assets/<type>/<style>/`, with `type` one of `running-heads`, `page-numbers`, `margin-marks`,
-`margin-medallions`, and a style id that ends in the year of the print (`hafs-kfqc-1441`).
+`margin-medallions`, and a style id that ends in the year of the print (`hafs-kfgqpc-1441`).
 
 Each file is one label: `<g class="ink" fill="currentColor">` in a tight `viewBox`, in printed
 points. `labels.json` is the index of the set:
@@ -465,7 +493,7 @@ The number of ends of a margin frame follows from the mark. A mark whose medalli
 block: the name in each surah header, the figures of the ayah markers, the basmala in each form
 the print has, the hizb star, the sajdah sign and the sajdah line. No Quran text and no pause
 mark is in them. The Hafs outlines are those of the page files; the other books are read from
-quran-ws/quran-svg (`source.file` is `<book>/kfqc/svg/NNN.svg`).
+quran-ws/quran-svg (`source.file` is `<book>/kfgqpc/svg/NNN.svg`).
 
 | key | what |
 |---|---|
@@ -479,8 +507,8 @@ A number of one figure is the same outline as its digit. Many numbers of three f
 narrower in the print than their digits side by side, so use `number_NNN` for the exact form.
 
 `qa labels` checks them too: give it the folder of page files (`1441-AI-hafs` for Hafs,
-`quran-svg/mushafs` for the other books: the editions `shubah-kfqc-1443`, `douri-kfqc-1443`,
-`warsh-kfqc-1442` and `qalon-kfqc-1443`).
+`quran-svg/mushafs` for the other books: the editions `shubah-kfgqpc-1443`, `duri-kfgqpc-1443`,
+`warsh-kfgqpc-1442` and `qalun-kfgqpc-1443`).
 
 `catalog.json → label_sets` lists the sets with their licence. `catalog.json → label_layouts`
 has the measured positions of the labels for five prints: which side the surah name stands on,

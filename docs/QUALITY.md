@@ -52,29 +52,29 @@ look at the sheets.
 
 | frame | ink IoU at 1000 px, trace | drawing |
 |---|---|---|
-| douri-kfqc-1443 | 0.74 | 0.86 |
-| hafs-kfqc-1440-large | 0.66 | 0.87 |
-| hafs-kfqc-1443-premium | 0.81 | 0.83 |
-| hafs-kfqc-1414 | — | 0.83 |
-| qalon-kfqc-1441 | 0.76 | 0.88 |
-| shubah-kfqc-1442 | 0.76 | 0.73 |
-| sousi-kfqc-1437 | 0.72 | 0.55 |
-| warsh-kfqc-1440 | 0.68 | 0.82 |
+| duri-kfgqpc-1443 | 0.74 | 0.86 |
+| hafs-kfgqpc-1440-large | 0.66 | 0.87 |
+| hafs-kfgqpc-1443-premium | 0.81 | 0.83 |
+| hafs-kfgqpc-1414 | — | 0.83 |
+| qalun-kfgqpc-1441 | 0.76 | 0.88 |
+| shubah-kfgqpc-1442 | 0.76 | 0.73 |
+| susi-kfgqpc-1437 | 0.72 | 0.55 |
+| warsh-kfgqpc-1440 | 0.68 | 0.82 |
 
 The margin frames, and the two other drawings of the 1414 mushaf:
 
 | asset | ink IoU at 1000 px |
 |---|---|
-| margin-frames/douri-kfqc-1443 | 0.84 |
-| margin-frames/hafs-kfqc-1440-large | 0.88 |
-| margin-frames/hafs-kfqc-1443-premium | 0.91 |
-| margin-frames/hafs-kfqc-1414 | 0.89 |
-| margin-frames/qalon-kfqc-1441 | 0.91 |
-| margin-frames/shubah-kfqc-1442 | 0.87 |
-| margin-frames/sousi-kfqc-1437 | 0.87 |
-| margin-frames/warsh-kfqc-1440 | 0.78 |
-| surah-headers/hafs-kfqc-1414 | 0.87 |
-| ayah-markers/hafs-kfqc-1414 | 0.94 |
+| margin-frames/duri-kfgqpc-1443 | 0.84 |
+| margin-frames/hafs-kfgqpc-1440-large | 0.88 |
+| margin-frames/hafs-kfgqpc-1443-premium | 0.91 |
+| margin-frames/hafs-kfgqpc-1414 | 0.89 |
+| margin-frames/qalun-kfgqpc-1441 | 0.91 |
+| margin-frames/shubah-kfgqpc-1442 | 0.87 |
+| margin-frames/susi-kfgqpc-1437 | 0.87 |
+| margin-frames/warsh-kfgqpc-1440 | 0.78 |
+| surah-headers/hafs-kfgqpc-1414 | 0.87 |
+| ayah-markers/hafs-kfgqpc-1414 | 0.94 |
 
 These ornaments are open at some places, so more of their lines stand between a fill and bare
 paper. Such a line counts as uncovered. The 1414 margin frame has the most of them (0.41), because

@@ -1,0 +1,72 @@
+{
+  "mushaf": "hafs-kfgqpc-1405",
+  "asset": "ayah-marker",
+  "page": 8,
+  "source": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+  "generated": "2026-12-28 17:39",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+    "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+    "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+    "url": "https://quranpedia.net/book/20275",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 8,
+    "crop_box_px": [
+      82,
+      307,
+      127,
+      360
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 81.7628 100",
+  "slot": "27.0522 40.9995 27.6585 18.0009",
+  "slots": [
+    {
+      "role": "ayah-number",
+      "x": 27.0522,
+      "y": 40.9995,
+      "w": 27.6585,
+      "h": 18.0009
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#322e26",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#73a976",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#a08c5b",
+      "paths": 1
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#322e26": "#2e2e2e",
+    "#73a976": "#a3a3a3",
+    "#a08c5b": "#8e8e8e"
+  }
+}

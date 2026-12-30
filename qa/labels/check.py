@@ -133,8 +133,8 @@ def main(argv=None):
     parser.add_argument("pages", type=Path, help="folder with the Illustrator page files")
     args = parser.parse_args(argv)
     at_hand = {file.name: file for file in args.pages.rglob("*.ai")}
-    # a page of quran-svg is named by its mushaf too: `warsh/kfqc/svg/050.svg`
-    at_hand.update({"/".join(file.parts[-4:]): file for file in args.pages.rglob("*/kfqc/svg/*.svg")})
+    # a page of quran-svg is named by its mushaf too: `warsh/kfgqpc/svg/050.svg`
+    at_hand.update({"/".join(file.parts[-4:]): file for file in args.pages.rglob("*/kfgqpc/svg/*.svg")})
     by_page, skipped, wrong, right = defaultdict(list), 0, [], 0
     for kind in TYPES:
         for index in sorted((ROOT / "assets" / kind).glob("*/labels.json")):

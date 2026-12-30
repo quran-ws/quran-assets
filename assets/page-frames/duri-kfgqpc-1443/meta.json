@@ -1,0 +1,147 @@
+{
+  "mushaf": "duri-kfgqpc-1443",
+  "asset": "page-frame",
+  "page": 301,
+  "source": "douri.pdf",
+  "riwayah": "al-Duri 'an Abi 'Amr",
+  "generated": "2026-12-25 04:28",
+  "provenance": {
+    "mushaf": "duri-kfgqpc-1443",
+    "riwayah": "al-Duri 'an Abi 'Amr",
+    "file": "douri.pdf",
+    "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
+    "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf",
+    "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf",
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 301,
+    "crop_box_px": [
+      273,
+      193,
+      1446,
+      1995
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 078b087"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    1.42,
+    2.66,
+    3.04
+  ],
+  "viewBox": "0 0 68.5062 100",
+  "slot": "4.3646 4.3646 59.7769 91.2707",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 4.3646,
+      "y": 4.3646,
+      "w": 59.7769,
+      "h": 91.2707
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#ffffff",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#dcd6d5",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#c2b6b4",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#74402d",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#5e3425",
+      "paths": 1
+    },
+    {
+      "class": "c6",
+      "hex": "#323235",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#0096e3",
+      "paths": 64,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#323235",
+      "paths": 3,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "duri-kfgqpc-1443",
+  "slices": {
+    "files": {
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
+    },
+    "scale": 0.055471,
+    "outset": 24.18,
+    "inset": 54.5,
+    "solid": {
+      "line": [
+        7
+      ],
+      "mono": [
+        3,
+        4,
+        7
+      ]
+    },
+    "axis": 214.81,
+    "repeat": 189.25,
+    "cut": 48.0,
+    "printed": {
+      "top": 4,
+      "side": 7,
+      "bottom": 4
+    }
+  },
+  "grey": {
+    "#0095e2": "#929292",
+    "#0096e3": "#929292",
+    "#0099ea": "#959595",
+    "#009fe6": "#999999",
+    "#00a0e7": "#9a9a9a",
+    "#00a0ea": "#9a9a9a",
+    "#00a1e9": "#9b9b9b",
+    "#00a3e8": "#9c9c9c",
+    "#00a3e9": "#9c9c9c",
+    "#0292ef": "#919191",
+    "#0295eb": "#939393",
+    "#0392ec": "#919191",
+    "#323235": "#323232",
+    "#5e3425": "#444444",
+    "#74402d": "#575757",
+    "#c2b6b4": "#b8b8b8",
+    "#dcd6d5": "#d7d7d7",
+    "#ffffff": "#ffffff"
+  }
+}

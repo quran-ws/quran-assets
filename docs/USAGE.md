@@ -22,7 +22,7 @@ Recolour: `.c2{fill:var(--brand)} .line{stroke:#222}`. Mono: set `color` on the 
 ```js
 import { get, frame, frameLayout } from "@quran.ws/assets";
 
-const border = get("page-frames", "qalon-kfqc-1441");
+const border = get("page-frames", "qalun-kfgqpc-1441");
 const box = { width: 393, height: 852 };                 // any unit: px, mm, points
 
 page.append(await frame(border, box));                   // an <svg> with this viewBox
@@ -51,11 +51,11 @@ Their interior is transparent. Do not stretch them to another shape: use `frame(
 
 ### Places for surah name, juz and page number
 
-`hafs-kfqc-1440-large` has plaques inside its border, and each one is optional:
+`hafs-kfgqpc-1440-large` has plaques inside its border, and each one is optional:
 
 ```js
 const box = { width: 1024, height: 1366, labels: ["surah-name", "juz-name", "page-number"] };
-const svg = await frame(get("page-frames", "hafs-kfqc-1440-large"), box);
+const svg = await frame(get("page-frames", "hafs-kfgqpc-1440-large"), box);
 for (const slot of frameLayout(border, box).slots) {
   // { role: "surah-name", x, y, w, h }: draw your label centred here
 }
@@ -73,8 +73,8 @@ or where a sajdah is. `frame()` draws it around words of any size:
 
 ```js
 const mark = { width: 34.4, words: [22, 18], ends: 2 };   // any unit; here printed points
-const svg = await frame(get("margin-frames", "hafs-kfqc-1441"), mark);
-const { box, slots } = frameLayout("margin-frames/hafs-kfqc-1441", mark);
+const svg = await frame(get("margin-frames", "hafs-kfgqpc-1441"), mark);
+const { box, slots } = frameLayout("margin-frames/hafs-kfgqpc-1441", mark);
 // box: its [width, height]. slots[0]: { role: "margin-mark", x, y, w, h }, for the words
 ```
 
@@ -101,7 +101,7 @@ Complex, as outlines:
 ```js
 import { labelSet, labels } from "@quran.ws/assets";
 
-const heads = await labels(labelSet("running-heads", "hafs-kfqc-1441"));
+const heads = await labels(labelSet("running-heads", "hafs-kfgqpc-1441"));
 const name = heads.find((label) => label.of === "surah" && label.number === 18);
 name.url;        // …/surah-018.svg, one <g class="ink" fill="currentColor">
 name.view_box;   // [width, height] in points
@@ -111,7 +111,7 @@ name.baseline;   // from the top of the view box
 A page number is a row of digits, left to right, each moved by the `advance` of the one before:
 
 ```js
-const digits = await labels(labelSet("page-numbers", "hafs-kfqc-1441"));
+const digits = await labels(labelSet("page-numbers", "hafs-kfgqpc-1441"));
 let x = 0;
 for (const figure of String(298)) {
   const digit = digits.find((label) => label.number === Number(figure));
@@ -123,7 +123,7 @@ for (const figure of String(298)) {
 Surah 1 has no running head: it fills an opening page, and none of the prints puts a label there.
 
 ## Ayah marker
-56 of them: 9 from mushaf scans (`qalon-kfqc-1441`…) and 47 taken from the `U+06DD` glyph of OFL fonts (`font-003-regular`…, a design number and a weight). Same contract,
+56 of them: 9 from mushaf scans (`qalun-kfgqpc-1441`…) and 47 taken from the `U+06DD` glyph of OFL fonts (`font-003-regular`…, a design number and a weight). Same contract,
 same units; `ofType("ayah-markers", "scan" | "font")` separates them.
 
 `data-slot` is where the number goes. Draw it centred at `cx, cy` from `catalog.json`
@@ -170,20 +170,20 @@ shifting the rest.
 ## catalog.json
 ```js
 const cat = await (await fetch('catalog.json')).json();
-// A style id is always `<lineage>-<name>`: `qalon-kfqc-1441`, `font-003-regular`.
-const qalonHeader = cat.assets.find(a => a.id === 'surah-headers/qalon-kfqc-1441');
-qalonHeader.variants.color   // "assets/surah-headers/qalon-kfqc-1441/color.svg"
-qalonHeader.palette          // [{name:'slot',hex:'none'},{name:'c1',hex:'#ffffff'},…,{name:'line',hex:'#353941',stroke:true}]
-qalonHeader.slots[0]         // {role:'surah-name', x,y,w,h,cx,cy}
-qalonHeader.lineage          // 'scan'  — always equals the style id's prefix
-qalonHeader.sources[0]       // {kind:'mushaf-scan', mushaf, riwayah, file, sha256, archive_url, pdf_page, crop_box_px, …}
-qalonHeader.license          // {id:'LicenseRef-KFGQPC', status:'confirmed', …}
-const frame = cat.assets.find(a => a.id === 'page-frames/qalon-kfqc-1441');
+// A style id is always `<lineage>-<name>`: `qalun-kfgqpc-1441`, `font-003-regular`.
+const qalunHeader = cat.assets.find(a => a.id === 'surah-headers/qalun-kfgqpc-1441');
+qalunHeader.variants.color   // "assets/surah-headers/qalun-kfgqpc-1441/color.svg"
+qalunHeader.palette          // [{name:'slot',hex:'none'},{name:'c1',hex:'#ffffff'},…,{name:'line',hex:'#353941',stroke:true}]
+qalunHeader.slots[0]         // {role:'surah-name', x,y,w,h,cx,cy}
+qalunHeader.lineage          // 'scan'  — always equals the style id's prefix
+qalunHeader.sources[0]       // {kind:'mushaf-scan', mushaf, riwayah, file, sha256, archive_url, pdf_page, crop_box_px, …}
+qalunHeader.license          // {id:'LicenseRef-KFGQPC', status:'confirmed', …}
+const frame = cat.assets.find(a => a.id === 'page-frames/qalun-kfgqpc-1441');
 frame.slices                 // {files:{corner,joint,edge}, axis, repeat, cut, outset, inset, scale, printed, solid}
                              // of a margin frame: {files:{cap,bar,foot}, width, cap, foot, text, points, scale, printed, solid}
-cat.label_sets               // [{id:'running-heads/hafs-kfqc-1441', index:'assets/…/labels.json', count, kinds, license, …}]
-cat.label_layouts            // {'hafs-kfqc-1441':{running_head, page_number, margin_mark, sets, exceptions, …}, …}
-frame.label_layout           // 'qalon-kfqc-1443': the entry of label_layouts that goes with this border
+cat.label_sets               // [{id:'running-heads/hafs-kfgqpc-1441', index:'assets/…/labels.json', count, kinds, license, …}]
+cat.label_layouts            // {'hafs-kfgqpc-1441':{running_head, page_number, margin_mark, sets, exceptions, …}, …}
+frame.label_layout           // 'qalun-kfgqpc-1443': the entry of label_layouts that goes with this border
 
 const marker = cat.assets.find(a => a.id === 'ayah-markers/font-003-regular');
 marker.variants              // {color, mono} — no `line`: a font marker has no linework
@@ -197,7 +197,7 @@ The same data ships as a typed module: `import { assets, byId, get, ofType, url,
 frameMarkup, frameLayout, labelSets, labelLayouts, labelSet, labels } from "@quran.ws/assets"`
 (`dist/index.d.ts` has the types). `dist/sprites/<type>.svg` has one `<symbol>` sheet for the
 surah headers and one for the ayah markers; inline the sheet in the DOM and
-`<use href="#surah-headers-mushaf-qalon">` — an external `<use>` across files is not portable.
+`<use href="#surah-headers-mushaf-qalun">` — an external `<use>` across files is not portable.
 Frames have no sheet, because `frame()` draws each one at the size it needs.
 
 Check `license.status` before you ship anything. 7 font-derived markers are `pending`, and the npm

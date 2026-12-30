@@ -287,8 +287,13 @@ def _windings(polygon, points):
     ends = np.roll(polygon, -1, axis=0)
     keep = (np.minimum(polygon[:, 1], ends[:, 1]) <= high) & (np.maximum(polygon[:, 1], ends[:, 1]) >= low)
     (ax, ay), (bx, by) = polygon[keep].T, ends[keep].T
-    cross = (bx - ax) * (y - ay) - (x - ax) * (by - ay)
-    return ((ay <= y) & (y < by) & (cross > 0)).sum(1) - ((by <= y) & (y < ay) & (cross < 0)).sum(1)
+    out = np.empty(len(points), int)
+    step = max(1, 1_000_000 // max(len(ax), 1))        # in blocks: a long outline has thousands of edges and samples
+    for at in range(0, len(points), step):
+        u, v = x[at:at + step], y[at:at + step]
+        cross = (bx - ax) * (v - ay) - (u - ax) * (by - ay)
+        out[at:at + step] = ((ay <= v) & (v < by) & (cross > 0)).sum(1) - ((by <= v) & (v < ay) & (cross < 0)).sum(1)
+    return out
 
 
 def _winding(polygon, point):
@@ -379,9 +384,14 @@ def oriented(subpaths, near=0.02, evenodd=False):
             to = c - a
             return (along[..., 0] * to[..., 1] - along[..., 1] * to[..., 0]) / np.where(size == 0, 1, size)
 
-        a, b, c, d = a[:, None], b[:, None], c[None], d[None]
-        e, f, g, h = off(a, b, c), off(a, b, d), off(c, d, a), off(c, d, b)
-        return bool(((np.minimum(e, f) < -near) & (np.maximum(e, f) > near) & (np.minimum(g, h) < -near) & (np.maximum(g, h) > near)).any())
+        c, d = c[None], d[None]
+        step = max(1, 200_000 // max(c.shape[1], 1))     # a few hundred thousand pairs at a time: an opening has millions
+        for at in range(0, len(a), step):
+            one, two = a[at:at + step, None], b[at:at + step, None]
+            e, f, g, h = off(one, two, c), off(one, two, d), off(c, d, one), off(c, d, two)
+            if ((np.minimum(e, f) < -near) & (np.maximum(e, f) > near) & (np.minimum(g, h) < -near) & (np.maximum(g, h) > near)).any():
+                return True
+        return False
 
     group = list(range(len(subpaths)))                  # outlines that have to be turned together
 

@@ -44,12 +44,12 @@ def test_every_surah_that_has_a_running_head_is_there():
 # Names that are wrong in label sets as main publishes them. Each set is corrected in the release of its own
 # mushaf, not in that of another. An entry is one label with its wrong name: any other wrong name fails.
 KNOWN_HEAD_NAMES = {
-    # qalon-kfqc-1443: the index these heads were named from had the hamzas wrong
-    ("running-heads/qalon-kfqc-1443", 14, "سورة ابراهيم"), ("running-heads/qalon-kfqc-1443", 76, "سورة الانسان"),
-    ("running-heads/qalon-kfqc-1443", 82, "سورة الإنفطار"), ("running-heads/qalon-kfqc-1443", 84, "سورة الإنشقاق"),
-    # warsh-kfqc-1442: the same index
-    ("running-heads/warsh-kfqc-1442", 14, "سورة ابراهيم"), ("running-heads/warsh-kfqc-1442", 82, "سورة الإنفطار"),
-    ("running-heads/warsh-kfqc-1442", 84, "سورة الإنشقاق"),
+    # qalun-kfgqpc-1443: the index these heads were named from had the hamzas wrong
+    ("running-heads/qalun-kfgqpc-1443", 14, "سورة ابراهيم"), ("running-heads/qalun-kfgqpc-1443", 76, "سورة الانسان"),
+    ("running-heads/qalun-kfgqpc-1443", 82, "سورة الإنفطار"), ("running-heads/qalun-kfgqpc-1443", 84, "سورة الإنشقاق"),
+    # warsh-kfgqpc-1442: the same index
+    ("running-heads/warsh-kfgqpc-1442", 14, "سورة ابراهيم"), ("running-heads/warsh-kfgqpc-1442", 82, "سورة الإنفطار"),
+    ("running-heads/warsh-kfgqpc-1442", 84, "سورة الإنشقاق"),
 }
 
 
@@ -65,7 +65,7 @@ def test_running_heads_spell_the_names_as_the_print_does():
             number = label.get("number")
             if label["of"] != "surah" or number not in want:
                 continue
-            warsh = label_set["style"] == "warsh-kfqc-1442" and number == 76
+            warsh = label_set["style"] == "warsh-kfgqpc-1442" and number == 76
             text = "سورة " + ("الانسان" if warsh else want[number])
             if label["text"] != text and (label_set["id"], number, label["text"]) not in KNOWN_HEAD_NAMES:
                 wrong.append((label_set["id"], number, label["text"]))
