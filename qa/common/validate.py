@@ -198,11 +198,23 @@ def check_keys(problems):
             problems.append(f"{path.parent.relative_to(ROOT / 'assets')}: meta.json keys that docs/CONVENTIONS.md does not describe: {sorted(unknown)}")
 
 
+def check_seams(problems):
+    """In every frame and heading put together from slices, the lines of one piece go on in the next
+    (qa/frame/joins.py; about five seconds for all of them)."""
+    from qa.frame import joins
+    for name, job, measure in joins.measurable():
+        meetings, seen, wrong = measure(job)
+        if meetings and not seen:
+            wrong = [*wrong, "no line found at any seam"]
+        problems += [f"{name}: {line}" for line in wrong]
+
+
 def main():
     catalog = json.loads((ROOT / "catalog.json").read_text())
     problems = []
     check_catalog(catalog, problems)
     check_keys(problems)
+    check_seams(problems)
     for asset in catalog.get("assets", []):
         if (ROOT / asset.get("source_crop", "")).exists() is False:
             problems.append(f"{asset['id']}: missing {asset.get('source_crop')}")

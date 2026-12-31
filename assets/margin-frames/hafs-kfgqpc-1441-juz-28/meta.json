@@ -1,0 +1,122 @@
+{
+  "mushaf": "hafs-kfgqpc-1441-juz-28",
+  "asset": "margin-frame",
+  "page": 5,
+  "source": "juzuqad-1.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+  "generated": "2026-12-29 15:40",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1441-juz-28",
+    "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+    "file": "juzuqad-1.pdf",
+    "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 5,
+    "crop_box_px": [
+      110,
+      843,
+      286,
+      1195
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets fe237dd"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#eee9e7",
+  "stroke_widths_px": [
+    2.03
+  ],
+  "viewBox": "0 0 47.9498 100",
+  "slot": "3.8836 61.1872 40.1826 33.79",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 3.8836,
+      "y": 61.1872,
+      "w": 40.1826,
+      "h": 33.79
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "tint",
+      "hex": "#efeae8",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#9a562a",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#9b5e45",
+      "paths": 6,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#1f1c1e",
+      "paths": 1,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.456621,
+    "width": 105.01,
+    "cap": 150.0,
+    "foot": 22.0,
+    "text": {
+      "half": 44.0,
+      "top": 134.0,
+      "bottom": 11.0
+    },
+    "points": 0.4,
+    "printed": {
+      "ends": 1,
+      "length": 219.0,
+      "two": 352.5
+    },
+    "solid": {
+      "line": [
+        5
+      ],
+      "mono": [
+        2,
+        5
+      ]
+    }
+  },
+  "grey": {
+    "#1f1c1e": "#1d1d1d",
+    "#262427": "#1d1d1d",
+    "#4c4b4d": "#4b4b4b",
+    "#9a562a": "#676767",
+    "#9b5e45": "#6d6d6d",
+    "#9d6048": "#6f6f6f",
+    "#9e6447": "#727272",
+    "#a5725e": "#7e7e7e",
+    "#af7f6c": "#8a8a8a",
+    "#b07d68": "#898989",
+    "#efeae8": "#ebebeb"
+  }
+}

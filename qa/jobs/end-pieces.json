@@ -124,6 +124,207 @@
         "url": "https://archive.org/details/MushafMadinaHafsGreen1441"
       },
       "_note": "The medallion of the closing page. Its words are left out: they are a text area, not part of the ornament. The border of that page is the page frame of the same print (page-frames). Raster PDF, traced with the curve step of the mushaf tracing (setting A)."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1442-juz-29",
+      "sheet": {
+        "box": [
+          207,
+          213,
+          1798,
+          2749
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "medallion-end": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "frame",
+            "medallion-end"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              919,
+              1400,
+              374,
+              374
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              742,
+              2568,
+              729,
+              203
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1442-juz-29",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+        "file": "juzutabarak-1.pdf",
+        "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 24,
+        "crop_box_px": [
+          114,
+          213,
+          1912,
+          2962
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "PDF page 24. The colophon in the disc and the copyright lines are not drawn. Raster PDF, traced."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441-juz-28",
+      "sheet": {
+        "box": [
+          207,
+          213,
+          1798,
+          2749
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "medallion-end": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "frame",
+            "medallion-end"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              919,
+              1400,
+              374,
+              374
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              742,
+              2568,
+              729,
+              203
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1441-juz-28",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+        "file": "juzuqad-1.pdf",
+        "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 24,
+        "crop_box_px": [
+          114,
+          213,
+          1912,
+          2962
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "PDF page 24. The colophon in the disc and the copyright lines are not drawn. Raster PDF, traced."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "sheet": {
+        "box": [
+          207,
+          213,
+          1798,
+          2749
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "medallion-end": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "frame",
+            "medallion-end"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              919,
+              1400,
+              374,
+              374
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              742,
+              2568,
+              729,
+              203
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 175,
+        "crop_box_px": [
+          300,
+          213,
+          2098,
+          2962
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "PDF page 175. The colophon in the disc and the copyright lines are not drawn. Raster PDF, traced."
     }
   ]
 }

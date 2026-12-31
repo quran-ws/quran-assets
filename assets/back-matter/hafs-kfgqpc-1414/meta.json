@@ -1,0 +1,81 @@
+{
+  "mushaf": "hafs-kfgqpc-1414",
+  "asset": "back-matter",
+  "page": 619,
+  "source": "619.jpg",
+  "riwayah": "Hafs 'an 'Asim",
+  "generated": "2026-12-29 15:50",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1414",
+    "riwayah": "Hafs 'an 'Asim",
+    "file": "619.jpg",
+    "sha256": "f42fd57e15be0b83309d37d2d7f8f726fd1c65d328e58e3a9e0ac681a58d138e",
+    "pdf_page": 619,
+    "crop_box_px": [
+      931,
+      1311,
+      3577,
+      5910
+    ],
+    "occurrence": 1,
+    "occurrences_on_page": 1,
+    "url": null,
+    "pipeline": "quran-assets 02d1588"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 57.5451 100",
+  "slot": "0 8.095 57.5451 91.773",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 0.0,
+      "y": 8.095,
+      "w": 57.5451,
+      "h": 91.773
+    },
+    {
+      "role": "text-area",
+      "x": 4.8394,
+      "y": 0.0,
+      "w": 48.8341,
+      "h": 6.3352
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#534d4a",
+      "paths": 2
+    }
+  ],
+  "mono_paths": 1,
+  "parts": {
+    "table": {
+      "file": "slices/table.svg",
+      "mirrored": false
+    },
+    "title-index": {
+      "file": "slices/title-index.svg",
+      "mirrored": false
+    }
+  },
+  "pages": [
+    [
+      "table",
+      "title-index"
+    ]
+  ],
+  "grey": {
+    "#231f20": "#202020",
+    "#534d4a": "#4e4e4e"
+  }
+}

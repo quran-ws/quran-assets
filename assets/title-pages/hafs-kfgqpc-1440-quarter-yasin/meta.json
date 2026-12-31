@@ -1,0 +1,189 @@
+{
+  "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+  "asset": "title-page",
+  "page": 1,
+  "source": "rubuyassen-2.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+  "generated": "2026-12-30 00:00",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+    "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+    "file": "rubuyassen-2.pdf",
+    "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      207,
+      213,
+      2005,
+      2962
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 02d1588"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 65.4056 100",
+  "slot": "25.9003 43.1793 13.6049 13.6049",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 25.9003,
+      "y": 43.1793,
+      "w": 13.6049,
+      "h": 13.6049,
+      "page": 1
+    },
+    {
+      "role": "text-area",
+      "x": 5.5657,
+      "y": 4.2561,
+      "w": 54.347,
+      "h": 91.5242,
+      "page": 2
+    },
+    {
+      "role": "text-area",
+      "x": 17.57,
+      "y": 31.466,
+      "w": 30.2656,
+      "h": 19.9709,
+      "page": 3
+    },
+    {
+      "role": "text-area",
+      "x": 20.6257,
+      "y": 90.542,
+      "w": 24.2997,
+      "h": 3.7468,
+      "page": 3
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#db0101",
+      "paths": 3
+    },
+    {
+      "class": "c3",
+      "hex": "#1cbc8c",
+      "paths": 3
+    },
+    {
+      "class": "c4",
+      "hex": "#cce6db",
+      "paths": 2
+    },
+    {
+      "class": "c5",
+      "hex": "#f4cccc",
+      "paths": 2
+    },
+    {
+      "class": "c7",
+      "hex": "#c4c4c4",
+      "paths": 2
+    },
+    {
+      "class": "s1",
+      "hex": "#de1219",
+      "paths": 222,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#27272a",
+      "paths": 5
+    }
+  ],
+  "mono_paths": 1,
+  "parts": {
+    "frame": {
+      "file": "slices/frame.svg",
+      "mirrored": false
+    },
+    "medallion": {
+      "file": "slices/medallion.svg",
+      "mirrored": false
+    },
+    "title-mushaf": {
+      "file": "slices/title-mushaf.svg",
+      "mirrored": false
+    },
+    "title-complex": {
+      "file": "slices/title-complex.svg",
+      "mirrored": false
+    },
+    "medallion-end": {
+      "file": "slices/medallion-end.svg",
+      "mirrored": false
+    }
+  },
+  "pages": [
+    [
+      "frame",
+      "medallion-end"
+    ],
+    [
+      "frame",
+      "medallion"
+    ],
+    [
+      "frame",
+      "title-mushaf",
+      "title-complex"
+    ]
+  ],
+  "grey": {
+    "#1cbc8c": "#a6a6a6",
+    "#26262a": "#262626",
+    "#27272a": "#262626",
+    "#c4c4c4": "#c4c4c4",
+    "#cce6db": "#f1f1f1",
+    "#d90101": "#6b6b6b",
+    "#d90303": "#6b6b6b",
+    "#da0001": "#6c6c6c",
+    "#da0101": "#6c6c6c",
+    "#da0102": "#6c6c6c",
+    "#da0202": "#6c6c6c",
+    "#da0303": "#6c6c6c",
+    "#da0304": "#6c6c6c",
+    "#da0708": "#6c6c6c",
+    "#db0000": "#6c6c6c",
+    "#db0101": "#6c6c6c",
+    "#db0303": "#6c6c6c",
+    "#db0707": "#6d6d6d",
+    "#dc0000": "#6d6d6d",
+    "#dd0000": "#6d6d6d",
+    "#dd1119": "#6f6f6f",
+    "#dd1218": "#6f6f6f",
+    "#de0000": "#6e6e6e",
+    "#de0f15": "#6f6f6f",
+    "#de1219": "#6f6f6f",
+    "#de161e": "#707070",
+    "#de171e": "#707070",
+    "#df0000": "#6e6e6e",
+    "#df0f16": "#707070",
+    "#df1018": "#707070",
+    "#df1118": "#707070",
+    "#df111a": "#707070",
+    "#e2444b": "#7e7e7e",
+    "#e3454c": "#7f7f7f",
+    "#e34c52": "#818181",
+    "#e34d53": "#828282",
+    "#f4cccc": "#dadada"
+  }
+}

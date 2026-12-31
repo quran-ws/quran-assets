@@ -1,0 +1,124 @@
+{
+  "mushaf": "hafs-kfgqpc-1441-juz-28",
+  "asset": "title-page",
+  "page": 1,
+  "source": "juzuqad-1.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+  "generated": "2026-12-30 00:00",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1441-juz-28",
+    "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+    "file": "juzuqad-1.pdf",
+    "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      207,
+      213,
+      2005,
+      2962
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 02d1588"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 65.4056 100",
+  "slot": "17.57 32.7028 30.2656 20.1164",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 17.57,
+      "y": 32.7028,
+      "w": 30.2656,
+      "h": 20.1164,
+      "page": 1
+    },
+    {
+      "role": "text-area",
+      "x": 19.3889,
+      "y": 89.1233,
+      "w": 25.9367,
+      "h": 4.0742,
+      "page": 1
+    },
+    {
+      "role": "text-area",
+      "x": 22.6628,
+      "y": 7.1662,
+      "w": 20.0437,
+      "h": 7.3845,
+      "page": 2
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#9a562a",
+      "paths": 2
+    },
+    {
+      "class": "c4",
+      "hex": "#dcd2cd",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#e7dfdc",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#26262a",
+      "paths": 4
+    }
+  ],
+  "mono_paths": 1,
+  "parts": {
+    "frame": {
+      "file": "slices/frame.svg",
+      "mirrored": false
+    },
+    "medallion": {
+      "file": "slices/medallion.svg",
+      "mirrored": false
+    },
+    "title-mushaf": {
+      "file": "slices/title-mushaf.svg",
+      "mirrored": false
+    },
+    "title-complex": {
+      "file": "slices/title-complex.svg",
+      "mirrored": false
+    }
+  },
+  "pages": [
+    [
+      "frame",
+      "title-mushaf",
+      "title-complex"
+    ],
+    [
+      "frame",
+      "medallion"
+    ]
+  ],
+  "grey": {
+    "#26262a": "#262626",
+    "#9a562a": "#676767",
+    "#dcd2cd": "#d4d4d4",
+    "#e7dfdc": "#eaeaea"
+  }
+}

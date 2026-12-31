@@ -1,0 +1,128 @@
+{
+  "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+  "asset": "margin-frame",
+  "form": "sajdah",
+  "page": 19,
+  "source": "rubuyassen-2.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+  "generated": "2026-12-31 12:09",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+    "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+    "file": "rubuyassen-2.pdf",
+    "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 19,
+    "crop_box_px": [
+      110,
+      682,
+      286,
+      1033
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 02d1588"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#e7f4ed",
+  "stroke_widths_px": [
+    2.03
+  ],
+  "viewBox": "0 0 54.8355 100",
+  "slot": "4.4413 69.9739 45.953 24.282",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 4.4413,
+      "y": 69.9739,
+      "w": 45.953,
+      "h": 24.282
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "tint",
+      "hex": "#e8f5ee",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#db0b0b",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#1cbc8c",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#e30d1b",
+      "paths": 6,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#1c1f21",
+      "paths": 1,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.522193,
+    "width": 105.01,
+    "cap": 150.0,
+    "foot": 22.0,
+    "text": {
+      "half": 44.0,
+      "top": 134.0,
+      "bottom": 11.0
+    },
+    "points": 0.4,
+    "printed": {
+      "ends": 1,
+      "length": 191.5
+    },
+    "solid": {
+      "line": [
+        5
+      ],
+      "mono": [
+        2,
+        5
+      ]
+    }
+  },
+  "grey": {
+    "#0d0d10": "#0d0d0d",
+    "#1c1f21": "#1f1f1f",
+    "#1cbc8c": "#a6a6a6",
+    "#242627": "#1f1f1f",
+    "#da313c": "#747474",
+    "#db0b0b": "#6d6d6d",
+    "#dd0e1d": "#6f6f6f",
+    "#de1e27": "#717171",
+    "#e30d1b": "#727272",
+    "#e64a54": "#828282",
+    "#e82330": "#777777",
+    "#e8f5ee": "#f2f2f2"
+  }
+}

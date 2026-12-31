@@ -129,8 +129,8 @@ def grey_svg(text, colours, name):
 
 
 def items(root=ROOT):
-    """Every folder of assets/ that holds a drawing in colour, whatever its type."""
-    return sorted({p.parent for p in (root / "assets").glob("*/*/color*.svg")})
+    """Every folder of assets/ that holds a drawing in colour, whatever its type: a further form of an asset too."""
+    return sorted({p.parent for pattern in ("*/*/color*.svg", "*/*/*/color*.svg") for p in (root / "assets").glob(pattern)})
 
 
 def read(directory):

@@ -1,0 +1,79 @@
+{
+  "mushaf": "hafs-kfgqpc-1441-juz-28",
+  "asset": "surah-header",
+  "page": 3,
+  "source": "juzuqad-1.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+  "generated": "2026-12-29 15:23",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1441-juz-28",
+    "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+    "file": "juzuqad-1.pdf",
+    "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 3,
+    "crop_box_px": [
+      429,
+      344,
+      1970,
+      530
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets fe237dd"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#eee9e7",
+  "stroke_widths_px": [],
+  "viewBox": "0 0 828.5015 100",
+  "slot": "292.1035 15.6298 244.2946 68.7403",
+  "slots": [
+    {
+      "role": "surah-name",
+      "x": 292.1035,
+      "y": 15.6298,
+      "w": 244.2946,
+      "h": 68.7403
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "tint",
+      "hex": "#efeae8",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#222224",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#9a562a",
+      "paths": 1
+    },
+    {
+      "class": "c6",
+      "hex": "#a06547",
+      "paths": 1
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#222224": "#222222",
+    "#9a562a": "#676767",
+    "#a06547": "#7b7b7b",
+    "#efeae8": "#ebebeb"
+  }
+}

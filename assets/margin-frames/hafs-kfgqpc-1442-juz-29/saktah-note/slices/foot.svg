@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfgqpc-1442-juz-29" data-lineage="scan" data-mushaf="hafs-kfgqpc-1442-juz-29" data-asset="margin-frame" data-source-file="juzutabarak-1.pdf" data-source-page="8" data-source-box="1930 2142 2099 2330" data-source-url="https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf" data-form="saktah-note" data-variant="color" data-slice="foot" viewBox="-52.68 0 105.36 8">
+<metadata>{"mushaf": "hafs-kfgqpc-1442-juz-29", "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)", "file": "juzutabarak-1.pdf", "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a", "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf", "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 8, "crop_box_px": [1930, 2142, 2099, 2330], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets fe237dd"}</metadata>
+<g class="tint" data-part="tint" data-layer="1" fill="#e9ecf0" display="none">
+<path d="M-46.37 0l92.74 0 0 1.69-92.74 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="5" fill="#242427">
+<path d="M50.88 0l1.8 0 0 6.2-1.8 0zM-52.68 0l1.8 0 0 6.2-1.8 0zM-52.68 6.2l105.36 0 0 1.8-105.36 0zM46.37 0l1.32 0 0 1.69-1.32 0zM-47.69 0l1.32 0 0 1.69-1.32 0zM-47.69 1.69l95.38 0 0 1.32-95.38 0z"/>
+</g>
+</svg>

@@ -1,0 +1,163 @@
+{
+  "mushaf": "hafs-kfgqpc-1441-juz-28",
+  "asset": "page-frame",
+  "page": 3,
+  "source": "juzuqad-1.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+  "generated": "2026-12-29 15:09",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1441-juz-28",
+    "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+    "file": "juzuqad-1.pdf",
+    "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 3,
+    "crop_box_px": [
+      300,
+      176,
+      2100,
+      2998
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets fe237dd"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#eee9e7",
+  "differences": [
+    "The print lacks one small leaf in one of its four mirrored places (beside the top left corner); the drawing has it in all four."
+  ],
+  "stroke_widths_px": [],
+  "viewBox": "0 0 63.7845 100",
+  "slot": "3.9797 5.2858 55.7628 89.4512",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 3.9797,
+      "y": 5.2858,
+      "w": 55.7628,
+      "h": 89.4512
+    },
+    {
+      "role": "surah-name",
+      "x": 7.0041,
+      "y": 1.0482,
+      "w": 13.1388,
+      "h": 3.2898
+    },
+    {
+      "role": "juz-name",
+      "x": 37.7596,
+      "y": 1.0482,
+      "w": 18.9584,
+      "h": 3.2898
+    },
+    {
+      "role": "page-number",
+      "x": 29.4649,
+      "y": 95.6847,
+      "w": 4.793,
+      "h": 3.2898
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "tint",
+      "hex": "#efeae8",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#26262a",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#9a562a",
+      "paths": 1
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "corner": "slices/corner.svg",
+      "joint": "slices/joint.svg",
+      "joint-centre": "slices/joint-centre.svg",
+      "edge": "slices/edge.svg",
+      "edge-bottom": "slices/edge-bottom.svg",
+      "centre": "slices/centre.svg",
+      "plaque": "slices/plaque.svg",
+      "plaque-centre": "slices/plaque-centre.svg",
+      "plaque-edge-bottom": "slices/plaque-edge-bottom.svg",
+      "plaque-bar": "slices/plaque-bar.svg",
+      "plaque-bar-edge-bottom": "slices/plaque-bar-edge-bottom.svg"
+    },
+    "scale": 0.05672,
+    "outset": 0.87,
+    "inset": 69.71,
+    "solid": {
+      "line": [
+        5
+      ],
+      "mono": [
+        2,
+        5
+      ]
+    },
+    "axis": 40.0,
+    "repeat": 409.12,
+    "cut": 50.0,
+    "lengths": {
+      "centre": 144.4,
+      "edge-bottom": 395.75
+    },
+    "printed": {
+      "top": [
+        {
+          "plaque": 397.5
+        },
+        "centre",
+        {
+          "plaque": 500.04
+        }
+      ],
+      "side": 4,
+      "bottom": [
+        "edge-bottom",
+        {
+          "plaque": 250.45
+        },
+        "edge-bottom"
+      ]
+    },
+    "plaque": {
+      "end": 111.5,
+      "least": 223.0,
+      "name": 397.5,
+      "number": 250.45,
+      "text": [
+        83,
+        -5,
+        53
+      ],
+      "outset": 20.31
+    }
+  },
+  "grey": {
+    "#26262a": "#262626",
+    "#9a562a": "#676767",
+    "#efeae8": "#ebebeb"
+  }
+}

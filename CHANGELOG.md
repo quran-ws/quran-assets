@@ -2,10 +2,41 @@
 
 ## Unreleased
 
+## 0.3.0
+
 ### Added
 
+- Three small books: `hafs-kfgqpc-1442-juz-29`, `hafs-kfgqpc-1441-juz-28` and
+  `hafs-kfgqpc-1440-quarter-yasin`, with their surah headers, frames, ayah markers, title pages and end
+  pieces. Their surah and juz names come in a later release.
+- Forms of the same books, each as printed:
+  - `page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30`: the head of the juz' 30 pages with one surah name,
+    with its own middle knot (`mid.svg`).
+  - `page-frames/hafs-kfgqpc-1440-quarter-yasin/long`: the head whose surah place holds two or three names,
+    its two places set as far from the flower as the print sets them.
+  - `surah-headers/hafs-kfgqpc-1440-quarter-yasin/first`: the heading of Ya Sin, the first of that book.
+  - `margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah`: the shorter sajdah mark.
+  - `margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note` and `.../hafs-kfgqpc-1440-quarter-yasin/saktah-note`:
+    the boxed note of a saktah. A juz' or hizb mark with a finial at both ends is the margin frame with
+    `ends: 2`; in these books the print is its exact mirror.
+- The back matter of `hafs-kfgqpc-1414` and of the quarter of Ya Sin, and the Complex's line on the title
+  pages of the three small books.
+- `python -m qa validate` measures that the lines go on across every seam of a frame or heading.
 - The files of each release on `cdn.quran.ws/assets/<version>/`, by mushaf and kind, with manifests and
   zips. See [docs/CDN.md](docs/CDN.md). `scripts/publish-cdn.sh` publishes them.
+
+### Corrected
+
+- `hafs-kfgqpc-1441` back matter: the title of the index is redrawn from the print with smooth edges
+  (`color.svg`, `grey.svg`, `line.svg`, `mono.svg`, `meta.json` and `slices/title-index.svg`). This
+  corrects 0.2.0.
+
+### Changed
+
+- `hafs-kfgqpc-1414` title pages now have the Complex's two lines: the pages `color`, `grey`, `line`
+  and `mono` (with `-2` and `-3`) and `meta.json` changed, and `slices/title-complex.svg` is new.
+
+Every other file of 0.2.0 under `assets/` and `fonts/` is byte for byte the same.
 
 ### Fixed
 

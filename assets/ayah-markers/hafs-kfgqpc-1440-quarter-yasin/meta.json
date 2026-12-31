@@ -1,0 +1,76 @@
+{
+  "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+  "asset": "ayah-marker",
+  "page": 5,
+  "source": "rubuyassen-2.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+  "generated": "2026-12-29 15:33",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+    "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+    "file": "rubuyassen-2.pdf",
+    "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 5,
+    "crop_box_px": [
+      1158,
+      952,
+      1239,
+      1059
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets fe237dd"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#e7f4ed",
+  "stroke_widths_px": [],
+  "viewBox": "0 0 81.1928 100",
+  "slot": "17.9099 38.634 45.3731 29.4925",
+  "slots": [
+    {
+      "role": "ayah-number",
+      "x": 17.9099,
+      "y": 38.634,
+      "w": 45.3731,
+      "h": 29.4925
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#1d2424",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#c3e4d5",
+      "paths": 2
+    },
+    {
+      "class": "s1",
+      "hex": "#0cce8a",
+      "paths": 2,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#0cce8a": "#b5b5b5",
+    "#1d2424": "#232323",
+    "#41c295": "#adadad",
+    "#c3e4d5": "#dcdcdc",
+    "#da0000": "#6c6c6c"
+  }
+}

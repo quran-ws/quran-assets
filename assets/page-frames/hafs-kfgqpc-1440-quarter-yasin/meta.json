@@ -1,0 +1,207 @@
+{
+  "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+  "asset": "page-frame",
+  "page": 5,
+  "source": "rubuyassen-2.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+  "generated": "2026-12-29 15:09",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+    "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+    "file": "rubuyassen-2.pdf",
+    "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 5,
+    "crop_box_px": [
+      300,
+      176,
+      2100,
+      2998
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets fe237dd"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#e7f4ed",
+  "differences": [
+    "The print lacks one small leaf in one of its four mirrored places (beside the top left corner); the drawing has it in all four."
+  ],
+  "stroke_widths_px": [],
+  "viewBox": "0 0 63.7845 100",
+  "slot": "3.9797 5.2863 55.7628 89.4502",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 3.9797,
+      "y": 5.2863,
+      "w": 55.7628,
+      "h": 89.4502
+    },
+    {
+      "role": "surah-name",
+      "x": 7.0041,
+      "y": 1.0487,
+      "w": 13.1388,
+      "h": 3.2897
+    },
+    {
+      "role": "juz-name",
+      "x": 37.7596,
+      "y": 1.0487,
+      "w": 18.9584,
+      "h": 3.2897
+    },
+    {
+      "role": "page-number",
+      "x": 29.4649,
+      "y": 95.6842,
+      "w": 4.793,
+      "h": 3.2897
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "tint",
+      "hex": "#e8f5ee",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#27272a",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#1cbc8c",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#de1219",
+      "paths": 200,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "corner": "slices/corner.svg",
+      "joint": "slices/joint.svg",
+      "joint-centre": "slices/joint-centre.svg",
+      "edge": "slices/edge.svg",
+      "edge-bottom": "slices/edge-bottom.svg",
+      "centre": "slices/centre.svg",
+      "plaque": "slices/plaque.svg",
+      "plaque-centre": "slices/plaque-centre.svg",
+      "plaque-edge-bottom": "slices/plaque-edge-bottom.svg",
+      "plaque-bar": "slices/plaque-bar.svg",
+      "plaque-bar-edge-bottom": "slices/plaque-bar-edge-bottom.svg"
+    },
+    "scale": 0.05672,
+    "outset": 0.87,
+    "inset": 69.71,
+    "solid": {
+      "line": [
+        5
+      ],
+      "mono": [
+        2,
+        5
+      ]
+    },
+    "axis": 40.0,
+    "repeat": 409.12,
+    "cut": 50.0,
+    "lengths": {
+      "centre": 144.4,
+      "edge-bottom": 395.75
+    },
+    "printed": {
+      "top": [
+        {
+          "plaque": 397.5
+        },
+        "centre",
+        {
+          "plaque": 500.04
+        }
+      ],
+      "side": 4,
+      "bottom": [
+        "edge-bottom",
+        {
+          "plaque": 250.45
+        },
+        "edge-bottom"
+      ]
+    },
+    "plaque": {
+      "end": 111.5,
+      "least": 223.0,
+      "name": 397.5,
+      "number": 250.45,
+      "text": [
+        83,
+        -5,
+        53
+      ],
+      "outset": 20.31
+    }
+  },
+  "grey": {
+    "#1cbc8c": "#a6a6a6",
+    "#27272a": "#272727",
+    "#d90101": "#6b6b6b",
+    "#d90303": "#6b6b6b",
+    "#da0001": "#6c6c6c",
+    "#da0101": "#6c6c6c",
+    "#da0102": "#6c6c6c",
+    "#da0202": "#6c6c6c",
+    "#da0303": "#6c6c6c",
+    "#da0304": "#6c6c6c",
+    "#da0708": "#6c6c6c",
+    "#da0909": "#6c6c6c",
+    "#db0000": "#6c6c6c",
+    "#db0101": "#6c6c6c",
+    "#db0303": "#6c6c6c",
+    "#db0707": "#6d6d6d",
+    "#dc0000": "#6d6d6d",
+    "#dd0000": "#6d6d6d",
+    "#dd0b12": "#6e6e6e",
+    "#dd0d14": "#6e6e6e",
+    "#dd1119": "#6f6f6f",
+    "#dd1218": "#6f6f6f",
+    "#de0000": "#6e6e6e",
+    "#de0e16": "#6f6f6f",
+    "#de0f15": "#6f6f6f",
+    "#de1219": "#6f6f6f",
+    "#de161e": "#707070",
+    "#de171e": "#707070",
+    "#de1b22": "#717171",
+    "#df0000": "#6e6e6e",
+    "#df0101": "#6e6e6e",
+    "#df0e15": "#707070",
+    "#df0f16": "#707070",
+    "#df1018": "#707070",
+    "#df1118": "#707070",
+    "#df111a": "#707070",
+    "#e2444b": "#7e7e7e",
+    "#e3454c": "#7f7f7f",
+    "#e34c52": "#818181",
+    "#e34d53": "#828282",
+    "#e8f5ee": "#f2f2f2"
+  }
+}

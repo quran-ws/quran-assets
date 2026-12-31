@@ -20,7 +20,7 @@
     "occurrence": 1,
     "occurrences_on_page": 1,
     "url": null,
-    "pipeline": "quran-assets 19e766d"
+    "pipeline": "quran-assets 02d1588"
   },
   "more_sources": [],
   "symmetry": {
@@ -131,7 +131,7 @@
     {
       "class": "line",
       "hex": "#231f20",
-      "paths": 9
+      "paths": 10
     }
   ],
   "mono_paths": 1,
@@ -154,6 +154,10 @@
     },
     "title-mushaf": {
       "file": "slices/title-mushaf.svg",
+      "mirrored": false
+    },
+    "title-complex": {
+      "file": "slices/title-complex.svg",
       "mirrored": false
     },
     "title-quran": {
@@ -197,6 +201,7 @@
       "panels",
       "medallion",
       "title-mushaf",
+      "title-complex",
       "title-quran"
     ]
   ],
