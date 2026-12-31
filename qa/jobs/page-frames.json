@@ -672,6 +672,483 @@
         "occurrences_on_page": 1
       },
       "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "corner",
+          "joint",
+          "joint-centre",
+          "edge",
+          "edge-bottom",
+          "centre",
+          "plaque",
+          "plaque-centre",
+          "plaque-edge-bottom",
+          "plaque-bar",
+          "plaque-bar-edge-bottom"
+        ],
+        "printed_box": [
+          -0.41,
+          -23.49,
+          1123.86,
+          1763.06
+        ],
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ]
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 397.5
+            },
+            "centre",
+            {
+              "plaque": 500.04
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 5,
+        "crop_box_px": [
+          300,
+          176,
+          2100,
+          2998
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e7f4ed",
+      "differences": [
+        "The print lacks one small leaf in one of its four mirrored places (beside the top left corner); the drawing has it in all four."
+      ]
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "corner",
+          "joint",
+          "joint-centre",
+          "edge",
+          "edge-bottom",
+          "centre",
+          "plaque",
+          "plaque-centre",
+          "plaque-edge-bottom",
+          "plaque-bar",
+          "plaque-bar-edge-bottom",
+          "mid"
+        ],
+        "printed_box": [
+          -0.41,
+          -23.49,
+          1123.86,
+          1763.06
+        ],
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75,
+          "mid": 250.64
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ]
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 395.65
+            },
+            "mid",
+            {
+              "plaque": 395.65
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 147,
+        "crop_box_px": [
+          300,
+          176,
+          2100,
+          2998
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e7f4ed",
+      "differences": [
+        "The print lacks one small leaf in one of its four mirrored places (beside the top left corner); the drawing has it in all four."
+      ],
+      "form": "juz-30"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "corner",
+          "joint",
+          "joint-centre",
+          "edge",
+          "edge-bottom",
+          "centre",
+          "plaque",
+          "plaque-centre",
+          "plaque-edge-bottom",
+          "plaque-bar",
+          "plaque-bar-edge-bottom",
+          "joint-mid",
+          "mid"
+        ],
+        "printed_box": [
+          -0.41,
+          -23.49,
+          1123.86,
+          1763.06
+        ],
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75,
+          "mid": 4.6
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ]
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 640.88
+            },
+            "mid",
+            {
+              "plaque": 396.46
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 156,
+        "crop_box_px": [
+          114,
+          176,
+          1914,
+          2998
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e7f4ed",
+      "differences": [
+        "The print lacks one small leaf in one of its four mirrored places (beside the top left corner); the drawing has it in all four."
+      ],
+      "form": "long"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1442-juz-29",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "corner",
+          "joint",
+          "joint-centre",
+          "edge",
+          "edge-bottom",
+          "centre",
+          "plaque",
+          "plaque-centre",
+          "plaque-edge-bottom",
+          "plaque-bar",
+          "plaque-bar-edge-bottom"
+        ],
+        "printed_box": [
+          -0.41,
+          -23.48,
+          1123.86,
+          1763.09
+        ],
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ]
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 397.5
+            },
+            "centre",
+            {
+              "plaque": 500.04
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1442-juz-29",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+        "file": "juzutabarak-1.pdf",
+        "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 3,
+        "crop_box_px": [
+          300,
+          176,
+          2100,
+          2998
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e8ebef",
+      "differences": [
+        "The print lacks one small leaf in one of its four mirrored places (beside the top left corner); the drawing has it in all four."
+      ]
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441-juz-28",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "corner",
+          "joint",
+          "joint-centre",
+          "edge",
+          "edge-bottom",
+          "centre",
+          "plaque",
+          "plaque-centre",
+          "plaque-edge-bottom",
+          "plaque-bar",
+          "plaque-bar-edge-bottom"
+        ],
+        "printed_box": [
+          -0.41,
+          -23.48,
+          1123.86,
+          1763.04
+        ],
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ]
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 397.5
+            },
+            "centre",
+            {
+              "plaque": 500.04
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1441-juz-28",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+        "file": "juzuqad-1.pdf",
+        "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 3,
+        "crop_box_px": [
+          300,
+          176,
+          2100,
+          2998
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#eee9e7",
+      "differences": [
+        "The print lacks one small leaf in one of its four mirrored places (beside the top left corner); the drawing has it in all four."
+      ]
     }
   ]
 }

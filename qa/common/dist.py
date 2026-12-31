@@ -28,7 +28,7 @@ DIST = ROOT / "dist"
 NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", NS)
 PACKAGE = "@quran.ws/assets"
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 
 def _namespace_ids(svg_text, prefix):
@@ -115,7 +115,7 @@ for (const [old, style] of Object.entries(aliases)) {
 }
 
 /** One asset, e.g. get("surah-headers", "qalun-kfgqpc-1441"). `form` names a further form of it,
- *  e.g. get("margin-frames", "hafs-kfgqpc-1440-quarter-yasin", "sakta-note"). */
+ *  e.g. get("margin-frames", "hafs-kfgqpc-1440-quarter-yasin", "saktah-note"). */
 export function get(type, style, form) {
   return byId[[type, style, form].filter(Boolean).join("/")];
 }

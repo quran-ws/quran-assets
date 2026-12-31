@@ -1,0 +1,41 @@
+{
+ "_note": "Saktah label of 69:28 in the juz 29 and quarter Yasin books: the letters are the publisher's vectors of the 1441 print (margin-marks/mushaf-hafs-1441/saktah-69-28.svg), the lines stand as this set's own print has them. cuts_pt: the y ranges of the three lines in the 1441 label; dy_pt: move of each line, downwards. small_seen: the small seen above the last word moves by itself (from its place in line 3). print_top_pt: top of each line measured on the print, from the top of the third line.",
+ "label": "margin-marks/hafs-kfgqpc-1441/saktah-69-28.svg",
+ "mushafs": [
+  "hafs-kfgqpc-1442-juz-29",
+  "hafs-kfgqpc-1440-quarter-yasin"
+ ],
+ "cuts_pt": [
+  0,
+  5.825,
+  9.975,
+  17.046
+ ],
+ "dx_pt": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "dy_pt": [
+  1.36,
+  0.75,
+  0.0
+ ],
+ "small_seen": {
+  "box_pt": [
+   2.57,
+   10.0,
+   2.3,
+   1.77
+  ],
+  "move_pt": [
+   -0.05,
+   0.37
+  ]
+ },
+ "print_top_pt": [
+  -8.74,
+  -3.25,
+  0.0
+ ]
+}

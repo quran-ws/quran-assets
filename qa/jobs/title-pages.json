@@ -30,6 +30,9 @@
           "title-mushaf": {
             "mirror": null
           },
+          "title-complex": {
+            "mirror": null
+          },
           "title-quran": {
             "mirror": null
           },
@@ -67,6 +70,7 @@
             "panels",
             "medallion",
             "title-mushaf",
+            "title-complex",
             "title-quran"
           ]
         ],
@@ -412,6 +416,287 @@
         "url": "https://archive.org/details/MushafMadinaHafsGreen1441"
       },
       "_note": "PDF pages 1-3. The verses of page 1, the royal lines and the gift inscription of page 3 are left out: they are text areas, not part of the ornament. Raster PDF, traced with the curve step of the mushaf tracing (setting A)."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1442-juz-29",
+      "sheet": {
+        "box": [
+          207,
+          213,
+          1798,
+          2749
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "medallion": {
+            "mirror": null
+          },
+          "title-mushaf": {
+            "mirror": null
+          },
+          "title-complex": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "frame",
+            "title-mushaf",
+            "title-complex"
+          ],
+          [
+            "frame",
+            "medallion"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              690,
+              1116,
+              832,
+              549
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              740,
+              2663,
+              713,
+              112
+            ]
+          },
+          {
+            "page": 2,
+            "role": "text-area",
+            "box": [
+              830,
+              410,
+              551,
+              203
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1442-juz-29",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+        "file": "juzutabarak-1.pdf",
+        "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          207,
+          213,
+          2005,
+          2962
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "PDF pages 1-2. The endowment text of page 2 is not drawn. The border is the page frame of the print without its plaques. Raster PDF, traced."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441-juz-28",
+      "sheet": {
+        "box": [
+          207,
+          213,
+          1798,
+          2749
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "medallion": {
+            "mirror": null
+          },
+          "title-mushaf": {
+            "mirror": null
+          },
+          "title-complex": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "frame",
+            "title-mushaf",
+            "title-complex"
+          ],
+          [
+            "frame",
+            "medallion"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              690,
+              1112,
+              832,
+              553
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              740,
+              2663,
+              713,
+              112
+            ]
+          },
+          {
+            "page": 2,
+            "role": "text-area",
+            "box": [
+              830,
+              410,
+              551,
+              203
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1441-juz-28",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+        "file": "juzuqad-1.pdf",
+        "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          207,
+          213,
+          2005,
+          2962
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "PDF pages 1-2. The endowment text of page 2 is not drawn. The border is the page frame of the print without its plaques. Raster PDF, traced."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "sheet": {
+        "box": [
+          207,
+          213,
+          1798,
+          2749
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "medallion": {
+            "mirror": null
+          },
+          "title-mushaf": {
+            "mirror": null
+          },
+          "title-complex": {
+            "mirror": null
+          },
+          "medallion-end": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "frame",
+            "medallion-end"
+          ],
+          [
+            "frame",
+            "medallion"
+          ],
+          [
+            "frame",
+            "title-mushaf",
+            "title-complex"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              919,
+              1400,
+              374,
+              374
+            ]
+          },
+          {
+            "page": 2,
+            "role": "text-area",
+            "box": [
+              360,
+              330,
+              1494,
+              2516
+            ]
+          },
+          {
+            "page": 3,
+            "role": "text-area",
+            "box": [
+              690,
+              1078,
+              832,
+              549
+            ]
+          },
+          {
+            "page": 3,
+            "role": "text-area",
+            "box": [
+              774,
+              2702,
+              668,
+              103
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          207,
+          213,
+          2005,
+          2962
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "PDF pages 1-3. The Quran verse in the disc of page 1 is not drawn. Page 4 repeats page 2. The border is the page frame of the print without its plaques. Raster PDF, traced."
     }
   ]
 }

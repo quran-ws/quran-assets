@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
   "schema": "quran-assets/catalog@1",
-  "count": 111,
+  "count": 137,
   "assets": [
     {
       "id": "ayah-markers/duri-kfgqpc-1443",
@@ -5135,6 +5135,83 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
+      "id": "ayah-markers/hafs-kfgqpc-1440-quarter-yasin",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 81.1928 100",
+      "aspect": 0.811928,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1440-quarter-yasin/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1440-quarter-yasin/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1440-quarter-yasin/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1440-quarter-yasin/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#1d2424"
+        },
+        {
+          "name": "c2",
+          "hex": "#c3e4d5"
+        },
+        {
+          "name": "s1",
+          "hex": "#0cce8a",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 17.9099,
+          "y": 38.634,
+          "w": 45.3731,
+          "h": 29.4925,
+          "cx": 40.596450000000004,
+          "cy": 53.380250000000004
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 5,
+          "crop_box_px": [
+            1158,
+            952,
+            1239,
+            1059
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
       "id": "ayah-markers/hafs-kfgqpc-1441",
       "type": "ayah-markers",
       "style": "hafs-kfgqpc-1441",
@@ -5207,6 +5284,160 @@
             0,
             1913,
             2735
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1441-juz-28",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1441-juz-28",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+      "viewBox": "0 0 81.1928 100",
+      "aspect": 0.811928,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1441-juz-28/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1441-juz-28/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1441-juz-28/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1441-juz-28/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#262426"
+        },
+        {
+          "name": "c2",
+          "hex": "#d8c9c4"
+        },
+        {
+          "name": "s1",
+          "hex": "#a14918",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 17.9099,
+          "y": 38.634,
+          "w": 45.3731,
+          "h": 29.4925,
+          "cx": 40.596450000000004,
+          "cy": 53.380250000000004
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1441-juz-28",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+          "file": "juzuqad-1.pdf",
+          "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 3,
+          "crop_box_px": [
+            804,
+            893,
+            885,
+            1000
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1442-juz-29",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1442-juz-29",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+      "viewBox": "0 0 81.1928 100",
+      "aspect": 0.811928,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1442-juz-29/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1442-juz-29/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1442-juz-29/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1442-juz-29/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#242529"
+        },
+        {
+          "name": "c2",
+          "hex": "#c8d1db"
+        },
+        {
+          "name": "s1",
+          "hex": "#417aab",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 17.9099,
+          "y": 38.634,
+          "w": 45.3731,
+          "h": 29.4925,
+          "cx": 40.596450000000004,
+          "cy": 53.380250000000004
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1442-juz-29",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+          "file": "juzutabarak-1.pdf",
+          "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 3,
+          "crop_box_px": [
+            946,
+            1388,
+            1027,
+            1495
           ],
           "occurrence": 0,
           "occurrences_on_page": 1
@@ -5679,6 +5910,239 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
+      "id": "back-matter/hafs-kfgqpc-1414",
+      "type": "back-matter",
+      "style": "hafs-kfgqpc-1414",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim",
+      "viewBox": "0 0 57.5451 100",
+      "aspect": 0.575451,
+      "variants": {
+        "color": "assets/back-matter/hafs-kfgqpc-1414/color.svg",
+        "grey": "assets/back-matter/hafs-kfgqpc-1414/grey.svg",
+        "mono": "assets/back-matter/hafs-kfgqpc-1414/mono.svg",
+        "line": "assets/back-matter/hafs-kfgqpc-1414/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#534d4a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 0.0,
+          "y": 8.095,
+          "w": 57.5451,
+          "h": 91.773,
+          "cx": 28.77255,
+          "cy": 53.9815
+        },
+        {
+          "role": "text-area",
+          "x": 4.8394,
+          "y": 0.0,
+          "w": 48.8341,
+          "h": 6.3352,
+          "cx": 29.25645,
+          "cy": 3.1676
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "table": {
+          "file": "assets/back-matter/hafs-kfgqpc-1414/slices/table.svg",
+          "mirrored": false
+        },
+        "title-index": {
+          "file": "assets/back-matter/hafs-kfgqpc-1414/slices/title-index.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "table",
+          "title-index"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1414",
+          "riwayah": "Hafs 'an 'Asim",
+          "file": "619.jpg",
+          "sha256": "f42fd57e15be0b83309d37d2d7f8f726fd1c65d328e58e3a9e0ac681a58d138e",
+          "pdf_page": 619,
+          "crop_box_px": [
+            931,
+            1311,
+            3577,
+            5910
+          ],
+          "occurrence": 1,
+          "occurrences_on_page": 1,
+          "url": null
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
+      "id": "back-matter/hafs-kfgqpc-1440-quarter-yasin",
+      "type": "back-matter",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 65.4056 100",
+      "aspect": 0.654056,
+      "variants": {
+        "color": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/color.svg",
+        "grey": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/grey.svg",
+        "mono": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/mono.svg",
+        "line": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/line.svg",
+        "color-2": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/color-2.svg",
+        "grey-2": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/grey-2.svg",
+        "mono-2": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/mono-2.svg",
+        "line-2": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/line-2.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c2",
+          "hex": "#db0101"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "c8",
+          "hex": "#bee2d2"
+        },
+        {
+          "name": "c9",
+          "hex": "#d4ebe0"
+        },
+        {
+          "name": "s1",
+          "hex": "#de1219",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#27272a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 15.9694,
+          "y": 6.1477,
+          "w": 33.3212,
+          "h": 4.5471,
+          "cx": 32.629999999999995,
+          "cy": 8.42125
+        },
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 6.5478,
+          "y": 12.2954,
+          "w": 52.128,
+          "h": 81.5933,
+          "cx": 32.6118,
+          "cy": 53.09205
+        },
+        {
+          "role": "text-area",
+          "page": 2,
+          "x": 6.7297,
+          "y": 6.1113,
+          "w": 52.128,
+          "h": 87.7774,
+          "cx": 32.7937,
+          "cy": 50.0
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "frame": {
+          "file": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/slices/frame.svg",
+          "mirrored": false
+        },
+        "table": {
+          "file": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/slices/table.svg",
+          "mirrored": false
+        },
+        "title-index": {
+          "file": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/slices/title-index.svg",
+          "mirrored": false
+        },
+        "table-2": {
+          "file": "assets/back-matter/hafs-kfgqpc-1440-quarter-yasin/slices/table-2.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "frame",
+          "table",
+          "title-index"
+        ],
+        [
+          "frame",
+          "table-2"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 171,
+          "crop_box_px": [
+            300,
+            213,
+            2098,
+            2962
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
       "id": "back-matter/hafs-kfgqpc-1441",
       "type": "back-matter",
       "style": "hafs-kfgqpc-1441",
@@ -5774,7 +6238,7 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets fe237dd"
+      "pipeline_commit": "quran-assets 02d1588"
     },
     {
       "id": "end-pieces/hafs-kfgqpc-1414",
@@ -5867,6 +6331,124 @@
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "end-pieces/hafs-kfgqpc-1440-quarter-yasin",
+      "type": "end-pieces",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 65.4056 100",
+      "aspect": 0.654056,
+      "variants": {
+        "color": "assets/end-pieces/hafs-kfgqpc-1440-quarter-yasin/color.svg",
+        "grey": "assets/end-pieces/hafs-kfgqpc-1440-quarter-yasin/grey.svg",
+        "mono": "assets/end-pieces/hafs-kfgqpc-1440-quarter-yasin/mono.svg",
+        "line": "assets/end-pieces/hafs-kfgqpc-1440-quarter-yasin/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c2",
+          "hex": "#db0101"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "c4",
+          "hex": "#cce6db"
+        },
+        {
+          "name": "c5",
+          "hex": "#f4cccc"
+        },
+        {
+          "name": "c7",
+          "hex": "#c4c4c4"
+        },
+        {
+          "name": "s1",
+          "hex": "#de1219",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#27272a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 25.9003,
+          "y": 43.1793,
+          "w": 13.6049,
+          "h": 13.6049,
+          "cx": 32.70275,
+          "cy": 49.98175
+        },
+        {
+          "role": "text-area",
+          "x": 19.4616,
+          "y": 85.6675,
+          "w": 26.5187,
+          "h": 7.3845,
+          "cx": 32.72095,
+          "cy": 89.35975
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "frame": {
+          "file": "assets/end-pieces/hafs-kfgqpc-1440-quarter-yasin/slices/frame.svg",
+          "mirrored": false
+        },
+        "medallion-end": {
+          "file": "assets/end-pieces/hafs-kfgqpc-1440-quarter-yasin/slices/medallion-end.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "frame",
+          "medallion-end"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 175,
+          "crop_box_px": [
+            300,
+            213,
+            2098,
+            2962
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
     },
     {
       "id": "end-pieces/hafs-kfgqpc-1441",
@@ -5977,6 +6559,216 @@
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "end-pieces/hafs-kfgqpc-1441-juz-28",
+      "type": "end-pieces",
+      "style": "hafs-kfgqpc-1441-juz-28",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+      "viewBox": "0 0 65.4056 100",
+      "aspect": 0.654056,
+      "variants": {
+        "color": "assets/end-pieces/hafs-kfgqpc-1441-juz-28/color.svg",
+        "grey": "assets/end-pieces/hafs-kfgqpc-1441-juz-28/grey.svg",
+        "mono": "assets/end-pieces/hafs-kfgqpc-1441-juz-28/mono.svg",
+        "line": "assets/end-pieces/hafs-kfgqpc-1441-juz-28/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c3",
+          "hex": "#9a562a"
+        },
+        {
+          "name": "c4",
+          "hex": "#dcd2cd"
+        },
+        {
+          "name": "c5",
+          "hex": "#e7dfdc"
+        },
+        {
+          "name": "line",
+          "hex": "#26262a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 25.9003,
+          "y": 43.1793,
+          "w": 13.6049,
+          "h": 13.6049,
+          "cx": 32.70275,
+          "cy": 49.98175
+        },
+        {
+          "role": "text-area",
+          "x": 19.4616,
+          "y": 85.6675,
+          "w": 26.5187,
+          "h": 7.3845,
+          "cx": 32.72095,
+          "cy": 89.35975
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "frame": {
+          "file": "assets/end-pieces/hafs-kfgqpc-1441-juz-28/slices/frame.svg",
+          "mirrored": false
+        },
+        "medallion-end": {
+          "file": "assets/end-pieces/hafs-kfgqpc-1441-juz-28/slices/medallion-end.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "frame",
+          "medallion-end"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1441-juz-28",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+          "file": "juzuqad-1.pdf",
+          "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 24,
+          "crop_box_px": [
+            114,
+            213,
+            1912,
+            2962
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
+      "id": "end-pieces/hafs-kfgqpc-1442-juz-29",
+      "type": "end-pieces",
+      "style": "hafs-kfgqpc-1442-juz-29",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+      "viewBox": "0 0 65.4056 100",
+      "aspect": 0.654056,
+      "variants": {
+        "color": "assets/end-pieces/hafs-kfgqpc-1442-juz-29/color.svg",
+        "grey": "assets/end-pieces/hafs-kfgqpc-1442-juz-29/grey.svg",
+        "mono": "assets/end-pieces/hafs-kfgqpc-1442-juz-29/mono.svg",
+        "line": "assets/end-pieces/hafs-kfgqpc-1442-juz-29/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c3",
+          "hex": "#537da2"
+        },
+        {
+          "name": "c4",
+          "hex": "#d1d6e1"
+        },
+        {
+          "name": "c5",
+          "hex": "#dee4e9"
+        },
+        {
+          "name": "line",
+          "hex": "#26262a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 25.9003,
+          "y": 43.1793,
+          "w": 13.6049,
+          "h": 13.6049,
+          "cx": 32.70275,
+          "cy": 49.98175
+        },
+        {
+          "role": "text-area",
+          "x": 19.4616,
+          "y": 85.6675,
+          "w": 26.5187,
+          "h": 7.3845,
+          "cx": 32.72095,
+          "cy": 89.35975
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "frame": {
+          "file": "assets/end-pieces/hafs-kfgqpc-1442-juz-29/slices/frame.svg",
+          "mirrored": false
+        },
+        "medallion-end": {
+          "file": "assets/end-pieces/hafs-kfgqpc-1442-juz-29/slices/medallion-end.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "frame",
+          "medallion-end"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1442-juz-29",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+          "file": "juzutabarak-1.pdf",
+          "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 24,
+          "crop_box_px": [
+            114,
+            213,
+            1912,
+            2962
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
     },
     {
       "id": "margin-frames/duri-kfgqpc-1443",
@@ -6855,6 +7647,390 @@
       "pipeline_commit": "quran-assets e4c7615"
     },
     {
+      "id": "margin-frames/hafs-kfgqpc-1440-quarter-yasin",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 47.9498 100",
+      "aspect": 0.479498,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e8f5ee"
+        },
+        {
+          "name": "c2",
+          "hex": "#db0b0b"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "s1",
+          "hex": "#e30d1b",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#1c1f21",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        2.03
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 3.8836,
+          "y": 61.1872,
+          "w": 40.1826,
+          "h": 33.79,
+          "cx": 23.9749,
+          "cy": 78.0822
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/slices/foot.svg"
+        },
+        "scale": 0.456621,
+        "width": 105.01,
+        "cap": 150.0,
+        "foot": 22.0,
+        "text": {
+          "half": 44.0,
+          "top": 134.0,
+          "bottom": 11.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 219.0,
+          "two": 352.5
+        },
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "grey": {
+          "#0d0d10": "#0d0d0d",
+          "#1c1f21": "#1f1f1f",
+          "#1cbc8c": "#a6a6a6",
+          "#242627": "#1f1f1f",
+          "#da313c": "#747474",
+          "#db0b0b": "#6d6d6d",
+          "#dd0e1d": "#6f6f6f",
+          "#de1e27": "#717171",
+          "#e30d1b": "#727272",
+          "#e64a54": "#828282",
+          "#e82330": "#777777",
+          "#e8f5ee": "#f2f2f2"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 9,
+          "crop_box_px": [
+            110,
+            682,
+            286,
+            1033
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "form": "sajdah",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 54.8355 100",
+      "aspect": 0.548355,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e8f5ee"
+        },
+        {
+          "name": "c2",
+          "hex": "#db0b0b"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "s1",
+          "hex": "#e30d1b",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#1c1f21",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        2.03
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 4.4413,
+          "y": 69.9739,
+          "w": 45.953,
+          "h": 24.282,
+          "cx": 27.4178,
+          "cy": 82.1149
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/sajdah/slices/foot.svg"
+        },
+        "scale": 0.522193,
+        "width": 105.01,
+        "cap": 150.0,
+        "foot": 22.0,
+        "text": {
+          "half": 44.0,
+          "top": 134.0,
+          "bottom": 11.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 191.5
+        },
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "grey": {
+          "#0d0d10": "#0d0d0d",
+          "#1c1f21": "#1f1f1f",
+          "#1cbc8c": "#a6a6a6",
+          "#242627": "#1f1f1f",
+          "#da313c": "#747474",
+          "#db0b0b": "#6d6d6d",
+          "#dd0e1d": "#6f6f6f",
+          "#de1e27": "#717171",
+          "#e30d1b": "#727272",
+          "#e64a54": "#828282",
+          "#e82330": "#777777",
+          "#e8f5ee": "#f2f2f2"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 19,
+          "crop_box_px": [
+            110,
+            682,
+            286,
+            1033
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
+      "id": "margin-frames/hafs-kfgqpc-1440-quarter-yasin/saktah-note",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "form": "saktah-note",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 89.7445 100",
+      "aspect": 0.897445,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/saktah-note/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/saktah-note/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/saktah-note/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/saktah-note/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e8f5ee"
+        },
+        {
+          "name": "line",
+          "hex": "#28282a"
+        },
+        {
+          "name": "s1",
+          "hex": "#c5201d",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 7.3935,
+          "y": 23.8501,
+          "w": 74.9574,
+          "h": 68.4838,
+          "cx": 44.87220000000001,
+          "cy": 58.092
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/saktah-note/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/saktah-note/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1440-quarter-yasin/saktah-note/slices/foot.svg"
+        },
+        "scale": 0.851789,
+        "width": 105.36,
+        "cap": 28.0,
+        "foot": 8.0,
+        "text": {
+          "half": 44.0,
+          "top": 28.0,
+          "bottom": 9.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 117.4
+        },
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            5
+          ]
+        },
+        "grey": {
+          "#28282a": "#282828",
+          "#c5201d": "#656565",
+          "#df2326": "#737373",
+          "#e11d1b": "#727272",
+          "#e1282b": "#757575",
+          "#e52228": "#767676",
+          "#e8f5ee": "#f2f2f2"
+        }
+      },
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            1930,
+            2157,
+            2099,
+            2346
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
       "id": "margin-frames/hafs-kfgqpc-1441",
       "type": "margin-frames",
       "style": "hafs-kfgqpc-1441",
@@ -7048,6 +8224,380 @@
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "margin-frames/hafs-kfgqpc-1441-juz-28",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1441-juz-28",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+      "viewBox": "0 0 47.9498 100",
+      "aspect": 0.479498,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1441-juz-28/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1441-juz-28/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1441-juz-28/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1441-juz-28/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#efeae8"
+        },
+        {
+          "name": "c3",
+          "hex": "#9a562a"
+        },
+        {
+          "name": "s1",
+          "hex": "#9b5e45",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#1f1c1e",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        2.03
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 3.8836,
+          "y": 61.1872,
+          "w": 40.1826,
+          "h": 33.79,
+          "cx": 23.9749,
+          "cy": 78.0822
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1441-juz-28/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1441-juz-28/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1441-juz-28/slices/foot.svg"
+        },
+        "scale": 0.456621,
+        "width": 105.01,
+        "cap": 150.0,
+        "foot": 22.0,
+        "text": {
+          "half": 44.0,
+          "top": 134.0,
+          "bottom": 11.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 219.0,
+          "two": 352.5
+        },
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "grey": {
+          "#1f1c1e": "#1d1d1d",
+          "#262427": "#1d1d1d",
+          "#4c4b4d": "#4b4b4b",
+          "#9a562a": "#676767",
+          "#9b5e45": "#6d6d6d",
+          "#9d6048": "#6f6f6f",
+          "#9e6447": "#727272",
+          "#a5725e": "#7e7e7e",
+          "#af7f6c": "#8a8a8a",
+          "#b07d68": "#898989",
+          "#efeae8": "#ebebeb"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1441-juz-28",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+          "file": "juzuqad-1.pdf",
+          "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 5,
+          "crop_box_px": [
+            110,
+            843,
+            286,
+            1195
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "margin-frames/hafs-kfgqpc-1442-juz-29",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1442-juz-29",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+      "viewBox": "0 0 47.9498 100",
+      "aspect": 0.479498,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e9ecf0"
+        },
+        {
+          "name": "c3",
+          "hex": "#537da2"
+        },
+        {
+          "name": "s1",
+          "hex": "#6c8fb3",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#1e1f24",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        2.03
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 3.8836,
+          "y": 61.1872,
+          "w": 40.1826,
+          "h": 33.79,
+          "cx": 23.9749,
+          "cy": 78.0822
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/slices/foot.svg"
+        },
+        "scale": 0.456621,
+        "width": 105.01,
+        "cap": 150.0,
+        "foot": 22.0,
+        "text": {
+          "half": 44.0,
+          "top": 134.0,
+          "bottom": 11.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 219.0,
+          "two": 352.5
+        },
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "grey": {
+          "#1e1f24": "#1f1f1f",
+          "#242429": "#1f1f1f",
+          "#2c2c2f": "#303030",
+          "#537da2": "#797979",
+          "#6485a7": "#828282",
+          "#6b8cae": "#898989",
+          "#6c8aab": "#878787",
+          "#6c8fb3": "#8c8c8c",
+          "#768ea8": "#8c8c8c",
+          "#7c96b2": "#939393",
+          "#e9ecf0": "#ececec"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1442-juz-29",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+          "file": "juzutabarak-1.pdf",
+          "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 5,
+          "crop_box_px": [
+            110,
+            1334,
+            286,
+            1685
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1442-juz-29",
+      "form": "saktah-note",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+      "viewBox": "0 0 89.7445 100",
+      "aspect": 0.897445,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e9ecf0"
+        },
+        {
+          "name": "line",
+          "hex": "#242427"
+        },
+        {
+          "name": "s1",
+          "hex": "#5b7a98",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 7.3935,
+          "y": 23.8501,
+          "w": 74.9574,
+          "h": 68.4838,
+          "cx": 44.87220000000001,
+          "cy": 58.092
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1442-juz-29/saktah-note/slices/foot.svg"
+        },
+        "scale": 0.851789,
+        "width": 105.36,
+        "cap": 28.0,
+        "foot": 8.0,
+        "text": {
+          "half": 44.0,
+          "top": 28.0,
+          "bottom": 9.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 117.4
+        },
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            5
+          ]
+        },
+        "grey": {
+          "#242427": "#242424",
+          "#5b7a98": "#777777",
+          "#698eae": "#8a8a8a",
+          "#7292b2": "#8f8f8f",
+          "#7f9ebb": "#9b9b9b",
+          "#86a3bd": "#a0a0a0",
+          "#e9ecf0": "#ececec"
+        }
+      },
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1442-juz-29",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+          "file": "juzutabarak-1.pdf",
+          "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            1930,
+            2142,
+            2099,
+            2330
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
     },
     {
       "id": "margin-frames/hafs-kfgqpc-1443-premium",
@@ -9122,6 +10672,672 @@
       "pipeline_commit": "quran-assets 078b087"
     },
     {
+      "id": "page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30",
+      "type": "page-frames",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "form": "juz-30",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 63.7845 100",
+      "aspect": 0.637845,
+      "variants": {
+        "color": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e8f5ee"
+        },
+        {
+          "name": "line",
+          "hex": "#27272a"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "s1",
+          "hex": "#de1219",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 3.9797,
+          "y": 5.2863,
+          "w": 55.7628,
+          "h": 89.4502,
+          "cx": 31.8611,
+          "cy": 50.011399999999995
+        },
+        {
+          "role": "surah-name",
+          "x": 7.0041,
+          "y": 1.0487,
+          "w": 13.0338,
+          "h": 3.2897,
+          "cx": 13.521,
+          "cy": 2.69355
+        },
+        {
+          "role": "juz-name",
+          "x": 43.6842,
+          "y": 1.0487,
+          "w": 13.0338,
+          "h": 3.2897,
+          "cx": 50.2011,
+          "cy": 2.69355
+        },
+        {
+          "role": "page-number",
+          "x": 29.4649,
+          "y": 95.6842,
+          "w": 4.793,
+          "h": 3.2897,
+          "cx": 31.8614,
+          "cy": 97.32905000000001
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "corner": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/corner.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/joint.svg",
+          "joint-centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/joint-centre.svg",
+          "edge": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/edge.svg",
+          "edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/edge-bottom.svg",
+          "centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/centre.svg",
+          "plaque": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/plaque.svg",
+          "plaque-centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/plaque-centre.svg",
+          "plaque-edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/plaque-edge-bottom.svg",
+          "plaque-bar": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/plaque-bar.svg",
+          "plaque-bar-edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/plaque-bar-edge-bottom.svg",
+          "mid": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30/slices/mid.svg"
+        },
+        "scale": 0.05672,
+        "outset": 0.87,
+        "inset": 69.71,
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75,
+          "mid": 250.64
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 395.65
+            },
+            "mid",
+            {
+              "plaque": 395.65
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ],
+          "outset": 20.31
+        },
+        "grey": {
+          "#1cbc8c": "#a6a6a6",
+          "#1e2021": "#202020",
+          "#27272a": "#303030",
+          "#d90101": "#707070",
+          "#d90303": "#707070",
+          "#da0001": "#707070",
+          "#da0101": "#707070",
+          "#da0102": "#707070",
+          "#da0202": "#717171",
+          "#da0303": "#717171",
+          "#da0304": "#717171",
+          "#da0607": "#717171",
+          "#da0708": "#717171",
+          "#da0909": "#717171",
+          "#db0000": "#717171",
+          "#db0101": "#717171",
+          "#db0303": "#717171",
+          "#db0404": "#717171",
+          "#db0707": "#717171",
+          "#dc0000": "#717171",
+          "#dc0101": "#717171",
+          "#dd0000": "#727272",
+          "#dd0b12": "#737373",
+          "#dd0d14": "#737373",
+          "#dd1119": "#737373",
+          "#dd1218": "#737373",
+          "#de0000": "#727272",
+          "#de0e16": "#737373",
+          "#de0f15": "#747474",
+          "#de1219": "#747474",
+          "#de161e": "#747474",
+          "#de171e": "#747474",
+          "#de1b22": "#757575",
+          "#df0000": "#737373",
+          "#df0101": "#737373",
+          "#df0e15": "#747474",
+          "#df0f16": "#747474",
+          "#df1018": "#747474",
+          "#df1118": "#747474",
+          "#df111a": "#747474",
+          "#e2444b": "#818181",
+          "#e3454c": "#828282",
+          "#e34c52": "#848484",
+          "#e34d53": "#858585",
+          "#e8f5ee": "#f2f2f2"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 147,
+          "crop_box_px": [
+            300,
+            176,
+            2100,
+            2998
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
+      "id": "page-frames/hafs-kfgqpc-1440-quarter-yasin/long",
+      "type": "page-frames",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "form": "long",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 63.7845 100",
+      "aspect": 0.637845,
+      "variants": {
+        "color": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e8f5ee"
+        },
+        {
+          "name": "line",
+          "hex": "#27272a"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "s1",
+          "hex": "#de1219",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 3.9797,
+          "y": 5.2863,
+          "w": 55.7628,
+          "h": 89.4502,
+          "cx": 31.8611,
+          "cy": 50.011399999999995
+        },
+        {
+          "role": "surah-name",
+          "x": 7.0041,
+          "y": 1.0487,
+          "w": 26.9518,
+          "h": 3.2897,
+          "cx": 20.48,
+          "cy": 2.69355
+        },
+        {
+          "role": "juz-name",
+          "x": 43.6383,
+          "y": 1.0487,
+          "w": 13.0797,
+          "h": 3.2897,
+          "cx": 50.17815,
+          "cy": 2.69355
+        },
+        {
+          "role": "page-number",
+          "x": 29.4649,
+          "y": 95.6842,
+          "w": 4.793,
+          "h": 3.2897,
+          "cx": 31.8614,
+          "cy": 97.32905000000001
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "corner": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/corner.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/joint.svg",
+          "joint-centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/joint-centre.svg",
+          "edge": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/edge.svg",
+          "edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/edge-bottom.svg",
+          "centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/centre.svg",
+          "plaque": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/plaque.svg",
+          "plaque-centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/plaque-centre.svg",
+          "plaque-edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/plaque-edge-bottom.svg",
+          "plaque-bar": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/plaque-bar.svg",
+          "plaque-bar-edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/plaque-bar-edge-bottom.svg",
+          "joint-mid": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/joint-mid.svg",
+          "mid": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/long/slices/mid.svg"
+        },
+        "scale": 0.05672,
+        "outset": 0.87,
+        "inset": 69.71,
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75,
+          "mid": 4.6
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 640.88
+            },
+            "mid",
+            {
+              "plaque": 396.46
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ],
+          "outset": 20.31
+        },
+        "grey": {
+          "#1cbc8c": "#a6a6a6",
+          "#1e1f21": "#1f1f1f",
+          "#27272a": "#303030",
+          "#d90101": "#707070",
+          "#d90303": "#707070",
+          "#da0001": "#707070",
+          "#da0101": "#707070",
+          "#da0102": "#707070",
+          "#da0202": "#707070",
+          "#da0303": "#707070",
+          "#da0304": "#707070",
+          "#da0708": "#717171",
+          "#da0909": "#717171",
+          "#db0000": "#707070",
+          "#db0101": "#717171",
+          "#db0303": "#717171",
+          "#db0707": "#717171",
+          "#dc0000": "#717171",
+          "#dc080f": "#727272",
+          "#dd0000": "#717171",
+          "#dd0b12": "#727272",
+          "#dd0d14": "#727272",
+          "#dd1119": "#737373",
+          "#dd1218": "#737373",
+          "#de0000": "#727272",
+          "#de0a10": "#737373",
+          "#de0e16": "#737373",
+          "#de0f15": "#737373",
+          "#de1219": "#737373",
+          "#de161e": "#747474",
+          "#de171e": "#747474",
+          "#de1b22": "#757575",
+          "#df0000": "#727272",
+          "#df0101": "#727272",
+          "#df0e15": "#747474",
+          "#df0f16": "#747474",
+          "#df1018": "#747474",
+          "#df1118": "#747474",
+          "#df111a": "#747474",
+          "#e01117": "#747474",
+          "#e2444b": "#818181",
+          "#e3454c": "#828282",
+          "#e34c52": "#848484",
+          "#e34d53": "#858585",
+          "#e8f5ee": "#f2f2f2"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 156,
+          "crop_box_px": [
+            114,
+            176,
+            1914,
+            2998
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
+      "id": "page-frames/hafs-kfgqpc-1440-quarter-yasin",
+      "type": "page-frames",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 63.7845 100",
+      "aspect": 0.637845,
+      "variants": {
+        "color": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e8f5ee"
+        },
+        {
+          "name": "line",
+          "hex": "#27272a"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "s1",
+          "hex": "#de1219",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 3.9797,
+          "y": 5.2863,
+          "w": 55.7628,
+          "h": 89.4502,
+          "cx": 31.8611,
+          "cy": 50.011399999999995
+        },
+        {
+          "role": "surah-name",
+          "x": 7.0041,
+          "y": 1.0487,
+          "w": 13.1388,
+          "h": 3.2897,
+          "cx": 13.5735,
+          "cy": 2.69355
+        },
+        {
+          "role": "juz-name",
+          "x": 37.7596,
+          "y": 1.0487,
+          "w": 18.9584,
+          "h": 3.2897,
+          "cx": 47.2388,
+          "cy": 2.69355
+        },
+        {
+          "role": "page-number",
+          "x": 29.4649,
+          "y": 95.6842,
+          "w": 4.793,
+          "h": 3.2897,
+          "cx": 31.8614,
+          "cy": 97.32905000000001
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "corner": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/corner.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/joint.svg",
+          "joint-centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/joint-centre.svg",
+          "edge": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/edge.svg",
+          "edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/edge-bottom.svg",
+          "centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/centre.svg",
+          "plaque": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/plaque.svg",
+          "plaque-centre": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/plaque-centre.svg",
+          "plaque-edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/plaque-edge-bottom.svg",
+          "plaque-bar": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/plaque-bar.svg",
+          "plaque-bar-edge-bottom": "assets/page-frames/hafs-kfgqpc-1440-quarter-yasin/slices/plaque-bar-edge-bottom.svg"
+        },
+        "scale": 0.05672,
+        "outset": 0.87,
+        "inset": 69.71,
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 397.5
+            },
+            "centre",
+            {
+              "plaque": 500.04
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ],
+          "outset": 20.31
+        },
+        "grey": {
+          "#1cbc8c": "#a6a6a6",
+          "#27272a": "#272727",
+          "#d90101": "#6b6b6b",
+          "#d90303": "#6b6b6b",
+          "#da0001": "#6c6c6c",
+          "#da0101": "#6c6c6c",
+          "#da0102": "#6c6c6c",
+          "#da0202": "#6c6c6c",
+          "#da0303": "#6c6c6c",
+          "#da0304": "#6c6c6c",
+          "#da0708": "#6c6c6c",
+          "#da0909": "#6c6c6c",
+          "#db0000": "#6c6c6c",
+          "#db0101": "#6c6c6c",
+          "#db0303": "#6c6c6c",
+          "#db0707": "#6d6d6d",
+          "#dc0000": "#6d6d6d",
+          "#dd0000": "#6d6d6d",
+          "#dd0b12": "#6e6e6e",
+          "#dd0d14": "#6e6e6e",
+          "#dd1119": "#6f6f6f",
+          "#dd1218": "#6f6f6f",
+          "#de0000": "#6e6e6e",
+          "#de0e16": "#6f6f6f",
+          "#de0f15": "#6f6f6f",
+          "#de1219": "#6f6f6f",
+          "#de161e": "#707070",
+          "#de171e": "#707070",
+          "#de1b22": "#717171",
+          "#df0000": "#6e6e6e",
+          "#df0101": "#6e6e6e",
+          "#df0e15": "#707070",
+          "#df0f16": "#707070",
+          "#df1018": "#707070",
+          "#df1118": "#707070",
+          "#df111a": "#707070",
+          "#e2444b": "#7e7e7e",
+          "#e3454c": "#7f7f7f",
+          "#e34c52": "#818181",
+          "#e34d53": "#828282",
+          "#e8f5ee": "#f2f2f2"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 5,
+          "crop_box_px": [
+            300,
+            176,
+            2100,
+            2998
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
       "id": "page-frames/hafs-kfgqpc-1441",
       "type": "page-frames",
       "style": "hafs-kfgqpc-1441",
@@ -9381,6 +11597,354 @@
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "page-frames/hafs-kfgqpc-1441-juz-28",
+      "type": "page-frames",
+      "style": "hafs-kfgqpc-1441-juz-28",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+      "viewBox": "0 0 63.7845 100",
+      "aspect": 0.637845,
+      "variants": {
+        "color": "assets/page-frames/hafs-kfgqpc-1441-juz-28/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1441-juz-28/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1441-juz-28/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1441-juz-28/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#efeae8"
+        },
+        {
+          "name": "line",
+          "hex": "#26262a"
+        },
+        {
+          "name": "c3",
+          "hex": "#9a562a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 3.9797,
+          "y": 5.2858,
+          "w": 55.7628,
+          "h": 89.4512,
+          "cx": 31.8611,
+          "cy": 50.0114
+        },
+        {
+          "role": "surah-name",
+          "x": 7.0041,
+          "y": 1.0482,
+          "w": 13.1388,
+          "h": 3.2898,
+          "cx": 13.5735,
+          "cy": 2.6931000000000003
+        },
+        {
+          "role": "juz-name",
+          "x": 37.7596,
+          "y": 1.0482,
+          "w": 18.9584,
+          "h": 3.2898,
+          "cx": 47.2388,
+          "cy": 2.6931000000000003
+        },
+        {
+          "role": "page-number",
+          "x": 29.4649,
+          "y": 95.6847,
+          "w": 4.793,
+          "h": 3.2898,
+          "cx": 31.8614,
+          "cy": 97.32960000000001
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "corner": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/corner.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/joint.svg",
+          "joint-centre": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/joint-centre.svg",
+          "edge": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/edge.svg",
+          "edge-bottom": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/edge-bottom.svg",
+          "centre": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/centre.svg",
+          "plaque": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/plaque.svg",
+          "plaque-centre": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/plaque-centre.svg",
+          "plaque-edge-bottom": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/plaque-edge-bottom.svg",
+          "plaque-bar": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/plaque-bar.svg",
+          "plaque-bar-edge-bottom": "assets/page-frames/hafs-kfgqpc-1441-juz-28/slices/plaque-bar-edge-bottom.svg"
+        },
+        "scale": 0.05672,
+        "outset": 0.87,
+        "inset": 69.71,
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 397.5
+            },
+            "centre",
+            {
+              "plaque": 500.04
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ],
+          "outset": 20.31
+        },
+        "grey": {
+          "#26262a": "#262626",
+          "#9a562a": "#676767",
+          "#efeae8": "#ebebeb"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1441-juz-28",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+          "file": "juzuqad-1.pdf",
+          "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 3,
+          "crop_box_px": [
+            300,
+            176,
+            2100,
+            2998
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "page-frames/hafs-kfgqpc-1442-juz-29",
+      "type": "page-frames",
+      "style": "hafs-kfgqpc-1442-juz-29",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+      "viewBox": "0 0 63.7845 100",
+      "aspect": 0.637845,
+      "variants": {
+        "color": "assets/page-frames/hafs-kfgqpc-1442-juz-29/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1442-juz-29/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1442-juz-29/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1442-juz-29/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e9ecf0"
+        },
+        {
+          "name": "line",
+          "hex": "#26262a"
+        },
+        {
+          "name": "c3",
+          "hex": "#537da2"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 3.9797,
+          "y": 5.2856,
+          "w": 55.7628,
+          "h": 89.4486,
+          "cx": 31.8611,
+          "cy": 50.0099
+        },
+        {
+          "role": "surah-name",
+          "x": 7.0041,
+          "y": 1.0482,
+          "w": 13.1388,
+          "h": 3.2897,
+          "cx": 13.5735,
+          "cy": 2.69305
+        },
+        {
+          "role": "juz-name",
+          "x": 37.7596,
+          "y": 1.0482,
+          "w": 18.9584,
+          "h": 3.2897,
+          "cx": 47.2388,
+          "cy": 2.69305
+        },
+        {
+          "role": "page-number",
+          "x": 29.4649,
+          "y": 95.682,
+          "w": 4.793,
+          "h": 3.2897,
+          "cx": 31.8614,
+          "cy": 97.32685000000001
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "corner": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/corner.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/joint.svg",
+          "joint-centre": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/joint-centre.svg",
+          "edge": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/edge.svg",
+          "edge-bottom": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/edge-bottom.svg",
+          "centre": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/centre.svg",
+          "plaque": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/plaque.svg",
+          "plaque-centre": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/plaque-centre.svg",
+          "plaque-edge-bottom": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/plaque-edge-bottom.svg",
+          "plaque-bar": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/plaque-bar.svg",
+          "plaque-bar-edge-bottom": "assets/page-frames/hafs-kfgqpc-1442-juz-29/slices/plaque-bar-edge-bottom.svg"
+        },
+        "scale": 0.056719,
+        "outset": 0.87,
+        "inset": 69.71,
+        "solid": {
+          "line": [
+            5
+          ],
+          "mono": [
+            2,
+            5
+          ]
+        },
+        "axis": 40.0,
+        "repeat": 409.12,
+        "cut": 50.0,
+        "lengths": {
+          "centre": 144.4,
+          "edge-bottom": 395.75
+        },
+        "printed": {
+          "top": [
+            {
+              "plaque": 397.5
+            },
+            "centre",
+            {
+              "plaque": 500.04
+            }
+          ],
+          "side": 4,
+          "bottom": [
+            "edge-bottom",
+            {
+              "plaque": 250.45
+            },
+            "edge-bottom"
+          ]
+        },
+        "plaque": {
+          "end": 111.5,
+          "least": 223.0,
+          "name": 397.5,
+          "number": 250.45,
+          "text": [
+            83,
+            -5,
+            53
+          ],
+          "outset": 20.31
+        },
+        "grey": {
+          "#26262a": "#262626",
+          "#537da2": "#797979",
+          "#e9ecf0": "#ececec"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1442-juz-29",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+          "file": "juzutabarak-1.pdf",
+          "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 3,
+          "crop_box_px": [
+            300,
+            176,
+            2100,
+            2998
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
     },
     {
       "id": "page-frames/hafs-kfgqpc-1443-premium",
@@ -10723,6 +13287,177 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
+      "id": "surah-headers/hafs-kfgqpc-1440-quarter-yasin/first",
+      "type": "surah-headers",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "form": "first",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 686.6497 100",
+      "aspect": 6.866497,
+      "variants": {
+        "color": "assets/surah-headers/hafs-kfgqpc-1440-quarter-yasin/first/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1440-quarter-yasin/first/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1440-quarter-yasin/first/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1440-quarter-yasin/first/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e2f2e9"
+        },
+        {
+          "name": "line",
+          "hex": "#262628"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "s1",
+          "hex": "#db0001",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "surah-name",
+          "x": 292.915,
+          "y": 21.2088,
+          "w": 100.8198,
+          "h": 57.5825,
+          "cx": 343.3249,
+          "cy": 50.00005
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 5,
+          "crop_box_px": [
+            436,
+            368,
+            1963,
+            590
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
+      "id": "surah-headers/hafs-kfgqpc-1440-quarter-yasin",
+      "type": "surah-headers",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 829.6421 100",
+      "aspect": 8.296421,
+      "variants": {
+        "color": "assets/surah-headers/hafs-kfgqpc-1440-quarter-yasin/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1440-quarter-yasin/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1440-quarter-yasin/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1440-quarter-yasin/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e8f5ee"
+        },
+        {
+          "name": "line",
+          "hex": "#212325"
+        },
+        {
+          "name": "c2",
+          "hex": "#db0101"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "c6",
+          "hex": "#40bf93"
+        },
+        {
+          "name": "s1",
+          "hex": "#e2323b",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "surah-name",
+          "x": 292.5056,
+          "y": 15.5825,
+          "w": 244.6309,
+          "h": 68.835,
+          "cx": 414.82105,
+          "cy": 50.0
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 11,
+          "crop_box_px": [
+            429,
+            340,
+            1970,
+            526
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
       "id": "surah-headers/hafs-kfgqpc-1441",
       "type": "surah-headers",
       "style": "hafs-kfgqpc-1441",
@@ -10810,6 +13545,166 @@
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "surah-headers/hafs-kfgqpc-1441-juz-28",
+      "type": "surah-headers",
+      "style": "hafs-kfgqpc-1441-juz-28",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+      "viewBox": "0 0 828.5015 100",
+      "aspect": 8.285015,
+      "variants": {
+        "color": "assets/surah-headers/hafs-kfgqpc-1441-juz-28/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1441-juz-28/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1441-juz-28/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1441-juz-28/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#efeae8"
+        },
+        {
+          "name": "line",
+          "hex": "#222224"
+        },
+        {
+          "name": "c3",
+          "hex": "#9a562a"
+        },
+        {
+          "name": "c6",
+          "hex": "#a06547"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "surah-name",
+          "x": 292.1035,
+          "y": 15.6298,
+          "w": 244.2946,
+          "h": 68.7403,
+          "cx": 414.2508,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1441-juz-28",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+          "file": "juzuqad-1.pdf",
+          "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 3,
+          "crop_box_px": [
+            429,
+            344,
+            1970,
+            530
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "surah-headers/hafs-kfgqpc-1442-juz-29",
+      "type": "surah-headers",
+      "style": "hafs-kfgqpc-1442-juz-29",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+      "viewBox": "0 0 829.214 100",
+      "aspect": 8.29214,
+      "variants": {
+        "color": "assets/surah-headers/hafs-kfgqpc-1442-juz-29/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1442-juz-29/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1442-juz-29/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1442-juz-29/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#e9ebef"
+        },
+        {
+          "name": "line",
+          "hex": "#212226"
+        },
+        {
+          "name": "c3",
+          "hex": "#537da2"
+        },
+        {
+          "name": "c6",
+          "hex": "#6286a7"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "surah-name",
+          "x": 292.3547,
+          "y": 15.6003,
+          "w": 244.5046,
+          "h": 68.7994,
+          "cx": 414.60699999999997,
+          "cy": 50.0
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1442-juz-29",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+          "file": "juzutabarak-1.pdf",
+          "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 3,
+          "crop_box_px": [
+            429,
+            343,
+            1970,
+            529
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
     },
     {
       "id": "surah-headers/hafs-kfgqpc-1443-premium",
@@ -11469,6 +14364,10 @@
           "file": "assets/title-pages/hafs-kfgqpc-1414/slices/title-mushaf.svg",
           "mirrored": false
         },
+        "title-complex": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/title-complex.svg",
+          "mirrored": false
+        },
         "title-quran": {
           "file": "assets/title-pages/hafs-kfgqpc-1414/slices/title-quran.svg",
           "mirrored": false
@@ -11510,6 +14409,7 @@
           "panels",
           "medallion",
           "title-mushaf",
+          "title-complex",
           "title-quran"
         ]
       ],
@@ -11538,7 +14438,175 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets 19e766d"
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
+      "id": "title-pages/hafs-kfgqpc-1440-quarter-yasin",
+      "type": "title-pages",
+      "style": "hafs-kfgqpc-1440-quarter-yasin",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+      "viewBox": "0 0 65.4056 100",
+      "aspect": 0.654056,
+      "variants": {
+        "color": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/color.svg",
+        "grey": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/grey.svg",
+        "mono": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/mono.svg",
+        "line": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/line.svg",
+        "color-2": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/color-2.svg",
+        "grey-2": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/grey-2.svg",
+        "mono-2": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/mono-2.svg",
+        "line-2": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/line-2.svg",
+        "color-3": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/color-3.svg",
+        "mono-3": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/mono-3.svg",
+        "line-3": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/line-3.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c2",
+          "hex": "#db0101"
+        },
+        {
+          "name": "c3",
+          "hex": "#1cbc8c"
+        },
+        {
+          "name": "c4",
+          "hex": "#cce6db"
+        },
+        {
+          "name": "c5",
+          "hex": "#f4cccc"
+        },
+        {
+          "name": "c7",
+          "hex": "#c4c4c4"
+        },
+        {
+          "name": "s1",
+          "hex": "#de1219",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#27272a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 25.9003,
+          "y": 43.1793,
+          "w": 13.6049,
+          "h": 13.6049,
+          "cx": 32.70275,
+          "cy": 49.98175
+        },
+        {
+          "role": "text-area",
+          "page": 2,
+          "x": 5.5657,
+          "y": 4.2561,
+          "w": 54.347,
+          "h": 91.5242,
+          "cx": 32.7392,
+          "cy": 50.01819999999999
+        },
+        {
+          "role": "text-area",
+          "page": 3,
+          "x": 17.57,
+          "y": 31.466,
+          "w": 30.2656,
+          "h": 19.9709,
+          "cx": 32.702799999999996,
+          "cy": 41.45145
+        },
+        {
+          "role": "text-area",
+          "page": 3,
+          "x": 20.6257,
+          "y": 90.542,
+          "w": 24.2997,
+          "h": 3.7468,
+          "cx": 32.775549999999996,
+          "cy": 92.4154
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "frame": {
+          "file": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/slices/frame.svg",
+          "mirrored": false
+        },
+        "medallion": {
+          "file": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/slices/medallion.svg",
+          "mirrored": false
+        },
+        "title-mushaf": {
+          "file": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/slices/title-mushaf.svg",
+          "mirrored": false
+        },
+        "title-complex": {
+          "file": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/slices/title-complex.svg",
+          "mirrored": false
+        },
+        "medallion-end": {
+          "file": "assets/title-pages/hafs-kfgqpc-1440-quarter-yasin/slices/medallion-end.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "frame",
+          "medallion-end"
+        ],
+        [
+          "frame",
+          "medallion"
+        ],
+        [
+          "frame",
+          "title-mushaf",
+          "title-complex"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+          "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+          "file": "rubuyassen-2.pdf",
+          "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            207,
+            213,
+            2005,
+            2962
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
     },
     {
       "id": "title-pages/hafs-kfgqpc-1441",
@@ -11789,6 +14857,274 @@
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
       "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "title-pages/hafs-kfgqpc-1441-juz-28",
+      "type": "title-pages",
+      "style": "hafs-kfgqpc-1441-juz-28",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+      "viewBox": "0 0 65.4056 100",
+      "aspect": 0.654056,
+      "variants": {
+        "color": "assets/title-pages/hafs-kfgqpc-1441-juz-28/color.svg",
+        "grey": "assets/title-pages/hafs-kfgqpc-1441-juz-28/grey.svg",
+        "mono": "assets/title-pages/hafs-kfgqpc-1441-juz-28/mono.svg",
+        "line": "assets/title-pages/hafs-kfgqpc-1441-juz-28/line.svg",
+        "color-2": "assets/title-pages/hafs-kfgqpc-1441-juz-28/color-2.svg",
+        "grey-2": "assets/title-pages/hafs-kfgqpc-1441-juz-28/grey-2.svg",
+        "mono-2": "assets/title-pages/hafs-kfgqpc-1441-juz-28/mono-2.svg",
+        "line-2": "assets/title-pages/hafs-kfgqpc-1441-juz-28/line-2.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c3",
+          "hex": "#9a562a"
+        },
+        {
+          "name": "c4",
+          "hex": "#dcd2cd"
+        },
+        {
+          "name": "c5",
+          "hex": "#e7dfdc"
+        },
+        {
+          "name": "line",
+          "hex": "#26262a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 17.57,
+          "y": 32.7028,
+          "w": 30.2656,
+          "h": 20.1164,
+          "cx": 32.702799999999996,
+          "cy": 42.761
+        },
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 19.3889,
+          "y": 89.1233,
+          "w": 25.9367,
+          "h": 4.0742,
+          "cx": 32.35725,
+          "cy": 91.1604
+        },
+        {
+          "role": "text-area",
+          "page": 2,
+          "x": 22.6628,
+          "y": 7.1662,
+          "w": 20.0437,
+          "h": 7.3845,
+          "cx": 32.684650000000005,
+          "cy": 10.85845
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "frame": {
+          "file": "assets/title-pages/hafs-kfgqpc-1441-juz-28/slices/frame.svg",
+          "mirrored": false
+        },
+        "medallion": {
+          "file": "assets/title-pages/hafs-kfgqpc-1441-juz-28/slices/medallion.svg",
+          "mirrored": false
+        },
+        "title-mushaf": {
+          "file": "assets/title-pages/hafs-kfgqpc-1441-juz-28/slices/title-mushaf.svg",
+          "mirrored": false
+        },
+        "title-complex": {
+          "file": "assets/title-pages/hafs-kfgqpc-1441-juz-28/slices/title-complex.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "frame",
+          "title-mushaf",
+          "title-complex"
+        ],
+        [
+          "frame",
+          "medallion"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1441-juz-28",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+          "file": "juzuqad-1.pdf",
+          "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            207,
+            213,
+            2005,
+            2962
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
+    },
+    {
+      "id": "title-pages/hafs-kfgqpc-1442-juz-29",
+      "type": "title-pages",
+      "style": "hafs-kfgqpc-1442-juz-29",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+      "viewBox": "0 0 65.4056 100",
+      "aspect": 0.654056,
+      "variants": {
+        "color": "assets/title-pages/hafs-kfgqpc-1442-juz-29/color.svg",
+        "grey": "assets/title-pages/hafs-kfgqpc-1442-juz-29/grey.svg",
+        "mono": "assets/title-pages/hafs-kfgqpc-1442-juz-29/mono.svg",
+        "line": "assets/title-pages/hafs-kfgqpc-1442-juz-29/line.svg",
+        "color-2": "assets/title-pages/hafs-kfgqpc-1442-juz-29/color-2.svg",
+        "grey-2": "assets/title-pages/hafs-kfgqpc-1442-juz-29/grey-2.svg",
+        "mono-2": "assets/title-pages/hafs-kfgqpc-1442-juz-29/mono-2.svg",
+        "line-2": "assets/title-pages/hafs-kfgqpc-1442-juz-29/line-2.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c3",
+          "hex": "#537da2"
+        },
+        {
+          "name": "c4",
+          "hex": "#d1d6e1"
+        },
+        {
+          "name": "c5",
+          "hex": "#dee4e9"
+        },
+        {
+          "name": "line",
+          "hex": "#26262a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 17.57,
+          "y": 32.8483,
+          "w": 30.2656,
+          "h": 19.9709,
+          "cx": 32.702799999999996,
+          "cy": 42.83375
+        },
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 19.3889,
+          "y": 89.1233,
+          "w": 25.9367,
+          "h": 4.0742,
+          "cx": 32.35725,
+          "cy": 91.1604
+        },
+        {
+          "role": "text-area",
+          "page": 2,
+          "x": 22.6628,
+          "y": 7.1662,
+          "w": 20.0437,
+          "h": 7.3845,
+          "cx": 32.684650000000005,
+          "cy": 10.85845
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "frame": {
+          "file": "assets/title-pages/hafs-kfgqpc-1442-juz-29/slices/frame.svg",
+          "mirrored": false
+        },
+        "medallion": {
+          "file": "assets/title-pages/hafs-kfgqpc-1442-juz-29/slices/medallion.svg",
+          "mirrored": false
+        },
+        "title-mushaf": {
+          "file": "assets/title-pages/hafs-kfgqpc-1442-juz-29/slices/title-mushaf.svg",
+          "mirrored": false
+        },
+        "title-complex": {
+          "file": "assets/title-pages/hafs-kfgqpc-1442-juz-29/slices/title-complex.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "frame",
+          "title-mushaf",
+          "title-complex"
+        ],
+        [
+          "frame",
+          "medallion"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1442-juz-29",
+          "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+          "file": "juzutabarak-1.pdf",
+          "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+          "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            207,
+            213,
+            2005,
+            2962
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 02d1588"
     }
   ],
   "label_sets": [

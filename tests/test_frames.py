@@ -9,7 +9,7 @@ from qa import ROOT, style_id
 from qa.frame import border, build, path, pieces
 
 CATALOG = {asset["id"]: asset for asset in json.loads((ROOT / "catalog.json").read_text())["assets"]}
-JOBS = {job["mushaf"]: job for job in build.jobs("page-frame")}
+JOBS = {build.key(job): job for job in build.jobs("page-frame")}       # every form, not one a book
 DRAWINGS = {mushaf: build.load(job) for mushaf, job in JOBS.items()}
 SIZES = [(300, 420), (420, 300), (393, 852), (1024, 1366), (1920, 1080), (2560, 1080), (1000, 1000)]
 frames = pytest.mark.parametrize("mushaf", JOBS)

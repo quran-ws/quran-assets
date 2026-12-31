@@ -723,6 +723,132 @@
       },
       "variant": "black-lines-grey-fill",
       "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -20.0,
+          -10.2,
+          40.0,
+          26.0
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 5,
+        "crop_box_px": [
+          1158,
+          952,
+          1239,
+          1059
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e7f4ed"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1442-juz-29",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -20.0,
+          -10.2,
+          40.0,
+          26.0
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1442-juz-29",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+        "file": "juzutabarak-1.pdf",
+        "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 3,
+        "crop_box_px": [
+          946,
+          1388,
+          1027,
+          1495
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e8ebef"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441-juz-28",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -20.0,
+          -10.2,
+          40.0,
+          26.0
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1441-juz-28",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+        "file": "juzuqad-1.pdf",
+        "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 3,
+        "crop_box_px": [
+          804,
+          893,
+          885,
+          1000
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#eee9e7"
     }
   ]
 }

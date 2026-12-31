@@ -1,0 +1,101 @@
+{
+  "mushaf": "hafs-kfgqpc-1442-juz-29",
+  "asset": "end-piece",
+  "page": 24,
+  "source": "juzutabarak-1.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+  "generated": "2026-12-30 00:00",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1442-juz-29",
+    "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+    "file": "juzutabarak-1.pdf",
+    "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 24,
+    "crop_box_px": [
+      114,
+      213,
+      1912,
+      2962
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 02d1588"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 65.4056 100",
+  "slot": "25.9003 43.1793 13.6049 13.6049",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 25.9003,
+      "y": 43.1793,
+      "w": 13.6049,
+      "h": 13.6049
+    },
+    {
+      "role": "text-area",
+      "x": 19.4616,
+      "y": 85.6675,
+      "w": 26.5187,
+      "h": 7.3845
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#537da2",
+      "paths": 2
+    },
+    {
+      "class": "c4",
+      "hex": "#d1d6e1",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#dee4e9",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#26262a",
+      "paths": 2
+    }
+  ],
+  "mono_paths": 1,
+  "parts": {
+    "frame": {
+      "file": "slices/frame.svg",
+      "mirrored": false
+    },
+    "medallion-end": {
+      "file": "slices/medallion-end.svg",
+      "mirrored": false
+    }
+  },
+  "pages": [
+    [
+      "frame",
+      "medallion-end"
+    ]
+  ],
+  "grey": {
+    "#26262a": "#262626",
+    "#537da2": "#797979",
+    "#d1d6e1": "#d6d6d6",
+    "#dee4e9": "#ececec"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+  "asset": "surah-header",
+  "form": "first",
+  "page": 5,
+  "source": "rubuyassen-2.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+  "generated": "2026-12-31 12:02",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+    "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+    "file": "rubuyassen-2.pdf",
+    "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 5,
+    "crop_box_px": [
+      436,
+      368,
+      1963,
+      590
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 02d1588"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#e7f4ed",
+  "stroke_widths_px": [],
+  "viewBox": "0 0 686.6497 100",
+  "slot": "292.915 21.2088 100.8198 57.5825",
+  "slots": [
+    {
+      "role": "surah-name",
+      "x": 292.915,
+      "y": 21.2088,
+      "w": 100.8198,
+      "h": 57.5825
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "tint",
+      "hex": "#e2f2e9",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#262628",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#1cbc8c",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#db0001",
+      "paths": 68,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#1cbc8c": "#a6a6a6",
+    "#262628": "#262626",
+    "#272628": "#262626",
+    "#d80303": "#6b6b6b",
+    "#d90000": "#6b6b6b",
+    "#da0000": "#6c6c6c",
+    "#da0101": "#6c6c6c",
+    "#db0000": "#6c6c6c",
+    "#db0001": "#6c6c6c",
+    "#db0101": "#6c6c6c",
+    "#dc0000": "#6d6d6d",
+    "#dc0101": "#6d6d6d",
+    "#dd0509": "#6e6e6e",
+    "#dd060b": "#6e6e6e",
+    "#dd0a0f": "#6e6e6e",
+    "#de0a10": "#6f6f6f",
+    "#df0000": "#6e6e6e",
+    "#df0e18": "#707070",
+    "#df101a": "#707070",
+    "#df1621": "#717171",
+    "#e0090d": "#707070",
+    "#e01620": "#717171",
+    "#e12a35": "#757575",
+    "#e13941": "#7a7a7a",
+    "#e13a42": "#7a7a7a",
+    "#e13b43": "#7a7a7a",
+    "#e13c44": "#7b7b7b",
+    "#e13e45": "#7b7b7b",
+    "#e14047": "#7c7c7c",
+    "#e2070a": "#707070",
+    "#e20d13": "#717171",
+    "#e20d14": "#717171",
+    "#e2151e": "#727272",
+    "#e2333c": "#787878",
+    "#e2343d": "#797979",
+    "#e2353d": "#797979",
+    "#e2363f": "#797979",
+    "#e2373f": "#797979",
+    "#e23840": "#7a7a7a",
+    "#e23c44": "#7b7b7b",
+    "#e24149": "#7d7d7d",
+    "#e24249": "#7d7d7d",
+    "#e2434a": "#7d7d7d",
+    "#e2f2e9": "#eeeeee",
+    "#e3151e": "#727272",
+    "#e31a25": "#737373",
+    "#e31b25": "#737373",
+    "#e32833": "#767676",
+    "#e33740": "#7a7a7a",
+    "#e4313a": "#797979",
+    "#e4323b": "#797979"
+  }
+}

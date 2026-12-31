@@ -17,11 +17,14 @@ Use it when you design a Quran application or website and need Mushaf ornaments 
 | Mushaf | Name | Page frame | Margin frame | Surah header | Ayah marker | Opening pages | Title and end pages |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Hafs 'an 'Asim, 1441H | `hafs-kfgqpc-1441` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Hafs 'an 'Asim (Madinah, juz' Qad Sami'), 1441H | `hafs-kfgqpc-1441-juz-28` | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Hafs 'an 'Asim, 1405H | `hafs-kfgqpc-1405` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
 | Hafs 'an 'Asim, 1405H, coloured print | `hafs-kfgqpc-1405-coloured` |  | ✓ | ✓ | ✓ | ✓ |  |
 | Hafs 'an 'Asim, 1405H, green print | `hafs-kfgqpc-1405-green` | ✓ | ✓ | ✓ | ✓ |  |  |
 | Hafs 'an 'Asim (premium), 1414H | `hafs-kfgqpc-1414` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Hafs 'an 'Asim (large), 1440H | `hafs-kfgqpc-1440-large` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Hafs 'an 'Asim (Madinah, rub' Yasin), 1440H | `hafs-kfgqpc-1440-quarter-yasin` | ✓ | ✓ | ✓ | ✓ |  | ✓ |
+| Hafs 'an 'Asim (Madinah, juz' Tabarak), 1442H | `hafs-kfgqpc-1442-juz-29` | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Hafs 'an 'Asim (premium), 1443H | `hafs-kfgqpc-1443-premium` | ✓ | ✓ | ✓ | ✓ |  |  |
 | al-Duri 'an Abi 'Amr, 1443H | `duri-kfgqpc-1443` | ✓ | ✓ | ✓ | ✓ |  |  |
 | Qalun 'an Nafi', 1441H | `qalun-kfgqpc-1441` | ✓ | ✓ | ✓ | ✓ |  |  |

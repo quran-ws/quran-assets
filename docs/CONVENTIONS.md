@@ -214,6 +214,7 @@ it and show the border at the counts of the printed page. Every frame has these 
 | `edge.svg` | the ornament between two joints |
 | `joint.svg` | the flower on the axis between two repeats, `cut` units to both sides |
 | `edge-short.svg` | a second, shorter edge; `hafs-kfgqpc-1440-large` only |
+| `mid.svg` | a middle knot that only one head of a book has, a link of that side: `page-frames/hafs-kfgqpc-1440-quarter-yasin/juz-30`. A link shorter than two `cut`s holds the whole meeting, from the plaque lines before it to those after it: `.../long`, where the two places do not stand the same distance from the flower |
 | `centre.svg`, `edge-bottom.svg` | other links of a side with a length of their own (`lengths`), where the print draws them; the rub' Yasin, juz' Tabarak and juz' Qad Sami books |
 | `joint-<link>.svg`, `plaque-<link>.svg`, `plaque-bar-<link>.svg` | the joint, the plaque end or the plaque lines as the print draws them beside `<link>`; a joint of this kind is drawn with the link on its right |
 | `plaque.svg`, `plaque-bar.svg` | the left end of a label plaque, and the straight lines between its ends |
@@ -374,7 +375,7 @@ Every margin frame has a page frame of the same style. One whose page frame is s
 
 ### A further form of an asset
 
-A print can draw a second ornament for the same purpose, as the note box of a saktah (`sakta-note`)
+A print can draw a second ornament for the same purpose, as the note box of a saktah (`saktah-note`)
 next to the margin frame. Its job carries `form`, its files stand in
 `assets/<type>/<style>/<form>/`, its catalog id is `<type>/<style>/<form>` and it names `form`.
 `get(type, style)` is the main form; `get(type, style, form)` the further one. It has the same

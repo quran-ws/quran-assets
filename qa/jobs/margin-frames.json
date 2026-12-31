@@ -712,6 +712,320 @@
       },
       "pointed": true,
       "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "cap",
+          "bar",
+          "foot"
+        ],
+        "cap": 150.0,
+        "foot": 22.0,
+        "text": {
+          "half": 44.0,
+          "top": 134.0,
+          "bottom": 11.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 219.0,
+          "two": 352.5
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 9,
+        "crop_box_px": [
+          110,
+          682,
+          286,
+          1033
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e7f4ed"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "cap",
+          "bar",
+          "foot"
+        ],
+        "cap": 150.0,
+        "foot": 22.0,
+        "text": {
+          "half": 44.0,
+          "top": 134.0,
+          "bottom": 11.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 191.5
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 19,
+        "crop_box_px": [
+          110,
+          682,
+          286,
+          1033
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e7f4ed",
+      "form": "sajdah"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1442-juz-29",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "cap",
+          "bar",
+          "foot"
+        ],
+        "cap": 150.0,
+        "foot": 22.0,
+        "text": {
+          "half": 44.0,
+          "top": 134.0,
+          "bottom": 11.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 219.0,
+          "two": 352.5
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1442-juz-29",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+        "file": "juzutabarak-1.pdf",
+        "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 5,
+        "crop_box_px": [
+          110,
+          1334,
+          286,
+          1685
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e8ebef"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441-juz-28",
+      "label_layout": "hafs-kfgqpc-1441",
+      "drawing": {
+        "pieces": [
+          "cap",
+          "bar",
+          "foot"
+        ],
+        "cap": 150.0,
+        "foot": 22.0,
+        "text": {
+          "half": 44.0,
+          "top": 134.0,
+          "bottom": 11.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 219.0,
+          "two": 352.5
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          2,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1441-juz-28",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Qad Sami')",
+        "file": "juzuqad-1.pdf",
+        "sha256": "5f667bc49f423658b38f377e613f92e3b048229ed505791dbbdc83029eedc82f",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuqad-1/juzuqad-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 5,
+        "crop_box_px": [
+          110,
+          843,
+          286,
+          1195
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#eee9e7"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "form": "saktah-note",
+      "drawing": {
+        "pieces": [
+          "cap",
+          "bar",
+          "foot"
+        ],
+        "cap": 28.0,
+        "foot": 8.0,
+        "text": {
+          "half": 44.0,
+          "top": 28.0,
+          "bottom": 9.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 117.4
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          1930,
+          2157,
+          2099,
+          2346
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e7f4ed"
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1442-juz-29",
+      "form": "saktah-note",
+      "drawing": {
+        "pieces": [
+          "cap",
+          "bar",
+          "foot"
+        ],
+        "cap": 28.0,
+        "foot": 8.0,
+        "text": {
+          "half": 44.0,
+          "top": 28.0,
+          "bottom": 9.0
+        },
+        "points": 0.4,
+        "printed": {
+          "ends": 1,
+          "length": 117.4
+        }
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1442-juz-29",
+        "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+        "file": "juzutabarak-1.pdf",
+        "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          1930,
+          2142,
+          2099,
+          2330
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "ground": "#e8ebef"
     }
   ]
 }

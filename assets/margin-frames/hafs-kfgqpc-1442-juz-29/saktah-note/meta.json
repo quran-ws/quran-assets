@@ -1,0 +1,108 @@
+{
+  "mushaf": "hafs-kfgqpc-1442-juz-29",
+  "asset": "margin-frame",
+  "form": "saktah-note",
+  "page": 8,
+  "source": "juzutabarak-1.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+  "generated": "2026-12-29 19:35",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1442-juz-29",
+    "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+    "file": "juzutabarak-1.pdf",
+    "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 8,
+    "crop_box_px": [
+      1930,
+      2142,
+      2099,
+      2330
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets fe237dd"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#e8ebef",
+  "stroke_widths_px": [],
+  "viewBox": "0 0 89.7445 100",
+  "slot": "7.3935 23.8501 74.9574 68.4838",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 7.3935,
+      "y": 23.8501,
+      "w": 74.9574,
+      "h": 68.4838
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "tint",
+      "hex": "#e9ecf0",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#242427",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#5b7a98",
+      "paths": 5,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1,
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg"
+    },
+    "scale": 0.851789,
+    "width": 105.36,
+    "cap": 28.0,
+    "foot": 8.0,
+    "text": {
+      "half": 44.0,
+      "top": 28.0,
+      "bottom": 9.0
+    },
+    "points": 0.4,
+    "printed": {
+      "ends": 1,
+      "length": 117.4
+    },
+    "solid": {
+      "line": [
+        5
+      ],
+      "mono": [
+        5
+      ]
+    }
+  },
+  "grey": {
+    "#242427": "#242424",
+    "#5b7a98": "#777777",
+    "#698eae": "#8a8a8a",
+    "#7292b2": "#8f8f8f",
+    "#7f9ebb": "#9b9b9b",
+    "#86a3bd": "#a0a0a0",
+    "#e9ecf0": "#ececec"
+  }
+}

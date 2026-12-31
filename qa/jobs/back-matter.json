@@ -69,6 +69,159 @@
         "url": "https://archive.org/details/MushafMadinaHafsGreen1441"
       },
       "_note": "The index of surahs, PDF pages 634-637 (one design). Rules and row tints are true boxes, measured on page 634; the heading is traced. The names and numbers of the table are not drawn. The border of these pages is the page frame of the same print (page-frames), not repeated here."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "sheet": {
+        "box": [
+          207,
+          213,
+          1798,
+          2749
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "table": {
+            "mirror": null
+          },
+          "title-index": {
+            "mirror": null
+          },
+          "table-2": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "frame",
+            "table",
+            "title-index"
+          ],
+          [
+            "frame",
+            "table-2"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              646,
+              382,
+              916,
+              125
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              387,
+              551,
+              1433,
+              2243
+            ]
+          },
+          {
+            "page": 2,
+            "role": "text-area",
+            "box": [
+              392,
+              381,
+              1433,
+              2413
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+        "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+        "file": "rubuyassen-2.pdf",
+        "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+        "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 171,
+        "crop_box_px": [
+          300,
+          213,
+          2098,
+          2962
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "PDF page 171 and 172 (173 repeats its table). The names and numbers of the index are not drawn. The border is the page frame of the print without its plaques. Raster PDF, traced."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1414",
+      "sheet": {
+        "box": [
+          460,
+          648,
+          1308,
+          2273
+        ],
+        "parts": {
+          "table": {
+            "mirror": null
+          },
+          "title-index": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "table",
+            "title-index"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              460,
+              832,
+              1308,
+              2086
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              570,
+              648,
+              1110,
+              144
+            ]
+          }
+        ]
+      },
+      "left_out": [],
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1414",
+        "riwayah": "Hafs 'an 'Asim",
+        "file": "619.jpg",
+        "sha256": "f42fd57e15be0b83309d37d2d7f8f726fd1c65d328e58e3a9e0ac681a58d138e",
+        "pdf_page": 619,
+        "crop_box_px": [
+          931,
+          1311,
+          3577,
+          5910
+        ],
+        "occurrence": 1,
+        "occurrences_on_page": 1,
+        "url": null
+      },
+      "_note": "The index of surahs (one design on its pages). Rules are true lines fitted to the scan; the heading is traced. The names and numbers of the table are not drawn. The border of these pages is the frame of the same print, not repeated here."
     }
   ]
 }

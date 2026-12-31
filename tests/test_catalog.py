@@ -116,11 +116,14 @@ def test_every_print_names_label_sets_that_exist():
 
 
 def test_every_frame_names_the_labels_that_go_with_it():
+    base = {(a["type"], a["style"]): a.get("label_layout") for a in CATALOG["assets"] if "form" not in a}
     for asset in CATALOG["assets"]:
-        if asset["type"] in ("page-frames", "margin-frames") and "form" not in asset:    # a further form holds its own words
-            assert asset["label_layout"] in CATALOG["label_layouts"], asset["id"]
-        else:
+        if asset["type"] not in ("page-frames", "margin-frames"):
             assert "label_layout" not in asset, asset["id"]
+        elif "form" not in asset:
+            assert asset["label_layout"] in CATALOG["label_layouts"], asset["id"]
+        else:       # a further form holds its own words, or takes the labels of the frame it is a form of
+            assert asset.get("label_layout") in (None, base[asset["type"], asset["style"]]), asset["id"]
 
 
 def test_every_job_produced_an_entry():

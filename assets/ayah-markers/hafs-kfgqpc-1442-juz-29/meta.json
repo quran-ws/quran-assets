@@ -1,0 +1,75 @@
+{
+  "mushaf": "hafs-kfgqpc-1442-juz-29",
+  "asset": "ayah-marker",
+  "page": 3,
+  "source": "juzutabarak-1.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+  "generated": "2026-12-29 15:33",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1442-juz-29",
+    "riwayah": "Hafs 'an 'Asim (Madinah, juz' Tabarak)",
+    "file": "juzutabarak-1.pdf",
+    "sha256": "16aca7de05c627b19d7518773d5f30cea946925c5ab6cbac4047bffe231c9b6a",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzutabarak-1/juzutabarak-1.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 3,
+    "crop_box_px": [
+      946,
+      1388,
+      1027,
+      1495
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets fe237dd"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "ground": "#e8ebef",
+  "stroke_widths_px": [],
+  "viewBox": "0 0 81.1928 100",
+  "slot": "17.9099 38.634 45.3731 29.4925",
+  "slots": [
+    {
+      "role": "ayah-number",
+      "x": 17.9099,
+      "y": 38.634,
+      "w": 45.3731,
+      "h": 29.4925
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#242529",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#c8d1db",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#417aab",
+      "paths": 2,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#242529": "#252525",
+    "#417aab": "#767676",
+    "#6387a9": "#838383",
+    "#c8d1db": "#d0d0d0"
+  }
+}

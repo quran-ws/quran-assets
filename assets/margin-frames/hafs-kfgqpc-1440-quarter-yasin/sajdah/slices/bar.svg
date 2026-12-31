@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfgqpc-1440-quarter-yasin" data-lineage="scan" data-mushaf="hafs-kfgqpc-1440-quarter-yasin" data-asset="margin-frame" data-source-file="rubuyassen-2.pdf" data-source-page="19" data-source-box="110 682 286 1033" data-source-url="https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf" data-form="sajdah" data-variant="color" data-slice="bar" viewBox="-52.5 -.6 105.01 11.21">
+<metadata>{"mushaf": "hafs-kfgqpc-1440-quarter-yasin", "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)", "file": "rubuyassen-2.pdf", "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30", "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf", "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 19, "crop_box_px": [110, 682, 286, 1033], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets 02d1588"}</metadata>
+<g class="tint" data-part="tint" data-layer="1" fill="#e8f5ee" display="none">
+<path d="M-46.85 0c31.19 0 62.38 0 93.57 0 .32 0 .63 0 .94 0 0 .28 0 .55 0 .83 0 2.77 0 5.55 0 8.33 0 .28 0 .56 0 .84-.31 0-.61 0-.92 0-31.19 0-62.38 0-93.57 0-.3 0-.6 0-.9 0 0-.29 0-.58 0-.87 0-2.75 0-5.5 0-8.25 0-.29 0-.59 0-.88.29 0 .59 0 .88 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="5" stroke="#242627" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="1.21">
+<path d="M-51.9 0l0 10M-48.17 0l0 10M48.17 0l0 10M51.9 0l0 10"/>
+</g>
+</svg>
