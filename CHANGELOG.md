@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- The files of each release on `cdn.quran.ws/assets/<version>/`, by mushaf and kind, with manifests and
+  zips. See [docs/CDN.md](docs/CDN.md). `scripts/publish-cdn.sh` publishes them.
+
+### Fixed
+
+- The list under "Corrected" in 0.2.0 showed two notes as one.
+
 ## 0.2.0
 
 ### Names changed (old folder paths break)
@@ -21,8 +32,7 @@ Version 0.1.0 and its CDN folder stay as they are.
 - `hafs-kfgqpc-1414` page frame: redrawn. Its slices `edge.svg` and `joint.svg` are gone.
 - `hafs-kfgqpc-1414` surah header, margin frame and ayah marker: redrawn. The marker has its printed
   pale tint, as part `tint`.
-
-
+- `hafs-kfgqpc-1441` margin numbers: in hizb 30, juz 20 and juz 30 the zero stands lower than in the other
   numbers. `number_slots` now says so in `digit_offsets`. Without it 0.1.0 sets these three zeros 0.7 to 0.9 pt
   too high. No drawing changed.
 
