@@ -6,7 +6,7 @@
   },
   "jobs": [
     {
-      "mushaf": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1441",
       "sheet": {
         "box": [
           259,
@@ -53,7 +53,7 @@
       },
       "left_out": [],
       "provenance": {
-        "mushaf": "hafs-kfqc-1441",
+        "mushaf": "hafs-kfgqpc-1441",
         "riwayah": "Hafs 'an 'Asim",
         "file": "MushafMadinaHafsGreen1441HQ.pdf",
         "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",

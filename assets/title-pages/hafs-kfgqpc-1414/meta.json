@@ -1,0 +1,241 @@
+{
+  "mushaf": "hafs-kfgqpc-1414",
+  "asset": "title-page",
+  "page": 1,
+  "source": "00B.jpg",
+  "riwayah": "Hafs 'an 'Asim",
+  "generated": "2026-12-29 15:46",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1414",
+    "riwayah": "Hafs 'an 'Asim",
+    "file": "00B.jpg",
+    "sha256": "3bd93db708fe8d6b0aef45d9d0cc20d89534f08d53fc87c614b17c13dec8ddbc",
+    "pdf_page": 1,
+    "crop_box_px": [
+      388,
+      439,
+      4839,
+      6635
+    ],
+    "occurrence": 1,
+    "occurrences_on_page": 1,
+    "url": null,
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 71.8287 100",
+  "slot": "24.0527 38.682 24.0857 24.0857",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 24.0527,
+      "y": 38.682,
+      "w": 24.0857,
+      "h": 24.0857,
+      "page": 1
+    },
+    {
+      "role": "text-area",
+      "x": 27.7759,
+      "y": 13.0148,
+      "w": 16.5733,
+      "h": 5.9967,
+      "page": 1
+    },
+    {
+      "role": "text-area",
+      "x": 27.7759,
+      "y": 82.3064,
+      "w": 16.6392,
+      "h": 5.8649,
+      "page": 1
+    },
+    {
+      "role": "text-area",
+      "x": 24.0527,
+      "y": 38.682,
+      "w": 24.0857,
+      "h": 24.0857,
+      "page": 2
+    },
+    {
+      "role": "text-area",
+      "x": 24.0527,
+      "y": 38.682,
+      "w": 24.0857,
+      "h": 24.0857,
+      "page": 3
+    },
+    {
+      "role": "text-area",
+      "x": 27.7759,
+      "y": 13.0148,
+      "w": 16.5733,
+      "h": 5.9967,
+      "page": 3
+    },
+    {
+      "role": "text-area",
+      "x": 27.7759,
+      "y": 82.3064,
+      "w": 16.6392,
+      "h": 5.8649,
+      "page": 3
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#b09068",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#b09068",
+      "paths": 14
+    },
+    {
+      "class": "c3",
+      "hex": "#aee0d9",
+      "paths": 4
+    },
+    {
+      "class": "c4",
+      "hex": "#2fbcc0",
+      "paths": 9
+    },
+    {
+      "class": "c5",
+      "hex": "#fc5e3d",
+      "paths": 6
+    },
+    {
+      "class": "c6",
+      "hex": "#fbd3c2",
+      "paths": 3
+    },
+    {
+      "class": "c7",
+      "hex": "#12b59f",
+      "paths": 3
+    },
+    {
+      "class": "line",
+      "hex": "#231f20",
+      "paths": 9
+    }
+  ],
+  "mono_paths": 1,
+  "parts": {
+    "frame": {
+      "file": "slices/frame.svg",
+      "mirrored": false
+    },
+    "panels": {
+      "file": "slices/panels.svg",
+      "mirrored": false
+    },
+    "medallion": {
+      "file": "slices/medallion.svg",
+      "mirrored": false
+    },
+    "rosette": {
+      "file": "slices/rosette.svg",
+      "mirrored": false
+    },
+    "title-mushaf": {
+      "file": "slices/title-mushaf.svg",
+      "mirrored": false
+    },
+    "title-quran": {
+      "file": "slices/title-quran.svg",
+      "mirrored": false
+    },
+    "rule": {
+      "file": "slices/rule.svg",
+      "mirrored": false
+    },
+    "border-line": {
+      "file": "slices/border-line.svg",
+      "mirrored": false
+    },
+    "border-mono": {
+      "file": "slices/border-mono.svg",
+      "mirrored": false
+    }
+  },
+  "pages": [
+    [
+      "frame",
+      "border-mono",
+      "border-line",
+      "rule",
+      "panels",
+      "medallion"
+    ],
+    [
+      "frame",
+      "border-mono",
+      "border-line",
+      "rule",
+      "rosette"
+    ],
+    [
+      "frame",
+      "border-mono",
+      "border-line",
+      "rule",
+      "panels",
+      "medallion",
+      "title-mushaf",
+      "title-quran"
+    ]
+  ],
+  "left_out": [
+    {
+      "page": 1,
+      "circle": [
+        1285,
+        1754,
+        362
+      ]
+    },
+    {
+      "page": 1,
+      "box": [
+        1033,
+        610,
+        503,
+        182
+      ]
+    },
+    {
+      "page": 1,
+      "box": [
+        1033,
+        2713,
+        505,
+        178
+      ]
+    }
+  ],
+  "left_out_note": "Scans 00B, 00C and 00D (leaves before al-Fatihah); the drawing is read on 00D and 00C. The verses of 00B and the dedication are not drawn.",
+  "grey": {
+    "#12b59f": "#b0b0b0",
+    "#231f20": "#202020",
+    "#2fbcc0": "#c6c6c6",
+    "#aee0d9": "#dddddd",
+    "#b09068": "#9b9b9b",
+    "#fbd3c2": "#f3f3f3",
+    "#fc5e3d": "#868686"
+  }
+}

@@ -21,23 +21,23 @@ TYPE_DIR = {"surah-header": "surah-headers", "page-frame": "page-frames", "margi
 ASSET_OF_TYPE = {v: k for k, v in TYPE_DIR.items()}
 
 # One naming standard for every asset, both lineages: `<lineage>-<name>`. The two lineages
-# name things differently -- a mushaf id (`qalon`) for a scan asset, a design number and a
+# name things differently -- a mushaf id (`qalun`) for a scan asset, a design number and a
 # weight (`003-regular`) for a font one -- and the prefix is what makes those one vocabulary
 # instead of two sitting side by side in assets/ayah-markers/. Applied to every type, so a
 # mushaf's header, frame and marker still share a style id. See docs/CONVENTIONS.md.
 # A mushaf whose year is known has the name every Quran.ws project gives it,
-# `<riwayah>-kfqc-<year>` (`hafs-kfqc-1441`), without a prefix.
-MUSHAF_YEAR = re.compile(r"[a-z]+-kfqc-1[34]\d\d(?:-|$)")
+# `<riwayah>-kfgqpc-<year>` (`hafs-kfgqpc-1441`), without a prefix.
+MUSHAF_YEAR = re.compile(r"[a-z]+-kfgqpc-1[34]\d\d(?:-|$)")
 LINEAGE_PREFIX = {"scan": "mushaf", "font": "font"}
 
 
 def style_id(lineage, name):
-    """`("scan", "hafs-kfqc-1441") -> "hafs-kfqc-1441"`; a mushaf without a year gets the prefix, `mushaf-<name>`; `("font", "003-regular") -> "font-003-regular"`."""
+    """`("scan", "hafs-kfgqpc-1441") -> "hafs-kfgqpc-1441"`; a mushaf without a year gets the prefix, `mushaf-<name>`; `("font", "003-regular") -> "font-003-regular"`."""
     return name if lineage == "scan" and MUSHAF_YEAR.match(name) else f"{LINEAGE_PREFIX[lineage]}-{name}"
 
 
 def split_style(style):
-    """The inverse: `"qalon-kfqc-1441" -> ("scan", "qalon-kfqc-1441")`. Raises on an unprefixed id."""
+    """The inverse: `"qalun-kfgqpc-1441" -> ("scan", "qalun-kfgqpc-1441")`. Raises on an unprefixed id."""
     if MUSHAF_YEAR.match(style):
         return "scan", style
     prefix, _, name = style.partition("-")

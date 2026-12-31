@@ -6,7 +6,195 @@
   },
   "jobs": [
     {
-      "mushaf": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1414",
+      "sheet": {
+        "box": [
+          190,
+          215,
+          2180,
+          3035
+        ],
+        "parts": {
+          "frame": {
+            "mirror": null
+          },
+          "panels": {
+            "mirror": null
+          },
+          "medallion": {
+            "mirror": null
+          },
+          "rosette": {
+            "mirror": null
+          },
+          "title-mushaf": {
+            "mirror": null
+          },
+          "title-quran": {
+            "mirror": null
+          },
+          "rule": {
+            "mirror": null
+          },
+          "border-line": {
+            "mirror": null
+          },
+          "border-mono": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "frame",
+            "border-mono",
+            "border-line",
+            "rule",
+            "panels",
+            "medallion"
+          ],
+          [
+            "frame",
+            "border-mono",
+            "border-line",
+            "rule",
+            "rosette"
+          ],
+          [
+            "frame",
+            "border-mono",
+            "border-line",
+            "rule",
+            "panels",
+            "medallion",
+            "title-mushaf",
+            "title-quran"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              920,
+              1389,
+              731,
+              731
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              1033,
+              610,
+              503,
+              182
+            ]
+          },
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              1033,
+              2713,
+              505,
+              178
+            ]
+          },
+          {
+            "page": 2,
+            "role": "text-area",
+            "box": [
+              920,
+              1389,
+              731,
+              731
+            ]
+          },
+          {
+            "page": 3,
+            "role": "text-area",
+            "box": [
+              920,
+              1389,
+              731,
+              731
+            ]
+          },
+          {
+            "page": 3,
+            "role": "text-area",
+            "box": [
+              1033,
+              610,
+              503,
+              182
+            ]
+          },
+          {
+            "page": 3,
+            "role": "text-area",
+            "box": [
+              1033,
+              2713,
+              505,
+              178
+            ]
+          }
+        ],
+        "only": {
+          "border-line": "line",
+          "border-mono": "mono"
+        }
+      },
+      "left_out": [
+        {
+          "page": 1,
+          "circle": [
+            1285,
+            1754,
+            362
+          ]
+        },
+        {
+          "page": 1,
+          "box": [
+            1033,
+            610,
+            503,
+            182
+          ]
+        },
+        {
+          "page": 1,
+          "box": [
+            1033,
+            2713,
+            505,
+            178
+          ]
+        }
+      ],
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1414",
+        "riwayah": "Hafs 'an 'Asim",
+        "file": "00B.jpg",
+        "sha256": "3bd93db708fe8d6b0aef45d9d0cc20d89534f08d53fc87c614b17c13dec8ddbc",
+        "pdf_page": 1,
+        "crop_box_px": [
+          388,
+          439,
+          4839,
+          6635
+        ],
+        "occurrence": 1,
+        "occurrences_on_page": 1,
+        "url": null
+      },
+      "_note": "Scans 00B, 00C and 00D (leaves before al-Fatihah); the drawing is read on 00D and 00C. The verses of 00B and the dedication are not drawn."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441",
       "sheet": {
         "box": [
           186,
@@ -208,7 +396,7 @@
         }
       ],
       "provenance": {
-        "mushaf": "hafs-kfqc-1441",
+        "mushaf": "hafs-kfgqpc-1441",
         "riwayah": "Hafs 'an 'Asim",
         "file": "MushafMadinaHafsGreen1441HQ.pdf",
         "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",

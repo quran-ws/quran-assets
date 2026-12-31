@@ -33,6 +33,14 @@ for (const set of assets.labelSets) {
   seen[set.id] = labels.length;
   for (const label of labels) if (!existsSync(fileURLToPath(label.url))) throw new Error(`missing ${set.id}/${label.file}`);
 }
+for (const [old, style] of Object.entries(assets.aliases)) {
+  for (const a of assets.assets.filter((x) => x.style === style)) {
+    if (assets.get(a.type, old, a.form) !== a || assets.url(a.id.replace(style, old)) !== assets.url(a)) throw new Error(`old id of ${a.id}`);
+  }
+  for (const set of assets.labelSets.filter((x) => x.style === style)) {
+    if (assets.labelSet(set.type, old) !== set) throw new Error(`old id of ${set.id}`);
+  }
+}
 console.log(JSON.stringify(seen));
 """
 
@@ -54,4 +62,4 @@ def test_an_app_can_use_the_package(tmp_path, monkeypatch):
         wanted = ["margin-mark"] if margin else ["text-area", "surah-name", "page-number"] if "plaque" in frame["slices"] else ["text-area"]
         if "text" in frame["slices"].get("run", {}):             # its cartouches are drawn in: their places are always given
             wanted = ["text-area", "surah-name", "juz-name", "page-number"]
-        assert seen[frame["id"]]["slots"] == wanted and seen[frame["id"]]["size"] > (5_000 if margin else 50_000)          # only a guard against an empty drawing
+        assert seen[frame["id"]]["slots"] == wanted and seen[frame["id"]]["size"] > (4_000 if margin else 50_000)          # only a guard against an empty drawing

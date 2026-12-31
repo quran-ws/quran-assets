@@ -14,14 +14,14 @@ out_full = ROOT / "demo" / "index.html"         # the standalone file
 out_body.parent.mkdir(parents=True, exist_ok=True)
 GLYPH = (Path(__file__).resolve().parent / "surah_name_glyph.txt").read_text().strip()
 # Reading order for the scan lineage, by mushaf; ORDER/NAMES are keyed by style id
-# (`qalon-kfqc-1441`), which is what the directories and the catalog use.
-MUSHAFS = ["hafs-kfqc-1414", "hafs-kfqc-1443-premium", "hafs-kfqc-1440-large", "hafs-kfqc-1441", "shubah-kfqc-1442", "warsh-kfqc-1440", "qalon-kfqc-1441", "douri-kfqc-1443", "sousi-kfqc-1437"]
+# (`qalun-kfgqpc-1441`), which is what the directories and the catalog use.
+MUSHAFS = ["hafs-kfgqpc-1414", "hafs-kfgqpc-1443-premium", "hafs-kfgqpc-1440-large", "hafs-kfgqpc-1441", "shubah-kfgqpc-1442", "warsh-kfgqpc-1440", "qalun-kfgqpc-1441", "duri-kfgqpc-1443", "susi-kfgqpc-1437"]
 ORDER = [style_id("scan", m) for m in MUSHAFS]
 NAMES = {style_id("scan", k): v for k, v in
-         {"hafs-kfqc-1414": "Hafs · Madinah (Mumtaza 1414)",
-          "hafs-kfqc-1443-premium": "Hafs · Madinah (Mumtaza)", "hafs-kfqc-1440-large": "Hafs · Madinah (Kabir)",
-          "hafs-kfqc-1441": "Hafs · Madinah (1441)", "shubah-kfqc-1442": "Shuʿbah", "warsh-kfqc-1440": "Warsh", "qalon-kfqc-1441": "Qālūn",
-          "douri-kfqc-1443": "al-Dūrī", "sousi-kfqc-1437": "al-Sūsī"}.items()}
+         {"hafs-kfgqpc-1414": "Hafs · Madinah (Mumtaza 1414)",
+          "hafs-kfgqpc-1443-premium": "Hafs · Madinah (Mumtaza)", "hafs-kfgqpc-1440-large": "Hafs · Madinah (Kabir)",
+          "hafs-kfgqpc-1441": "Hafs · Madinah (1441)", "shubah-kfgqpc-1442": "Shuʿbah", "warsh-kfgqpc-1440": "Warsh", "qalun-kfgqpc-1441": "Qālūn",
+          "duri-kfgqpc-1443": "al-Dūrī", "susi-kfgqpc-1437": "al-Sūsī"}.items()}
 
 FONT_WEIGHTS = {"thin": "Thin", "extralight": "ExtraLight", "light": "Light", "regular": "Regular",
                 "medium": "Medium", "semibold": "SemiBold", "bold": "Bold", "extrabold": "ExtraBold",
@@ -133,7 +133,7 @@ def page_labels(number=604):
         spans = [span.split("-") for span in entry.get("pages", [])]
         return any(int(span[0]) <= number <= int(span[-1]) for span in spans)
 
-    heads, digits = (A / kind / "hafs-kfqc-1441" for kind in ("running-heads", "page-numbers"))
+    heads, digits = (A / kind / "hafs-kfgqpc-1441" for kind in ("running-heads", "page-numbers"))
     names = json.loads((heads / "labels.json").read_text())["labels"]
     figures = {entry["number"]: entry for entry in json.loads((digits / "labels.json").read_text())["labels"]}
     return {"surah": [label(heads, e) for e in names if e["of"] == "surah" and on_page(e)],

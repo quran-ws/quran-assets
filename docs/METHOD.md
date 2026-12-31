@@ -21,7 +21,7 @@ overridden per asset type (`defaults` in the job file) or per job.
 
 ## 1. render (`qa/scan/render.py`)
 `pdfimages` pulls the page's embedded scan at native resolution (288 dpi for most of these
-PDFs, 150 dpi JPEG for hafs-kfqc-1440-large). Vector pages would fall back to `pdftoppm`.
+PDFs, 150 dpi JPEG for hafs-kfgqpc-1440-large). Vector pages would fall back to `pdftoppm`.
 Cached in `work/pages/`.
 
 ## 2. detect (`qa/scan/detect.py`) — one function per asset type, returns boxes
@@ -144,8 +144,8 @@ quarters of that copy. The header has two pieces, `end` and `bar`. The marker is
 ## 8. page labels (`qa/labels/`) — the publisher's own outlines
 
 The King Fahd Complex publishes Illustrator files of its mushafs, one for each page. Everything
-outside the Quran text is outlines in those files. Five editions were read (`hafs-kfqc-1441`,
-`shubah-kfqc-1443`, `douri-kfqc-1443`, `warsh-kfqc-1442`, `qalon-kfqc-1443`). They have 339 surah names, 60 juz names, 60 hizb names,
+outside the Quran text is outlines in those files. Five editions were read (`hafs-kfgqpc-1441`,
+`shubah-kfgqpc-1443`, `duri-kfgqpc-1443`, `warsh-kfgqpc-1442`, `qalun-kfgqpc-1443`). They have 339 surah names, 60 juz names, 60 hizb names,
 10 digits, 35 margin marks and 14 medallions. The outlines come from the content stream of the
 page, without a renderer and without curve fitting. The Shubah and Duri prints use the running
 heads and digits of the Hafs print, so those sets exist once.

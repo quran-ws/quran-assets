@@ -1,0 +1,115 @@
+{
+  "mushaf": "hafs-kfgqpc-1414",
+  "asset": "opening-frame",
+  "page": 1,
+  "source": "001.jpg",
+  "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+  "generated": "2026-12-29 01:08",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1414",
+    "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+    "file": "001.jpg",
+    "sha256": "dc8717a7be9c9840b27c7ce4497acbf0931cbc1fb9da06ddbfc684a3264b3763",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      173,
+      440,
+      4781,
+      6724
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 73.3291 100",
+  "slot": "21.106 36.663 22.5239 27.0242",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 21.106,
+      "y": 36.663,
+      "w": 22.5239,
+      "h": 27.0242,
+      "page": 1
+    },
+    {
+      "role": "surah-name",
+      "x": 25.3342,
+      "y": 25.2228,
+      "w": 14.0038,
+      "h": 4.2171,
+      "page": 1
+    },
+    {
+      "role": "text-area",
+      "x": 29.6992,
+      "y": 36.663,
+      "w": 22.5239,
+      "h": 27.0242,
+      "page": 2
+    },
+    {
+      "role": "surah-name",
+      "x": 33.9911,
+      "y": 25.2228,
+      "w": 14.0038,
+      "h": 4.2171,
+      "page": 2
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#231f20",
+      "paths": 2
+    },
+    {
+      "class": "c2",
+      "hex": "#aee3d8",
+      "paths": 52
+    },
+    {
+      "class": "c3",
+      "hex": "#3db8c4",
+      "paths": 24
+    },
+    {
+      "class": "c4",
+      "hex": "#12b59f",
+      "paths": 142
+    },
+    {
+      "class": "c5",
+      "hex": "#a98a62",
+      "paths": 46
+    },
+    {
+      "class": "c6",
+      "hex": "#fb5a3c",
+      "paths": 86
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#12b59f": "#bababa",
+    "#231f20": "#202020",
+    "#3db8c4": "#d0d0d0",
+    "#a98a62": "#8f8f8f",
+    "#aee3d8": "#e6e6e6",
+    "#fb5a3c": "#a4a4a4"
+  }
+}

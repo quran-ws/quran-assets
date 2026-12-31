@@ -1,0 +1,103 @@
+{
+  "mushaf": "hafs-kfgqpc-1414",
+  "asset": "end-piece",
+  "page": 621,
+  "source": "621.jpg",
+  "riwayah": "Hafs 'an 'Asim",
+  "generated": "2026-12-29 15:46",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1414",
+    "riwayah": "Hafs 'an 'Asim",
+    "file": "621.jpg",
+    "sha256": "ca1cbe8f1acba5123720402334bd92cba4c19300d3c4e7c77c68fd512cb9a30f",
+    "pdf_page": 621,
+    "crop_box_px": [
+      1409,
+      1633,
+      3818,
+      5451
+    ],
+    "occurrence": 1,
+    "occurrences_on_page": 1,
+    "url": null,
+    "pipeline": "quran-assets fe237dd"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 63.1016 100",
+  "slot": "12.246 31.7647 39.0374 39.0374",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 12.246,
+      "y": 31.7647,
+      "w": 39.0374,
+      "h": 39.0374
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#b09068",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#aee0d9",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#2fbcc0",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#fc5e3d",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#231f20",
+      "paths": 1
+    }
+  ],
+  "mono_paths": 1,
+  "parts": {
+    "medallion-end": {
+      "file": "slices/medallion-end.svg",
+      "mirrored": false
+    }
+  },
+  "pages": [
+    [
+      "medallion-end"
+    ]
+  ],
+  "left_out": [
+    {
+      "page": 1,
+      "circle": [
+        1284,
+        1759,
+        362
+      ]
+    }
+  ],
+  "left_out_note": "The medallion of the closing page. Its words are not drawn. The border of that page is the text frame of the same print.",
+  "grey": {
+    "#231f20": "#202020",
+    "#2fbcc0": "#bebebe",
+    "#aee0d9": "#d6d6d6",
+    "#b09068": "#a8a8a8",
+    "#fc5e3d": "#939393"
+  }
+}

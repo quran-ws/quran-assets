@@ -1,0 +1,124 @@
+{
+  "mushaf": "hafs-kfgqpc-1414",
+  "asset": "margin-frame",
+  "page": 1,
+  "source": "page-106-all.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+  "generated": "2026-12-25 15:46",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1414",
+    "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+    "file": "page-106-all.pdf",
+    "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      39,
+      2889,
+      365,
+      3717
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    2.79
+  ],
+  "viewBox": "0 0 42.7043 100",
+  "slot": "4.9537 62.8627 32.7969 32.7854",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 4.9537,
+      "y": 62.8627,
+      "w": 32.7969,
+      "h": 32.7854
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#7acdcd",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#b09068",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#fc5e3d",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#231f20",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#231f20",
+      "paths": 1,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg",
+      "oval": "slices/oval.svg"
+    },
+    "scale": 0.244024,
+    "width": 175.0,
+    "cap": 266.178,
+    "foot": 25.563,
+    "text": {
+      "half": 67.2,
+      "top": 257.608,
+      "bottom": 17.834,
+      "ring": {
+        "half": 66.0,
+        "height": 104.034
+      }
+    },
+    "points": 0.24,
+    "printed": {
+      "ends": 1,
+      "length": 409.795,
+      "two": 622.47
+    },
+    "solid": {
+      "line": [
+        4
+      ],
+      "mono": [
+        1,
+        4
+      ]
+    },
+    "one_outline": true
+  },
+  "grey": {
+    "#231f20": "#202020",
+    "#7acdcd": "#bfbfbf",
+    "#b09068": "#a8a8a8",
+    "#fc5e3d": "#939393"
+  }
+}

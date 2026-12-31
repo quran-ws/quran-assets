@@ -1,0 +1,118 @@
+{
+  "mushaf": "hafs-kfgqpc-1405-green",
+  "asset": "page-frame",
+  "page": 1,
+  "source": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+  "generated": "2026-12-29 14:21",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405-green",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+    "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+    "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      0,
+      0,
+      4418,
+      6526
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 19e766d"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    8.57,
+    8.67
+  ],
+  "viewBox": "0 0 63.9641 100",
+  "slot": "3.0445 3.028 57.8752 93.9439",
+  "slots": [
+    {
+      "role": "text-area",
+      "x": 3.0445,
+      "y": 3.028,
+      "w": 57.8752,
+      "h": 93.9439
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#a6d5b8",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#85c29c",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#5c5a57",
+      "paths": 1
+    },
+    {
+      "class": "c5",
+      "hex": "#b8e4c4",
+      "paths": 252,
+      "shade": true
+    },
+    {
+      "class": "line",
+      "hex": "#5c5a57",
+      "paths": 2,
+      "stroke": true
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "edge": "slices/edge.svg",
+      "joint": "slices/joint.svg",
+      "corner": "slices/corner.svg"
+    },
+    "scale": 0.017418,
+    "outset": 0.1,
+    "inset": 174.69,
+    "solid": {
+      "line": [
+        6
+      ],
+      "mono": [
+        3,
+        6
+      ]
+    },
+    "axis": 296.0,
+    "repeat": 140.0,
+    "cut": 35.0,
+    "printed": {
+      "top": 22,
+      "side": 37,
+      "bottom": 22
+    },
+    "one_outline": true,
+    "stretch": 0.9946
+  },
+  "grey": {
+    "#5c5a57": "#5a5a5a",
+    "#85c29c": "#b5b5b5",
+    "#a6d5b8": "#cbcbcb",
+    "#b8e4c4": "#dadada"
+  }
+}

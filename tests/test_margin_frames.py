@@ -95,7 +95,7 @@ def test_shared_drawings_are_the_same_drawing():
     """Two frames were printed twice in other colours. An edit to one has to reach the other."""
     outline = lambda frame: {name: [(layer.order, layer.kind, layer.width, path.write(layer.paths)) for layer in layers]
                              for name, layers in frame.pieces.items()}
-    for one, other in (("qalon-kfqc-1441", "warsh-kfqc-1440"),):
+    for one, other in (("qalun-kfgqpc-1441", "warsh-kfgqpc-1440"),):
         assert outline(FRAMES[one]) == outline(FRAMES[other]), f"{one} and {other}"
 
 

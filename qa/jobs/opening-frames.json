@@ -6,7 +6,244 @@
   },
   "jobs": [
     {
-      "mushaf": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1405",
+      "drawing": {
+        "pieces": [
+          "page-1",
+          "page-2"
+        ],
+        "box": [
+          0,
+          0,
+          2714.1,
+          4398.0
+        ],
+        "places": {
+          "page-1": {
+            "text-area": [
+              315.3,
+              1640.2,
+              1069.6,
+              1088.5
+            ],
+            "surah-name": [
+              605.1,
+              1087.0,
+              484,
+              204
+            ]
+          },
+          "page-2": {
+            "text-area": [
+              1329.2,
+              1640.2,
+              1069.6,
+              1088.5
+            ],
+            "surah-name": [
+              1625.0,
+              1087.0,
+              484,
+              204
+            ]
+          }
+        }
+      },
+      "solid": {
+        "line": [
+          6
+        ],
+        "mono": [
+          3,
+          5,
+          6
+        ]
+      },
+      "nested": {
+        "3": 4
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 4,
+        "crop_box_px": [
+          67,
+          9,
+          746,
+          1100
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "Same drawing in the copy that shows no printing year (green) and in the copy printed in 1406 (coloured). The lines are the mean of up to 8 pictures: both pages of both prints (page 2 mirrored), each also upside down where top and bottom are alike. Colours are those of the copy that shows no printing year. The ruled band with its chain (28 x 46 links) is drawn to its measured places.",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-coloured",
+      "drawing": {
+        "pieces": [
+          "page-1",
+          "page-2"
+        ],
+        "box": [
+          0,
+          0,
+          3165.0,
+          4671.0
+        ],
+        "places": {
+          "page-1": {
+            "text-area": [
+              777.2,
+              1789.2,
+              1069.6,
+              1088.5
+            ],
+            "surah-name": [
+              1067.0,
+              1236.0,
+              484,
+              204
+            ]
+          },
+          "page-2": {
+            "text-area": [
+              1318.2,
+              1789.2,
+              1069.6,
+              1088.5
+            ],
+            "surah-name": [
+              1614.0,
+              1236.0,
+              484,
+              204
+            ]
+          }
+        }
+      },
+      "solid": {
+        "line": [
+          7
+        ],
+        "mono": [
+          3,
+          5,
+          7,
+          9
+        ]
+      },
+      "nested": {
+        "3": 4,
+        "5": 6
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-coloured",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH, coloured copy printed in 1406 AH)",
+        "file": "01. مصحف المدينة ملون القديم - 1405_1984.pdf",
+        "sha256": "2199245a98a64ad0782d35adeb14ac2e03f63505e96581eaecaa041daa1a3775",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 6,
+        "crop_box_px": [
+          2,
+          36,
+          906,
+          1378
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "The same drawing as hafs-kfgqpc-1405 (the copy that shows no printing year), with the same lines; the colour of each field is that of the coloured copy printed in 1406. The lines are the mean of up to 8 pictures of both prints. The spine strip and the finials, which the copy without a printing year does not have, are the mean of both pages of the copy printed in 1406, each also upside down. The faint pattern behind the text is not drawn.",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1414",
+      "drawing": {
+        "pieces": [
+          "page-1",
+          "page-2"
+        ],
+        "box": [
+          0,
+          0,
+          4608.0,
+          6284.0
+        ],
+        "places": {
+          "page-1": {
+            "text-area": [
+              1326.3,
+              2303.9,
+              1415.4,
+              1698.2
+            ],
+            "surah-name": [
+              1592.0,
+              1585.0,
+              880.0,
+              265.0
+            ]
+          },
+          "page-2": {
+            "text-area": [
+              1866.3,
+              2303.9,
+              1415.4,
+              1698.2
+            ],
+            "surah-name": [
+              2136.0,
+              1585.0,
+              880.0,
+              265.0
+            ]
+          }
+        }
+      },
+      "solid": {
+        "line": [
+          5,
+          7
+        ],
+        "mono": [
+          3,
+          5,
+          7
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1414",
+        "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+        "file": "001.jpg",
+        "sha256": "dc8717a7be9c9840b27c7ce4497acbf0931cbc1fb9da06ddbfc684a3264b3763",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          173,
+          440,
+          4781,
+          6724
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "_note": "Drawn in the 1414 book project from the mean of the 600 dpi scans of pages 1 and 2 (mirrored), straightened; repackaged here without changing a line. The gold scrolls behind the text are not in it. Page 2 is the mirror of page 1. The bare paper of the white bands and leaves is not painted: a real hole.",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441",
       "drawing": {
         "pieces": [
           "page-1",
@@ -60,7 +297,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1441",
+        "mushaf": "hafs-kfgqpc-1441",
         "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
         "file": "MushafMadinaHafsGreen1441HQ.pdf",
         "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",

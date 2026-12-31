@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfgqpc-1414" data-lineage="scan" data-mushaf="hafs-kfgqpc-1414" data-asset="page-frame" data-source-file="page-106-all.pdf" data-source-page="1" data-source-box="397 457 4669 6559" data-variant="color" data-slice="rail" viewBox="0 0 10 268.7">
+<metadata>{"mushaf": "hafs-kfgqpc-1414", "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)", "file": "page-106-all.pdf", "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512", "url": null, "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 1, "crop_box_px": [397, 457, 4669, 6559], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets 19e766d"}</metadata>
+<g class="c4" data-part="c4" data-layer="2" fill="#b09068">
+<path d="M10 267.4l-10 0 0-17.8 10 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="8" stroke="#231f20" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="5.7">
+<path d="M0 247.75l10 0"/>
+</g>
+<g class="line" data-part="line" data-layer="9" stroke="#231f20" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="2.3">
+<path d="M0 267.55l10 0"/>
+</g>
+</svg>

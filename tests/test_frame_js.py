@@ -100,7 +100,7 @@ def test_a_margin_frame_grows_in_the_same_way(mushaf):
 
 
 def test_a_margin_frame_without_words_is_as_long_as_in_the_print():
-    slices, _ = published(MARGIN["douri-kfqc-1443"])
+    slices, _ = published(MARGIN["duri-kfgqpc-1443"])
     plain, two, neither = node([{"call": "layout", "slices": slices, "options": options} for options in ({"width": 50}, {"width": 50, "ends": 2}, {})])
     assert (plain["ends"], plain["height"]) == (1, slices["printed"]["length"])
     assert two["height"] == 2 * slices["cap"]
@@ -167,14 +167,14 @@ def test_the_grey_frame_is_the_colour_frame_in_greys(job):
 
 
 def test_two_frames_on_one_page_share_no_id():
-    slices, files = published(JOBS["douri-kfqc-1443"])
+    slices, files = published(JOBS["duri-kfgqpc-1443"])
     ask = {"call": "markup", "slices": slices, "files": files, "options": {"width": 300, "height": 400}}
     first, second = (set(re.findall(r' id="([^"]+)"', text)) for text in node([ask, ask]))
     assert first and not first & second
 
 
 def test_labels_need_a_border_with_plaques():
-    slices, _ = published(JOBS["douri-kfqc-1443"])
+    slices, _ = published(JOBS["duri-kfgqpc-1443"])
     answer, = node([{"call": "layout", "slices": slices, "options": {"width": 300, "height": 400, "labels": ["surah-name"]}}])
     assert "no plaques" in answer["error"]
 
@@ -229,7 +229,7 @@ def joints_left(svg):
     return found
 
 
-@pytest.mark.parametrize("job", [job for job in [*JOBS.values(), *MARGIN.values()] if job["mushaf"] == "hafs-kfqc-1441" and job.get("one_outline")],
+@pytest.mark.parametrize("job", [job for job in [*JOBS.values(), *MARGIN.values()] if job["mushaf"] == "hafs-kfgqpc-1441" and job.get("one_outline")],
                          ids=lambda job: f"{job['asset']}-{build.key(job)}")
 def test_a_frame_composed_in_the_browser_has_one_outline_at_every_joint(job):
     slices, files = published(job)

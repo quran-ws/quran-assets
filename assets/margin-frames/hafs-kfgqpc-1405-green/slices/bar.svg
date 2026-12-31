@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfgqpc-1405-green" data-lineage="scan" data-mushaf="hafs-kfgqpc-1405-green" data-asset="margin-frame" data-source-file="005.jpg and others (300 dpi scans of the green print; means of the ornament on 38 pages with the box, 29 with two ends and 9 with the oval, not distributed)" data-source-page="5" data-source-box="2000 813 2218 1485" data-variant="color" data-slice="bar" viewBox="-340.45 -5.45 680.9 20.9">
+<metadata>{"mushaf": "hafs-kfgqpc-1405-green", "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)", "file": "005.jpg and others (300 dpi scans of the green print; means of the ornament on 38 pages with the box, 29 with two ends and 9 with the oval, not distributed)", "sha256": "a8f4aa9ee48c57e212903ab89a99793003a0fb598ce99b12a6d34b9524943096", "url": null, "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 5, "crop_box_px": [2000, 813, 2218, 1485], "occurrence": 0, "occurrences_on_page": 1, "drawn_by": "Quran.ws", "note": "Redrawn by Quran.ws with smooth curves along the lines of the print.", "pipeline": "quran-assets 0b2e309"}</metadata>
+<g class="c1" data-part="c1" data-layer="1" fill="#deede0">
+<path d="M-299.2 0l598.4 0 0 10-598.4 0z"/>
+</g>
+<g class="c2" data-part="c2" data-layer="2" fill="#85c29c">
+<path d="M-335 0l35.8 0 0 10-35.8 0zM299.2 0l35.8 0 0 10-35.8 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="5" stroke="#464644" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="10.9">
+<path d="M-335 0l0 10M-299.2 0l0 10M299.2 0l0 10M335 0l0 10"/>
+</g>
+</svg>

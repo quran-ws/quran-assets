@@ -25,6 +25,7 @@ def test_nothing_is_missing_and_no_grey_is_stale():
 
 def test_the_catalog_lists_the_greys_and_only_paints_differ():
     paint = lambda s: re.sub(r'(fill|stroke|stop-color)="#[0-9a-fA-F]+"', r'\1=""', s.split("</metadata>")[-1])
+    shown = lambda s: re.sub(r'(<g class="tint"[^>]*?) display="none">', r'\1>', s)     # a printed tint: hidden in grey
     seen = 0
     for asset in CATALOG["assets"]:
         for name, path in asset["variants"].items():
@@ -35,7 +36,8 @@ def test_the_catalog_lists_the_greys_and_only_paints_differ():
             color = (ROOT / asset["variants"][name.replace("grey", "color")]).read_text()
             page = name[len("grey"):]
             renamed = paint(grey).replace("-grey", "-color").replace(f'data-variant="grey{page}"', f'data-variant="color{page}"')
-            assert renamed == paint(color), path
+            assert shown(renamed) == shown(paint(color)), path
+            assert not variants.TINT_SHOWN.search(grey), path
             flat, stops = variants.paints(grey)
             assert all(c[1:3] == c[3:5] == c[5:7] for c in flat + stops), path
     assert seen

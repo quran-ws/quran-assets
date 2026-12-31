@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfgqpc-1405-coloured" data-lineage="scan" data-mushaf="hafs-kfgqpc-1405-coloured" data-asset="margin-frame" data-source-file="01. مصحف المدينة ملون القديم - 1405_1984.pdf (coloured copy printed in 1406, not distributed)" data-source-page="10" data-source-box="813 381 885 540" data-variant="color" data-slice="bar" viewBox="-224.1 -6.2 448.2 22.4">
+<metadata>{"mushaf": "hafs-kfgqpc-1405-coloured", "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)", "file": "01. مصحف المدينة ملون القديم - 1405_1984.pdf (coloured copy printed in 1406, not distributed)", "sha256": "2199245a98a64ad0782d35adeb14ac2e03f63505e96581eaecaa041daa1a3775", "url": null, "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 10, "crop_box_px": [813, 381, 885, 540], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets 19e766d"}</metadata>
+<g class="c3" data-part="c3" data-layer="1" fill="#a58b64">
+<path d="M-195.5 10l-19.2 0 0-10 19.2 0zM195.5 0l19.2 0 0 10-19.2 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="2" stroke="#1c1815" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="12.4">
+<path d="M-192.3 0l0 10M192.3 0l0 10M-217.9 0l0 10M217.9 0l0 10"/>
+</g>
+</svg>

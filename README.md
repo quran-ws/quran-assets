@@ -16,17 +16,20 @@ Use it when you design a Quran application or website and need Mushaf ornaments 
 
 | Mushaf | Name | Page frame | Margin frame | Surah header | Ayah marker | Opening pages | Title and end pages |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Hafs 'an 'Asim, 1441H | `hafs-kfqc-1441` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Hafs 'an 'Asim (premium), 1414H | `hafs-kfqc-1414` | ✓ | ✓ | ✓ | ✓ |  |  |
-| Hafs 'an 'Asim (large), 1440H | `hafs-kfqc-1440-large` | ✓ | ✓ | ✓ | ✓ |  |  |
-| Hafs 'an 'Asim (premium), 1443H | `hafs-kfqc-1443-premium` | ✓ | ✓ | ✓ | ✓ |  |  |
-| al-Duri 'an Abi 'Amr, 1443H | `douri-kfqc-1443` | ✓ | ✓ | ✓ | ✓ |  |  |
-| Qalun 'an Nafi', 1441H | `qalon-kfqc-1441` | ✓ | ✓ | ✓ | ✓ |  |  |
-| Shu'bah 'an 'Asim, 1442H | `shubah-kfqc-1442` | ✓ | ✓ | ✓ | ✓ |  |  |
-| al-Susi 'an Abi 'Amr, 1437H | `sousi-kfqc-1437` | ✓ | ✓ | ✓ | ✓ |  |  |
-| Warsh 'an Nafi', 1440H | `warsh-kfqc-1440` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Hafs 'an 'Asim, 1441H | `hafs-kfgqpc-1441` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Hafs 'an 'Asim, 1405H | `hafs-kfgqpc-1405` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| Hafs 'an 'Asim, 1405H, coloured print | `hafs-kfgqpc-1405-coloured` |  | ✓ | ✓ | ✓ | ✓ |  |
+| Hafs 'an 'Asim, 1405H, green print | `hafs-kfgqpc-1405-green` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Hafs 'an 'Asim (premium), 1414H | `hafs-kfgqpc-1414` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Hafs 'an 'Asim (large), 1440H | `hafs-kfgqpc-1440-large` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Hafs 'an 'Asim (premium), 1443H | `hafs-kfgqpc-1443-premium` | ✓ | ✓ | ✓ | ✓ |  |  |
+| al-Duri 'an Abi 'Amr, 1443H | `duri-kfgqpc-1443` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Qalun 'an Nafi', 1441H | `qalun-kfgqpc-1441` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Shu'bah 'an 'Asim, 1442H | `shubah-kfgqpc-1442` | ✓ | ✓ | ✓ | ✓ |  |  |
+| al-Susi 'an Abi 'Amr, 1437H | `susi-kfgqpc-1437` | ✓ | ✓ | ✓ | ✓ |  |  |
+| Warsh 'an Nafi', 1440H | `warsh-kfgqpc-1440` | ✓ | ✓ | ✓ | ✓ |  |  |
 
-Labels (surah names, ayah numbers, basmalahs, page heads) are there for `hafs-kfqc-1441`. There are also 47 ayah markers from Arabic fonts.
+Labels (surah names, ayah numbers, basmalahs, page heads) are there for `hafs-kfgqpc-1441`, and ayah numbers and basmalahs for `hafs-kfgqpc-1405`. The ayah marker of `hafs-kfgqpc-1405` has eight more forms, drawn in black. There are also 47 ayah markers from Arabic fonts.
 
 Every coloured drawing comes in four variants: `color`, `grey`, `mono` (one ink) and `line` (outlines only).
 
@@ -43,7 +46,7 @@ Draw a page frame at the size you need. Change `mushaf` to any name in the table
 <script type="module">
   import { get, frame, url } from './quran-assets/index.js'
 
-  const mushaf = 'hafs-kfqc-1441'
+  const mushaf = 'hafs-kfgqpc-1441'
   const page = document.querySelector('#page')
   page.append(await frame(get('page-frames', mushaf), { width: 210, height: 297 }))
 

@@ -1,0 +1,124 @@
+{
+  "mushaf": "hafs-kfgqpc-1405-green",
+  "asset": "margin-frame",
+  "page": 5,
+  "source": "005.jpg and others (300 dpi scans of the green print; means of the ornament on 38 pages with the box, 29 with two ends and 9 with the oval, not distributed)",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+  "generated": "2026-12-29 18:21",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405-green",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+    "file": "005.jpg and others (300 dpi scans of the green print; means of the ornament on 38 pages with the box, 29 with two ends and 9 with the oval, not distributed)",
+    "sha256": "a8f4aa9ee48c57e212903ab89a99793003a0fb598ce99b12a6d34b9524943096",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 5,
+    "crop_box_px": [
+      2000,
+      813,
+      2218,
+      1485
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "drawn_by": "Quran.ws",
+    "note": "Redrawn by Quran.ws with smooth curves along the lines of the print.",
+    "pipeline": "quran-assets 0b2e309"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [
+    2.94
+  ],
+  "viewBox": "0 0 47.3101 100",
+  "slot": "7.2487 59.0631 32.8128 37.89",
+  "slots": [
+    {
+      "role": "margin-mark",
+      "x": 7.2487,
+      "y": 59.0631,
+      "w": 32.8128,
+      "h": 37.89
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#464644",
+      "paths": 2
+    },
+    {
+      "class": "c1",
+      "hex": "#deede0",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#85c29c",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#cde5d3",
+      "paths": 1
+    }
+  ],
+  "mono_paths": 1,
+  "label_layout": "hafs-kfgqpc-1441",
+  "slices": {
+    "files": {
+      "cap": "slices/cap.svg",
+      "bar": "slices/bar.svg",
+      "foot": "slices/foot.svg",
+      "oval": "slices/oval.svg"
+    },
+    "scale": 0.058594,
+    "width": 807.42,
+    "cap": 1094.7,
+    "foot": 101.95,
+    "text": {
+      "half": 280.0,
+      "top": 1008.0,
+      "bottom": 52.0,
+      "ring": {
+        "half": 330.0,
+        "height": 460.0
+      }
+    },
+    "points": 0.06,
+    "printed": {
+      "ends": 1,
+      "length": 1706.65,
+      "two": 2543.4
+    },
+    "solid": {
+      "line": [
+        4
+      ],
+      "mono": [
+        2,
+        4
+      ]
+    },
+    "holes": {
+      "line": [],
+      "mono": []
+    },
+    "one_outline": true
+  },
+  "grey": {
+    "#464644": "#464646",
+    "#85c29c": "#b5b5b5",
+    "#cde5d3": "#dddddd",
+    "#deede0": "#f3f3f3"
+  }
+}

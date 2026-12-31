@@ -15,7 +15,7 @@
   },
   "jobs": [
     {
-      "mushaf": "qalon-kfqc-1441",
+      "mushaf": "qalun-kfgqpc-1441",
       "page": 300,
       "vectorize": {
         "line_mode": "auto",
@@ -31,7 +31,7 @@
       }
     },
     {
-      "mushaf": "hafs-kfqc-1440-large",
+      "mushaf": "hafs-kfgqpc-1440-large",
       "page": 300,
       "vectorize": {
         "line_mode": "threshold",
@@ -47,7 +47,7 @@
       }
     },
     {
-      "mushaf": "sousi-kfqc-1437",
+      "mushaf": "susi-kfgqpc-1437",
       "page": 300,
       "vectorize": {
         "line_mode": "threshold",
@@ -63,7 +63,7 @@
       }
     },
     {
-      "mushaf": "warsh-kfqc-1440",
+      "mushaf": "warsh-kfgqpc-1440",
       "page": 300,
       "vectorize": {
         "line_mode": "auto",
@@ -79,7 +79,7 @@
       }
     },
     {
-      "mushaf": "hafs-kfqc-1443-premium",
+      "mushaf": "hafs-kfgqpc-1443-premium",
       "page": 300,
       "vectorize": {
         "line_mode": "auto",
@@ -95,7 +95,7 @@
       }
     },
     {
-      "mushaf": "douri-kfqc-1443",
+      "mushaf": "duri-kfgqpc-1443",
       "page": 300,
       "vectorize": {
         "line_mode": "threshold",
@@ -111,7 +111,7 @@
       }
     },
     {
-      "mushaf": "shubah-kfqc-1442",
+      "mushaf": "shubah-kfgqpc-1442",
       "page": 300,
       "vectorize": {
         "line_mode": "threshold",
@@ -127,16 +127,16 @@
       }
     },
     {
-      "mushaf": "hafs-kfqc-1414",
+      "mushaf": "hafs-kfgqpc-1414",
       "drawing": {
         "pieces": [
           "mark"
         ],
         "slot": [
           -32.0,
-          -20.0,
+          -19.906,
           64.0,
-          40.0
+          39.812
         ]
       },
       "solid": {
@@ -147,7 +147,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1414",
+        "mushaf": "hafs-kfgqpc-1414",
         "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
         "file": "page-106-all.pdf",
         "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -164,10 +164,13 @@
         ],
         "occurrence": 1,
         "occurrences_on_page": 3
-      }
+      },
+      "_note": "The print tints the disc pale mint (#f0fbea). The tint is part `tint` (layer 0) and is in the colour drawing only; in line and mono the disc is a hole.",
+      "one_outline": true,
+      "tint_on": true
     },
     {
-      "mushaf": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1441",
       "drawing": {
         "pieces": [
           "mark"
@@ -200,7 +203,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1441",
+        "mushaf": "hafs-kfgqpc-1441",
         "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
         "file": "MushafMadinaHafsGreen1441HQ.pdf",
         "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -218,6 +221,507 @@
         "occurrence": 0,
         "occurrences_on_page": 1
       },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -70.0,
+          -45.558,
+          140.0,
+          91.116
+        ]
+      },
+      "solid": {
+        "line": [
+          1,
+          2
+        ],
+        "mono": [
+          1,
+          2
+        ]
+      },
+      "holes": {
+        "line": [
+          3
+        ],
+        "mono": [
+          3
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          82,
+          307,
+          127,
+          360
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-coloured",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -173.9,
+          -105.0,
+          347.8,
+          210.0
+        ]
+      },
+      "solid": {
+        "line": [
+          3
+        ],
+        "mono": [
+          2,
+          3
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-coloured",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "003.jpg (600 dpi scan of page 375 of the coloured print, not distributed)",
+        "sha256": "554ad48190ea8acfbeff77439641fcbab814f638674eca87a1ac2bf99d270858",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          1035,
+          912,
+          1225,
+          1126
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 23
+      },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-green",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -256.0,
+          -185.638,
+          512.0,
+          371.275
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          2,
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-green",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+        "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          1262,
+          672,
+          1524,
+          940
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 23,
+        "drawn_by": "Quran.ws",
+        "note": "Redrawn by Quran.ws with smooth curves along the lines of the print."
+      },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -75.0,
+          -45.558,
+          150.0,
+          91.116
+        ]
+      },
+      "solid": {
+        "line": [
+          1
+        ],
+        "mono": [
+          1
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          82,
+          307,
+          127,
+          360
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1,
+        "drawn_by": "Quran.ws",
+        "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+      },
+      "variant": "thin-lines",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -75.0,
+          -45.558,
+          150.0,
+          91.116
+        ]
+      },
+      "solid": {
+        "line": [
+          1
+        ],
+        "mono": [
+          1
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          82,
+          307,
+          127,
+          360
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1,
+        "drawn_by": "Quran.ws",
+        "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+      },
+      "variant": "heavy-lines",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -75.0,
+          -45.558,
+          150.0,
+          91.116
+        ]
+      },
+      "solid": {
+        "line": [
+          1
+        ],
+        "mono": [
+          1
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          82,
+          307,
+          127,
+          360
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1,
+        "drawn_by": "Quran.ws",
+        "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+      },
+      "variant": "solid-caps",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -75.0,
+          -45.558,
+          150.0,
+          91.116
+        ]
+      },
+      "solid": {
+        "line": [
+          1
+        ],
+        "mono": [
+          1
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          82,
+          307,
+          127,
+          360
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1,
+        "drawn_by": "Quran.ws",
+        "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+      },
+      "variant": "double-line",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -75.0,
+          -45.558,
+          150.0,
+          91.116
+        ]
+      },
+      "solid": {
+        "line": [
+          1
+        ],
+        "mono": [
+          1
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 8,
+        "crop_box_px": [
+          82,
+          307,
+          127,
+          360
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1,
+        "drawn_by": "Quran.ws",
+        "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+      },
+      "variant": "hatched-ring",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-green",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -256.0,
+          -184.0,
+          512.0,
+          368.0
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-green",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+        "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          1262,
+          672,
+          1524,
+          940
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 23,
+        "drawn_by": "Quran.ws",
+        "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+      },
+      "variant": "black-lines",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-green",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -256.0,
+          -184.975,
+          512.0,
+          369.95
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-green",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+        "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          1262,
+          672,
+          1524,
+          940
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 23,
+        "drawn_by": "Quran.ws",
+        "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+      },
+      "variant": "thick-black-lines",
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-green",
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          -256.0,
+          -185.03,
+          512.0,
+          370.061
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          2,
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-green",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+        "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 1,
+        "crop_box_px": [
+          1262,
+          672,
+          1524,
+          940
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 23,
+        "drawn_by": "Quran.ws",
+        "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+      },
+      "variant": "black-lines-grey-fill",
       "one_outline": true
     }
   ]

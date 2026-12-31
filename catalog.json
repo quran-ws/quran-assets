@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "schema": "quran-assets/catalog@1",
-  "count": 87,
+  "count": 111,
   "assets": [
     {
-      "id": "ayah-markers/douri-kfqc-1443",
+      "id": "ayah-markers/duri-kfgqpc-1443",
       "type": "ayah-markers",
-      "style": "douri-kfqc-1443",
+      "style": "duri-kfgqpc-1443",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "al-Duri 'an Abi 'Amr",
       "viewBox": "0 0 77.143 100",
       "aspect": 0.77143,
       "variants": {
-        "color": "assets/ayah-markers/douri-kfqc-1443/color.svg",
-        "grey": "assets/ayah-markers/douri-kfqc-1443/grey.svg",
-        "mono": "assets/ayah-markers/douri-kfqc-1443/mono.svg",
-        "line": "assets/ayah-markers/douri-kfqc-1443/line.svg"
+        "color": "assets/ayah-markers/duri-kfgqpc-1443/color.svg",
+        "grey": "assets/ayah-markers/duri-kfgqpc-1443/grey.svg",
+        "mono": "assets/ayah-markers/duri-kfgqpc-1443/mono.svg",
+        "line": "assets/ayah-markers/duri-kfgqpc-1443/line.svg"
       },
-      "source_crop": "assets/ayah-markers/douri-kfqc-1443/source.png",
+      "source_crop": "assets/ayah-markers/duri-kfgqpc-1443/source.png",
       "palette": [
         {
           "name": "slot",
@@ -73,7 +73,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "douri-kfqc-1443",
+          "mushaf": "duri-kfgqpc-1443",
           "riwayah": "al-Duri 'an Abi 'Amr",
           "file": "douri.pdf",
           "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
@@ -4163,19 +4163,19 @@
       "pipeline_commit": "quran-assets 3c62644"
     },
     {
-      "id": "ayah-markers/hafs-kfqc-1414",
+      "id": "ayah-markers/hafs-kfgqpc-1405",
       "type": "ayah-markers",
-      "style": "hafs-kfqc-1414",
+      "style": "hafs-kfgqpc-1405",
       "lineage": "scan",
       "units": "normalized-100",
-      "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
-      "viewBox": "0 0 87.4147 100",
-      "aspect": 0.874147,
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 81.7628 100",
+      "aspect": 0.817628,
       "variants": {
-        "color": "assets/ayah-markers/hafs-kfqc-1414/color.svg",
-        "grey": "assets/ayah-markers/hafs-kfqc-1414/grey.svg",
-        "mono": "assets/ayah-markers/hafs-kfqc-1414/mono.svg",
-        "line": "assets/ayah-markers/hafs-kfqc-1414/line.svg"
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1405/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405/line.svg"
       },
       "palette": [
         {
@@ -4183,12 +4183,811 @@
           "hex": "none"
         },
         {
+          "name": "line",
+          "hex": "#322e26"
+        },
+        {
+          "name": "c1",
+          "hex": "#73a976"
+        },
+        {
+          "name": "c2",
+          "hex": "#a08c5b"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 27.0522,
+          "y": 40.9995,
+          "w": 27.6585,
+          "h": 18.0009,
+          "cx": 40.88145,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            82,
+            307,
+            127,
+            360
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-coloured",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-coloured",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 82.2887 100",
+      "aspect": 0.822887,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-coloured/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1405-coloured/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-coloured/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-coloured/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#4a4241"
+        },
+        {
+          "name": "c1",
+          "hex": "#3e9eb5"
+        },
+        {
+          "name": "c2",
+          "hex": "#b4905a"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 26.2089,
+          "y": 40.982,
+          "w": 29.8709,
+          "h": 18.0359,
+          "cx": 41.14435,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-coloured",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "003.jpg (600 dpi scan of page 375 of the coloured print, not distributed)",
+          "sha256": "554ad48190ea8acfbeff77439641fcbab814f638674eca87a1ac2bf99d270858",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            1035,
+            912,
+            1225,
+            1126
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 23
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-double-line",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-double-line",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 81.7628 100",
+      "aspect": 0.817628,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-double-line/color.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-double-line/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-double-line/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 26.0644,
+          "y": 40.9995,
+          "w": 29.6341,
+          "h": 18.0009,
+          "cx": 40.88145,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            82,
+            307,
+            127,
+            360
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1,
+          "drawn_by": "Quran.ws",
+          "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-green",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-green",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 105.6123 100",
+      "aspect": 1.056123,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-green/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1405-green/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-green/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-green/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#575854"
+        },
+        {
+          "name": "c1",
+          "hex": "#c9dfd0"
+        },
+        {
+          "name": "c2",
+          "hex": "#85c29c"
+        },
+        {
+          "name": "c3",
+          "hex": "#badec7"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 32.8698,
+          "y": 39.896,
+          "w": 39.8726,
+          "h": 28.9135,
+          "cx": 52.8061,
+          "cy": 54.35275
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-green",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+          "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            1262,
+            672,
+            1524,
+            940
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 23,
+          "drawn_by": "Quran.ws",
+          "note": "Redrawn by Quran.ws with smooth curves along the lines of the print."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-green-black-lines",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-green-black-lines",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 106.3386 100",
+      "aspect": 1.063386,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-green-black-lines/color.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-green-black-lines/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-green-black-lines/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 33.0556,
+          "y": 39.896,
+          "w": 40.2274,
+          "h": 28.9135,
+          "cx": 53.1693,
+          "cy": 54.35275
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-green",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+          "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            1262,
+            672,
+            1524,
+            940
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 23,
+          "drawn_by": "Quran.ws",
+          "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-green-black-lines-grey-fill",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-green-black-lines-grey-fill",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 105.8801 100",
+      "aspect": 1.058801,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-green-black-lines-grey-fill/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1405-green-black-lines-grey-fill/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-green-black-lines-grey-fill/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-green-black-lines-grey-fill/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        },
+        {
+          "name": "c2",
+          "hex": "#a8a8a8"
+        },
+        {
+          "name": "c3",
+          "hex": "#cfcfcf"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 32.9383,
+          "y": 39.896,
+          "w": 40.0034,
+          "h": 28.9135,
+          "cx": 52.94,
+          "cy": 54.35275
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-green",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+          "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            1262,
+            672,
+            1524,
+            940
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 23,
+          "drawn_by": "Quran.ws",
+          "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-green-thick-black-lines",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-green-thick-black-lines",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 105.8493 100",
+      "aspect": 1.058493,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-green-thick-black-lines/color.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-green-thick-black-lines/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-green-thick-black-lines/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 33.0749,
+          "y": 39.9758,
+          "w": 39.6993,
+          "h": 28.6851,
+          "cx": 52.924549999999996,
+          "cy": 54.318349999999995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-green",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+          "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            1262,
+            672,
+            1524,
+            940
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 23,
+          "drawn_by": "Quran.ws",
+          "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-hatched-ring",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-hatched-ring",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 81.7628 100",
+      "aspect": 0.817628,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-hatched-ring/color.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-hatched-ring/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-hatched-ring/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 26.0644,
+          "y": 40.9995,
+          "w": 29.6341,
+          "h": 18.0009,
+          "cx": 40.88145,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            82,
+            307,
+            127,
+            360
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1,
+          "drawn_by": "Quran.ws",
+          "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-heavy-lines",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-heavy-lines",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 81.7628 100",
+      "aspect": 0.817628,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-heavy-lines/color.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-heavy-lines/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-heavy-lines/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 26.0644,
+          "y": 40.9995,
+          "w": 29.6341,
+          "h": 18.0009,
+          "cx": 40.88145,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            82,
+            307,
+            127,
+            360
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1,
+          "drawn_by": "Quran.ws",
+          "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-solid-caps",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-solid-caps",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 81.7628 100",
+      "aspect": 0.817628,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-solid-caps/color.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-solid-caps/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-solid-caps/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 26.0644,
+          "y": 40.9995,
+          "w": 29.6341,
+          "h": 18.0009,
+          "cx": 40.88145,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            82,
+            307,
+            127,
+            360
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1,
+          "drawn_by": "Quran.ws",
+          "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1405-thin-lines",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1405-thin-lines",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 81.7628 100",
+      "aspect": 0.817628,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1405-thin-lines/color.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1405-thin-lines/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1405-thin-lines/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "ayah-number",
+          "x": 26.0644,
+          "y": 40.9995,
+          "w": 29.6341,
+          "h": 18.0009,
+          "cx": 40.88145,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            82,
+            307,
+            127,
+            360
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1,
+          "drawn_by": "Quran.ws",
+          "note": "Drawn by Quran.ws after the print; this drawing is not a printed form."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "ayah-markers/hafs-kfgqpc-1414",
+      "type": "ayah-markers",
+      "style": "hafs-kfgqpc-1414",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+      "viewBox": "0 0 87.7403 100",
+      "aspect": 0.877403,
+      "variants": {
+        "color": "assets/ayah-markers/hafs-kfgqpc-1414/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1414/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1414/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1414/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "tint",
+          "hex": "#f0fbea"
+        },
+        {
           "name": "c1",
           "hex": "#2fbcc0"
         },
         {
           "name": "c2",
-          "hex": "#a98a62"
+          "hex": "#b09068"
         },
         {
           "name": "line",
@@ -4197,16 +4996,16 @@
         }
       ],
       "stroke_widths_px": [
-        4.04
+        3.85
       ],
       "slots": [
         {
           "role": "ayah-number",
-          "x": 24.7387,
-          "y": 38.1446,
-          "w": 37.9373,
-          "h": 23.7108,
-          "cx": 43.707350000000005,
+          "x": 24.7862,
+          "y": 38.1286,
+          "w": 38.1679,
+          "h": 23.7428,
+          "cx": 43.87015,
           "cy": 50.0
         }
       ],
@@ -4214,7 +5013,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1414",
+          "mushaf": "hafs-kfgqpc-1414",
           "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
           "file": "page-106-all.pdf",
           "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -4239,24 +5038,24 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets 6b412e6"
+      "pipeline_commit": "quran-assets 19e766d"
     },
     {
-      "id": "ayah-markers/hafs-kfqc-1440-large",
+      "id": "ayah-markers/hafs-kfgqpc-1440-large",
       "type": "ayah-markers",
-      "style": "hafs-kfqc-1440-large",
+      "style": "hafs-kfgqpc-1440-large",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, large)",
       "viewBox": "0 0 76.754 100",
       "aspect": 0.76754,
       "variants": {
-        "color": "assets/ayah-markers/hafs-kfqc-1440-large/color.svg",
-        "grey": "assets/ayah-markers/hafs-kfqc-1440-large/grey.svg",
-        "mono": "assets/ayah-markers/hafs-kfqc-1440-large/mono.svg",
-        "line": "assets/ayah-markers/hafs-kfqc-1440-large/line.svg"
+        "color": "assets/ayah-markers/hafs-kfgqpc-1440-large/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1440-large/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1440-large/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1440-large/line.svg"
       },
-      "source_crop": "assets/ayah-markers/hafs-kfqc-1440-large/source.png",
+      "source_crop": "assets/ayah-markers/hafs-kfgqpc-1440-large/source.png",
       "palette": [
         {
           "name": "slot",
@@ -4307,9 +5106,9 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1440-large",
+          "mushaf": "hafs-kfgqpc-1440-large",
           "riwayah": "Hafs 'an 'Asim (Madinah, large)",
-          "file": "hafs-kfqc-1440-large.pdf",
+          "file": "hafs-kfgqpc-1440-large.pdf",
           "sha256": "369fc3ef1df33320a53554c25a6ba1b860a3882e63b12ed00bcf215d68e07cb3",
           "url": "https://dn721901.ca.archive.org/0/items/20240716_20240716_0926/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A8%D8%AD%D8%AC%D9%85%20%D9%83%D8%A8%D9%8A%D8%B1.pdf",
           "archive_item": "20240716_20240716_0926",
@@ -4336,19 +5135,19 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "ayah-markers/hafs-kfqc-1441",
+      "id": "ayah-markers/hafs-kfgqpc-1441",
       "type": "ayah-markers",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
       "viewBox": "0 0 81.3735 100",
       "aspect": 0.813735,
       "variants": {
-        "color": "assets/ayah-markers/hafs-kfqc-1441/color.svg",
-        "grey": "assets/ayah-markers/hafs-kfqc-1441/grey.svg",
-        "mono": "assets/ayah-markers/hafs-kfqc-1441/mono.svg",
-        "line": "assets/ayah-markers/hafs-kfqc-1441/line.svg"
+        "color": "assets/ayah-markers/hafs-kfgqpc-1441/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1441/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1441/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1441/line.svg"
       },
       "palette": [
         {
@@ -4394,7 +5193,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
           "file": "MushafMadinaHafsGreen1441HQ.pdf",
           "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -4422,21 +5221,21 @@
       "pipeline_commit": "quran-assets fe237dd"
     },
     {
-      "id": "ayah-markers/hafs-kfqc-1443-premium",
+      "id": "ayah-markers/hafs-kfgqpc-1443-premium",
       "type": "ayah-markers",
-      "style": "hafs-kfqc-1443-premium",
+      "style": "hafs-kfgqpc-1443-premium",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
       "viewBox": "0 0 76.699 100",
       "aspect": 0.76699,
       "variants": {
-        "color": "assets/ayah-markers/hafs-kfqc-1443-premium/color.svg",
-        "grey": "assets/ayah-markers/hafs-kfqc-1443-premium/grey.svg",
-        "mono": "assets/ayah-markers/hafs-kfqc-1443-premium/mono.svg",
-        "line": "assets/ayah-markers/hafs-kfqc-1443-premium/line.svg"
+        "color": "assets/ayah-markers/hafs-kfgqpc-1443-premium/color.svg",
+        "grey": "assets/ayah-markers/hafs-kfgqpc-1443-premium/grey.svg",
+        "mono": "assets/ayah-markers/hafs-kfgqpc-1443-premium/mono.svg",
+        "line": "assets/ayah-markers/hafs-kfgqpc-1443-premium/line.svg"
       },
-      "source_crop": "assets/ayah-markers/hafs-kfqc-1443-premium/source.png",
+      "source_crop": "assets/ayah-markers/hafs-kfgqpc-1443-premium/source.png",
       "palette": [
         {
           "name": "slot",
@@ -4483,9 +5282,9 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1443-premium",
+          "mushaf": "hafs-kfgqpc-1443-premium",
           "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
-          "file": "hafs-kfqc-1443-premium.pdf",
+          "file": "hafs-kfgqpc-1443-premium.pdf",
           "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
           "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
           "archive_item": "20240718_20240718_0417",
@@ -4512,21 +5311,21 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "ayah-markers/qalon-kfqc-1441",
+      "id": "ayah-markers/qalun-kfgqpc-1441",
       "type": "ayah-markers",
-      "style": "qalon-kfqc-1441",
+      "style": "qalun-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Qalun 'an Nafi'",
       "viewBox": "0 0 73.162 100",
       "aspect": 0.73162,
       "variants": {
-        "color": "assets/ayah-markers/qalon-kfqc-1441/color.svg",
-        "grey": "assets/ayah-markers/qalon-kfqc-1441/grey.svg",
-        "mono": "assets/ayah-markers/qalon-kfqc-1441/mono.svg",
-        "line": "assets/ayah-markers/qalon-kfqc-1441/line.svg"
+        "color": "assets/ayah-markers/qalun-kfgqpc-1441/color.svg",
+        "grey": "assets/ayah-markers/qalun-kfgqpc-1441/grey.svg",
+        "mono": "assets/ayah-markers/qalun-kfgqpc-1441/mono.svg",
+        "line": "assets/ayah-markers/qalun-kfgqpc-1441/line.svg"
       },
-      "source_crop": "assets/ayah-markers/qalon-kfqc-1441/source.png",
+      "source_crop": "assets/ayah-markers/qalun-kfgqpc-1441/source.png",
       "palette": [
         {
           "name": "slot",
@@ -4568,7 +5367,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "qalon-kfqc-1441",
+          "mushaf": "qalun-kfgqpc-1441",
           "riwayah": "Qalun 'an Nafi'",
           "file": "qalon.pdf",
           "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
@@ -4597,21 +5396,21 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "ayah-markers/shubah-kfqc-1442",
+      "id": "ayah-markers/shubah-kfgqpc-1442",
       "type": "ayah-markers",
-      "style": "shubah-kfqc-1442",
+      "style": "shubah-kfgqpc-1442",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Shu'bah 'an 'Asim",
       "viewBox": "0 0 76.409 100",
       "aspect": 0.76409,
       "variants": {
-        "color": "assets/ayah-markers/shubah-kfqc-1442/color.svg",
-        "grey": "assets/ayah-markers/shubah-kfqc-1442/grey.svg",
-        "mono": "assets/ayah-markers/shubah-kfqc-1442/mono.svg",
-        "line": "assets/ayah-markers/shubah-kfqc-1442/line.svg"
+        "color": "assets/ayah-markers/shubah-kfgqpc-1442/color.svg",
+        "grey": "assets/ayah-markers/shubah-kfgqpc-1442/grey.svg",
+        "mono": "assets/ayah-markers/shubah-kfgqpc-1442/mono.svg",
+        "line": "assets/ayah-markers/shubah-kfgqpc-1442/line.svg"
       },
-      "source_crop": "assets/ayah-markers/shubah-kfqc-1442/source.png",
+      "source_crop": "assets/ayah-markers/shubah-kfgqpc-1442/source.png",
       "palette": [
         {
           "name": "slot",
@@ -4666,7 +5465,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "shubah-kfqc-1442",
+          "mushaf": "shubah-kfgqpc-1442",
           "riwayah": "Shu'bah 'an 'Asim",
           "file": "shubah.pdf",
           "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
@@ -4695,21 +5494,21 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "ayah-markers/sousi-kfqc-1437",
+      "id": "ayah-markers/susi-kfgqpc-1437",
       "type": "ayah-markers",
-      "style": "sousi-kfqc-1437",
+      "style": "susi-kfgqpc-1437",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "al-Susi 'an Abi 'Amr",
       "viewBox": "0 0 77.113 100",
       "aspect": 0.77113,
       "variants": {
-        "color": "assets/ayah-markers/sousi-kfqc-1437/color.svg",
-        "grey": "assets/ayah-markers/sousi-kfqc-1437/grey.svg",
-        "mono": "assets/ayah-markers/sousi-kfqc-1437/mono.svg",
-        "line": "assets/ayah-markers/sousi-kfqc-1437/line.svg"
+        "color": "assets/ayah-markers/susi-kfgqpc-1437/color.svg",
+        "grey": "assets/ayah-markers/susi-kfgqpc-1437/grey.svg",
+        "mono": "assets/ayah-markers/susi-kfgqpc-1437/mono.svg",
+        "line": "assets/ayah-markers/susi-kfgqpc-1437/line.svg"
       },
-      "source_crop": "assets/ayah-markers/sousi-kfqc-1437/source.png",
+      "source_crop": "assets/ayah-markers/susi-kfgqpc-1437/source.png",
       "palette": [
         {
           "name": "slot",
@@ -4756,7 +5555,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "sousi-kfqc-1437",
+          "mushaf": "susi-kfgqpc-1437",
           "riwayah": "al-Susi 'an Abi 'Amr",
           "file": "sousi.pdf",
           "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
@@ -4786,21 +5585,21 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "ayah-markers/warsh-kfqc-1440",
+      "id": "ayah-markers/warsh-kfgqpc-1440",
       "type": "ayah-markers",
-      "style": "warsh-kfqc-1440",
+      "style": "warsh-kfgqpc-1440",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Warsh 'an Nafi'",
       "viewBox": "0 0 72.043 100",
       "aspect": 0.72043,
       "variants": {
-        "color": "assets/ayah-markers/warsh-kfqc-1440/color.svg",
-        "grey": "assets/ayah-markers/warsh-kfqc-1440/grey.svg",
-        "mono": "assets/ayah-markers/warsh-kfqc-1440/mono.svg",
-        "line": "assets/ayah-markers/warsh-kfqc-1440/line.svg"
+        "color": "assets/ayah-markers/warsh-kfgqpc-1440/color.svg",
+        "grey": "assets/ayah-markers/warsh-kfgqpc-1440/grey.svg",
+        "mono": "assets/ayah-markers/warsh-kfgqpc-1440/mono.svg",
+        "line": "assets/ayah-markers/warsh-kfgqpc-1440/line.svg"
       },
-      "source_crop": "assets/ayah-markers/warsh-kfqc-1440/source.png",
+      "source_crop": "assets/ayah-markers/warsh-kfgqpc-1440/source.png",
       "palette": [
         {
           "name": "slot",
@@ -4850,7 +5649,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "warsh-kfqc-1440",
+          "mushaf": "warsh-kfgqpc-1440",
           "riwayah": "Warsh 'an Nafi'",
           "file": "warsh.pdf",
           "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
@@ -4880,19 +5679,19 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "back-matter/hafs-kfqc-1441",
+      "id": "back-matter/hafs-kfgqpc-1441",
       "type": "back-matter",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim",
       "viewBox": "0 0 58.8861 100",
       "aspect": 0.588861,
       "variants": {
-        "color": "assets/back-matter/hafs-kfqc-1441/color.svg",
-        "grey": "assets/back-matter/hafs-kfqc-1441/grey.svg",
-        "mono": "assets/back-matter/hafs-kfqc-1441/mono.svg",
-        "line": "assets/back-matter/hafs-kfqc-1441/line.svg"
+        "color": "assets/back-matter/hafs-kfgqpc-1441/color.svg",
+        "grey": "assets/back-matter/hafs-kfgqpc-1441/grey.svg",
+        "mono": "assets/back-matter/hafs-kfgqpc-1441/mono.svg",
+        "line": "assets/back-matter/hafs-kfgqpc-1441/line.svg"
       },
       "palette": [
         {
@@ -4936,11 +5735,11 @@
       "symmetry": 1,
       "parts": {
         "table": {
-          "file": "assets/back-matter/hafs-kfqc-1441/slices/table.svg",
+          "file": "assets/back-matter/hafs-kfgqpc-1441/slices/table.svg",
           "mirrored": false
         },
         "title-index": {
-          "file": "assets/back-matter/hafs-kfqc-1441/slices/title-index.svg",
+          "file": "assets/back-matter/hafs-kfgqpc-1441/slices/title-index.svg",
           "mirrored": false
         }
       },
@@ -4953,7 +5752,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "file": "MushafMadinaHafsGreen1441HQ.pdf",
           "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -4978,19 +5777,111 @@
       "pipeline_commit": "quran-assets fe237dd"
     },
     {
-      "id": "end-pieces/hafs-kfqc-1441",
+      "id": "end-pieces/hafs-kfgqpc-1414",
       "type": "end-pieces",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1414",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim",
+      "viewBox": "0 0 63.1016 100",
+      "aspect": 0.631016,
+      "variants": {
+        "color": "assets/end-pieces/hafs-kfgqpc-1414/color.svg",
+        "grey": "assets/end-pieces/hafs-kfgqpc-1414/grey.svg",
+        "mono": "assets/end-pieces/hafs-kfgqpc-1414/mono.svg",
+        "line": "assets/end-pieces/hafs-kfgqpc-1414/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c2",
+          "hex": "#b09068"
+        },
+        {
+          "name": "c3",
+          "hex": "#aee0d9"
+        },
+        {
+          "name": "c4",
+          "hex": "#2fbcc0"
+        },
+        {
+          "name": "c5",
+          "hex": "#fc5e3d"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 12.246,
+          "y": 31.7647,
+          "w": 39.0374,
+          "h": 39.0374,
+          "cx": 31.764699999999998,
+          "cy": 51.2834
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "medallion-end": {
+          "file": "assets/end-pieces/hafs-kfgqpc-1414/slices/medallion-end.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "medallion-end"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1414",
+          "riwayah": "Hafs 'an 'Asim",
+          "file": "621.jpg",
+          "sha256": "ca1cbe8f1acba5123720402334bd92cba4c19300d3c4e7c77c68fd512cb9a30f",
+          "pdf_page": 621,
+          "crop_box_px": [
+            1409,
+            1633,
+            3818,
+            5451
+          ],
+          "occurrence": 1,
+          "occurrences_on_page": 1,
+          "url": null
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets fe237dd"
+    },
+    {
+      "id": "end-pieces/hafs-kfgqpc-1441",
+      "type": "end-pieces",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim",
       "viewBox": "0 0 69.4782 100",
       "aspect": 0.694782,
       "variants": {
-        "color": "assets/end-pieces/hafs-kfqc-1441/color.svg",
-        "grey": "assets/end-pieces/hafs-kfqc-1441/grey.svg",
-        "mono": "assets/end-pieces/hafs-kfqc-1441/mono.svg",
-        "line": "assets/end-pieces/hafs-kfqc-1441/line.svg"
+        "color": "assets/end-pieces/hafs-kfgqpc-1441/color.svg",
+        "grey": "assets/end-pieces/hafs-kfgqpc-1441/grey.svg",
+        "mono": "assets/end-pieces/hafs-kfgqpc-1441/mono.svg",
+        "line": "assets/end-pieces/hafs-kfgqpc-1441/line.svg"
       },
       "palette": [
         {
@@ -5051,7 +5942,7 @@
       "symmetry": 1,
       "parts": {
         "medallion-end": {
-          "file": "assets/end-pieces/hafs-kfqc-1441/slices/medallion-end.svg",
+          "file": "assets/end-pieces/hafs-kfgqpc-1441/slices/medallion-end.svg",
           "mirrored": false
         }
       },
@@ -5063,7 +5954,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "file": "MushafMadinaHafsGreen1441HQ.pdf",
           "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -5088,21 +5979,21 @@
       "pipeline_commit": "quran-assets fe237dd"
     },
     {
-      "id": "margin-frames/douri-kfqc-1443",
+      "id": "margin-frames/duri-kfgqpc-1443",
       "type": "margin-frames",
-      "style": "douri-kfqc-1443",
+      "style": "duri-kfgqpc-1443",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "al-Duri 'an Abi 'Amr",
       "viewBox": "0 0 48.3451 100",
       "aspect": 0.483451,
       "variants": {
-        "color": "assets/margin-frames/douri-kfqc-1443/color.svg",
-        "grey": "assets/margin-frames/douri-kfqc-1443/grey.svg",
-        "mono": "assets/margin-frames/douri-kfqc-1443/mono.svg",
-        "line": "assets/margin-frames/douri-kfqc-1443/line.svg"
+        "color": "assets/margin-frames/duri-kfgqpc-1443/color.svg",
+        "grey": "assets/margin-frames/duri-kfgqpc-1443/grey.svg",
+        "mono": "assets/margin-frames/duri-kfgqpc-1443/mono.svg",
+        "line": "assets/margin-frames/duri-kfgqpc-1443/line.svg"
       },
-      "source_crop": "assets/margin-frames/douri-kfqc-1443/source.png",
+      "source_crop": "assets/margin-frames/duri-kfgqpc-1443/source.png",
       "palette": [
         {
           "name": "slot",
@@ -5162,9 +6053,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/douri-kfqc-1443/slices/cap.svg",
-          "bar": "assets/margin-frames/douri-kfqc-1443/slices/bar.svg",
-          "foot": "assets/margin-frames/douri-kfqc-1443/slices/foot.svg"
+          "cap": "assets/margin-frames/duri-kfgqpc-1443/slices/cap.svg",
+          "bar": "assets/margin-frames/duri-kfgqpc-1443/slices/bar.svg",
+          "foot": "assets/margin-frames/duri-kfgqpc-1443/slices/foot.svg"
         },
         "scale": 0.352113,
         "width": 137.3,
@@ -5213,11 +6104,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "douri-kfqc-1443",
+      "label_layout": "duri-kfgqpc-1443",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "douri-kfqc-1443",
+          "mushaf": "duri-kfgqpc-1443",
           "riwayah": "al-Duri 'an Abi 'Amr",
           "file": "douri.pdf",
           "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
@@ -5266,19 +6157,435 @@
       "pipeline_commit": "quran-assets e4c7615"
     },
     {
-      "id": "margin-frames/hafs-kfqc-1414",
+      "id": "margin-frames/hafs-kfgqpc-1405",
       "type": "margin-frames",
-      "style": "hafs-kfqc-1414",
+      "style": "hafs-kfgqpc-1405",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 45.6016 100",
+      "aspect": 0.456016,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1405/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1405/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1405/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1405/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f19"
+        },
+        {
+          "name": "c2",
+          "hex": "#68a56f"
+        },
+        {
+          "name": "c3",
+          "hex": "#9c834c"
+        },
+        {
+          "name": "s1",
+          "hex": "#e4eed2",
+          "shade": true
+        },
+        {
+          "name": "s2",
+          "hex": "#cdb884",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.7
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 6.8973,
+          "y": 63.403,
+          "w": 31.8069,
+          "h": 32.9303,
+          "cx": 22.80075,
+          "cy": 79.86815
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1405/slices/cap.svg",
+          "cap2": "assets/margin-frames/hafs-kfgqpc-1405/slices/cap2.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1405/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1405/slices/foot.svg",
+          "ring": "assets/margin-frames/hafs-kfgqpc-1405/slices/ring.svg"
+        },
+        "scale": 0.087864,
+        "width": 519.0,
+        "cap": 745.448,
+        "foot": 74.719,
+        "join": 636.152,
+        "pair": true,
+        "text": {
+          "half": 181.0,
+          "top": 721.602,
+          "bottom": 41.731,
+          "end": 667.948,
+          "ring": {
+            "half": 165.0,
+            "height": 298.08
+          }
+        },
+        "points": 0.08697,
+        "printed": {
+          "ends": 1,
+          "length": 1138.119,
+          "two": 1646.803,
+          "sajdah": 917.838
+        },
+        "solid": {
+          "line": [
+            3
+          ],
+          "mono": [
+            1,
+            3
+          ]
+        },
+        "holes": {
+          "line": [],
+          "mono": []
+        },
+        "one_outline": true,
+        "grey": {
+          "#231f19": "#202020",
+          "#68a56f": "#9b9b9b",
+          "#9c834c": "#868686",
+          "#cdb884": "#bcbcbc",
+          "#e4eed2": "#ebebeb"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            688,
+            497,
+            759,
+            643
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "margin-frames/hafs-kfgqpc-1405-coloured",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1405-coloured",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 45.0664 100",
+      "aspect": 0.450664,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1405-coloured/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1405-coloured/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1405-coloured/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1405-coloured/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#1c1815"
+        },
+        {
+          "name": "c2",
+          "hex": "#49b1c3"
+        },
+        {
+          "name": "c3",
+          "hex": "#a58b64"
+        },
+        {
+          "name": "s1",
+          "hex": "#d9f4f6",
+          "shade": true
+        },
+        {
+          "name": "s2",
+          "hex": "#d8c2a0",
+          "shade": true
+        }
+      ],
+      "stroke_widths_px": [
+        1.72
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 6.8164,
+          "y": 63.4031,
+          "w": 31.4336,
+          "h": 32.9302,
+          "cx": 22.5332,
+          "cy": 79.8682
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1405-coloured/slices/cap.svg",
+          "cap2": "assets/margin-frames/hafs-kfgqpc-1405-coloured/slices/cap2.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1405-coloured/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1405-coloured/slices/foot.svg",
+          "ring": "assets/margin-frames/hafs-kfgqpc-1405-coloured/slices/ring.svg"
+        },
+        "scale": 0.086833,
+        "width": 519.0,
+        "cap": 754.301,
+        "foot": 75.606,
+        "join": 643.707,
+        "pair": true,
+        "text": {
+          "half": 181.0,
+          "top": 730.172,
+          "bottom": 42.227,
+          "end": 675.88,
+          "ring": {
+            "half": 165.0,
+            "height": 301.62
+          }
+        },
+        "points": 0.08697,
+        "printed": {
+          "ends": 1,
+          "length": 1151.635,
+          "two": 1666.36,
+          "sajdah": 928.738
+        },
+        "solid": {
+          "line": [
+            3
+          ],
+          "mono": [
+            1,
+            3
+          ]
+        },
+        "holes": {
+          "line": [],
+          "mono": []
+        },
+        "one_outline": true,
+        "grey": {
+          "#1c1815": "#191919",
+          "#49b1c3": "#a4a4a4",
+          "#a58b64": "#8f8f8f",
+          "#d8c2a0": "#c5c5c5",
+          "#d9f4f6": "#efefef"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-coloured",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "01. مصحف المدينة ملون القديم - 1405_1984.pdf (coloured copy printed in 1406, not distributed)",
+          "sha256": "2199245a98a64ad0782d35adeb14ac2e03f63505e96581eaecaa041daa1a3775",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 10,
+          "crop_box_px": [
+            813,
+            381,
+            885,
+            540
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "margin-frames/hafs-kfgqpc-1405-green",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1405-green",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 47.3101 100",
+      "aspect": 0.473101,
+      "variants": {
+        "color": "assets/margin-frames/hafs-kfgqpc-1405-green/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1405-green/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1405-green/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1405-green/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#464644"
+        },
+        {
+          "name": "c1",
+          "hex": "#deede0"
+        },
+        {
+          "name": "c2",
+          "hex": "#85c29c"
+        },
+        {
+          "name": "c3",
+          "hex": "#cde5d3"
+        }
+      ],
+      "stroke_widths_px": [
+        2.94
+      ],
+      "slots": [
+        {
+          "role": "margin-mark",
+          "x": 7.2487,
+          "y": 59.0631,
+          "w": 32.8128,
+          "h": 37.89,
+          "cx": 23.6551,
+          "cy": 78.0081
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "cap": "assets/margin-frames/hafs-kfgqpc-1405-green/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1405-green/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1405-green/slices/foot.svg",
+          "oval": "assets/margin-frames/hafs-kfgqpc-1405-green/slices/oval.svg"
+        },
+        "scale": 0.058594,
+        "width": 807.42,
+        "cap": 1094.7,
+        "foot": 101.95,
+        "text": {
+          "half": 280.0,
+          "top": 1008.0,
+          "bottom": 52.0,
+          "ring": {
+            "half": 330.0,
+            "height": 460.0
+          }
+        },
+        "points": 0.06,
+        "printed": {
+          "ends": 1,
+          "length": 1706.65,
+          "two": 2543.4
+        },
+        "solid": {
+          "line": [
+            4
+          ],
+          "mono": [
+            2,
+            4
+          ]
+        },
+        "holes": {
+          "line": [],
+          "mono": []
+        },
+        "one_outline": true,
+        "grey": {
+          "#464644": "#464646",
+          "#85c29c": "#b5b5b5",
+          "#cde5d3": "#dddddd",
+          "#deede0": "#f3f3f3"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-green",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "005.jpg and others (300 dpi scans of the green print; means of the ornament on 38 pages with the box, 29 with two ends and 9 with the oval, not distributed)",
+          "sha256": "a8f4aa9ee48c57e212903ab89a99793003a0fb598ce99b12a6d34b9524943096",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 5,
+          "crop_box_px": [
+            2000,
+            813,
+            2218,
+            1485
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1,
+          "drawn_by": "Quran.ws",
+          "note": "Redrawn by Quran.ws with smooth curves along the lines of the print."
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "margin-frames/hafs-kfgqpc-1414",
+      "type": "margin-frames",
+      "style": "hafs-kfgqpc-1414",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
-      "viewBox": "0 0 38.8329 100",
-      "aspect": 0.388329,
+      "viewBox": "0 0 42.7043 100",
+      "aspect": 0.427043,
       "variants": {
-        "color": "assets/margin-frames/hafs-kfqc-1414/color.svg",
-        "grey": "assets/margin-frames/hafs-kfqc-1414/grey.svg",
-        "mono": "assets/margin-frames/hafs-kfqc-1414/mono.svg",
-        "line": "assets/margin-frames/hafs-kfqc-1414/line.svg"
+        "color": "assets/margin-frames/hafs-kfgqpc-1414/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1414/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1414/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1414/line.svg"
       },
       "palette": [
         {
@@ -5291,11 +6598,11 @@
         },
         {
           "name": "c2",
-          "hex": "#a98a62"
+          "hex": "#b09068"
         },
         {
           "name": "c3",
-          "hex": "#fb5a3c"
+          "hex": "#fc5e3d"
         },
         {
           "name": "c4",
@@ -5308,39 +6615,45 @@
         }
       ],
       "stroke_widths_px": [
-        3.04
+        2.79
       ],
       "slots": [
         {
           "role": "margin-mark",
-          "x": 3.1689,
+          "x": 4.9537,
           "y": 62.8627,
-          "w": 32.4952,
-          "h": 32.7853,
-          "cx": 19.4165,
-          "cy": 79.25534999999999
+          "w": 32.7969,
+          "h": 32.7854,
+          "cx": 21.35215,
+          "cy": 79.2554
         }
       ],
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/hafs-kfqc-1414/slices/cap.svg",
-          "bar": "assets/margin-frames/hafs-kfqc-1414/slices/bar.svg",
-          "foot": "assets/margin-frames/hafs-kfqc-1414/slices/foot.svg"
+          "cap": "assets/margin-frames/hafs-kfgqpc-1414/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1414/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1414/slices/foot.svg",
+          "oval": "assets/margin-frames/hafs-kfgqpc-1414/slices/oval.svg"
         },
-        "scale": 0.241779,
-        "width": 160.61,
-        "cap": 268.65,
-        "foot": 25.8,
+        "scale": 0.244024,
+        "width": 175.0,
+        "cap": 266.178,
+        "foot": 25.563,
         "text": {
           "half": 67.2,
-          "top": 260.0,
-          "bottom": 18.0
+          "top": 257.608,
+          "bottom": 17.834,
+          "ring": {
+            "half": 66.0,
+            "height": 104.034
+          }
         },
         "points": 0.24,
         "printed": {
           "ends": 1,
-          "length": 413.6
+          "length": 409.795,
+          "two": 622.47
         },
         "solid": {
           "line": [
@@ -5351,18 +6664,19 @@
             4
           ]
         },
+        "one_outline": true,
         "grey": {
           "#231f20": "#202020",
           "#7acdcd": "#bfbfbf",
-          "#a98a62": "#8f8f8f",
-          "#fb5a3c": "#a4a4a4"
+          "#b09068": "#a8a8a8",
+          "#fc5e3d": "#939393"
         }
       },
-      "label_layout": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1414",
+          "mushaf": "hafs-kfgqpc-1414",
           "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
           "file": "page-106-all.pdf",
           "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -5387,24 +6701,24 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets e4c7615"
+      "pipeline_commit": "quran-assets 19e766d"
     },
     {
-      "id": "margin-frames/hafs-kfqc-1440-large",
+      "id": "margin-frames/hafs-kfgqpc-1440-large",
       "type": "margin-frames",
-      "style": "hafs-kfqc-1440-large",
+      "style": "hafs-kfgqpc-1440-large",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, large)",
       "viewBox": "0 0 47.9091 100",
       "aspect": 0.479091,
       "variants": {
-        "color": "assets/margin-frames/hafs-kfqc-1440-large/color.svg",
-        "grey": "assets/margin-frames/hafs-kfqc-1440-large/grey.svg",
-        "mono": "assets/margin-frames/hafs-kfqc-1440-large/mono.svg",
-        "line": "assets/margin-frames/hafs-kfqc-1440-large/line.svg"
+        "color": "assets/margin-frames/hafs-kfgqpc-1440-large/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1440-large/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1440-large/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1440-large/line.svg"
       },
-      "source_crop": "assets/margin-frames/hafs-kfqc-1440-large/source.png",
+      "source_crop": "assets/margin-frames/hafs-kfgqpc-1440-large/source.png",
       "palette": [
         {
           "name": "slot",
@@ -5455,9 +6769,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/hafs-kfqc-1440-large/slices/cap.svg",
-          "bar": "assets/margin-frames/hafs-kfqc-1440-large/slices/bar.svg",
-          "foot": "assets/margin-frames/hafs-kfqc-1440-large/slices/foot.svg"
+          "cap": "assets/margin-frames/hafs-kfgqpc-1440-large/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1440-large/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1440-large/slices/foot.svg"
         },
         "scale": 0.227273,
         "width": 210.8,
@@ -5509,11 +6823,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1440-large",
+          "mushaf": "hafs-kfgqpc-1440-large",
           "riwayah": "Hafs 'an 'Asim (Madinah, large)",
           "file": "juzuamma-2.pdf",
           "sha256": "5d14f40fe3b52ad31d46b5b4c5df039c2c7a7b4d37deaf907c66461521dce30a",
@@ -5541,19 +6855,19 @@
       "pipeline_commit": "quran-assets e4c7615"
     },
     {
-      "id": "margin-frames/hafs-kfqc-1441",
+      "id": "margin-frames/hafs-kfgqpc-1441",
       "type": "margin-frames",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
-      "viewBox": "0 0 48.8801 100",
-      "aspect": 0.488801,
+      "viewBox": "0 0 49.3389 100",
+      "aspect": 0.493389,
       "variants": {
-        "color": "assets/margin-frames/hafs-kfqc-1441/color.svg",
-        "grey": "assets/margin-frames/hafs-kfqc-1441/grey.svg",
-        "mono": "assets/margin-frames/hafs-kfqc-1441/mono.svg",
-        "line": "assets/margin-frames/hafs-kfqc-1441/line.svg"
+        "color": "assets/margin-frames/hafs-kfgqpc-1441/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1441/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1441/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1441/line.svg"
       },
       "palette": [
         {
@@ -5599,34 +6913,34 @@
       "slots": [
         {
           "role": "margin-mark",
-          "x": 6.2589,
-          "y": 62.943,
-          "w": 36.3623,
+          "x": 6.3176,
+          "y": 62.9429,
+          "w": 36.7037,
           "h": 29.1537,
-          "cx": 24.44005,
-          "cy": 77.51984999999999
+          "cx": 24.669449999999998,
+          "cy": 77.51975
         }
       ],
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/hafs-kfqc-1441/slices/cap.svg",
-          "bar": "assets/margin-frames/hafs-kfqc-1441/slices/bar.svg",
-          "foot": "assets/margin-frames/hafs-kfqc-1441/slices/foot.svg"
+          "cap": "assets/margin-frames/hafs-kfgqpc-1441/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1441/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1441/slices/foot.svg"
         },
-        "scale": 0.354409,
+        "scale": 0.357736,
         "width": 137.92,
-        "cap": 194.01,
-        "foot": 17.47,
+        "cap": 192.206,
+        "foot": 17.308,
         "text": {
           "half": 51.3,
-          "top": 177.6,
-          "bottom": 22.3
+          "top": 175.948,
+          "bottom": 22.093
         },
         "points": 0.25,
         "printed": {
           "ends": 1,
-          "length": 282.16
+          "length": 279.536
         },
         "solid": {
           "line": [
@@ -5662,11 +6976,11 @@
           "#f251af": "#909090"
         }
       },
-      "label_layout": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
           "file": "MushafMadinaHafsGreen1441HQ.pdf",
           "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -5687,7 +7001,7 @@
         {
           "kind": "mushaf-scan",
           "use": "drawing",
-          "mushaf": "shubah-kfqc-1442",
+          "mushaf": "shubah-kfgqpc-1442",
           "riwayah": "Shu'bah 'an 'Asim",
           "file": "shubah.pdf",
           "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
@@ -5708,7 +7022,7 @@
         {
           "kind": "mushaf-scan",
           "use": "drawing",
-          "mushaf": "sousi-kfqc-1437",
+          "mushaf": "susi-kfgqpc-1437",
           "riwayah": "al-Susi 'an Abi 'Amr",
           "file": "sousi.pdf",
           "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
@@ -5733,24 +7047,24 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets 0b2e309"
+      "pipeline_commit": "quran-assets 19e766d"
     },
     {
-      "id": "margin-frames/hafs-kfqc-1443-premium",
+      "id": "margin-frames/hafs-kfgqpc-1443-premium",
       "type": "margin-frames",
-      "style": "hafs-kfqc-1443-premium",
+      "style": "hafs-kfgqpc-1443-premium",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
       "viewBox": "0 0 45.6233 100",
       "aspect": 0.456233,
       "variants": {
-        "color": "assets/margin-frames/hafs-kfqc-1443-premium/color.svg",
-        "grey": "assets/margin-frames/hafs-kfqc-1443-premium/grey.svg",
-        "mono": "assets/margin-frames/hafs-kfqc-1443-premium/mono.svg",
-        "line": "assets/margin-frames/hafs-kfqc-1443-premium/line.svg"
+        "color": "assets/margin-frames/hafs-kfgqpc-1443-premium/color.svg",
+        "grey": "assets/margin-frames/hafs-kfgqpc-1443-premium/grey.svg",
+        "mono": "assets/margin-frames/hafs-kfgqpc-1443-premium/mono.svg",
+        "line": "assets/margin-frames/hafs-kfgqpc-1443-premium/line.svg"
       },
-      "source_crop": "assets/margin-frames/hafs-kfqc-1443-premium/source.png",
+      "source_crop": "assets/margin-frames/hafs-kfgqpc-1443-premium/source.png",
       "palette": [
         {
           "name": "slot",
@@ -5812,9 +7126,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/hafs-kfqc-1443-premium/slices/cap.svg",
-          "bar": "assets/margin-frames/hafs-kfqc-1443-premium/slices/bar.svg",
-          "foot": "assets/margin-frames/hafs-kfqc-1443-premium/slices/foot.svg"
+          "cap": "assets/margin-frames/hafs-kfgqpc-1443-premium/slices/cap.svg",
+          "bar": "assets/margin-frames/hafs-kfgqpc-1443-premium/slices/bar.svg",
+          "foot": "assets/margin-frames/hafs-kfgqpc-1443-premium/slices/foot.svg"
         },
         "scale": 0.342466,
         "width": 133.22,
@@ -5850,13 +7164,13 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1443-premium",
+          "mushaf": "hafs-kfgqpc-1443-premium",
           "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
-          "file": "hafs-kfqc-1443-premium.pdf",
+          "file": "hafs-kfgqpc-1443-premium.pdf",
           "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
           "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
           "url_mirror": null,
@@ -5882,21 +7196,21 @@
       "pipeline_commit": "quran-assets e4c7615"
     },
     {
-      "id": "margin-frames/qalon-kfqc-1441",
+      "id": "margin-frames/qalun-kfgqpc-1441",
       "type": "margin-frames",
-      "style": "qalon-kfqc-1441",
+      "style": "qalun-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Qalun 'an Nafi'",
       "viewBox": "0 0 25.5907 100",
       "aspect": 0.255907,
       "variants": {
-        "color": "assets/margin-frames/qalon-kfqc-1441/color.svg",
-        "grey": "assets/margin-frames/qalon-kfqc-1441/grey.svg",
-        "mono": "assets/margin-frames/qalon-kfqc-1441/mono.svg",
-        "line": "assets/margin-frames/qalon-kfqc-1441/line.svg"
+        "color": "assets/margin-frames/qalun-kfgqpc-1441/color.svg",
+        "grey": "assets/margin-frames/qalun-kfgqpc-1441/grey.svg",
+        "mono": "assets/margin-frames/qalun-kfgqpc-1441/mono.svg",
+        "line": "assets/margin-frames/qalun-kfgqpc-1441/line.svg"
       },
-      "source_crop": "assets/margin-frames/qalon-kfqc-1441/source.png",
+      "source_crop": "assets/margin-frames/qalun-kfgqpc-1441/source.png",
       "palette": [
         {
           "name": "slot",
@@ -5947,9 +7261,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/qalon-kfqc-1441/slices/cap.svg",
-          "bar": "assets/margin-frames/qalon-kfqc-1441/slices/bar.svg",
-          "foot": "assets/margin-frames/qalon-kfqc-1441/slices/foot.svg"
+          "cap": "assets/margin-frames/qalun-kfgqpc-1441/slices/cap.svg",
+          "bar": "assets/margin-frames/qalun-kfgqpc-1441/slices/bar.svg",
+          "foot": "assets/margin-frames/qalun-kfgqpc-1441/slices/foot.svg"
         },
         "scale": 0.237699,
         "width": 107.66,
@@ -5992,11 +7306,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "qalon-kfqc-1443",
+      "label_layout": "qalun-kfgqpc-1443",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "qalon-kfqc-1441",
+          "mushaf": "qalun-kfgqpc-1441",
           "riwayah": "Qalun 'an Nafi'",
           "file": "qalon.pdf",
           "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
@@ -6024,21 +7338,21 @@
       "pipeline_commit": "quran-assets e4c7615"
     },
     {
-      "id": "margin-frames/shubah-kfqc-1442",
+      "id": "margin-frames/shubah-kfgqpc-1442",
       "type": "margin-frames",
-      "style": "shubah-kfqc-1442",
+      "style": "shubah-kfgqpc-1442",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Shu'bah 'an 'Asim",
       "viewBox": "0 0 48.8548 100",
       "aspect": 0.488548,
       "variants": {
-        "color": "assets/margin-frames/shubah-kfqc-1442/color.svg",
-        "grey": "assets/margin-frames/shubah-kfqc-1442/grey.svg",
-        "mono": "assets/margin-frames/shubah-kfqc-1442/mono.svg",
-        "line": "assets/margin-frames/shubah-kfqc-1442/line.svg"
+        "color": "assets/margin-frames/shubah-kfgqpc-1442/color.svg",
+        "grey": "assets/margin-frames/shubah-kfgqpc-1442/grey.svg",
+        "mono": "assets/margin-frames/shubah-kfgqpc-1442/mono.svg",
+        "line": "assets/margin-frames/shubah-kfgqpc-1442/line.svg"
       },
-      "source_crop": "assets/margin-frames/shubah-kfqc-1442/source.png",
+      "source_crop": "assets/margin-frames/shubah-kfgqpc-1442/source.png",
       "palette": [
         {
           "name": "slot",
@@ -6098,9 +7412,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/shubah-kfqc-1442/slices/cap.svg",
-          "bar": "assets/margin-frames/shubah-kfqc-1442/slices/bar.svg",
-          "foot": "assets/margin-frames/shubah-kfqc-1442/slices/foot.svg"
+          "cap": "assets/margin-frames/shubah-kfgqpc-1442/slices/cap.svg",
+          "bar": "assets/margin-frames/shubah-kfgqpc-1442/slices/bar.svg",
+          "foot": "assets/margin-frames/shubah-kfgqpc-1442/slices/foot.svg"
         },
         "scale": 0.356761,
         "width": 136.94,
@@ -6144,11 +7458,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "shubah-kfqc-1443",
+      "label_layout": "shubah-kfgqpc-1443",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "shubah-kfqc-1442",
+          "mushaf": "shubah-kfgqpc-1442",
           "riwayah": "Shu'bah 'an 'Asim",
           "file": "shubah.pdf",
           "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
@@ -6176,21 +7490,21 @@
       "pipeline_commit": "quran-assets e4c7615"
     },
     {
-      "id": "margin-frames/sousi-kfqc-1437",
+      "id": "margin-frames/susi-kfgqpc-1437",
       "type": "margin-frames",
-      "style": "sousi-kfqc-1437",
+      "style": "susi-kfgqpc-1437",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "al-Susi 'an Abi 'Amr",
       "viewBox": "0 0 48.331 100",
       "aspect": 0.48331,
       "variants": {
-        "color": "assets/margin-frames/sousi-kfqc-1437/color.svg",
-        "grey": "assets/margin-frames/sousi-kfqc-1437/grey.svg",
-        "mono": "assets/margin-frames/sousi-kfqc-1437/mono.svg",
-        "line": "assets/margin-frames/sousi-kfqc-1437/line.svg"
+        "color": "assets/margin-frames/susi-kfgqpc-1437/color.svg",
+        "grey": "assets/margin-frames/susi-kfgqpc-1437/grey.svg",
+        "mono": "assets/margin-frames/susi-kfgqpc-1437/mono.svg",
+        "line": "assets/margin-frames/susi-kfgqpc-1437/line.svg"
       },
-      "source_crop": "assets/margin-frames/sousi-kfqc-1437/source.png",
+      "source_crop": "assets/margin-frames/susi-kfgqpc-1437/source.png",
       "palette": [
         {
           "name": "slot",
@@ -6244,9 +7558,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/sousi-kfqc-1437/slices/cap.svg",
-          "bar": "assets/margin-frames/sousi-kfqc-1437/slices/bar.svg",
-          "foot": "assets/margin-frames/sousi-kfqc-1437/slices/foot.svg"
+          "cap": "assets/margin-frames/susi-kfgqpc-1437/slices/cap.svg",
+          "bar": "assets/margin-frames/susi-kfgqpc-1437/slices/bar.svg",
+          "foot": "assets/margin-frames/susi-kfgqpc-1437/slices/foot.svg"
         },
         "scale": 0.347705,
         "width": 139.0,
@@ -6280,11 +7594,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "douri-kfqc-1443",
+      "label_layout": "duri-kfgqpc-1443",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "sousi-kfqc-1437",
+          "mushaf": "susi-kfgqpc-1437",
           "riwayah": "al-Susi 'an Abi 'Amr",
           "file": "sousi.pdf",
           "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
@@ -6312,21 +7626,21 @@
       "pipeline_commit": "quran-assets e4c7615"
     },
     {
-      "id": "margin-frames/warsh-kfqc-1440",
+      "id": "margin-frames/warsh-kfgqpc-1440",
       "type": "margin-frames",
-      "style": "warsh-kfqc-1440",
+      "style": "warsh-kfgqpc-1440",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Warsh 'an Nafi'",
       "viewBox": "0 0 25.5907 100",
       "aspect": 0.255907,
       "variants": {
-        "color": "assets/margin-frames/warsh-kfqc-1440/color.svg",
-        "grey": "assets/margin-frames/warsh-kfqc-1440/grey.svg",
-        "mono": "assets/margin-frames/warsh-kfqc-1440/mono.svg",
-        "line": "assets/margin-frames/warsh-kfqc-1440/line.svg"
+        "color": "assets/margin-frames/warsh-kfgqpc-1440/color.svg",
+        "grey": "assets/margin-frames/warsh-kfgqpc-1440/grey.svg",
+        "mono": "assets/margin-frames/warsh-kfgqpc-1440/mono.svg",
+        "line": "assets/margin-frames/warsh-kfgqpc-1440/line.svg"
       },
-      "source_crop": "assets/margin-frames/warsh-kfqc-1440/source.png",
+      "source_crop": "assets/margin-frames/warsh-kfgqpc-1440/source.png",
       "palette": [
         {
           "name": "slot",
@@ -6377,9 +7691,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "cap": "assets/margin-frames/warsh-kfqc-1440/slices/cap.svg",
-          "bar": "assets/margin-frames/warsh-kfqc-1440/slices/bar.svg",
-          "foot": "assets/margin-frames/warsh-kfqc-1440/slices/foot.svg"
+          "cap": "assets/margin-frames/warsh-kfgqpc-1440/slices/cap.svg",
+          "bar": "assets/margin-frames/warsh-kfgqpc-1440/slices/bar.svg",
+          "foot": "assets/margin-frames/warsh-kfgqpc-1440/slices/foot.svg"
         },
         "scale": 0.237699,
         "width": 107.66,
@@ -6424,11 +7738,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "warsh-kfqc-1442",
+      "label_layout": "warsh-kfgqpc-1442",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "warsh-kfqc-1440",
+          "mushaf": "warsh-kfgqpc-1440",
           "riwayah": "Warsh 'an Nafi'",
           "file": "warsh.pdf",
           "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
@@ -6449,7 +7763,7 @@
         {
           "kind": "mushaf-scan",
           "use": "drawing",
-          "mushaf": "qalon-kfqc-1441",
+          "mushaf": "qalun-kfgqpc-1441",
           "riwayah": "Qalun 'an Nafi'",
           "file": "qalon.pdf",
           "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
@@ -6477,23 +7791,396 @@
       "pipeline_commit": "quran-assets e4c7615"
     },
     {
-      "id": "opening-frames/hafs-kfqc-1441",
+      "id": "opening-frames/hafs-kfgqpc-1405",
       "type": "opening-frames",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1405",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 61.7121 100",
+      "aspect": 0.617121,
+      "variants": {
+        "color": "assets/opening-frames/hafs-kfgqpc-1405/color.svg",
+        "grey": "assets/opening-frames/hafs-kfgqpc-1405/grey.svg",
+        "mono": "assets/opening-frames/hafs-kfgqpc-1405/mono.svg",
+        "line": "assets/opening-frames/hafs-kfgqpc-1405/line.svg",
+        "color-2": "assets/opening-frames/hafs-kfgqpc-1405/color-2.svg",
+        "grey-2": "assets/opening-frames/hafs-kfgqpc-1405/grey-2.svg",
+        "mono-2": "assets/opening-frames/hafs-kfgqpc-1405/mono-2.svg",
+        "line-2": "assets/opening-frames/hafs-kfgqpc-1405/line-2.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#181b15"
+        },
+        {
+          "name": "c2",
+          "hex": "#58a8b4"
+        },
+        {
+          "name": "c3",
+          "hex": "#192a82"
+        },
+        {
+          "name": "c4",
+          "hex": "#8b7338"
+        },
+        {
+          "name": "c5",
+          "hex": "#2e944e"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 7.1692,
+          "y": 37.2942,
+          "w": 24.3201,
+          "h": 24.7499,
+          "cx": 19.329250000000002,
+          "cy": 49.669149999999995
+        },
+        {
+          "role": "surah-name",
+          "page": 1,
+          "x": 13.7585,
+          "y": 24.7158,
+          "w": 11.005,
+          "h": 4.6385,
+          "cx": 19.261,
+          "cy": 27.035050000000002
+        },
+        {
+          "role": "text-area",
+          "page": 2,
+          "x": 30.2228,
+          "y": 37.2942,
+          "w": 24.3201,
+          "h": 24.7499,
+          "cx": 42.38285,
+          "cy": 49.669149999999995
+        },
+        {
+          "role": "surah-name",
+          "page": 2,
+          "x": 36.9486,
+          "y": 24.7158,
+          "w": 11.005,
+          "h": 4.6385,
+          "cx": 42.4511,
+          "cy": 27.035050000000002
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 4,
+          "crop_box_px": [
+            67,
+            9,
+            746,
+            1100
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "opening-frames/hafs-kfgqpc-1405-coloured",
+      "type": "opening-frames",
+      "style": "hafs-kfgqpc-1405-coloured",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH, coloured copy printed in 1406 AH)",
+      "viewBox": "0 0 67.7585 100",
+      "aspect": 0.677585,
+      "variants": {
+        "color": "assets/opening-frames/hafs-kfgqpc-1405-coloured/color.svg",
+        "grey": "assets/opening-frames/hafs-kfgqpc-1405-coloured/grey.svg",
+        "mono": "assets/opening-frames/hafs-kfgqpc-1405-coloured/mono.svg",
+        "line": "assets/opening-frames/hafs-kfgqpc-1405-coloured/line.svg",
+        "color-2": "assets/opening-frames/hafs-kfgqpc-1405-coloured/color-2.svg",
+        "grey-2": "assets/opening-frames/hafs-kfgqpc-1405-coloured/grey-2.svg",
+        "mono-2": "assets/opening-frames/hafs-kfgqpc-1405-coloured/mono-2.svg",
+        "line-2": "assets/opening-frames/hafs-kfgqpc-1405-coloured/line-2.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#1c1816"
+        },
+        {
+          "name": "c2",
+          "hex": "#60c1d4"
+        },
+        {
+          "name": "c3",
+          "hex": "#294db3"
+        },
+        {
+          "name": "c4",
+          "hex": "#b99b76"
+        },
+        {
+          "name": "c5",
+          "hex": "#50a548"
+        },
+        {
+          "name": "c6",
+          "hex": "#f27622"
+        },
+        {
+          "name": "c7",
+          "hex": "#997e50"
+        },
+        {
+          "name": "c8",
+          "hex": "#36812c"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 16.6388,
+          "y": 38.3044,
+          "w": 22.8987,
+          "h": 23.3034,
+          "cx": 28.08815,
+          "cy": 49.9561
+        },
+        {
+          "role": "surah-name",
+          "page": 1,
+          "x": 22.8431,
+          "y": 26.4611,
+          "w": 10.3618,
+          "h": 4.3674,
+          "cx": 28.024,
+          "cy": 28.644799999999996
+        },
+        {
+          "role": "text-area",
+          "page": 2,
+          "x": 28.2209,
+          "y": 38.3044,
+          "w": 22.8987,
+          "h": 23.3034,
+          "cx": 39.67025,
+          "cy": 49.9561
+        },
+        {
+          "role": "surah-name",
+          "page": 2,
+          "x": 34.5536,
+          "y": 26.4611,
+          "w": 10.3618,
+          "h": 4.3674,
+          "cx": 39.734500000000004,
+          "cy": 28.644799999999996
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-coloured",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH, coloured copy printed in 1406 AH)",
+          "file": "01. مصحف المدينة ملون القديم - 1405_1984.pdf",
+          "sha256": "2199245a98a64ad0782d35adeb14ac2e03f63505e96581eaecaa041daa1a3775",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 6,
+          "crop_box_px": [
+            2,
+            36,
+            906,
+            1378
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "opening-frames/hafs-kfgqpc-1414",
+      "type": "opening-frames",
+      "style": "hafs-kfgqpc-1414",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+      "viewBox": "0 0 73.3291 100",
+      "aspect": 0.733291,
+      "variants": {
+        "color": "assets/opening-frames/hafs-kfgqpc-1414/color.svg",
+        "grey": "assets/opening-frames/hafs-kfgqpc-1414/grey.svg",
+        "mono": "assets/opening-frames/hafs-kfgqpc-1414/mono.svg",
+        "line": "assets/opening-frames/hafs-kfgqpc-1414/line.svg",
+        "color-2": "assets/opening-frames/hafs-kfgqpc-1414/color-2.svg",
+        "grey-2": "assets/opening-frames/hafs-kfgqpc-1414/grey-2.svg",
+        "mono-2": "assets/opening-frames/hafs-kfgqpc-1414/mono-2.svg",
+        "line-2": "assets/opening-frames/hafs-kfgqpc-1414/line-2.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        },
+        {
+          "name": "c2",
+          "hex": "#aee3d8"
+        },
+        {
+          "name": "c3",
+          "hex": "#3db8c4"
+        },
+        {
+          "name": "c4",
+          "hex": "#12b59f"
+        },
+        {
+          "name": "c5",
+          "hex": "#a98a62"
+        },
+        {
+          "name": "c6",
+          "hex": "#fb5a3c"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 21.106,
+          "y": 36.663,
+          "w": 22.5239,
+          "h": 27.0242,
+          "cx": 32.36795,
+          "cy": 50.1751
+        },
+        {
+          "role": "surah-name",
+          "page": 1,
+          "x": 25.3342,
+          "y": 25.2228,
+          "w": 14.0038,
+          "h": 4.2171,
+          "cx": 32.3361,
+          "cy": 27.33135
+        },
+        {
+          "role": "text-area",
+          "page": 2,
+          "x": 29.6992,
+          "y": 36.663,
+          "w": 22.5239,
+          "h": 27.0242,
+          "cx": 40.96115,
+          "cy": 50.1751
+        },
+        {
+          "role": "surah-name",
+          "page": 2,
+          "x": 33.9911,
+          "y": 25.2228,
+          "w": 14.0038,
+          "h": 4.2171,
+          "cx": 40.993,
+          "cy": 27.33135
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1414",
+          "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+          "file": "001.jpg",
+          "sha256": "dc8717a7be9c9840b27c7ce4497acbf0931cbc1fb9da06ddbfc684a3264b3763",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            173,
+            440,
+            4781,
+            6724
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "opening-frames/hafs-kfgqpc-1441",
+      "type": "opening-frames",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
       "viewBox": "0 0 61.703 100",
       "aspect": 0.61703,
       "variants": {
-        "color": "assets/opening-frames/hafs-kfqc-1441/color.svg",
-        "grey": "assets/opening-frames/hafs-kfqc-1441/grey.svg",
-        "mono": "assets/opening-frames/hafs-kfqc-1441/mono.svg",
-        "line": "assets/opening-frames/hafs-kfqc-1441/line.svg",
-        "color-2": "assets/opening-frames/hafs-kfqc-1441/color-2.svg",
-        "grey-2": "assets/opening-frames/hafs-kfqc-1441/grey-2.svg",
-        "mono-2": "assets/opening-frames/hafs-kfqc-1441/mono-2.svg",
-        "line-2": "assets/opening-frames/hafs-kfqc-1441/line-2.svg"
+        "color": "assets/opening-frames/hafs-kfgqpc-1441/color.svg",
+        "grey": "assets/opening-frames/hafs-kfgqpc-1441/grey.svg",
+        "mono": "assets/opening-frames/hafs-kfgqpc-1441/mono.svg",
+        "line": "assets/opening-frames/hafs-kfgqpc-1441/line.svg",
+        "color-2": "assets/opening-frames/hafs-kfgqpc-1441/color-2.svg",
+        "grey-2": "assets/opening-frames/hafs-kfgqpc-1441/grey-2.svg",
+        "mono-2": "assets/opening-frames/hafs-kfgqpc-1441/mono-2.svg",
+        "line-2": "assets/opening-frames/hafs-kfgqpc-1441/line-2.svg"
       },
       "palette": [
         {
@@ -6599,7 +8286,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
           "file": "MushafMadinaHafsGreen1441HQ.pdf",
           "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -6627,21 +8314,21 @@
       "pipeline_commit": "quran-assets 0b2e309"
     },
     {
-      "id": "page-frames/douri-kfqc-1443",
+      "id": "page-frames/duri-kfgqpc-1443",
       "type": "page-frames",
-      "style": "douri-kfqc-1443",
+      "style": "duri-kfgqpc-1443",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "al-Duri 'an Abi 'Amr",
       "viewBox": "0 0 68.5062 100",
       "aspect": 0.685062,
       "variants": {
-        "color": "assets/page-frames/douri-kfqc-1443/color.svg",
-        "grey": "assets/page-frames/douri-kfqc-1443/grey.svg",
-        "mono": "assets/page-frames/douri-kfqc-1443/mono.svg",
-        "line": "assets/page-frames/douri-kfqc-1443/line.svg"
+        "color": "assets/page-frames/duri-kfgqpc-1443/color.svg",
+        "grey": "assets/page-frames/duri-kfgqpc-1443/grey.svg",
+        "mono": "assets/page-frames/duri-kfgqpc-1443/mono.svg",
+        "line": "assets/page-frames/duri-kfgqpc-1443/line.svg"
       },
-      "source_crop": "assets/page-frames/douri-kfqc-1443/source.jpg",
+      "source_crop": "assets/page-frames/duri-kfgqpc-1443/source.jpg",
       "palette": [
         {
           "name": "slot",
@@ -6701,9 +8388,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "edge": "assets/page-frames/douri-kfqc-1443/slices/edge.svg",
-          "joint": "assets/page-frames/douri-kfqc-1443/slices/joint.svg",
-          "corner": "assets/page-frames/douri-kfqc-1443/slices/corner.svg"
+          "edge": "assets/page-frames/duri-kfgqpc-1443/slices/edge.svg",
+          "joint": "assets/page-frames/duri-kfgqpc-1443/slices/joint.svg",
+          "corner": "assets/page-frames/duri-kfgqpc-1443/slices/corner.svg"
         },
         "scale": 0.055471,
         "outset": 24.18,
@@ -6747,11 +8434,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "douri-kfqc-1443",
+      "label_layout": "duri-kfgqpc-1443",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "douri-kfqc-1443",
+          "mushaf": "duri-kfgqpc-1443",
           "riwayah": "al-Duri 'an Abi 'Amr",
           "file": "douri.pdf",
           "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
@@ -6779,19 +8466,263 @@
       "pipeline_commit": "quran-assets 078b087"
     },
     {
-      "id": "page-frames/hafs-kfqc-1414",
+      "id": "page-frames/hafs-kfgqpc-1405",
       "type": "page-frames",
-      "style": "hafs-kfqc-1414",
+      "style": "hafs-kfgqpc-1405",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 69.2187 100",
+      "aspect": 0.692187,
+      "variants": {
+        "color": "assets/page-frames/hafs-kfgqpc-1405/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1405/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1405/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1405/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c2",
+          "hex": "#cce2bf"
+        },
+        {
+          "name": "c3",
+          "hex": "#5b9e65"
+        },
+        {
+          "name": "c4",
+          "hex": "#93773c"
+        },
+        {
+          "name": "line",
+          "hex": "#93773c",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        4.33
+      ],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 3.4748,
+          "y": 3.463,
+          "w": 62.2691,
+          "h": 93.074,
+          "cx": 34.60935,
+          "cy": 50.0
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "edge": "assets/page-frames/hafs-kfgqpc-1405/slices/edge.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1405/slices/joint.svg",
+          "corner": "assets/page-frames/hafs-kfgqpc-1405/slices/corner.svg"
+        },
+        "scale": 0.013564,
+        "outset": 17.25,
+        "inset": 238.93,
+        "solid": {
+          "line": [
+            4
+          ],
+          "mono": [
+            2,
+            3,
+            4
+          ]
+        },
+        "axis": 239.82,
+        "repeat": 254.944,
+        "cut": 112.0,
+        "printed": {
+          "top": 18,
+          "side": 27,
+          "bottom": 18
+        },
+        "one_outline": true,
+        "stretch": 0.9966,
+        "grey": {
+          "#5b9e65": "#8f8f8f",
+          "#93773c": "#7b7b7b",
+          "#cce2bf": "#dbdbdb"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 8,
+          "crop_box_px": [
+            27,
+            125,
+            668,
+            1050
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "page-frames/hafs-kfgqpc-1405-green",
+      "type": "page-frames",
+      "style": "hafs-kfgqpc-1405-green",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 63.9641 100",
+      "aspect": 0.639641,
+      "variants": {
+        "color": "assets/page-frames/hafs-kfgqpc-1405-green/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1405-green/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1405-green/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1405-green/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c2",
+          "hex": "#a6d5b8"
+        },
+        {
+          "name": "c3",
+          "hex": "#85c29c"
+        },
+        {
+          "name": "c4",
+          "hex": "#5c5a57"
+        },
+        {
+          "name": "c5",
+          "hex": "#b8e4c4",
+          "shade": true
+        },
+        {
+          "name": "line",
+          "hex": "#5c5a57",
+          "stroke": true
+        }
+      ],
+      "stroke_widths_px": [
+        8.57,
+        8.67
+      ],
+      "slots": [
+        {
+          "role": "text-area",
+          "x": 3.0445,
+          "y": 3.028,
+          "w": 57.8752,
+          "h": 93.9439,
+          "cx": 31.9821,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "slices": {
+        "files": {
+          "edge": "assets/page-frames/hafs-kfgqpc-1405-green/slices/edge.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1405-green/slices/joint.svg",
+          "corner": "assets/page-frames/hafs-kfgqpc-1405-green/slices/corner.svg"
+        },
+        "scale": 0.017418,
+        "outset": 0.1,
+        "inset": 174.69,
+        "solid": {
+          "line": [
+            6
+          ],
+          "mono": [
+            3,
+            6
+          ]
+        },
+        "axis": 296.0,
+        "repeat": 140.0,
+        "cut": 35.0,
+        "printed": {
+          "top": 22,
+          "side": 37,
+          "bottom": 22
+        },
+        "one_outline": true,
+        "stretch": 0.9946,
+        "grey": {
+          "#5c5a57": "#5a5a5a",
+          "#85c29c": "#b5b5b5",
+          "#a6d5b8": "#cbcbcb",
+          "#b8e4c4": "#dadada"
+        }
+      },
+      "label_layout": "hafs-kfgqpc-1441",
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-green",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "001.jpg (600 dpi scan of page 375 of the green print, not distributed)",
+          "sha256": "0361a01431d4864813a6b4d542cc32e6b78f0db8e62123e33415c878bb14966e",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            0,
+            0,
+            4418,
+            6526
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "page-frames/hafs-kfgqpc-1414",
+      "type": "page-frames",
+      "style": "hafs-kfgqpc-1414",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
       "viewBox": "0 0 70.2832 100",
       "aspect": 0.702832,
       "variants": {
-        "color": "assets/page-frames/hafs-kfqc-1414/color.svg",
-        "grey": "assets/page-frames/hafs-kfqc-1414/grey.svg",
-        "mono": "assets/page-frames/hafs-kfqc-1414/mono.svg",
-        "line": "assets/page-frames/hafs-kfqc-1414/line.svg"
+        "color": "assets/page-frames/hafs-kfgqpc-1414/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1414/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1414/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1414/line.svg"
       },
       "palette": [
         {
@@ -6812,11 +8743,11 @@
         },
         {
           "name": "c4",
-          "hex": "#a98a62"
+          "hex": "#b09068"
         },
         {
           "name": "c5",
-          "hex": "#fb5a3c"
+          "hex": "#fc5e3d"
         },
         {
           "name": "c6",
@@ -6829,7 +8760,7 @@
         }
       ],
       "stroke_widths_px": [
-        3.74,
+        3.01,
         4.78,
         11.83
       ],
@@ -6847,9 +8778,15 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "edge": "assets/page-frames/hafs-kfqc-1414/slices/edge.svg",
-          "joint": "assets/page-frames/hafs-kfqc-1414/slices/joint.svg",
-          "corner": "assets/page-frames/hafs-kfqc-1414/slices/corner.svg"
+          "corner": "assets/page-frames/hafs-kfgqpc-1414/slices/corner.svg",
+          "rail": "assets/page-frames/hafs-kfgqpc-1414/slices/rail.svg",
+          "mid": "assets/page-frames/hafs-kfgqpc-1414/slices/mid.svg",
+          "mid-side": "assets/page-frames/hafs-kfgqpc-1414/slices/mid-side.svg",
+          "u1": "assets/page-frames/hafs-kfgqpc-1414/slices/u1.svg",
+          "u2": "assets/page-frames/hafs-kfgqpc-1414/slices/u2.svg",
+          "s1": "assets/page-frames/hafs-kfgqpc-1414/slices/s1.svg",
+          "s2": "assets/page-frames/hafs-kfgqpc-1414/slices/s2.svg",
+          "s4": "assets/page-frames/hafs-kfgqpc-1414/slices/s4.svg"
         },
         "scale": 0.034157,
         "outset": 47.9,
@@ -6865,28 +8802,88 @@
             10
           ]
         },
-        "axis": 328.42,
+        "axis": 402.42,
         "repeat": 435.0,
-        "cut": 74.0,
-        "printed": {
-          "top": 3,
-          "side": 5,
-          "bottom": 3
+        "cut": 0.001,
+        "run": {
+          "axis_side": 402.42,
+          "top": [
+            "u1"
+          ],
+          "side": [
+            "s1",
+            "s2"
+          ],
+          "even": {
+            "top": "u2",
+            "side": "s4"
+          },
+          "steps": {
+            "u2": 287.0,
+            "s4": 287.0,
+            "u1": 435.0,
+            "s1": 435.0,
+            "s2": 435.0,
+            "mid": 287.0,
+            "mid-side": 287.0
+          },
+          "spare": {
+            "top": "u1",
+            "side": "s2"
+          },
+          "drop": {
+            "top": [
+              "u1"
+            ],
+            "side": [
+              "s2",
+              "s1"
+            ]
+          },
+          "over": {
+            "mid": 47.9,
+            "mid-side": 47.9,
+            "u1": 47.9,
+            "u2": 47.9,
+            "s1": 47.9,
+            "s2": 47.9,
+            "s4": 47.9
+          }
         },
+        "printed": {
+          "top": [
+            "u1",
+            "mid",
+            "u1"
+          ],
+          "side": [
+            "s1",
+            "s2",
+            "mid-side",
+            "s2",
+            "s1"
+          ],
+          "bottom": [
+            "u1",
+            "mid",
+            "u1"
+          ]
+        },
+        "one_outline": true,
         "grey": {
           "#231f20": "#202020",
-          "#2fbcc0": "#bababa",
-          "#a98a62": "#8f8f8f",
+          "#2fbcc0": "#bebebe",
           "#aee0d9": "#d6d6d6",
-          "#fb5a3c": "#a4a4a4",
-          "#fbd3c2": "#ededed"
+          "#b09068": "#a8a8a8",
+          "#fbd3c2": "#ededed",
+          "#fc5e3d": "#939393"
         }
       },
-      "label_layout": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1414",
+          "mushaf": "hafs-kfgqpc-1414",
           "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
           "file": "page-106-all.pdf",
           "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -6911,24 +8908,24 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets 078b087"
+      "pipeline_commit": "quran-assets 19e766d"
     },
     {
-      "id": "page-frames/hafs-kfqc-1440-large",
+      "id": "page-frames/hafs-kfgqpc-1440-large",
       "type": "page-frames",
-      "style": "hafs-kfqc-1440-large",
+      "style": "hafs-kfgqpc-1440-large",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, large)",
       "viewBox": "0 0 63.9369 100",
       "aspect": 0.639369,
       "variants": {
-        "color": "assets/page-frames/hafs-kfqc-1440-large/color.svg",
-        "grey": "assets/page-frames/hafs-kfqc-1440-large/grey.svg",
-        "mono": "assets/page-frames/hafs-kfqc-1440-large/mono.svg",
-        "line": "assets/page-frames/hafs-kfqc-1440-large/line.svg"
+        "color": "assets/page-frames/hafs-kfgqpc-1440-large/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1440-large/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1440-large/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1440-large/line.svg"
       },
-      "source_crop": "assets/page-frames/hafs-kfqc-1440-large/source.jpg",
+      "source_crop": "assets/page-frames/hafs-kfgqpc-1440-large/source.jpg",
       "palette": [
         {
           "name": "slot",
@@ -7011,12 +9008,12 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "corner": "assets/page-frames/hafs-kfqc-1440-large/slices/corner.svg",
-          "joint": "assets/page-frames/hafs-kfqc-1440-large/slices/joint.svg",
-          "edge": "assets/page-frames/hafs-kfqc-1440-large/slices/edge.svg",
-          "edge-short": "assets/page-frames/hafs-kfqc-1440-large/slices/edge-short.svg",
-          "plaque": "assets/page-frames/hafs-kfqc-1440-large/slices/plaque.svg",
-          "plaque-bar": "assets/page-frames/hafs-kfqc-1440-large/slices/plaque-bar.svg"
+          "corner": "assets/page-frames/hafs-kfgqpc-1440-large/slices/corner.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1440-large/slices/joint.svg",
+          "edge": "assets/page-frames/hafs-kfgqpc-1440-large/slices/edge.svg",
+          "edge-short": "assets/page-frames/hafs-kfgqpc-1440-large/slices/edge-short.svg",
+          "plaque": "assets/page-frames/hafs-kfgqpc-1440-large/slices/plaque.svg",
+          "plaque-bar": "assets/page-frames/hafs-kfgqpc-1440-large/slices/plaque-bar.svg"
         },
         "scale": 0.056885,
         "outset": 0.93,
@@ -7075,11 +9072,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1440-large",
+          "mushaf": "hafs-kfgqpc-1440-large",
           "riwayah": "Hafs 'an 'Asim (Madinah, large)",
           "file": "juzuamma-2.pdf",
           "sha256": "5d14f40fe3b52ad31d46b5b4c5df039c2c7a7b4d37deaf907c66461521dce30a",
@@ -7100,9 +9097,9 @@
         {
           "kind": "mushaf-scan",
           "use": "layout",
-          "mushaf": "hafs-kfqc-1440-large",
+          "mushaf": "hafs-kfgqpc-1440-large",
           "riwayah": "Hafs 'an 'Asim (Madinah, large)",
-          "file": "hafs-kfqc-1440-large.pdf",
+          "file": "hafs-kfgqpc-1440-large.pdf",
           "sha256": "369fc3ef1df33320a53554c25a6ba1b860a3882e63b12ed00bcf215d68e07cb3",
           "url": "https://dn721901.ca.archive.org/0/items/20240716_20240716_0926/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A8%D8%AD%D8%AC%D9%85%20%D9%83%D8%A8%D9%8A%D8%B1.pdf",
           "archive_item": "20240716_20240716_0926",
@@ -7125,19 +9122,19 @@
       "pipeline_commit": "quran-assets 078b087"
     },
     {
-      "id": "page-frames/hafs-kfqc-1441",
+      "id": "page-frames/hafs-kfgqpc-1441",
       "type": "page-frames",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
       "viewBox": "0 0 65.0839 100",
       "aspect": 0.650839,
       "variants": {
-        "color": "assets/page-frames/hafs-kfqc-1441/color.svg",
-        "grey": "assets/page-frames/hafs-kfqc-1441/grey.svg",
-        "mono": "assets/page-frames/hafs-kfqc-1441/mono.svg",
-        "line": "assets/page-frames/hafs-kfqc-1441/line.svg"
+        "color": "assets/page-frames/hafs-kfgqpc-1441/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1441/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1441/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1441/line.svg"
       },
       "palette": [
         {
@@ -7185,9 +9182,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "edge": "assets/page-frames/hafs-kfqc-1441/slices/edge.svg",
-          "joint": "assets/page-frames/hafs-kfqc-1441/slices/joint.svg",
-          "corner": "assets/page-frames/hafs-kfqc-1441/slices/corner.svg"
+          "edge": "assets/page-frames/hafs-kfgqpc-1441/slices/edge.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1441/slices/joint.svg",
+          "corner": "assets/page-frames/hafs-kfgqpc-1441/slices/corner.svg"
         },
         "scale": 0.044373,
         "outset": 0.0,
@@ -7354,11 +9351,11 @@
           "#fab8e3": "#cccccc"
         }
       },
-      "label_layout": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
           "file": "MushafMadinaHafsGreen1441HQ.pdf",
           "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -7386,21 +9383,21 @@
       "pipeline_commit": "quran-assets 0b2e309"
     },
     {
-      "id": "page-frames/hafs-kfqc-1443-premium",
+      "id": "page-frames/hafs-kfgqpc-1443-premium",
       "type": "page-frames",
-      "style": "hafs-kfqc-1443-premium",
+      "style": "hafs-kfgqpc-1443-premium",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
       "viewBox": "0 0 70.253 100",
       "aspect": 0.70253,
       "variants": {
-        "color": "assets/page-frames/hafs-kfqc-1443-premium/color.svg",
-        "grey": "assets/page-frames/hafs-kfqc-1443-premium/grey.svg",
-        "mono": "assets/page-frames/hafs-kfqc-1443-premium/mono.svg",
-        "line": "assets/page-frames/hafs-kfqc-1443-premium/line.svg"
+        "color": "assets/page-frames/hafs-kfgqpc-1443-premium/color.svg",
+        "grey": "assets/page-frames/hafs-kfgqpc-1443-premium/grey.svg",
+        "mono": "assets/page-frames/hafs-kfgqpc-1443-premium/mono.svg",
+        "line": "assets/page-frames/hafs-kfgqpc-1443-premium/line.svg"
       },
-      "source_crop": "assets/page-frames/hafs-kfqc-1443-premium/source.jpg",
+      "source_crop": "assets/page-frames/hafs-kfgqpc-1443-premium/source.jpg",
       "palette": [
         {
           "name": "slot",
@@ -7471,9 +9468,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "edge": "assets/page-frames/hafs-kfqc-1443-premium/slices/edge.svg",
-          "joint": "assets/page-frames/hafs-kfqc-1443-premium/slices/joint.svg",
-          "corner": "assets/page-frames/hafs-kfqc-1443-premium/slices/corner.svg"
+          "edge": "assets/page-frames/hafs-kfgqpc-1443-premium/slices/edge.svg",
+          "joint": "assets/page-frames/hafs-kfgqpc-1443-premium/slices/joint.svg",
+          "corner": "assets/page-frames/hafs-kfgqpc-1443-premium/slices/corner.svg"
         },
         "scale": 0.045931,
         "outset": 61.8,
@@ -7534,13 +9531,13 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "hafs-kfqc-1441",
+      "label_layout": "hafs-kfgqpc-1441",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1443-premium",
+          "mushaf": "hafs-kfgqpc-1443-premium",
           "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
-          "file": "hafs-kfqc-1443-premium.pdf",
+          "file": "hafs-kfgqpc-1443-premium.pdf",
           "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
           "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
           "url_mirror": null,
@@ -7566,21 +9563,21 @@
       "pipeline_commit": "quran-assets 078b087"
     },
     {
-      "id": "page-frames/qalon-kfqc-1441",
+      "id": "page-frames/qalun-kfgqpc-1441",
       "type": "page-frames",
-      "style": "qalon-kfqc-1441",
+      "style": "qalun-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Qalun 'an Nafi'",
       "viewBox": "0 0 68.4447 100",
       "aspect": 0.684447,
       "variants": {
-        "color": "assets/page-frames/qalon-kfqc-1441/color.svg",
-        "grey": "assets/page-frames/qalon-kfqc-1441/grey.svg",
-        "mono": "assets/page-frames/qalon-kfqc-1441/mono.svg",
-        "line": "assets/page-frames/qalon-kfqc-1441/line.svg"
+        "color": "assets/page-frames/qalun-kfgqpc-1441/color.svg",
+        "grey": "assets/page-frames/qalun-kfgqpc-1441/grey.svg",
+        "mono": "assets/page-frames/qalun-kfgqpc-1441/mono.svg",
+        "line": "assets/page-frames/qalun-kfgqpc-1441/line.svg"
       },
-      "source_crop": "assets/page-frames/qalon-kfqc-1441/source.jpg",
+      "source_crop": "assets/page-frames/qalun-kfgqpc-1441/source.jpg",
       "palette": [
         {
           "name": "slot",
@@ -7636,9 +9633,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "edge": "assets/page-frames/qalon-kfqc-1441/slices/edge.svg",
-          "joint": "assets/page-frames/qalon-kfqc-1441/slices/joint.svg",
-          "corner": "assets/page-frames/qalon-kfqc-1441/slices/corner.svg"
+          "edge": "assets/page-frames/qalun-kfgqpc-1441/slices/edge.svg",
+          "joint": "assets/page-frames/qalun-kfgqpc-1441/slices/joint.svg",
+          "corner": "assets/page-frames/qalun-kfgqpc-1441/slices/corner.svg"
         },
         "scale": 0.055727,
         "outset": 21.35,
@@ -7675,11 +9672,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "qalon-kfqc-1443",
+      "label_layout": "qalun-kfgqpc-1443",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "qalon-kfqc-1441",
+          "mushaf": "qalun-kfgqpc-1441",
           "riwayah": "Qalun 'an Nafi'",
           "file": "qalon.pdf",
           "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
@@ -7707,21 +9704,21 @@
       "pipeline_commit": "quran-assets 078b087"
     },
     {
-      "id": "page-frames/shubah-kfqc-1442",
+      "id": "page-frames/shubah-kfgqpc-1442",
       "type": "page-frames",
-      "style": "shubah-kfqc-1442",
+      "style": "shubah-kfgqpc-1442",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Shu'bah 'an 'Asim",
       "viewBox": "0 0 68.5721 100",
       "aspect": 0.685721,
       "variants": {
-        "color": "assets/page-frames/shubah-kfqc-1442/color.svg",
-        "grey": "assets/page-frames/shubah-kfqc-1442/grey.svg",
-        "mono": "assets/page-frames/shubah-kfqc-1442/mono.svg",
-        "line": "assets/page-frames/shubah-kfqc-1442/line.svg"
+        "color": "assets/page-frames/shubah-kfgqpc-1442/color.svg",
+        "grey": "assets/page-frames/shubah-kfgqpc-1442/grey.svg",
+        "mono": "assets/page-frames/shubah-kfgqpc-1442/mono.svg",
+        "line": "assets/page-frames/shubah-kfgqpc-1442/line.svg"
       },
-      "source_crop": "assets/page-frames/shubah-kfqc-1442/source.jpg",
+      "source_crop": "assets/page-frames/shubah-kfgqpc-1442/source.jpg",
       "palette": [
         {
           "name": "slot",
@@ -7782,9 +9779,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "edge": "assets/page-frames/shubah-kfqc-1442/slices/edge.svg",
-          "joint": "assets/page-frames/shubah-kfqc-1442/slices/joint.svg",
-          "corner": "assets/page-frames/shubah-kfqc-1442/slices/corner.svg"
+          "edge": "assets/page-frames/shubah-kfgqpc-1442/slices/edge.svg",
+          "joint": "assets/page-frames/shubah-kfgqpc-1442/slices/joint.svg",
+          "corner": "assets/page-frames/shubah-kfgqpc-1442/slices/corner.svg"
         },
         "scale": 0.055464,
         "outset": 23.81,
@@ -7837,11 +9834,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "shubah-kfqc-1443",
+      "label_layout": "shubah-kfgqpc-1443",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "shubah-kfqc-1442",
+          "mushaf": "shubah-kfgqpc-1442",
           "riwayah": "Shu'bah 'an 'Asim",
           "file": "shubah.pdf",
           "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
@@ -7869,21 +9866,21 @@
       "pipeline_commit": "quran-assets 078b087"
     },
     {
-      "id": "page-frames/sousi-kfqc-1437",
+      "id": "page-frames/susi-kfgqpc-1437",
       "type": "page-frames",
-      "style": "sousi-kfqc-1437",
+      "style": "susi-kfgqpc-1437",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "al-Susi 'an Abi 'Amr",
       "viewBox": "0 0 68.5062 100",
       "aspect": 0.685062,
       "variants": {
-        "color": "assets/page-frames/sousi-kfqc-1437/color.svg",
-        "grey": "assets/page-frames/sousi-kfqc-1437/grey.svg",
-        "mono": "assets/page-frames/sousi-kfqc-1437/mono.svg",
-        "line": "assets/page-frames/sousi-kfqc-1437/line.svg"
+        "color": "assets/page-frames/susi-kfgqpc-1437/color.svg",
+        "grey": "assets/page-frames/susi-kfgqpc-1437/grey.svg",
+        "mono": "assets/page-frames/susi-kfgqpc-1437/mono.svg",
+        "line": "assets/page-frames/susi-kfgqpc-1437/line.svg"
       },
-      "source_crop": "assets/page-frames/sousi-kfqc-1437/source.jpg",
+      "source_crop": "assets/page-frames/susi-kfgqpc-1437/source.jpg",
       "palette": [
         {
           "name": "slot",
@@ -7942,9 +9939,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "edge": "assets/page-frames/sousi-kfqc-1437/slices/edge.svg",
-          "joint": "assets/page-frames/sousi-kfqc-1437/slices/joint.svg",
-          "corner": "assets/page-frames/sousi-kfqc-1437/slices/corner.svg"
+          "edge": "assets/page-frames/susi-kfgqpc-1437/slices/edge.svg",
+          "joint": "assets/page-frames/susi-kfgqpc-1437/slices/joint.svg",
+          "corner": "assets/page-frames/susi-kfgqpc-1437/slices/corner.svg"
         },
         "scale": 0.055471,
         "outset": 24.18,
@@ -7977,11 +9974,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "douri-kfqc-1443",
+      "label_layout": "duri-kfgqpc-1443",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "sousi-kfqc-1437",
+          "mushaf": "susi-kfgqpc-1437",
           "riwayah": "al-Susi 'an Abi 'Amr",
           "file": "sousi.pdf",
           "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
@@ -8002,7 +9999,7 @@
         {
           "kind": "mushaf-scan",
           "use": "drawing",
-          "mushaf": "douri-kfqc-1443",
+          "mushaf": "duri-kfgqpc-1443",
           "riwayah": "al-Duri 'an Abi 'Amr",
           "file": "douri.pdf",
           "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
@@ -8030,21 +10027,21 @@
       "pipeline_commit": "quran-assets 078b087"
     },
     {
-      "id": "page-frames/warsh-kfqc-1440",
+      "id": "page-frames/warsh-kfgqpc-1440",
       "type": "page-frames",
-      "style": "warsh-kfqc-1440",
+      "style": "warsh-kfgqpc-1440",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Warsh 'an Nafi'",
       "viewBox": "0 0 68.4447 100",
       "aspect": 0.684447,
       "variants": {
-        "color": "assets/page-frames/warsh-kfqc-1440/color.svg",
-        "grey": "assets/page-frames/warsh-kfqc-1440/grey.svg",
-        "mono": "assets/page-frames/warsh-kfqc-1440/mono.svg",
-        "line": "assets/page-frames/warsh-kfqc-1440/line.svg"
+        "color": "assets/page-frames/warsh-kfgqpc-1440/color.svg",
+        "grey": "assets/page-frames/warsh-kfgqpc-1440/grey.svg",
+        "mono": "assets/page-frames/warsh-kfgqpc-1440/mono.svg",
+        "line": "assets/page-frames/warsh-kfgqpc-1440/line.svg"
       },
-      "source_crop": "assets/page-frames/warsh-kfqc-1440/source.jpg",
+      "source_crop": "assets/page-frames/warsh-kfgqpc-1440/source.jpg",
       "palette": [
         {
           "name": "slot",
@@ -8100,9 +10097,9 @@
       "symmetry": 1,
       "slices": {
         "files": {
-          "edge": "assets/page-frames/warsh-kfqc-1440/slices/edge.svg",
-          "joint": "assets/page-frames/warsh-kfqc-1440/slices/joint.svg",
-          "corner": "assets/page-frames/warsh-kfqc-1440/slices/corner.svg"
+          "edge": "assets/page-frames/warsh-kfgqpc-1440/slices/edge.svg",
+          "joint": "assets/page-frames/warsh-kfgqpc-1440/slices/joint.svg",
+          "corner": "assets/page-frames/warsh-kfgqpc-1440/slices/corner.svg"
         },
         "scale": 0.055727,
         "outset": 21.35,
@@ -8141,11 +10138,11 @@
           "#ffffff": "#ffffff"
         }
       },
-      "label_layout": "warsh-kfqc-1442",
+      "label_layout": "warsh-kfgqpc-1442",
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "warsh-kfqc-1440",
+          "mushaf": "warsh-kfgqpc-1440",
           "riwayah": "Warsh 'an Nafi'",
           "file": "warsh.pdf",
           "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
@@ -8166,7 +10163,7 @@
         {
           "kind": "mushaf-scan",
           "use": "drawing",
-          "mushaf": "qalon-kfqc-1441",
+          "mushaf": "qalun-kfgqpc-1441",
           "riwayah": "Qalun 'an Nafi'",
           "file": "qalon.pdf",
           "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
@@ -8194,21 +10191,21 @@
       "pipeline_commit": "quran-assets 078b087"
     },
     {
-      "id": "surah-headers/douri-kfqc-1443",
+      "id": "surah-headers/duri-kfgqpc-1443",
       "type": "surah-headers",
-      "style": "douri-kfqc-1443",
+      "style": "duri-kfgqpc-1443",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "al-Duri 'an Abi 'Amr",
       "viewBox": "0 0 857.714 100",
       "aspect": 8.57714,
       "variants": {
-        "color": "assets/surah-headers/douri-kfqc-1443/color.svg",
-        "grey": "assets/surah-headers/douri-kfqc-1443/grey.svg",
-        "mono": "assets/surah-headers/douri-kfqc-1443/mono.svg",
-        "line": "assets/surah-headers/douri-kfqc-1443/line.svg"
+        "color": "assets/surah-headers/duri-kfgqpc-1443/color.svg",
+        "grey": "assets/surah-headers/duri-kfgqpc-1443/grey.svg",
+        "mono": "assets/surah-headers/duri-kfgqpc-1443/mono.svg",
+        "line": "assets/surah-headers/duri-kfgqpc-1443/line.svg"
       },
-      "source_crop": "assets/surah-headers/douri-kfqc-1443/source.png",
+      "source_crop": "assets/surah-headers/duri-kfgqpc-1443/source.png",
       "palette": [
         {
           "name": "slot",
@@ -8267,7 +10264,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "douri-kfqc-1443",
+          "mushaf": "duri-kfgqpc-1443",
           "riwayah": "al-Duri 'an Abi 'Amr",
           "file": "douri.pdf",
           "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
@@ -8297,19 +10294,263 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "surah-headers/hafs-kfqc-1414",
+      "id": "surah-headers/hafs-kfgqpc-1405",
       "type": "surah-headers",
-      "style": "hafs-kfqc-1414",
+      "style": "hafs-kfgqpc-1405",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 828.5387 100",
+      "aspect": 8.285387,
+      "variants": {
+        "color": "assets/surah-headers/hafs-kfgqpc-1405/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1405/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1405/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1405/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#221e17"
+        },
+        {
+          "name": "c2",
+          "hex": "#def0d0"
+        },
+        {
+          "name": "c3",
+          "hex": "#9a7c42"
+        },
+        {
+          "name": "c4",
+          "hex": "#221e17"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "surah-name",
+          "x": 215.0747,
+          "y": 13.516,
+          "w": 396.1861,
+          "h": 73.1604,
+          "cx": 413.16775,
+          "cy": 50.096199999999996
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+          "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+          "url": "https://quranpedia.net/book/20275",
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 53,
+          "crop_box_px": [
+            136,
+            134,
+            674,
+            200
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "surah-headers/hafs-kfgqpc-1405-coloured",
+      "type": "surah-headers",
+      "style": "hafs-kfgqpc-1405-coloured",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 828.5387 100",
+      "aspect": 8.285387,
+      "variants": {
+        "color": "assets/surah-headers/hafs-kfgqpc-1405-coloured/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1405-coloured/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1405-coloured/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1405-coloured/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#1c1815"
+        },
+        {
+          "name": "c2",
+          "hex": "#49b1c3"
+        },
+        {
+          "name": "c3",
+          "hex": "#a58b64"
+        },
+        {
+          "name": "c4",
+          "hex": "#1c1815"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "surah-name",
+          "x": 215.0747,
+          "y": 13.516,
+          "w": 396.1861,
+          "h": 73.1604,
+          "cx": 413.16775,
+          "cy": 50.096199999999996
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-coloured",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "01. مصحف المدينة ملون القديم - 1405_1984.pdf (coloured copy printed in 1406, not distributed)",
+          "sha256": "2199245a98a64ad0782d35adeb14ac2e03f63505e96581eaecaa041daa1a3775",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 55,
+          "crop_box_px": [
+            185,
+            214,
+            662,
+            290
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "surah-headers/hafs-kfgqpc-1405-green",
+      "type": "surah-headers",
+      "style": "hafs-kfgqpc-1405-green",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "viewBox": "0 0 813.1841 100",
+      "aspect": 8.131841,
+      "variants": {
+        "color": "assets/surah-headers/hafs-kfgqpc-1405-green/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1405-green/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1405-green/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1405-green/line.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "line",
+          "hex": "#4b4749"
+        },
+        {
+          "name": "c1",
+          "hex": "#d6e9da"
+        },
+        {
+          "name": "c2",
+          "hex": "#badcc6"
+        },
+        {
+          "name": "c3",
+          "hex": "#85c29c"
+        },
+        {
+          "name": "c4",
+          "hex": "#cccdc9"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "surah-name",
+          "x": 246.8905,
+          "y": 8.3333,
+          "w": 319.403,
+          "h": 83.3333,
+          "cx": 406.592,
+          "cy": 49.99995
+        }
+      ],
+      "symmetry": 1,
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1405-green",
+          "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+          "file": "050.jpg, 106.jpg, 128.jpg, 151.jpg, 177.jpg (300 dpi scans of the green print, mean of the ten end panels, not distributed)",
+          "sha256": "82fd800aeafb9779cc1526b9d8d05601d719e961508d52aa924806c4186131d8",
+          "url": null,
+          "url_mirror": null,
+          "archive_item": null,
+          "archive_url": null,
+          "pdf_page": 50,
+          "crop_box_px": [
+            400,
+            328,
+            2045,
+            565
+          ],
+          "occurrence": 0,
+          "occurrences_on_page": 1
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 0b2e309"
+    },
+    {
+      "id": "surah-headers/hafs-kfgqpc-1414",
+      "type": "surah-headers",
+      "style": "hafs-kfgqpc-1414",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
-      "viewBox": "0 0 748.082 100",
-      "aspect": 7.48082,
+      "viewBox": "0 0 751.6764 100",
+      "aspect": 7.516764,
       "variants": {
-        "color": "assets/surah-headers/hafs-kfqc-1414/color.svg",
-        "grey": "assets/surah-headers/hafs-kfqc-1414/grey.svg",
-        "mono": "assets/surah-headers/hafs-kfqc-1414/mono.svg",
-        "line": "assets/surah-headers/hafs-kfqc-1414/line.svg"
+        "color": "assets/surah-headers/hafs-kfgqpc-1414/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1414/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1414/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1414/line.svg"
       },
       "palette": [
         {
@@ -8326,11 +10567,11 @@
         },
         {
           "name": "c3",
-          "hex": "#a98a62"
+          "hex": "#b09068"
         },
         {
           "name": "c4",
-          "hex": "#fb5a3c"
+          "hex": "#fc5e3d"
         },
         {
           "name": "c5",
@@ -8343,24 +10584,24 @@
         }
       ],
       "stroke_widths_px": [
-        3.2
+        2.9
       ],
       "slots": [
         {
           "role": "surah-name",
-          "x": 237.5197,
-          "y": 7.4356,
-          "w": 273.0426,
-          "h": 85.1287,
-          "cx": 374.041,
-          "cy": 49.99995
+          "x": 238.661,
+          "y": 7.4022,
+          "w": 274.3545,
+          "h": 85.1956,
+          "cx": 375.83825,
+          "cy": 50.0
         }
       ],
       "symmetry": 1,
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1414",
+          "mushaf": "hafs-kfgqpc-1414",
           "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
           "file": "page-106-all.pdf",
           "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -8385,24 +10626,24 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets e4c7615"
+      "pipeline_commit": "quran-assets 19e766d"
     },
     {
-      "id": "surah-headers/hafs-kfqc-1440-large",
+      "id": "surah-headers/hafs-kfgqpc-1440-large",
       "type": "surah-headers",
-      "style": "hafs-kfqc-1440-large",
+      "style": "hafs-kfgqpc-1440-large",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, large)",
       "viewBox": "0 0 811.409 100",
       "aspect": 8.11409,
       "variants": {
-        "color": "assets/surah-headers/hafs-kfqc-1440-large/color.svg",
-        "grey": "assets/surah-headers/hafs-kfqc-1440-large/grey.svg",
-        "mono": "assets/surah-headers/hafs-kfqc-1440-large/mono.svg",
-        "line": "assets/surah-headers/hafs-kfqc-1440-large/line.svg"
+        "color": "assets/surah-headers/hafs-kfgqpc-1440-large/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1440-large/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1440-large/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1440-large/line.svg"
       },
-      "source_crop": "assets/surah-headers/hafs-kfqc-1440-large/source.png",
+      "source_crop": "assets/surah-headers/hafs-kfgqpc-1440-large/source.png",
       "palette": [
         {
           "name": "slot",
@@ -8453,9 +10694,9 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1440-large",
+          "mushaf": "hafs-kfgqpc-1440-large",
           "riwayah": "Hafs 'an 'Asim (Madinah, large)",
-          "file": "hafs-kfqc-1440-large.pdf",
+          "file": "hafs-kfgqpc-1440-large.pdf",
           "sha256": "369fc3ef1df33320a53554c25a6ba1b860a3882e63b12ed00bcf215d68e07cb3",
           "url": "https://dn721901.ca.archive.org/0/items/20240716_20240716_0926/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A8%D8%AD%D8%AC%D9%85%20%D9%83%D8%A8%D9%8A%D8%B1.pdf",
           "archive_item": "20240716_20240716_0926",
@@ -8482,19 +10723,19 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "surah-headers/hafs-kfqc-1441",
+      "id": "surah-headers/hafs-kfgqpc-1441",
       "type": "surah-headers",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
       "viewBox": "0 0 894.8045 100",
       "aspect": 8.948045,
       "variants": {
-        "color": "assets/surah-headers/hafs-kfqc-1441/color.svg",
-        "grey": "assets/surah-headers/hafs-kfqc-1441/grey.svg",
-        "mono": "assets/surah-headers/hafs-kfqc-1441/mono.svg",
-        "line": "assets/surah-headers/hafs-kfqc-1441/line.svg"
+        "color": "assets/surah-headers/hafs-kfgqpc-1441/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1441/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1441/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1441/line.svg"
       },
       "palette": [
         {
@@ -8543,7 +10784,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
           "file": "MushafMadinaHafsGreen1441HQ.pdf",
           "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -8571,21 +10812,21 @@
       "pipeline_commit": "quran-assets 0b2e309"
     },
     {
-      "id": "surah-headers/hafs-kfqc-1443-premium",
+      "id": "surah-headers/hafs-kfgqpc-1443-premium",
       "type": "surah-headers",
-      "style": "hafs-kfqc-1443-premium",
+      "style": "hafs-kfgqpc-1443-premium",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
       "viewBox": "0 0 854.688 100",
       "aspect": 8.54688,
       "variants": {
-        "color": "assets/surah-headers/hafs-kfqc-1443-premium/color.svg",
-        "grey": "assets/surah-headers/hafs-kfqc-1443-premium/grey.svg",
-        "mono": "assets/surah-headers/hafs-kfqc-1443-premium/mono.svg",
-        "line": "assets/surah-headers/hafs-kfqc-1443-premium/line.svg"
+        "color": "assets/surah-headers/hafs-kfgqpc-1443-premium/color.svg",
+        "grey": "assets/surah-headers/hafs-kfgqpc-1443-premium/grey.svg",
+        "mono": "assets/surah-headers/hafs-kfgqpc-1443-premium/mono.svg",
+        "line": "assets/surah-headers/hafs-kfgqpc-1443-premium/line.svg"
       },
-      "source_crop": "assets/surah-headers/hafs-kfqc-1443-premium/source.png",
+      "source_crop": "assets/surah-headers/hafs-kfgqpc-1443-premium/source.png",
       "palette": [
         {
           "name": "slot",
@@ -8656,9 +10897,9 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1443-premium",
+          "mushaf": "hafs-kfgqpc-1443-premium",
           "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
-          "file": "hafs-kfqc-1443-premium.pdf",
+          "file": "hafs-kfgqpc-1443-premium.pdf",
           "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
           "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
           "archive_item": "20240718_20240718_0417",
@@ -8685,21 +10926,21 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "surah-headers/qalon-kfqc-1441",
+      "id": "surah-headers/qalun-kfgqpc-1441",
       "type": "surah-headers",
-      "style": "qalon-kfqc-1441",
+      "style": "qalun-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Qalun 'an Nafi'",
       "viewBox": "0 0 863.429 100",
       "aspect": 8.63429,
       "variants": {
-        "color": "assets/surah-headers/qalon-kfqc-1441/color.svg",
-        "grey": "assets/surah-headers/qalon-kfqc-1441/grey.svg",
-        "mono": "assets/surah-headers/qalon-kfqc-1441/mono.svg",
-        "line": "assets/surah-headers/qalon-kfqc-1441/line.svg"
+        "color": "assets/surah-headers/qalun-kfgqpc-1441/color.svg",
+        "grey": "assets/surah-headers/qalun-kfgqpc-1441/grey.svg",
+        "mono": "assets/surah-headers/qalun-kfgqpc-1441/mono.svg",
+        "line": "assets/surah-headers/qalun-kfgqpc-1441/line.svg"
       },
-      "source_crop": "assets/surah-headers/qalon-kfqc-1441/source.png",
+      "source_crop": "assets/surah-headers/qalun-kfgqpc-1441/source.png",
       "palette": [
         {
           "name": "slot",
@@ -8753,7 +10994,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "qalon-kfqc-1441",
+          "mushaf": "qalun-kfgqpc-1441",
           "riwayah": "Qalun 'an Nafi'",
           "file": "qalon.pdf",
           "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
@@ -8782,21 +11023,21 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "surah-headers/shubah-kfqc-1442",
+      "id": "surah-headers/shubah-kfgqpc-1442",
       "type": "surah-headers",
-      "style": "shubah-kfqc-1442",
+      "style": "shubah-kfgqpc-1442",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Shu'bah 'an 'Asim",
       "viewBox": "0 0 872.674 100",
       "aspect": 8.72674,
       "variants": {
-        "color": "assets/surah-headers/shubah-kfqc-1442/color.svg",
-        "grey": "assets/surah-headers/shubah-kfqc-1442/grey.svg",
-        "mono": "assets/surah-headers/shubah-kfqc-1442/mono.svg",
-        "line": "assets/surah-headers/shubah-kfqc-1442/line.svg"
+        "color": "assets/surah-headers/shubah-kfgqpc-1442/color.svg",
+        "grey": "assets/surah-headers/shubah-kfgqpc-1442/grey.svg",
+        "mono": "assets/surah-headers/shubah-kfgqpc-1442/mono.svg",
+        "line": "assets/surah-headers/shubah-kfgqpc-1442/line.svg"
       },
-      "source_crop": "assets/surah-headers/shubah-kfqc-1442/source.png",
+      "source_crop": "assets/surah-headers/shubah-kfgqpc-1442/source.png",
       "palette": [
         {
           "name": "slot",
@@ -8855,7 +11096,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "shubah-kfqc-1442",
+          "mushaf": "shubah-kfgqpc-1442",
           "riwayah": "Shu'bah 'an 'Asim",
           "file": "shubah.pdf",
           "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
@@ -8884,21 +11125,21 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "surah-headers/sousi-kfqc-1437",
+      "id": "surah-headers/susi-kfgqpc-1437",
       "type": "surah-headers",
-      "style": "sousi-kfqc-1437",
+      "style": "susi-kfgqpc-1437",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "al-Susi 'an Abi 'Amr",
       "viewBox": "0 0 782.54 100",
       "aspect": 7.8254,
       "variants": {
-        "color": "assets/surah-headers/sousi-kfqc-1437/color.svg",
-        "grey": "assets/surah-headers/sousi-kfqc-1437/grey.svg",
-        "mono": "assets/surah-headers/sousi-kfqc-1437/mono.svg",
-        "line": "assets/surah-headers/sousi-kfqc-1437/line.svg"
+        "color": "assets/surah-headers/susi-kfgqpc-1437/color.svg",
+        "grey": "assets/surah-headers/susi-kfgqpc-1437/grey.svg",
+        "mono": "assets/surah-headers/susi-kfgqpc-1437/mono.svg",
+        "line": "assets/surah-headers/susi-kfgqpc-1437/line.svg"
       },
-      "source_crop": "assets/surah-headers/sousi-kfqc-1437/source.png",
+      "source_crop": "assets/surah-headers/susi-kfgqpc-1437/source.png",
       "palette": [
         {
           "name": "slot",
@@ -8945,7 +11186,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "sousi-kfqc-1437",
+          "mushaf": "susi-kfgqpc-1437",
           "riwayah": "al-Susi 'an Abi 'Amr",
           "file": "sousi.pdf",
           "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
@@ -8975,21 +11216,21 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "surah-headers/warsh-kfqc-1440",
+      "id": "surah-headers/warsh-kfgqpc-1440",
       "type": "surah-headers",
-      "style": "warsh-kfqc-1440",
+      "style": "warsh-kfgqpc-1440",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Warsh 'an Nafi'",
       "viewBox": "0 0 863.429 100",
       "aspect": 8.63429,
       "variants": {
-        "color": "assets/surah-headers/warsh-kfqc-1440/color.svg",
-        "grey": "assets/surah-headers/warsh-kfqc-1440/grey.svg",
-        "mono": "assets/surah-headers/warsh-kfqc-1440/mono.svg",
-        "line": "assets/surah-headers/warsh-kfqc-1440/line.svg"
+        "color": "assets/surah-headers/warsh-kfgqpc-1440/color.svg",
+        "grey": "assets/surah-headers/warsh-kfgqpc-1440/grey.svg",
+        "mono": "assets/surah-headers/warsh-kfgqpc-1440/mono.svg",
+        "line": "assets/surah-headers/warsh-kfgqpc-1440/line.svg"
       },
-      "source_crop": "assets/surah-headers/warsh-kfqc-1440/source.png",
+      "source_crop": "assets/surah-headers/warsh-kfgqpc-1440/source.png",
       "palette": [
         {
           "name": "slot",
@@ -9044,7 +11285,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "warsh-kfqc-1440",
+          "mushaf": "warsh-kfgqpc-1440",
           "riwayah": "Warsh 'an Nafi'",
           "file": "warsh.pdf",
           "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
@@ -9074,26 +11315,252 @@
       "pipeline_commit": "quran-assets 3011d73"
     },
     {
-      "id": "title-pages/hafs-kfqc-1441",
+      "id": "title-pages/hafs-kfgqpc-1414",
       "type": "title-pages",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1414",
+      "lineage": "scan",
+      "units": "normalized-100",
+      "riwayah": "Hafs 'an 'Asim",
+      "viewBox": "0 0 71.8287 100",
+      "aspect": 0.718287,
+      "variants": {
+        "color": "assets/title-pages/hafs-kfgqpc-1414/color.svg",
+        "grey": "assets/title-pages/hafs-kfgqpc-1414/grey.svg",
+        "mono": "assets/title-pages/hafs-kfgqpc-1414/mono.svg",
+        "line": "assets/title-pages/hafs-kfgqpc-1414/line.svg",
+        "color-2": "assets/title-pages/hafs-kfgqpc-1414/color-2.svg",
+        "grey-2": "assets/title-pages/hafs-kfgqpc-1414/grey-2.svg",
+        "mono-2": "assets/title-pages/hafs-kfgqpc-1414/mono-2.svg",
+        "line-2": "assets/title-pages/hafs-kfgqpc-1414/line-2.svg",
+        "color-3": "assets/title-pages/hafs-kfgqpc-1414/color-3.svg",
+        "mono-3": "assets/title-pages/hafs-kfgqpc-1414/mono-3.svg",
+        "line-3": "assets/title-pages/hafs-kfgqpc-1414/line-3.svg"
+      },
+      "palette": [
+        {
+          "name": "slot",
+          "hex": "none"
+        },
+        {
+          "name": "c1",
+          "hex": "#b09068"
+        },
+        {
+          "name": "c2",
+          "hex": "#b09068"
+        },
+        {
+          "name": "c3",
+          "hex": "#aee0d9"
+        },
+        {
+          "name": "c4",
+          "hex": "#2fbcc0"
+        },
+        {
+          "name": "c5",
+          "hex": "#fc5e3d"
+        },
+        {
+          "name": "c6",
+          "hex": "#fbd3c2"
+        },
+        {
+          "name": "c7",
+          "hex": "#12b59f"
+        },
+        {
+          "name": "line",
+          "hex": "#231f20"
+        }
+      ],
+      "stroke_widths_px": [],
+      "slots": [
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 24.0527,
+          "y": 38.682,
+          "w": 24.0857,
+          "h": 24.0857,
+          "cx": 36.09555,
+          "cy": 50.72485
+        },
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 27.7759,
+          "y": 13.0148,
+          "w": 16.5733,
+          "h": 5.9967,
+          "cx": 36.06255,
+          "cy": 16.01315
+        },
+        {
+          "role": "text-area",
+          "page": 1,
+          "x": 27.7759,
+          "y": 82.3064,
+          "w": 16.6392,
+          "h": 5.8649,
+          "cx": 36.0955,
+          "cy": 85.23885
+        },
+        {
+          "role": "text-area",
+          "page": 2,
+          "x": 24.0527,
+          "y": 38.682,
+          "w": 24.0857,
+          "h": 24.0857,
+          "cx": 36.09555,
+          "cy": 50.72485
+        },
+        {
+          "role": "text-area",
+          "page": 3,
+          "x": 24.0527,
+          "y": 38.682,
+          "w": 24.0857,
+          "h": 24.0857,
+          "cx": 36.09555,
+          "cy": 50.72485
+        },
+        {
+          "role": "text-area",
+          "page": 3,
+          "x": 27.7759,
+          "y": 13.0148,
+          "w": 16.5733,
+          "h": 5.9967,
+          "cx": 36.06255,
+          "cy": 16.01315
+        },
+        {
+          "role": "text-area",
+          "page": 3,
+          "x": 27.7759,
+          "y": 82.3064,
+          "w": 16.6392,
+          "h": 5.8649,
+          "cx": 36.0955,
+          "cy": 85.23885
+        }
+      ],
+      "symmetry": 1,
+      "parts": {
+        "frame": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/frame.svg",
+          "mirrored": false
+        },
+        "panels": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/panels.svg",
+          "mirrored": false
+        },
+        "medallion": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/medallion.svg",
+          "mirrored": false
+        },
+        "rosette": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/rosette.svg",
+          "mirrored": false
+        },
+        "title-mushaf": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/title-mushaf.svg",
+          "mirrored": false
+        },
+        "title-quran": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/title-quran.svg",
+          "mirrored": false
+        },
+        "rule": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/rule.svg",
+          "mirrored": false
+        },
+        "border-line": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/border-line.svg",
+          "mirrored": false
+        },
+        "border-mono": {
+          "file": "assets/title-pages/hafs-kfgqpc-1414/slices/border-mono.svg",
+          "mirrored": false
+        }
+      },
+      "pages": [
+        [
+          "frame",
+          "border-mono",
+          "border-line",
+          "rule",
+          "panels",
+          "medallion"
+        ],
+        [
+          "frame",
+          "border-mono",
+          "border-line",
+          "rule",
+          "rosette"
+        ],
+        [
+          "frame",
+          "border-mono",
+          "border-line",
+          "rule",
+          "panels",
+          "medallion",
+          "title-mushaf",
+          "title-quran"
+        ]
+      ],
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1414",
+          "riwayah": "Hafs 'an 'Asim",
+          "file": "00B.jpg",
+          "sha256": "3bd93db708fe8d6b0aef45d9d0cc20d89534f08d53fc87c614b17c13dec8ddbc",
+          "pdf_page": 1,
+          "crop_box_px": [
+            388,
+            439,
+            4839,
+            6635
+          ],
+          "occurrence": 1,
+          "occurrences_on_page": 1,
+          "url": null
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      },
+      "pipeline_commit": "quran-assets 19e766d"
+    },
+    {
+      "id": "title-pages/hafs-kfgqpc-1441",
+      "type": "title-pages",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "scan",
       "units": "normalized-100",
       "riwayah": "Hafs 'an 'Asim",
       "viewBox": "0 0 61.4238 100",
       "aspect": 0.614238,
       "variants": {
-        "color": "assets/title-pages/hafs-kfqc-1441/color.svg",
-        "grey": "assets/title-pages/hafs-kfqc-1441/grey.svg",
-        "mono": "assets/title-pages/hafs-kfqc-1441/mono.svg",
-        "line": "assets/title-pages/hafs-kfqc-1441/line.svg",
-        "color-2": "assets/title-pages/hafs-kfqc-1441/color-2.svg",
-        "grey-2": "assets/title-pages/hafs-kfqc-1441/grey-2.svg",
-        "mono-2": "assets/title-pages/hafs-kfqc-1441/mono-2.svg",
-        "line-2": "assets/title-pages/hafs-kfqc-1441/line-2.svg",
-        "color-3": "assets/title-pages/hafs-kfqc-1441/color-3.svg",
-        "mono-3": "assets/title-pages/hafs-kfqc-1441/mono-3.svg",
-        "line-3": "assets/title-pages/hafs-kfqc-1441/line-3.svg"
+        "color": "assets/title-pages/hafs-kfgqpc-1441/color.svg",
+        "grey": "assets/title-pages/hafs-kfgqpc-1441/grey.svg",
+        "mono": "assets/title-pages/hafs-kfgqpc-1441/mono.svg",
+        "line": "assets/title-pages/hafs-kfgqpc-1441/line.svg",
+        "color-2": "assets/title-pages/hafs-kfgqpc-1441/color-2.svg",
+        "grey-2": "assets/title-pages/hafs-kfgqpc-1441/grey-2.svg",
+        "mono-2": "assets/title-pages/hafs-kfgqpc-1441/mono-2.svg",
+        "line-2": "assets/title-pages/hafs-kfgqpc-1441/line-2.svg",
+        "color-3": "assets/title-pages/hafs-kfgqpc-1441/color-3.svg",
+        "mono-3": "assets/title-pages/hafs-kfgqpc-1441/mono-3.svg",
+        "line-3": "assets/title-pages/hafs-kfgqpc-1441/line-3.svg"
       },
       "palette": [
         {
@@ -9229,47 +11696,47 @@
       "symmetry": 1,
       "parts": {
         "frame": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/frame.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/frame.svg",
           "mirrored": false
         },
         "panels": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/panels.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/panels.svg",
           "mirrored": true
         },
         "corners": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/corners.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/corners.svg",
           "mirrored": true
         },
         "axis": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/axis.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/axis.svg",
           "mirrored": false
         },
         "medallion": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/medallion.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/medallion.svg",
           "mirrored": false
         },
         "rosette": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/rosette.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/rosette.svg",
           "mirrored": false
         },
         "title-mushaf": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/title-mushaf.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/title-mushaf.svg",
           "mirrored": false
         },
         "title-complex": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/title-complex.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/title-complex.svg",
           "mirrored": false
         },
         "frame-gift": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/frame-gift.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/frame-gift.svg",
           "mirrored": false
         },
         "medallion-gift": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/medallion-gift.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/medallion-gift.svg",
           "mirrored": false
         },
         "title-quran": {
-          "file": "assets/title-pages/hafs-kfqc-1441/slices/title-quran.svg",
+          "file": "assets/title-pages/hafs-kfgqpc-1441/slices/title-quran.svg",
           "mirrored": false
         }
       },
@@ -9299,7 +11766,7 @@
       "sources": [
         {
           "kind": "mushaf-scan",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "file": "MushafMadinaHafsGreen1441HQ.pdf",
           "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
@@ -9326,13 +11793,52 @@
   ],
   "label_sets": [
     {
-      "id": "ayah-numbers/hafs-kfqc-1441",
+      "id": "ayah-numbers/hafs-kfgqpc-1405",
       "type": "ayah-numbers",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1405",
+      "lineage": "scan",
+      "units": "points",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "index": "assets/ayah-numbers/hafs-kfgqpc-1405/labels.json",
+      "count": 296,
+      "kinds": {
+        "digit": 10,
+        "number": 286
+      },
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1414",
+          "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+          "file": "600 dpi scans of a copy of this writing printed in 1414H (not distributed)",
+          "sha256": "eb8d9822d0c20c19c200fcb6d556c781741074bf4445b4e4f065d3f7375c38ce",
+          "url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            0,
+            0,
+            5060,
+            7016
+          ],
+          "pages_read": 604,
+          "source": "outlines of quran-svg-elements-hafs-1405-words.tar.gz (sha256 above), traced from these scans"
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      }
+    },
+    {
+      "id": "ayah-numbers/hafs-kfgqpc-1441",
+      "type": "ayah-numbers",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Hafs 'an 'Asim",
-      "index": "assets/ayah-numbers/hafs-kfqc-1441/labels.json",
+      "index": "assets/ayah-numbers/hafs-kfgqpc-1441/labels.json",
       "count": 296,
       "kinds": {
         "digit": 10,
@@ -9341,7 +11847,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
           "pages_read": 67
@@ -9355,13 +11861,51 @@
       }
     },
     {
-      "id": "basmalas/hafs-kfqc-1441",
+      "id": "basmalas/hafs-kfgqpc-1405",
       "type": "basmalas",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1405",
+      "lineage": "scan",
+      "units": "points",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "index": "assets/basmalas/hafs-kfgqpc-1405/labels.json",
+      "count": 3,
+      "kinds": {
+        "basmala": 3
+      },
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1414",
+          "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+          "file": "600 dpi scans of a copy of this writing printed in 1414H (not distributed)",
+          "sha256": "eb8d9822d0c20c19c200fcb6d556c781741074bf4445b4e4f065d3f7375c38ce",
+          "url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            0,
+            0,
+            5060,
+            7016
+          ],
+          "pages_read": 604,
+          "source": "outlines of quran-svg-elements-hafs-1405-words.tar.gz (sha256 above), traced from these scans"
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      }
+    },
+    {
+      "id": "basmalas/hafs-kfgqpc-1441",
+      "type": "basmalas",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Hafs 'an 'Asim",
-      "index": "assets/basmalas/hafs-kfqc-1441/labels.json",
+      "index": "assets/basmalas/hafs-kfgqpc-1441/labels.json",
       "count": 2,
       "kinds": {
         "basmala": 2
@@ -9369,7 +11913,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
           "pages_read": 2
@@ -9383,13 +11927,13 @@
       }
     },
     {
-      "id": "margin-marks/douri-kfqc-1443",
+      "id": "margin-marks/duri-kfgqpc-1443",
       "type": "margin-marks",
-      "style": "douri-kfqc-1443",
+      "style": "duri-kfgqpc-1443",
       "lineage": "vector",
       "units": "points",
       "riwayah": "al-Duri 'an Abi 'Amr",
-      "index": "assets/margin-marks/douri-kfqc-1443/labels.json",
+      "index": "assets/margin-marks/duri-kfgqpc-1443/labels.json",
       "count": 4,
       "kinds": {
         "thumn": 1,
@@ -9400,7 +11944,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "douri-kfqc-1443",
+          "mushaf": "duri-kfgqpc-1443",
           "riwayah": "al-Duri 'an Abi 'Amr",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/douri-1443/Douri-1443/{page:03d}___douri__DM.ai",
           "pages_read": 61
@@ -9414,13 +11958,13 @@
       }
     },
     {
-      "id": "margin-marks/hafs-kfqc-1441",
+      "id": "margin-marks/hafs-kfgqpc-1441",
       "type": "margin-marks",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Hafs 'an 'Asim",
-      "index": "assets/margin-marks/hafs-kfqc-1441/labels.json",
+      "index": "assets/margin-marks/hafs-kfgqpc-1441/labels.json",
       "count": 14,
       "kinds": {
         "rubu_al_hizb": 1,
@@ -9437,7 +11981,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
           "pages_read": 604
@@ -9451,13 +11995,13 @@
       }
     },
     {
-      "id": "margin-marks/qalon-kfqc-1443",
+      "id": "margin-marks/qalun-kfgqpc-1443",
       "type": "margin-marks",
-      "style": "qalon-kfqc-1443",
+      "style": "qalun-kfgqpc-1443",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Qalun 'an Nafi'",
-      "index": "assets/margin-marks/qalon-kfqc-1443/labels.json",
+      "index": "assets/margin-marks/qalun-kfgqpc-1443/labels.json",
       "count": 8,
       "kinds": {
         "thumn": 1,
@@ -9472,7 +12016,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "qalon-kfqc-1443",
+          "mushaf": "qalun-kfgqpc-1443",
           "riwayah": "Qalun 'an Nafi'",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1443-qalon/qaloun-ai/{page:03d}___qaloun__DM.ai",
           "pages_read": 172
@@ -9486,13 +12030,13 @@
       }
     },
     {
-      "id": "margin-marks/warsh-kfqc-1442",
+      "id": "margin-marks/warsh-kfgqpc-1442",
       "type": "margin-marks",
-      "style": "warsh-kfqc-1442",
+      "style": "warsh-kfgqpc-1442",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Warsh 'an Nafi'",
-      "index": "assets/margin-marks/warsh-kfqc-1442/labels.json",
+      "index": "assets/margin-marks/warsh-kfgqpc-1442/labels.json",
       "count": 9,
       "kinds": {
         "thumn": 1,
@@ -9508,7 +12052,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "warsh-kfqc-1442",
+          "mushaf": "warsh-kfgqpc-1442",
           "riwayah": "Warsh 'an Nafi'",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1442-ai-warsh/warsh-ai/{page:03d}___Warsh39__DM.ai",
           "pages_read": 172
@@ -9522,13 +12066,13 @@
       }
     },
     {
-      "id": "margin-medallions/hafs-kfqc-1441",
+      "id": "margin-medallions/hafs-kfgqpc-1441",
       "type": "margin-medallions",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Hafs 'an 'Asim",
-      "index": "assets/margin-medallions/hafs-kfqc-1441/labels.json",
+      "index": "assets/margin-medallions/hafs-kfgqpc-1441/labels.json",
       "count": 5,
       "kinds": {
         "sajdah": 1,
@@ -9540,7 +12084,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
           "pages_read": 604
@@ -9554,13 +12098,13 @@
       }
     },
     {
-      "id": "margin-medallions/qalon-kfqc-1443",
+      "id": "margin-medallions/qalun-kfgqpc-1443",
       "type": "margin-medallions",
-      "style": "qalon-kfqc-1443",
+      "style": "qalun-kfgqpc-1443",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Qalun 'an Nafi'",
-      "index": "assets/margin-medallions/qalon-kfqc-1443/labels.json",
+      "index": "assets/margin-medallions/qalun-kfgqpc-1443/labels.json",
       "count": 4,
       "kinds": {
         "division": 1,
@@ -9571,7 +12115,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "qalon-kfqc-1443",
+          "mushaf": "qalun-kfgqpc-1443",
           "riwayah": "Qalun 'an Nafi'",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1443-qalon/qaloun-ai/{page:03d}___qaloun__DM.ai",
           "pages_read": 172
@@ -9585,13 +12129,13 @@
       }
     },
     {
-      "id": "margin-medallions/warsh-kfqc-1442",
+      "id": "margin-medallions/warsh-kfgqpc-1442",
       "type": "margin-medallions",
-      "style": "warsh-kfqc-1442",
+      "style": "warsh-kfgqpc-1442",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Warsh 'an Nafi'",
-      "index": "assets/margin-medallions/warsh-kfqc-1442/labels.json",
+      "index": "assets/margin-medallions/warsh-kfgqpc-1442/labels.json",
       "count": 5,
       "kinds": {
         "division": 1,
@@ -9603,7 +12147,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "warsh-kfqc-1442",
+          "mushaf": "warsh-kfgqpc-1442",
           "riwayah": "Warsh 'an Nafi'",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1442-ai-warsh/warsh-ai/{page:03d}___Warsh39__DM.ai",
           "pages_read": 172
@@ -9617,13 +12161,13 @@
       }
     },
     {
-      "id": "page-numbers/hafs-kfqc-1441",
+      "id": "page-numbers/hafs-kfgqpc-1441",
       "type": "page-numbers",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Hafs 'an 'Asim",
-      "index": "assets/page-numbers/hafs-kfqc-1441/labels.json",
+      "index": "assets/page-numbers/hafs-kfgqpc-1441/labels.json",
       "count": 10,
       "kinds": {
         "digit": 10
@@ -9631,7 +12175,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
           "pages_read": 604
@@ -9645,13 +12189,13 @@
       }
     },
     {
-      "id": "running-heads/hafs-kfqc-1441",
+      "id": "running-heads/hafs-kfgqpc-1441",
       "type": "running-heads",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Hafs 'an 'Asim",
-      "index": "assets/running-heads/hafs-kfqc-1441/labels.json",
+      "index": "assets/running-heads/hafs-kfgqpc-1441/labels.json",
       "count": 143,
       "kinds": {
         "surah": 113,
@@ -9660,7 +12204,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
           "pages_read": 604
@@ -9674,13 +12218,13 @@
       }
     },
     {
-      "id": "running-heads/qalon-kfqc-1443",
+      "id": "running-heads/qalun-kfgqpc-1443",
       "type": "running-heads",
-      "style": "qalon-kfqc-1443",
+      "style": "qalun-kfgqpc-1443",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Qalun 'an Nafi'",
-      "index": "assets/running-heads/qalon-kfqc-1443/labels.json",
+      "index": "assets/running-heads/qalun-kfgqpc-1443/labels.json",
       "count": 173,
       "kinds": {
         "surah": 113,
@@ -9689,7 +12233,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "qalon-kfqc-1443",
+          "mushaf": "qalun-kfgqpc-1443",
           "riwayah": "Qalun 'an Nafi'",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1443-qalon/qaloun-ai/{page:03d}___qaloun__DM.ai",
           "pages_read": 172
@@ -9703,13 +12247,13 @@
       }
     },
     {
-      "id": "running-heads/warsh-kfqc-1442",
+      "id": "running-heads/warsh-kfgqpc-1442",
       "type": "running-heads",
-      "style": "warsh-kfqc-1442",
+      "style": "warsh-kfgqpc-1442",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Warsh 'an Nafi'",
-      "index": "assets/running-heads/warsh-kfqc-1442/labels.json",
+      "index": "assets/running-heads/warsh-kfgqpc-1442/labels.json",
       "count": 143,
       "kinds": {
         "surah": 113,
@@ -9718,7 +12262,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "warsh-kfqc-1442",
+          "mushaf": "warsh-kfgqpc-1442",
           "riwayah": "Warsh 'an Nafi'",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1442-ai-warsh/warsh-ai/{page:03d}___Warsh39__DM.ai",
           "pages_read": 172
@@ -9732,13 +12276,13 @@
       }
     },
     {
-      "id": "surah-names/hafs-kfqc-1441",
+      "id": "surah-names/hafs-kfgqpc-1441",
       "type": "surah-names",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Hafs 'an 'Asim",
-      "index": "assets/surah-names/hafs-kfqc-1441/labels.json",
+      "index": "assets/surah-names/hafs-kfgqpc-1441/labels.json",
       "count": 114,
       "kinds": {
         "surah": 114
@@ -9746,7 +12290,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
           "pages_read": 98
@@ -9760,13 +12304,54 @@
       }
     },
     {
-      "id": "text-signs/hafs-kfqc-1441",
+      "id": "text-signs/hafs-kfgqpc-1405",
       "type": "text-signs",
-      "style": "hafs-kfqc-1441",
+      "style": "hafs-kfgqpc-1405",
+      "lineage": "scan",
+      "units": "points",
+      "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+      "index": "assets/text-signs/hafs-kfgqpc-1405/labels.json",
+      "count": 5,
+      "kinds": {
+        "hizb_star": 2,
+        "sajdah_sign": 1,
+        "sajdah_line": 1,
+        "saktah": 1
+      },
+      "sources": [
+        {
+          "kind": "mushaf-scan",
+          "mushaf": "hafs-kfgqpc-1414",
+          "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+          "file": "600 dpi scans of a copy of this writing printed in 1414H (not distributed)",
+          "sha256": "eb8d9822d0c20c19c200fcb6d556c781741074bf4445b4e4f065d3f7375c38ce",
+          "url": null,
+          "pdf_page": 1,
+          "crop_box_px": [
+            0,
+            0,
+            5060,
+            7016
+          ],
+          "pages_read": 604,
+          "source": "outlines of quran-svg-elements-hafs-1405-words.tar.gz (sha256 above), traced from these scans"
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-KFGQPC",
+        "status": "confirmed",
+        "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
+        "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
+      }
+    },
+    {
+      "id": "text-signs/hafs-kfgqpc-1441",
+      "type": "text-signs",
+      "style": "hafs-kfgqpc-1441",
       "lineage": "vector",
       "units": "points",
       "riwayah": "Hafs 'an 'Asim",
-      "index": "assets/text-signs/hafs-kfqc-1441/labels.json",
+      "index": "assets/text-signs/hafs-kfgqpc-1441/labels.json",
       "count": 3,
       "kinds": {
         "hizb_star": 1,
@@ -9776,7 +12361,7 @@
       "sources": [
         {
           "kind": "mushaf-vector",
-          "mushaf": "hafs-kfqc-1441",
+          "mushaf": "hafs-kfgqpc-1441",
           "riwayah": "Hafs 'an 'Asim",
           "url_template": "https://cdn.quran.ws/KFGQPC/resources/dm/1441-ai-hafs/1441%20%D9%85%D8%B5%D8%AD%D9%81%20%D8%AD%D9%81%D8%B5-%D8%A5%D9%84%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA%D9%88%D8%B1/{page:03d}___Hafs39__DM.ai",
           "pages_read": 2
@@ -9791,8 +12376,8 @@
     }
   ],
   "label_layouts": {
-    "hafs-kfqc-1441": {
-      "style": "hafs-kfqc-1441",
+    "hafs-kfgqpc-1441": {
+      "style": "hafs-kfgqpc-1441",
       "riwayah": "Hafs 'an 'Asim",
       "sheet": [
         382.677,
@@ -9811,16 +12396,16 @@
       },
       "sets": {
         "running-heads": [
-          "running-heads/hafs-kfqc-1441"
+          "running-heads/hafs-kfgqpc-1441"
         ],
         "page-numbers": [
-          "page-numbers/hafs-kfqc-1441"
+          "page-numbers/hafs-kfgqpc-1441"
         ],
         "margin-marks": [
-          "margin-marks/hafs-kfqc-1441"
+          "margin-marks/hafs-kfgqpc-1441"
         ],
         "margin-medallions": [
-          "margin-medallions/hafs-kfqc-1441"
+          "margin-medallions/hafs-kfgqpc-1441"
         ]
       },
       "border": {
@@ -10275,8 +12860,8 @@
         }
       ]
     },
-    "shubah-kfqc-1443": {
-      "style": "shubah-kfqc-1443",
+    "shubah-kfgqpc-1443": {
+      "style": "shubah-kfgqpc-1443",
       "riwayah": "Shu'bah 'an 'Asim",
       "sheet": [
         382.677,
@@ -10290,16 +12875,16 @@
       },
       "sets": {
         "running-heads": [
-          "running-heads/hafs-kfqc-1441"
+          "running-heads/hafs-kfgqpc-1441"
         ],
         "page-numbers": [
-          "page-numbers/hafs-kfqc-1441"
+          "page-numbers/hafs-kfgqpc-1441"
         ],
         "margin-marks": [
-          "margin-marks/hafs-kfqc-1441"
+          "margin-marks/hafs-kfgqpc-1441"
         ],
         "margin-medallions": [
-          "margin-medallions/hafs-kfqc-1441"
+          "margin-medallions/hafs-kfgqpc-1441"
         ]
       },
       "border": {
@@ -10423,7 +13008,7 @@
             "193",
             "445"
           ],
-          "what": "the same other drawings as in hafs-kfqc-1441"
+          "what": "the same other drawings as in hafs-kfgqpc-1441"
         },
         {
           "pages": [
@@ -10434,8 +13019,8 @@
         }
       ]
     },
-    "douri-kfqc-1443": {
-      "style": "douri-kfqc-1443",
+    "duri-kfgqpc-1443": {
+      "style": "duri-kfgqpc-1443",
       "riwayah": "al-Duri 'an Abi 'Amr",
       "sheet": [
         382.677,
@@ -10449,17 +13034,17 @@
       },
       "sets": {
         "running-heads": [
-          "running-heads/hafs-kfqc-1441"
+          "running-heads/hafs-kfgqpc-1441"
         ],
         "page-numbers": [
-          "page-numbers/hafs-kfqc-1441"
+          "page-numbers/hafs-kfgqpc-1441"
         ],
         "margin-marks": [
-          "margin-marks/douri-kfqc-1443",
-          "margin-marks/hafs-kfqc-1441"
+          "margin-marks/duri-kfgqpc-1443",
+          "margin-marks/hafs-kfgqpc-1441"
         ],
         "margin-medallions": [
-          "margin-medallions/hafs-kfqc-1441"
+          "margin-medallions/hafs-kfgqpc-1441"
         ]
       },
       "border": {
@@ -10577,7 +13162,7 @@
             "193",
             "445"
           ],
-          "what": "the same other drawings as in hafs-kfqc-1441"
+          "what": "the same other drawings as in hafs-kfgqpc-1441"
         },
         {
           "pages": [
@@ -10601,18 +13186,18 @@
           "pages": [
             "522"
           ],
-          "what": "juz: the numbers are set at 0.567, as in hafs-kfqc-1441, not at 0.708"
+          "what": "juz: the numbers are set at 0.567, as in hafs-kfgqpc-1441, not at 0.708"
         },
         {
           "pages": [
             "106"
           ],
-          "what": "a quarter begins on another page than in hafs-kfqc-1441"
+          "what": "a quarter begins on another page than in hafs-kfgqpc-1441"
         }
       ]
     },
-    "warsh-kfqc-1442": {
-      "style": "warsh-kfqc-1442",
+    "warsh-kfgqpc-1442": {
+      "style": "warsh-kfgqpc-1442",
       "riwayah": "Warsh 'an Nafi'",
       "sheet": [
         382.677,
@@ -10621,7 +13206,7 @@
       "pages_read": 172,
       "complete": false,
       "medallion_ink": {
-        "name": "warsh-kfqc-1440",
+        "name": "warsh-kfgqpc-1440",
         "cmyk": [
           0.11,
           0.33,
@@ -10631,16 +13216,16 @@
       },
       "sets": {
         "running-heads": [
-          "running-heads/warsh-kfqc-1442"
+          "running-heads/warsh-kfgqpc-1442"
         ],
         "page-numbers": [
-          "page-numbers/hafs-kfqc-1441"
+          "page-numbers/hafs-kfgqpc-1441"
         ],
         "margin-marks": [
-          "margin-marks/warsh-kfqc-1442"
+          "margin-marks/warsh-kfgqpc-1442"
         ],
         "margin-medallions": [
-          "margin-medallions/warsh-kfqc-1442"
+          "margin-medallions/warsh-kfgqpc-1442"
         ]
       },
       "border": {
@@ -10788,12 +13373,12 @@
             "584",
             "585"
           ],
-          "what": "a quarter begins on another page than in hafs-kfqc-1441"
+          "what": "a quarter begins on another page than in hafs-kfgqpc-1441"
         }
       ]
     },
-    "qalon-kfqc-1443": {
-      "style": "qalon-kfqc-1443",
+    "qalun-kfgqpc-1443": {
+      "style": "qalun-kfgqpc-1443",
       "riwayah": "Qalun 'an Nafi'",
       "sheet": [
         382.677,
@@ -10812,16 +13397,16 @@
       },
       "sets": {
         "running-heads": [
-          "running-heads/qalon-kfqc-1443"
+          "running-heads/qalun-kfgqpc-1443"
         ],
         "page-numbers": [
-          "page-numbers/hafs-kfqc-1441"
+          "page-numbers/hafs-kfgqpc-1441"
         ],
         "margin-marks": [
-          "margin-marks/qalon-kfqc-1443"
+          "margin-marks/qalun-kfgqpc-1443"
         ],
         "margin-medallions": [
-          "margin-medallions/qalon-kfqc-1443"
+          "margin-medallions/qalun-kfgqpc-1443"
         ]
       },
       "border": {
@@ -10970,7 +13555,7 @@
             "586",
             "587"
           ],
-          "what": "a quarter begins on another page than in hafs-kfqc-1441"
+          "what": "a quarter begins on another page than in hafs-kfgqpc-1441"
         }
       ]
     }

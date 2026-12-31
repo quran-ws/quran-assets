@@ -1,0 +1,77 @@
+{
+  "mushaf": "hafs-kfgqpc-1405-coloured",
+  "asset": "surah-header",
+  "page": 55,
+  "source": "01. مصحف المدينة ملون القديم - 1405_1984.pdf (coloured copy printed in 1406, not distributed)",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+  "generated": "2026-12-29 16:43",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405-coloured",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+    "file": "01. مصحف المدينة ملون القديم - 1405_1984.pdf (coloured copy printed in 1406, not distributed)",
+    "sha256": "2199245a98a64ad0782d35adeb14ac2e03f63505e96581eaecaa041daa1a3775",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 55,
+    "crop_box_px": [
+      185,
+      214,
+      662,
+      290
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 0b2e309"
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 828.5387 100",
+  "slot": "215.0747 13.516 396.1861 73.1604",
+  "slots": [
+    {
+      "role": "surah-name",
+      "x": 215.0747,
+      "y": 13.516,
+      "w": 396.1861,
+      "h": 73.1604
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#1c1815",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#49b1c3",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#a58b64",
+      "paths": 1
+    },
+    {
+      "class": "c4",
+      "hex": "#1c1815",
+      "paths": 1
+    }
+  ],
+  "mono_paths": 1,
+  "grey": {
+    "#1c1815": "#191919",
+    "#49b1c3": "#a4a4a4",
+    "#a58b64": "#8f8f8f"
+  }
+}

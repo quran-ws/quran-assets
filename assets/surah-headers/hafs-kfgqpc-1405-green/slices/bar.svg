@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfgqpc-1405-green" data-lineage="scan" data-mushaf="hafs-kfgqpc-1405-green" data-asset="surah-header" data-source-file="050.jpg, 106.jpg, 128.jpg, 151.jpg, 177.jpg (300 dpi scans of the green print, mean of the ten end panels, not distributed)" data-source-page="50" data-source-box="400 328 2045 565" data-variant="color" data-slice="bar" viewBox="0 -402 10 804">
+<metadata>{"mushaf": "hafs-kfgqpc-1405-green", "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)", "file": "050.jpg, 106.jpg, 128.jpg, 151.jpg, 177.jpg (300 dpi scans of the green print, mean of the ten end panels, not distributed)", "sha256": "82fd800aeafb9779cc1526b9d8d05601d719e961508d52aa924806c4186131d8", "url": null, "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 50, "crop_box_px": [400, 328, 2045, 565], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets 0b2e309"}</metadata>
+<g class="c4" data-part="c4" data-layer="4" fill="#cccdc9">
+<path d="M0-384l10 0 0 19-10 0zM0 365l10 0 0 19-10 0z"/>
+</g>
+<g class="line" data-part="line" data-layer="5" fill="#4b4749">
+<path d="M0-402l10 0 0 18.5-10 0zM0-365l10 0 0 20-10 0zM0 383.5l10 0 0 18.5-10 0zM0 345l10 0 0 20-10 0z"/>
+</g>
+</svg>

@@ -6,7 +6,67 @@
   },
   "jobs": [
     {
-      "mushaf": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1414",
+      "sheet": {
+        "box": [
+          690,
+          800,
+          1180,
+          1870
+        ],
+        "parts": {
+          "medallion-end": {
+            "mirror": null
+          }
+        },
+        "pages": [
+          [
+            "medallion-end"
+          ]
+        ],
+        "places": [
+          {
+            "page": 1,
+            "role": "text-area",
+            "box": [
+              919,
+              1394,
+              730,
+              730
+            ]
+          }
+        ]
+      },
+      "left_out": [
+        {
+          "page": 1,
+          "circle": [
+            1284,
+            1759,
+            362
+          ]
+        }
+      ],
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1414",
+        "riwayah": "Hafs 'an 'Asim",
+        "file": "621.jpg",
+        "sha256": "ca1cbe8f1acba5123720402334bd92cba4c19300d3c4e7c77c68fd512cb9a30f",
+        "pdf_page": 621,
+        "crop_box_px": [
+          1409,
+          1633,
+          3818,
+          5451
+        ],
+        "occurrence": 1,
+        "occurrences_on_page": 1,
+        "url": null
+      },
+      "_note": "The medallion of the closing page. Its words are not drawn. The border of that page is the text frame of the same print."
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441",
       "sheet": {
         "box": [
           587,
@@ -48,7 +108,7 @@
         }
       ],
       "provenance": {
-        "mushaf": "hafs-kfqc-1441",
+        "mushaf": "hafs-kfgqpc-1441",
         "riwayah": "Hafs 'an 'Asim",
         "file": "MushafMadinaHafsGreen1441HQ.pdf",
         "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",

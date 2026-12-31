@@ -12,11 +12,11 @@
   },
   "jobs": [
     {
-      "mushaf": "qalon-kfqc-1441",
+      "mushaf": "qalun-kfgqpc-1441",
       "page": 607
     },
     {
-      "mushaf": "hafs-kfqc-1440-large",
+      "mushaf": "hafs-kfgqpc-1440-large",
       "page": 605,
       "vectorize": {
         "k": 12,
@@ -29,15 +29,15 @@
       "_note": "150 dpi JPEG source with navy (saturated) outlines; heavier smoothing"
     },
     {
-      "mushaf": "sousi-kfqc-1437",
+      "mushaf": "susi-kfgqpc-1437",
       "page": 607
     },
     {
-      "mushaf": "warsh-kfqc-1440",
+      "mushaf": "warsh-kfgqpc-1440",
       "page": 607
     },
     {
-      "mushaf": "hafs-kfqc-1443-premium",
+      "mushaf": "hafs-kfgqpc-1443-premium",
       "page": 605,
       "vectorize": {
         "k": 12,
@@ -45,15 +45,15 @@
       }
     },
     {
-      "mushaf": "douri-kfqc-1443",
+      "mushaf": "duri-kfgqpc-1443",
       "page": 607
     },
     {
-      "mushaf": "shubah-kfqc-1442",
+      "mushaf": "shubah-kfgqpc-1442",
       "page": 607
     },
     {
-      "mushaf": "hafs-kfqc-1414",
+      "mushaf": "hafs-kfgqpc-1414",
       "drawing": {
         "pieces": [
           "end",
@@ -63,9 +63,9 @@
         "length": 1423.6,
         "slot": [
           452.0,
-          -81.0,
+          -80.676,
           519.6,
-          162.0
+          161.352
         ]
       },
       "solid": {
@@ -78,7 +78,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1414",
+        "mushaf": "hafs-kfgqpc-1414",
         "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
         "file": "page-106-all.pdf",
         "sha256": "b76d1480909927f8dca17430a1c16263905e01c8186e7bedbc2c9edabb0b1512",
@@ -95,10 +95,156 @@
         ],
         "occurrence": 0,
         "occurrences_on_page": 1
-      }
+      },
+      "one_outline": true
     },
     {
-      "mushaf": "hafs-kfqc-1441",
+      "mushaf": "hafs-kfgqpc-1405",
+      "drawing": {
+        "pieces": [
+          "end",
+          "end2",
+          "bar"
+        ],
+        "end": 1430.0,
+        "length": 4305.75,
+        "slot": [
+          1117.7,
+          -189.6,
+          2058.9,
+          380.2
+        ]
+      },
+      "solid": {
+        "line": [
+          4,
+          5
+        ],
+        "mono": [
+          3,
+          4,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf",
+        "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+        "url": "https://quranpedia.net/book/20275",
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 53,
+        "crop_box_px": [
+          136,
+          134,
+          674,
+          200
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-coloured",
+      "drawing": {
+        "pieces": [
+          "end",
+          "end2",
+          "bar"
+        ],
+        "end": 1430.0,
+        "length": 4305.75,
+        "slot": [
+          1117.7,
+          -189.6,
+          2058.9,
+          380.2
+        ]
+      },
+      "solid": {
+        "line": [
+          4,
+          5
+        ],
+        "mono": [
+          3,
+          4,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-coloured",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "01. مصحف المدينة ملون القديم - 1405_1984.pdf (coloured copy printed in 1406, not distributed)",
+        "sha256": "2199245a98a64ad0782d35adeb14ac2e03f63505e96581eaecaa041daa1a3775",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 55,
+        "crop_box_px": [
+          185,
+          214,
+          662,
+          290
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-green",
+      "drawing": {
+        "pieces": [
+          "end",
+          "end2",
+          "bar"
+        ],
+        "end": 1965.0,
+        "length": 6538.0,
+        "slot": [
+          1985.0,
+          -335.0,
+          2568.0,
+          670.0
+        ]
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          3,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1405-green",
+        "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+        "file": "050.jpg, 106.jpg, 128.jpg, 151.jpg, 177.jpg (300 dpi scans of the green print, mean of the ten end panels, not distributed)",
+        "sha256": "82fd800aeafb9779cc1526b9d8d05601d719e961508d52aa924806c4186131d8",
+        "url": null,
+        "url_mirror": null,
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 50,
+        "crop_box_px": [
+          400,
+          328,
+          2045,
+          565
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 1
+      },
+      "one_outline": true
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1441",
       "drawing": {
         "pieces": [
           "end",
@@ -125,7 +271,7 @@
         ]
       },
       "provenance": {
-        "mushaf": "hafs-kfqc-1441",
+        "mushaf": "hafs-kfgqpc-1441",
         "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
         "file": "MushafMadinaHafsGreen1441HQ.pdf",
         "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
