@@ -37,6 +37,8 @@ Every coloured drawing comes in four variants: `color`, `grey`, `mono` (one ink)
 
 Download the package from the [latest release](https://github.com/quran-ws/quran-assets/releases/latest) and unzip it into a folder named `quran-assets`.
 
+Single files, and a zip for each mushaf, are also on the CDN: [docs/CDN.md](docs/CDN.md).
+
 ## Example
 
 Draw a page frame at the size you need. Change `mushaf` to any name in the table. Open the page from a web server.
