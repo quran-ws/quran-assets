@@ -1309,7 +1309,7 @@
     "medallion_gap_to_border": 10.29,
     "down": 0.1,
     "scale": 0.973,
-    "words_scale": 1.061,
+    "words_scale": 1.0,
     "medallion_size": [
      41.19,
      90.69
