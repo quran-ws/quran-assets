@@ -1,0 +1,128 @@
+{
+  "_doc": "Frames for page numbers that show the side of the page: qa/page_number.py makes them from the ayah markers.",
+  "asset": "sided-page-number-frame",
+  "defaults": {
+    "builder": "page_number"
+  },
+  "jobs": [
+    {
+      "mushaf": "hafs-kfgqpc-1441",
+      "number_frame": {
+        "opening": [
+          16.375,
+          16.375
+        ]
+      }
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405",
+      "number_frame": {
+        "opening": [
+          14.375,
+          20.125
+        ],
+        "round": {}
+      }
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-coloured",
+      "number_frame": {
+        "opening": [
+          14.125,
+          19.875
+        ],
+        "round": {}
+      }
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1405-green",
+      "number_frame": {
+        "opening": [
+          23.625,
+          23.5
+        ]
+      }
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1414",
+      "number_frame": {
+        "opening": [
+          21.875,
+          21.875
+        ],
+        "round": {
+          "c1": [
+            "c3",
+            "#dcc8a6"
+          ]
+        },
+        "colours": {
+          "c2": "#7d5c33"
+        }
+      }
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1443-premium",
+      "number_frame": {
+        "opening": [
+          16.375,
+          16.375
+        ],
+        "marker": "hafs-kfgqpc-1441",
+        "ground": [
+          "c1",
+          "#ffffff"
+        ],
+        "colours": {
+          "line": "#323235",
+          "c2": "#e8f3ec",
+          "c3": "#d1411d",
+          "s1": [
+            "#5aa079",
+            "#9ccdb2"
+          ],
+          "s2": [
+            "#9ccdb2",
+            "#5aa079"
+          ]
+        }
+      }
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-large",
+      "number_frame": {
+        "opening": [
+          16.375,
+          16.375
+        ],
+        "marker": "hafs-kfgqpc-1441",
+        "ground": [
+          "c1",
+          "#ffffff"
+        ],
+        "colours": {
+          "line": "#323235",
+          "c2": "#e8f6fe",
+          "c3": "#00a2e7",
+          "s1": [
+            "#d5057d",
+            "#f3b4d3"
+          ],
+          "s2": [
+            "#f3b4d3",
+            "#d5057d"
+          ]
+        }
+      }
+    },
+    {
+      "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+      "number_frame": {
+        "opening": [
+          16.75,
+          16
+        ]
+      }
+    }
+  ]
+}

@@ -142,6 +142,22 @@ Two differences on the font-derived ones, both deliberate:
 
 The 47 centres were placed by hand and none of the boxes touches the marker's own ink.
 
+## Page-number frame that shows the side of the page
+
+`sided-page-number-frames` has a right and a left drawing: `color.svg` is for a right page (an odd number in the Madinah
+Mushaf), `color-2.svg` for a left one, and so for `grey`, `mono` and `line`. The ornament is on the outer side of the page.
+
+![The eight frames](img/sided-page-number-frames.png)
+
+```js
+const asset = get("sided-page-number-frames", "hafs-kfgqpc-1441");
+const file = asset.variants[number % 2 ? "color" : "color-2"];
+const place = asset.slots[number % 2 ? 0 : 1];            // { role: "page-number", x, y, w, h, cx, cy, page }
+```
+
+The number's place is in the middle of the box on both pages, and all frames have the same proportions of height to length, so one can take the place of
+another. They are composed from the ayah markers and are not printed forms.
+
 ## Ayah markers as a font
 The font-derived markers also ship as a PUA font, for text runs where an inline SVG per ayah is
 too much. It is outline only — one colour, no layers, and it contains no number.

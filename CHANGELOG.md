@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added
+
+- Frames for page numbers that show the side of the page (أطر لأرقام الصفحات تدل على اتجاه الصفحة): the type
+  `sided-page-number-frames`, composed from the ayah markers of eight prints, with a right and a left drawing in
+  `color`, `grey`, `mono` and `line`. Not printed forms.
+
 ## 0.3.0
 
 ### Added
