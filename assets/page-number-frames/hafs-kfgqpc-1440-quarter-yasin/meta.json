@@ -1,0 +1,69 @@
+{
+  "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+  "asset": "page-number-frame",
+  "page": 5,
+  "source": "rubuyassen-2.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+  "generated": "2027-01-01 14:32",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1440-quarter-yasin",
+    "riwayah": "Hafs 'an 'Asim (Madinah, rub' Yasin)",
+    "file": "rubuyassen-2.pdf",
+    "sha256": "686e533b91cb9949a6d9248f145266cbd30f6b3f5786ca217e267517047d5a30",
+    "url": "https://cdn.quran.ws/KFGQPC/resources/quran-hafs/rubuyassen-2/rubuyassen-2.pdf",
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 5,
+    "crop_box_px": [
+      1158,
+      952,
+      1239,
+      1059
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 5140726",
+    "note": "Composed by Mobin (mobin.app) from the ayah marker; this drawing is not a printed form. The upper ornament of the marker is at both ends."
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 210.7407 100",
+  "slot": "60.8806 24.3328 88.9795 51.3343",
+  "slots": [
+    {
+      "role": "page-number",
+      "x": 60.8806,
+      "y": 24.3328,
+      "w": 88.9795,
+      "h": 51.3343
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#1d2424",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#c3e4d5",
+      "paths": 2
+    },
+    {
+      "class": "s1",
+      "hex": "#0cce8a",
+      "paths": 2,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1
+}
