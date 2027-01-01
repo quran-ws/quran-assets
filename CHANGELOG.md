@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added
+
+- Frames for page numbers that are the same on every page (أطر لأرقام الصفحات لا تدل على اتجاه الصفحة): the type
+  `page-number-frames`, composed from the ayah markers of eight prints, in `color`, `grey`, `mono` and `line`.
+  Not printed forms.
+
 ## 0.3.0
 
 ### Added

@@ -424,6 +424,11 @@ Bare paper is transparent. No Quran text, no running text, no names and numbers 
 seal is drawn; `slots` say where text stood. Outlines are traced from the print with the curve step
 of the mushaf tracing (setting A); straight rules of a table are true boxes.
 
+## Frames for page numbers, the same on every page
+
+`page-number-frames` are made from the ayah markers by `qa/page_number.py`; they have no `slices/`. The slot is `page-number`, in the
+middle of the box.
+
 ## Page labels
 
 Running heads, page-number digits, margin marks and the medallions behind them are the

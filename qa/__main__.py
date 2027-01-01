@@ -11,7 +11,8 @@
     python -m qa dist             build dist/ for npm and the CDN
     python -m qa labels DIR       compare the page labels with the publisher's page files
 
-`--type` takes the directory name (surah-headers, page-frames, margin-frames, ayah-markers);
+`--type` takes the directory name (surah-headers, page-frames, margin-frames, ayah-markers,
+sided-page-number-frames, page-number-frames and so on);
 `--style` is the `<lineage>-<name>` style id (`qalun-kfgqpc-1441`, `font-003-regular`). With no
 `--lineage`, `build` runs both: the scan pipeline over the mushaf PDFs and the font
 one over what is committed in qa/font/. `--to` applies to the scan stages only. Whatever is
@@ -78,6 +79,8 @@ def main(argv=None):
                 done += run_drawn(**wanted)
                 from qa.sheet import build as run_sheets
                 done += run_sheets(**wanted)
+                from qa.page_number import build as run_page_numbers
+                done += run_page_numbers(**wanted)
             if not done:
                 raise SystemExit("no job matches that --type/--style selection")
         if lineage == "font" and args.type not in (None, "ayah-markers"):

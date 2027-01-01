@@ -77,7 +77,9 @@
             "title-pages",
             "covers",
             "end-pieces",
-            "back-matter"
+            "back-matter",
+            "sided-page-number-frames",
+            "page-number-frames"
           ]
         },
         "style": {

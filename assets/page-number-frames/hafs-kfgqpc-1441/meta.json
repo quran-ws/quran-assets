@@ -1,0 +1,74 @@
+{
+  "mushaf": "hafs-kfgqpc-1441",
+  "asset": "page-number-frame",
+  "page": 6,
+  "source": "MushafMadinaHafsGreen1441HQ.pdf",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
+  "generated": "2027-01-01 14:32",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1441",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1441 AH)",
+    "file": "MushafMadinaHafsGreen1441HQ.pdf",
+    "sha256": "9a90d946932b7aed3c6d090b4c5ba22b35affa9217981736fac167c3c51ac3a5",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 6,
+    "crop_box_px": [
+      0,
+      0,
+      1913,
+      2735
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 1,
+    "pipeline": "quran-assets 5140726",
+    "note": "Composed by Mobin (mobin.app) from the ayah marker; this drawing is not a printed form. The upper ornament of the marker is at both ends."
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 210.7407 100",
+  "slot": "60.7459 24.0816 89.249 51.8439",
+  "slots": [
+    {
+      "role": "page-number",
+      "x": 60.7459,
+      "y": 24.0816,
+      "w": 89.249,
+      "h": 51.8439
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#231f20",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#dcecd0",
+      "paths": 1
+    },
+    {
+      "class": "c3",
+      "hex": "#48a13e",
+      "paths": 1
+    },
+    {
+      "class": "s1",
+      "hex": "#d8449b",
+      "paths": 2,
+      "shade": true
+    }
+  ],
+  "mono_paths": 1
+}

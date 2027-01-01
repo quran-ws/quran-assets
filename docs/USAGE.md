@@ -142,6 +142,20 @@ Two differences on the font-derived ones, both deliberate:
 
 The 47 centres were placed by hand and none of the boxes touches the marker's own ink.
 
+## Page-number frame
+
+`page-number-frames` has one drawing for every page, with the same ornament at both ends:
+
+![The eight frames](img/page-number-frames.png)
+
+```js
+const asset = get("page-number-frames", "hafs-kfgqpc-1441");
+const [place] = asset.slots;                              // { role: "page-number", x, y, w, h, cx, cy }
+```
+
+The number's place is in the middle of the box, and all frames have the same proportions of height to length, so one can take the place of another. They are
+composed from the ayah markers and are not printed forms.
+
 ## Ayah markers as a font
 The font-derived markers also ship as a PUA font, for text runs where an inline SVG per ayah is
 too much. It is outline only — one colour, no layers, and it contains no number.
