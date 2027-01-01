@@ -51,22 +51,22 @@
     },
     {
       "class": "c2",
-      "hex": "#cce2bf",
+      "hex": "#c3e9d8",
       "paths": 1
     },
     {
       "class": "c3",
-      "hex": "#5b9e65",
+      "hex": "#56a371",
       "paths": 1
     },
     {
       "class": "c4",
-      "hex": "#93773c",
+      "hex": "#9b804a",
       "paths": 1
     },
     {
       "class": "line",
-      "hex": "#93773c",
+      "hex": "#9b804a",
       "paths": 1,
       "stroke": true
     }
@@ -100,12 +100,36 @@
       "side": 27,
       "bottom": 18
     },
+    "printed_page": {
+      "size": [
+        345,
+        550
+      ],
+      "blank": [
+        17.87,
+        17.87
+      ],
+      "right": [
+        -16.39,
+        -1.792,
+        378.95,
+        554.389
+      ],
+      "left": [
+        -16.162,
+        -1.458,
+        378.494,
+        553.721
+      ],
+      "band": 319.5
+    },
     "one_outline": true,
     "stretch": 0.9966
   },
   "grey": {
-    "#5b9e65": "#8f8f8f",
-    "#93773c": "#7b7b7b",
-    "#cce2bf": "#dbdbdb"
-  }
+    "#56a371": "#989898",
+    "#9b804a": "#848484",
+    "#c3e9d8": "#e0e0e0"
+  },
+  "label_layout_own": "hafs-1405"
 }

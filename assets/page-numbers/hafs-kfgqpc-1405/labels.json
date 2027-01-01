@@ -1,0 +1,350 @@
+{
+ "type": "page-numbers",
+ "style": "hafs-kfgqpc-1405",
+ "mushaf": "hafs-kfgqpc-1405",
+ "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+ "units": "points",
+ "lineage": "scan",
+ "sources": [
+  {
+   "kind": "mushaf-scan",
+   "mushaf": "hafs-kfgqpc-1414",
+   "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+   "file": "600 dpi scans of a copy of this writing printed in 1414H (not distributed)",
+   "sha256": "eb8d9822d0c20c19c200fcb6d556c781741074bf4445b4e4f065d3f7375c38ce",
+   "url": null,
+   "pdf_page": 1,
+   "crop_box_px": [
+    0,
+    0,
+    5060,
+    7016
+   ],
+   "pages_read": 604,
+   "source": "mean of all printed copies, traced (curve A, tools/ornament_curves.py)"
+  }
+ ],
+ "license_key": "scan",
+ "labels": [
+  {
+   "id": "digit_0",
+   "of": "digit",
+   "number": 0,
+   "text": "٠",
+   "file": "digit-0.svg",
+   "view_box": [
+    3.311,
+    4.887
+   ],
+   "baseline": 8.127,
+   "advance": 10.285,
+   "left_bearing": 3.487,
+   "uses": 115,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 010 of the copy (not distributed)",
+    "sha256": "7b4e78f90ff081715f94fdc41705ce099786bc277180d5c9279f2063240d0cf8",
+    "page": 10,
+    "copies": 115,
+    "box": [
+     307.567,
+     796.725,
+     310.878,
+     801.612
+    ],
+    "origin": [
+     307.5671,
+     796.7247
+    ]
+   }
+  },
+  {
+   "id": "digit_1",
+   "of": "digit",
+   "number": 1,
+   "text": "١",
+   "file": "digit-1.svg",
+   "view_box": [
+    3.821,
+    12.215
+   ],
+   "baseline": 12.215,
+   "advance": 9.475,
+   "left_bearing": 2.827,
+   "uses": 220,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 010 of the copy (not distributed)",
+    "sha256": "7b4e78f90ff081715f94fdc41705ce099786bc277180d5c9279f2063240d0cf8",
+    "page": 10,
+    "copies": 220,
+    "box": [
+     297.427,
+     791.716,
+     301.249,
+     803.932
+    ],
+    "origin": [
+     297.4272,
+     791.7164
+    ]
+   }
+  },
+  {
+   "id": "digit_2",
+   "of": "digit",
+   "number": 2,
+   "text": "٢",
+   "file": "digit-2.svg",
+   "view_box": [
+    6.369,
+    11.896
+   ],
+   "baseline": 11.896,
+   "advance": 10.006,
+   "left_bearing": 1.818,
+   "uses": 220,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 012 of the copy (not distributed)",
+    "sha256": "990d31637e763d3652da5f3ec756723d1377b885179316bd7cc7fbc34e7fffe9",
+    "page": 12,
+    "copies": 220,
+    "box": [
+     305.516,
+     792.565,
+     311.885,
+     804.46
+    ],
+    "origin": [
+     305.5158,
+     792.5645
+    ]
+   }
+  },
+  {
+   "id": "digit_3",
+   "of": "digit",
+   "number": 3,
+   "text": "٣",
+   "file": "digit-3.svg",
+   "view_box": [
+    9.028,
+    12.249
+   ],
+   "baseline": 12.249,
+   "advance": 10.77,
+   "left_bearing": 0.871,
+   "uses": 221,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 003 of the copy (not distributed)",
+    "sha256": "c4154dc35cd0bcb042573f47ab5d87cdc0da9bb94fce8bc453cbcaea5625e3a4",
+    "page": 3,
+    "copies": 221,
+    "box": [
+     299.915,
+     791.091,
+     308.943,
+     803.34
+    ],
+    "origin": [
+     299.9154,
+     791.0909
+    ]
+   }
+  },
+  {
+   "id": "digit_4",
+   "of": "digit",
+   "number": 4,
+   "text": "٤",
+   "file": "digit-4.svg",
+   "view_box": [
+    5.219,
+    12.751
+   ],
+   "baseline": 12.751,
+   "advance": 9.689,
+   "left_bearing": 2.235,
+   "uses": 221,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 004 of the copy (not distributed)",
+    "sha256": "cf0e0bebd3a4c68cadffd5d1a090314c847dba27209cb121ae1db3c2a38a7e85",
+    "page": 4,
+    "copies": 221,
+    "box": [
+     300.193,
+     791.294,
+     305.412,
+     804.045
+    ],
+    "origin": [
+     300.1933,
+     791.2943
+    ]
+   }
+  },
+  {
+   "id": "digit_5",
+   "of": "digit",
+   "number": 5,
+   "text": "٥",
+   "file": "digit-5.svg",
+   "view_box": [
+    6.709,
+    8.463
+   ],
+   "baseline": 9.543,
+   "advance": 10.541,
+   "left_bearing": 1.916,
+   "uses": 220,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 005 of the copy (not distributed)",
+    "sha256": "7fde05132f6039b9a0428cf2f966cab14cca3ea64f3d93d294995619b7bb4f65",
+    "page": 5,
+    "copies": 220,
+    "box": [
+     300.352,
+     792.659,
+     307.061,
+     801.123
+    ],
+    "origin": [
+     300.3519,
+     792.6595
+    ]
+   }
+  },
+  {
+   "id": "digit_6",
+   "of": "digit",
+   "number": 6,
+   "text": "٦",
+   "file": "digit-6.svg",
+   "view_box": [
+    7.082,
+    11.572
+   ],
+   "baseline": 11.572,
+   "advance": 9.937,
+   "left_bearing": 1.427,
+   "uses": 125,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 006 of the copy (not distributed)",
+    "sha256": "8d12e5a7d55048f42fa7b0576e06584086e768966ba7b97205a347610234fb6f",
+    "page": 6,
+    "copies": 125,
+    "box": [
+     299.338,
+     792.639,
+     306.42,
+     804.211
+    ],
+    "origin": [
+     299.3377,
+     792.6388
+    ]
+   }
+  },
+  {
+   "id": "digit_7",
+   "of": "digit",
+   "number": 7,
+   "text": "٧",
+   "file": "digit-7.svg",
+   "view_box": [
+    8.583,
+    11.56
+   ],
+   "baseline": 11.59,
+   "advance": 10.513,
+   "left_bearing": 0.965,
+   "uses": 120,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 007 of the copy (not distributed)",
+    "sha256": "1ad1a0b319179884a1fb2023e9c251962f4ba37df0404004fe3e4a162dc134f5",
+    "page": 7,
+    "copies": 120,
+    "box": [
+     299.488,
+     792.698,
+     308.071,
+     804.258
+    ],
+    "origin": [
+     299.488,
+     792.6981
+    ]
+   }
+  },
+  {
+   "id": "digit_8",
+   "of": "digit",
+   "number": 8,
+   "text": "٨",
+   "file": "digit-8.svg",
+   "view_box": [
+    8.618,
+    11.521
+   ],
+   "baseline": 11.521,
+   "advance": 10.417,
+   "left_bearing": 0.899,
+   "uses": 120,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 008 of the copy (not distributed)",
+    "sha256": "b298fc58ff3b6d5be4538eea4526e1790969a93d631e724597bf2bc6a1332de9",
+    "page": 8,
+    "copies": 120,
+    "box": [
+     299.203,
+     792.977,
+     307.82,
+     804.498
+    ],
+    "origin": [
+     299.2029,
+     792.9775
+    ]
+   }
+  },
+  {
+   "id": "digit_9",
+   "of": "digit",
+   "number": 9,
+   "text": "٩",
+   "file": "digit-9.svg",
+   "view_box": [
+    6.72,
+    12.947
+   ],
+   "baseline": 12.767,
+   "advance": 9.718,
+   "left_bearing": 1.499,
+   "uses": 120,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 009 of the copy (not distributed)",
+    "sha256": "0870843f412782dfb765f3f96755f5bfc648c4be9e566d84c92764a05510e02c",
+    "page": 9,
+    "copies": 120,
+    "box": [
+     300.406,
+     790.885,
+     307.126,
+     803.832
+    ],
+    "origin": [
+     300.4059,
+     790.8849
+    ]
+   }
+  }
+ ]
+}

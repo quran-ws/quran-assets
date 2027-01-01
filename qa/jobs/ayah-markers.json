@@ -16,114 +16,364 @@
   "jobs": [
     {
       "mushaf": "qalun-kfgqpc-1441",
-      "page": 300,
-      "vectorize": {
-        "line_mode": "auto",
-        "line_dark": 165,
-        "line_s_max": 110,
-        "stroke_prune_factor": 0.75,
-        "min_frac": 0.01,
-        "k": 6,
-        "min_px": 30,
-        "smooth": 1.2,
-        "median": 3,
-        "open_px": 2
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          19.2574,
+          37.2133,
+          34.2794,
+          25.9412
+        ],
+        "box": [
+          0,
+          0,
+          73.162,
+          100.0
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          1,
+          2,
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "qalun-kfgqpc-1441",
+        "riwayah": "Qalun 'an Nafi'",
+        "file": "qalon.pdf",
+        "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
+        "url": "https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf",
+        "archive_item": "quran-qalon",
+        "archive_url": "https://archive.org/details/quran-qalon",
+        "pdf_page": 300,
+        "crop_box_px": [
+          564,
+          1051,
+          631,
+          1142
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 6,
+        "extracted": "2026-09-10T02:05:54+0300"
       }
     },
     {
       "mushaf": "hafs-kfgqpc-1440-large",
-      "page": 300,
-      "vectorize": {
-        "line_mode": "threshold",
-        "line_dark": 165,
-        "line_s_max": 110,
-        "stroke_prune_factor": 0.75,
-        "min_frac": 0.01,
-        "k": 6,
-        "min_px": 30,
-        "smooth": 1.2,
-        "median": 3,
-        "open_px": 2
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          18.1579,
+          36.1052,
+          40.0,
+          27.7894
+        ],
+        "box": [
+          0,
+          0,
+          76.754,
+          100.0
+        ]
+      },
+      "solid": {
+        "line": [
+          10
+        ],
+        "mono": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          10
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1440-large",
+        "riwayah": "Hafs 'an 'Asim (Madinah, large)",
+        "file": "hafs-kfgqpc-1440-large.pdf",
+        "sha256": "369fc3ef1df33320a53554c25a6ba1b860a3882e63b12ed00bcf215d68e07cb3",
+        "url": "https://dn721901.ca.archive.org/0/items/20240716_20240716_0926/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A8%D8%AD%D8%AC%D9%85%20%D9%83%D8%A8%D9%8A%D8%B1.pdf",
+        "archive_item": "20240716_20240716_0926",
+        "archive_url": "https://archive.org/details/20240716_20240716_0926",
+        "pdf_page": 300,
+        "crop_box_px": [
+          132,
+          1136,
+          191,
+          1208
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 8,
+        "extracted": "2026-09-10T02:05:55+0300",
+        "note": "The source is a 150 dpi JPEG, so fine detail cannot be measured from it. The shape is shared with the duri, shubah and susi markers; the colours are from this print."
       }
     },
     {
       "mushaf": "susi-kfgqpc-1437",
-      "page": 300,
-      "vectorize": {
-        "line_mode": "threshold",
-        "line_dark": 165,
-        "line_s_max": 110,
-        "stroke_prune_factor": 0.75,
-        "min_frac": 0.01,
-        "k": 6,
-        "min_px": 30,
-        "smooth": 1.2,
-        "median": 3,
-        "open_px": 2
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          18.2007,
+          36.2324,
+          40.7113,
+          27.8874
+        ],
+        "box": [
+          0,
+          0,
+          77.113,
+          100.0
+        ]
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          0,
+          3,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "susi-kfgqpc-1437",
+        "riwayah": "al-Susi 'an Abi 'Amr",
+        "file": "sousi.pdf",
+        "sha256": "265b50e718bedec3df1a9ece77480baeec22f73137fa3a01ab6efc071a65005a",
+        "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/sousi-1.pdf",
+        "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/sousi-1/sousi-1.pdf",
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 300,
+        "crop_box_px": [
+          181,
+          1806,
+          254,
+          1895
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 5,
+        "extracted": "2026-09-10T02:05:56+0300"
       }
     },
     {
       "mushaf": "warsh-kfgqpc-1440",
-      "page": 300,
-      "vectorize": {
-        "line_mode": "auto",
-        "line_dark": 165,
-        "line_s_max": 110,
-        "stroke_prune_factor": 0.75,
-        "min_frac": 0.01,
-        "k": 6,
-        "min_px": 30,
-        "smooth": 1.2,
-        "median": 3,
-        "open_px": 2
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          23.0753,
+          33.5483,
+          25.8925,
+          32.9032
+        ],
+        "box": [
+          0,
+          0,
+          72.043,
+          100.0
+        ]
+      },
+      "solid": {
+        "line": [
+          4
+        ],
+        "mono": [
+          1,
+          2,
+          4
+        ]
+      },
+      "provenance": {
+        "mushaf": "warsh-kfgqpc-1440",
+        "riwayah": "Warsh 'an Nafi'",
+        "file": "warsh.pdf",
+        "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
+        "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/warsh39-1.pdf",
+        "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/warsh39-1/warsh39-1.pdf",
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 300,
+        "crop_box_px": [
+          409,
+          1367,
+          476,
+          1460
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 7,
+        "extracted": "2026-09-10T02:05:56+0300"
       }
     },
     {
       "mushaf": "hafs-kfgqpc-1443-premium",
-      "page": 300,
-      "vectorize": {
-        "line_mode": "auto",
-        "line_dark": 165,
-        "line_s_max": 110,
-        "stroke_prune_factor": 0.75,
-        "min_frac": 0.01,
-        "k": 6,
-        "min_px": 30,
-        "smooth": 1.2,
-        "median": 3,
-        "open_px": 2
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          17.1651,
+          36.4078,
+          41.398,
+          27.1845
+        ],
+        "box": [
+          0,
+          0,
+          76.699,
+          100.0
+        ]
+      },
+      "solid": {
+        "line": [
+          5
+        ],
+        "mono": [
+          0,
+          3,
+          5
+        ]
+      },
+      "provenance": {
+        "mushaf": "hafs-kfgqpc-1443-premium",
+        "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza)",
+        "file": "hafs-kfgqpc-1443-premium.pdf",
+        "sha256": "e90a6c6285a77400e4316b775f1badbb66d72a5a6f2d1722bc482ef702b4903a",
+        "url": "https://dn721909.ca.archive.org/0/items/20240718_20240718_0417/%D9%85%D8%B5%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%81%D8%B5%20-%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2%D8%A9.pdf",
+        "archive_item": "20240718_20240718_0417",
+        "archive_url": "https://archive.org/details/20240718_20240718_0417",
+        "pdf_page": 300,
+        "crop_box_px": [
+          727,
+          555,
+          806,
+          652
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 8,
+        "extracted": "2026-09-10T02:05:57+0300"
       }
     },
     {
       "mushaf": "duri-kfgqpc-1443",
-      "page": 300,
-      "vectorize": {
-        "line_mode": "threshold",
-        "line_dark": 165,
-        "line_s_max": 110,
-        "stroke_prune_factor": 0.75,
-        "min_frac": 0.01,
-        "k": 6,
-        "min_px": 30,
-        "smooth": 1.2,
-        "median": 3,
-        "open_px": 2
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          17.8715,
+          36.8571,
+          41.4,
+          27.0
+        ],
+        "box": [
+          0,
+          0,
+          77.143,
+          100.0
+        ]
+      },
+      "solid": {
+        "line": [
+          10
+        ],
+        "mono": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          10
+        ]
+      },
+      "provenance": {
+        "mushaf": "duri-kfgqpc-1443",
+        "riwayah": "al-Duri 'an Abi 'Amr",
+        "file": "douri.pdf",
+        "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
+        "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf",
+        "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf",
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 300,
+        "crop_box_px": [
+          908,
+          627,
+          980,
+          715
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 6,
+        "extracted": "2026-09-10T02:05:58+0300"
       }
     },
     {
       "mushaf": "shubah-kfgqpc-1442",
-      "page": 300,
-      "vectorize": {
-        "line_mode": "threshold",
-        "line_dark": 165,
-        "line_s_max": 110,
-        "stroke_prune_factor": 0.75,
-        "min_frac": 0.01,
-        "k": 6,
-        "min_px": 30,
-        "smooth": 1.2,
-        "median": 3,
-        "open_px": 2
+      "drawing": {
+        "pieces": [
+          "mark"
+        ],
+        "slot": [
+          18.6972,
+          36.75,
+          39.7183,
+          26.8521
+        ],
+        "box": [
+          0,
+          0,
+          76.409,
+          100.0
+        ]
+      },
+      "solid": {
+        "line": [
+          10
+        ],
+        "mono": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          10
+        ]
+      },
+      "provenance": {
+        "mushaf": "shubah-kfgqpc-1442",
+        "riwayah": "Shu'bah 'an 'Asim",
+        "file": "shubah.pdf",
+        "sha256": "bb74604d31b3a983aa75d5bb41261ae92c40946be9fbf73452f1206c8a2a4d2b",
+        "url": "https://dn721608.ca.archive.org/0/items/20240908_20240908_1247/%D9%85%D8%B5%D8%AD%D9%81%20%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%B4%D8%B9%D8%A8%D8%A9%20%D8%B9%D9%86%20%D8%B9%D8%A7%D8%B5%D9%85%20%D8%B9%D9%86%20%D8%B2%D8%B1%20%20%D8%B9%D9%86%20%D8%B9%D9%84%D9%8A%20%D9%88%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D8%B5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20%D8%B9%D9%84%D9%8A%D9%87%20%D9%88%D8%B3%D9%84%D9%85.pdf",
+        "archive_item": "20240908_20240908_1247",
+        "archive_url": "https://archive.org/details/20240908_20240908_1247",
+        "pdf_page": 300,
+        "crop_box_px": [
+          912,
+          627,
+          984,
+          716
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 7,
+        "extracted": "2026-09-10T02:05:58+0300"
       }
     },
     {

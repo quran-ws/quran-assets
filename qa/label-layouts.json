@@ -1189,6 +1189,209 @@
      "what": "a quarter begins on another page than in hafs-kfgqpc-1441"
     }
    ]
+  },
+  "hafs-1405": {
+   "style": "hafs-kfgqpc-1405",
+   "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+   "sets": {
+    "running-heads": [
+     "running-heads/hafs-kfgqpc-1405"
+    ],
+    "page-numbers": [
+     "page-numbers/hafs-kfgqpc-1405"
+    ],
+    "margin-marks": [
+     "margin-marks/hafs-kfgqpc-1405"
+    ]
+   },
+   "border": {
+    "right_page": [
+     0,
+     0,
+     407.05,
+     1
+    ],
+    "left_page": [
+     0,
+     0,
+     407.05,
+     1
+    ]
+   },
+   "running_head": {
+    "surah": {
+     "side": "left",
+     "ink_inset": -3.09,
+     "baseline_above_border": 17.31,
+     "gap_between_names": 43.35,
+     "scale": 0.914
+    },
+    "juz": {
+     "side": "right",
+     "ink_inset": -1.4,
+     "baseline_above_border": 17.31,
+     "scale": 0.914
+    }
+   },
+   "page_number": {
+    "centred_by": "advance",
+    "baseline_below_border": 24.47,
+    "scale": 0.981
+   },
+   "margin_mark": {
+    "medallion_gap_to_border": 10.29,
+    "down": 0.1,
+    "scale": 0.973,
+    "words_scale": 1.061,
+    "medallion_size": [
+     41.19,
+     90.69
+    ],
+    "tall_medallion_size": [
+     41.19,
+     132.11
+    ],
+    "sajdah_medallion_size": [
+     41.19,
+     73.14
+    ]
+   }
+  },
+  "hafs-1405-green": {
+   "style": "hafs-kfgqpc-1405-green",
+   "riwayah": "Hafs 'an 'Asim (Madinah, 1413 AH, green)",
+   "sets": {
+    "running-heads": [
+     "running-heads/hafs-kfgqpc-1405-green"
+    ],
+    "page-numbers": [
+     "page-numbers/hafs-kfgqpc-1405"
+    ],
+    "margin-marks": [
+     "margin-marks/hafs-kfgqpc-1405-green"
+    ]
+   },
+   "border": {
+    "right_page": [
+     0,
+     0,
+     407.05,
+     1
+    ],
+    "left_page": [
+     0,
+     0,
+     407.05,
+     1
+    ]
+   },
+   "running_head": {
+    "surah": {
+     "side": "left",
+     "ink_inset": -3.09,
+     "baseline_above_border": 17.31,
+     "gap_between_names": 43.35,
+     "scale": 0.914
+    },
+    "juz": {
+     "side": "right",
+     "ink_inset": -1.4,
+     "baseline_above_border": 17.31,
+     "scale": 0.914
+    }
+   },
+   "page_number": {
+    "centred_by": "advance",
+    "baseline_below_border": 24.47,
+    "scale": 0.981
+   },
+   "margin_mark": {
+    "medallion_gap_to_border": 10.29,
+    "down": 0.1,
+    "scale": 0.973,
+    "words_scale": 1.061,
+    "medallion_size": [
+     41.19,
+     90.69
+    ],
+    "tall_medallion_size": [
+     41.19,
+     132.11
+    ],
+    "sajdah_medallion_size": [
+     41.19,
+     73.14
+    ]
+   },
+   "complete": false
+  },
+  "hafs-1405-coloured": {
+   "style": "hafs-kfgqpc-1405-coloured",
+   "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH, coloured)",
+   "sets": {
+    "running-heads": [
+     "running-heads/hafs-kfgqpc-1405"
+    ],
+    "page-numbers": [
+     "page-numbers/hafs-kfgqpc-1405"
+    ],
+    "margin-marks": [
+     "margin-marks/hafs-kfgqpc-1405"
+    ]
+   },
+   "border": {
+    "right_page": [
+     0,
+     0,
+     407.05,
+     1
+    ],
+    "left_page": [
+     0,
+     0,
+     407.05,
+     1
+    ]
+   },
+   "running_head": {
+    "surah": {
+     "side": "left",
+     "ink_inset": -3.09,
+     "baseline_above_border": 17.31,
+     "gap_between_names": 43.35,
+     "scale": 0.914
+    },
+    "juz": {
+     "side": "right",
+     "ink_inset": -1.4,
+     "baseline_above_border": 17.31,
+     "scale": 0.914
+    }
+   },
+   "page_number": {
+    "centred_by": "advance",
+    "baseline_below_border": 24.47,
+    "scale": 0.981
+   },
+   "margin_mark": {
+    "medallion_gap_to_border": 10.29,
+    "down": 0.1,
+    "scale": 0.973,
+    "words_scale": 1.061,
+    "medallion_size": [
+     41.19,
+     90.69
+    ],
+    "tall_medallion_size": [
+     41.19,
+     132.11
+    ],
+    "sajdah_medallion_size": [
+     41.19,
+     73.14
+    ]
+   },
+   "complete": false
   }
  }
 }

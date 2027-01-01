@@ -1,0 +1,873 @@
+{
+ "type": "margin-marks",
+ "style": "hafs-kfgqpc-1405-green",
+ "mushaf": "hafs-kfgqpc-1405-green",
+ "riwayah": "Hafs 'an 'Asim (Madinah, 1413 AH, green)",
+ "units": "points",
+ "lineage": "scan",
+ "sources": [
+  {
+   "kind": "mushaf-scan",
+   "mushaf": "hafs-kfgqpc-1414",
+   "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+   "file": "600 dpi scans of a copy of this writing printed in 1414H (not distributed)",
+   "sha256": "eb8d9822d0c20c19c200fcb6d556c781741074bf4445b4e4f065d3f7375c38ce",
+   "url": null,
+   "pdf_page": 1,
+   "crop_box_px": [
+    0,
+    0,
+    5060,
+    7016
+   ],
+   "pages_read": 604,
+   "source": "mean of all printed copies, traced (curve A, tools/ornament_curves.py)"
+  }
+ ],
+ "license_key": "scan",
+ "labels": [
+  {
+   "id": "rubu_al_hizb",
+   "of": "rubu_al_hizb",
+   "text": "ربع الحزب",
+   "file": "rubu-al-hizb.svg",
+   "view_box": [
+    22.314,
+    22.004
+   ],
+   "baseline": 22.004,
+   "text_with_numbers": "ربع الحزب {hizb}",
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 11.539,
+     "baseline": 30.568,
+     "scale": 1.0,
+     "digit_spacing": 1.2,
+     "box": [
+      6.859,
+      24.328,
+      9.36,
+      6.24
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1414",
+   "from_field": {
+    "center_x": 0.158,
+    "top": 3.212
+   },
+   "uses": 60,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 005 of the copy (not distributed)",
+    "sha256": "7fde05132f6039b9a0428cf2f966cab14cca3ea64f3d93d294995619b7bb4f65",
+    "page": 5,
+    "copies": 60,
+    "box": [
+     -10.999,
+     3.212,
+     11.315,
+     25.216
+    ],
+    "origin": [
+     -10.9988,
+     3.2119
+    ]
+   }
+  },
+  {
+   "id": "nisf_al_hizb",
+   "of": "nisf_al_hizb",
+   "text": "نصف الحزب",
+   "file": "nisf-al-hizb.svg",
+   "view_box": [
+    22.332,
+    21.369
+   ],
+   "baseline": 21.369,
+   "text_with_numbers": "نصف الحزب {hizb}",
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 11.201,
+     "baseline": 30.121,
+     "scale": 1.0,
+     "digit_spacing": 1.2,
+     "box": [
+      6.521,
+      23.881,
+      9.36,
+      6.24
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1414",
+   "from_field": {
+    "center_x": -0.095,
+    "top": 3.839
+   },
+   "uses": 60,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 007 of the copy (not distributed)",
+    "sha256": "1ad1a0b319179884a1fb2023e9c251962f4ba37df0404004fe3e4a162dc134f5",
+    "page": 7,
+    "copies": 60,
+    "box": [
+     -11.261,
+     3.839,
+     11.071,
+     25.208
+    ],
+    "origin": [
+     -11.261,
+     3.8392
+    ]
+   }
+  },
+  {
+   "id": "thalathat_arba_al_hizb",
+   "of": "thalathat_arba_al_hizb",
+   "text": "ثلاثة أرباع الحزب",
+   "file": "thalathat-arba-al-hizb.svg",
+   "view_box": [
+    22.355,
+    21.445
+   ],
+   "baseline": 21.445,
+   "text_with_numbers": "ثلاثة أرباع الحزب {hizb}",
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 11.208,
+     "baseline": 30.34,
+     "scale": 1.0,
+     "digit_spacing": 1.2,
+     "box": [
+      6.528,
+      24.1,
+      9.36,
+      6.24
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1414",
+   "from_field": {
+    "center_x": 0.089,
+    "top": 3.53
+   },
+   "uses": 60,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 009 of the copy (not distributed)",
+    "sha256": "0870843f412782dfb765f3f96755f5bfc648c4be9e566d84c92764a05510e02c",
+    "page": 9,
+    "copies": 60,
+    "box": [
+     -11.088,
+     3.53,
+     11.267,
+     24.976
+    ],
+    "origin": [
+     -11.0883,
+     3.5303
+    ]
+   }
+  },
+  {
+   "id": "hizb",
+   "of": "hizb",
+   "text": "الحزب",
+   "file": "hizb.svg",
+   "view_box": [
+    25.251,
+    14.76
+   ],
+   "baseline": 14.76,
+   "text_with_numbers": "الحزب {hizb}",
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 13.32,
+     "baseline": 23.205,
+     "scale": 1.0,
+     "digit_spacing": 1.2,
+     "box": [
+      8.64,
+      16.965,
+      9.36,
+      6.24
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1414",
+   "from_field": {
+    "center_x": -0.155,
+    "top": 6.795
+   },
+   "uses": 30,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 011 of the copy (not distributed)",
+    "sha256": "df9f3d2141512b8cd0095a1a00ca85b2936a0e61294d47bd82f5950b1cb6393f",
+    "page": 11,
+    "copies": 30,
+    "box": [
+     -12.78,
+     6.795,
+     12.471,
+     21.555
+    ],
+    "origin": [
+     -12.7803,
+     6.7951
+    ]
+   }
+  },
+  {
+   "id": "juz",
+   "of": "juz",
+   "text": "الجزء الحزب",
+   "file": "juz.svg",
+   "view_box": [
+    18.134,
+    23.769
+   ],
+   "baseline": 23.769,
+   "text_with_numbers": "الجزء {juz} الحزب {hizb}",
+   "number_slots": [
+    {
+     "number": "juz",
+     "center_x": -5.635,
+     "baseline": 7.926,
+     "scale": 1.0,
+     "digit_spacing": 0.96,
+     "box": [
+      -10.315,
+      1.686,
+      9.36,
+      6.24
+     ]
+    },
+    {
+     "number": "hizb",
+     "center_x": -5.815,
+     "baseline": 20.346,
+     "scale": 1.0,
+     "digit_spacing": 1.2,
+     "box": [
+      -10.495,
+      14.106,
+      9.36,
+      6.24
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1414",
+   "from_field": {
+    "center_x": 4.922,
+    "top": 7.914
+   },
+   "uses": 29,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 022 of the copy (not distributed)",
+    "sha256": "9658f0f157ef5ae756a5a7985caa4e8801678ec368c979965787787a5fb0d9ed",
+    "page": 22,
+    "copies": 29,
+    "box": [
+     -4.145,
+     7.914,
+     13.989,
+     31.683
+    ],
+    "origin": [
+     -4.1452,
+     7.9142
+    ]
+   }
+  },
+  {
+   "id": "sajdah",
+   "of": "sajdah",
+   "text": "سجدة",
+   "file": "sajdah.svg",
+   "view_box": [
+    24.992,
+    10.559
+   ],
+   "baseline": 10.559,
+   "from_field": {
+    "center_x": 0.178,
+    "top": 3.801
+   },
+   "uses": 14,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 176 of the copy (not distributed)",
+    "sha256": "903e5f2a321f47e8a65b8fffd7f5fa8f6740d16f7334bf52272a2859fa5fb42f",
+    "page": 176,
+    "copies": 14,
+    "box": [
+     -12.318,
+     3.801,
+     12.674,
+     14.359
+    ],
+    "origin": [
+     -12.3183,
+     3.8009
+    ]
+   }
+  },
+  {
+   "id": "sajdah_hizb",
+   "of": "sajdah_hizb",
+   "text": "الحزب سجدة",
+   "file": "sajdah-hizb.svg",
+   "view_box": [
+    28.299,
+    37.456
+   ],
+   "baseline": 37.456,
+   "note": "one field on page 272; ruled line as printed in this copy, above the sajdah word",
+   "text_with_numbers": "الحزب {hizb} سجدة",
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 13.688,
+     "baseline": 23.565,
+     "scale": 1.0,
+     "digit_spacing": 1.2,
+     "box": [
+      9.008,
+      17.325,
+      9.36,
+      6.24
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1414",
+   "from_field": {
+    "center_x": -0.199,
+    "top": 4.755
+   },
+   "uses": 1,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 272 of the copy (not distributed)",
+    "sha256": "c28cbd03e8b76d1b32cf59fe6d17b0e07428f77b9d2a9f0be83c6592f86fef4b",
+    "page": 272,
+    "copies": 1,
+    "box": [
+     -12.868,
+     4.755,
+     12.471,
+     42.211
+    ],
+    "origin": [
+     -12.8679,
+     4.7551
+    ]
+   },
+   "words": [
+    "hizb",
+    "rule",
+    "sajdah"
+   ]
+  },
+  {
+   "id": "saktah_18_1",
+   "of": "saktah",
+   "text": "سكتة لطيفة على ألف عوجا",
+   "file": "saktah-18-1.svg",
+   "view_box": [
+    25.978,
+    24.23
+   ],
+   "baseline": 26.9,
+   "ayah": "18:1",
+   "from_field": {
+    "center_x": -0.171,
+    "top": 11.04
+   },
+   "uses": 1,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 293 of the copy (not distributed)",
+    "sha256": "d19e2e5aaae6a338631144914f353668572ff7119aced097493b9377db4c93e4",
+    "page": 293,
+    "copies": 1,
+    "box": [
+     -13.16,
+     11.04,
+     12.818,
+     37.941
+    ],
+    "origin": [
+     -13.1599,
+     11.0405
+    ]
+   }
+  },
+  {
+   "id": "saktah_36_52",
+   "of": "saktah",
+   "text": "سكتة لطيفة على الألف",
+   "file": "saktah-36-52.svg",
+   "view_box": [
+    26.779,
+    17.211
+   ],
+   "baseline": 17.211,
+   "ayah": "36:52",
+   "from_field": {
+    "center_x": 0.068,
+    "top": 10.524
+   },
+   "uses": 1,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 443 of the copy (not distributed)",
+    "sha256": "475cf3f9c6951e5c134c58c5d37780581b0e414689205036a631afa5181dd40e",
+    "page": 443,
+    "copies": 1,
+    "box": [
+     -13.321,
+     10.524,
+     13.457,
+     27.735
+    ],
+    "origin": [
+     -13.3213,
+     10.5241
+    ]
+   }
+  },
+  {
+   "id": "saktah_69_28",
+   "of": "saktah",
+   "text": "سكتة لطيفة على هاء ماليه",
+   "file": "saktah-69-28.svg",
+   "view_box": [
+    26.948,
+    25.831
+   ],
+   "baseline": 27.651,
+   "ayah": "69:28",
+   "from_field": {
+    "center_x": -0.106,
+    "top": 10.184
+   },
+   "uses": 1,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 567 of the copy (not distributed)",
+    "sha256": "e048819c84b9927dbd27f6e719fc2c7c36b565ba115361a2d31926f7023a00aa",
+    "page": 567,
+    "copies": 1,
+    "box": [
+     -13.58,
+     10.184,
+     13.368,
+     37.834
+    ],
+    "origin": [
+     -13.5798,
+     10.1836
+    ]
+   }
+  },
+  {
+   "id": "saktah_75_27",
+   "of": "saktah",
+   "text": "سكتة لطيفة على النون",
+   "file": "saktah-75-27.svg",
+   "view_box": [
+    26.025,
+    17.462
+   ],
+   "baseline": 17.462,
+   "ayah": "75:27",
+   "from_field": {
+    "center_x": 0.179,
+    "top": 10.141
+   },
+   "uses": 1,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 578 of the copy (not distributed)",
+    "sha256": "2be26b8e6b5182fcb7ff2cb93dbde05c7cbf59475fa27057bd30f4406e20880d",
+    "page": 578,
+    "copies": 1,
+    "box": [
+     -12.833,
+     10.141,
+     13.192,
+     27.603
+    ],
+    "origin": [
+     -12.8334,
+     10.1409
+    ]
+   }
+  },
+  {
+   "id": "saktah_83_14",
+   "of": "saktah",
+   "text": "سكتة لطيفة على اللام",
+   "file": "saktah-83-14.svg",
+   "view_box": [
+    26.471,
+    18.839
+   ],
+   "baseline": 18.839,
+   "ayah": "83:14",
+   "from_field": {
+    "center_x": 0.05,
+    "top": 10.149
+   },
+   "uses": 1,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 588 of the copy (not distributed)",
+    "sha256": "51f4fa532faa567d9f26117e1f6d3ae95b32ce922bb6e90c08f152fdebe57b2a",
+    "page": 588,
+    "copies": 1,
+    "box": [
+     -13.186,
+     10.149,
+     13.285,
+     28.987
+    ],
+    "origin": [
+     -13.186,
+     10.1486
+    ]
+   }
+  },
+  {
+   "id": "digit_0",
+   "of": "digit",
+   "number": 0,
+   "text": "٠",
+   "file": "digit-0.svg",
+   "view_box": [
+    1.706,
+    1.896
+   ],
+   "baseline": 2.976,
+   "advance": 3.265,
+   "left_bearing": 0.78,
+   "uses": 27,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 092 of the copy (not distributed)",
+    "sha256": "f5cfaf20441308fbf7046e4974bacb8f98b033f35461123bc4416302b3ae776b",
+    "page": 92,
+    "copies": 27,
+    "box": [
+     26.222,
+     203.64,
+     27.928,
+     205.536
+    ],
+    "origin": [
+     26.2221,
+     203.64
+    ]
+   }
+  },
+  {
+   "id": "digit_1",
+   "of": "digit",
+   "number": 1,
+   "text": "١",
+   "file": "digit-1.svg",
+   "view_box": [
+    1.993,
+    5.899
+   ],
+   "baseline": 5.899,
+   "advance": 2.858,
+   "left_bearing": 0.433,
+   "uses": 75,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 005 of the copy (not distributed)",
+    "sha256": "7fde05132f6039b9a0428cf2f966cab14cca3ea64f3d93d294995619b7bb4f65",
+    "page": 5,
+    "copies": 75,
+    "box": [
+     583.707,
+     322.559,
+     585.699,
+     328.458
+    ],
+    "origin": [
+     583.707,
+     322.5586
+    ]
+   }
+  },
+  {
+   "id": "digit_2",
+   "of": "digit",
+   "number": 2,
+   "text": "٢",
+   "file": "digit-2.svg",
+   "view_box": [
+    2.896,
+    6.463
+   ],
+   "baseline": 6.463,
+   "advance": 3.803,
+   "left_bearing": 0.453,
+   "uses": 77,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 011 of the copy (not distributed)",
+    "sha256": "df9f3d2141512b8cd0095a1a00ca85b2936a0e61294d47bd82f5950b1cb6393f",
+    "page": 11,
+    "copies": 77,
+    "box": [
+     583.062,
+     545.676,
+     585.958,
+     552.14
+    ],
+    "origin": [
+     583.0622,
+     545.6764
+    ]
+   }
+  },
+  {
+   "id": "digit_3",
+   "of": "digit",
+   "number": 3,
+   "text": "٣",
+   "file": "digit-3.svg",
+   "view_box": [
+    4.017,
+    5.971
+   ],
+   "baseline": 5.971,
+   "advance": 5.039,
+   "left_bearing": 0.511,
+   "uses": 68,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 024 of the copy (not distributed)",
+    "sha256": "e1a14c9444b41094d214fb86c7ad8533222605d1aa97573a62250d13847ab251",
+    "page": 24,
+    "copies": 67,
+    "box": [
+     22.347,
+     361.195,
+     26.364,
+     367.166
+    ],
+    "origin": [
+     22.3467,
+     361.195
+    ]
+   }
+  },
+  {
+   "id": "digit_4",
+   "of": "digit",
+   "number": 4,
+   "text": "٤",
+   "file": "digit-4.svg",
+   "view_box": [
+    3.782,
+    6.307
+   ],
+   "baseline": 6.307,
+   "advance": 4.798,
+   "left_bearing": 0.508,
+   "uses": 67,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 032 of the copy (not distributed)",
+    "sha256": "155c252bec5c7371f10303606867d475b95216e50936f727ba8ead41984a24a3",
+    "page": 32,
+    "copies": 67,
+    "box": [
+     22.962,
+     162.2,
+     26.744,
+     168.507
+    ],
+    "origin": [
+     22.9624,
+     162.2001
+    ]
+   }
+  },
+  {
+   "id": "digit_5",
+   "of": "digit",
+   "number": 5,
+   "text": "٥",
+   "file": "digit-5.svg",
+   "view_box": [
+    3.584,
+    5.809
+   ],
+   "baseline": 5.809,
+   "advance": 5.436,
+   "left_bearing": 0.926,
+   "uses": 67,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 044 of the copy (not distributed)",
+    "sha256": "7b763b48091522e31036b99f29ba6776bb56c79159cbdcdd637e4510b3062b5f",
+    "page": 44,
+    "copies": 67,
+    "box": [
+     22.955,
+     506.672,
+     26.539,
+     512.48
+    ],
+    "origin": [
+     22.9545,
+     506.6717
+    ]
+   }
+  },
+  {
+   "id": "digit_6",
+   "of": "digit",
+   "number": 6,
+   "text": "٦",
+   "file": "digit-6.svg",
+   "view_box": [
+    3.733,
+    5.934
+   ],
+   "baseline": 5.934,
+   "advance": 4.521,
+   "left_bearing": 0.394,
+   "uses": 31,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 051 of the copy (not distributed)",
+    "sha256": "02e96567597add4d5c4fe8e7bcc4c81cfffe0ee5aa1fd5defc07cc8f0cbf1ce9",
+    "page": 51,
+    "copies": 31,
+    "box": [
+     582.202,
+     580.099,
+     585.935,
+     586.033
+    ],
+    "origin": [
+     582.2016,
+     580.0992
+    ]
+   }
+  },
+  {
+   "id": "digit_7",
+   "of": "digit",
+   "number": 7,
+   "text": "٧",
+   "file": "digit-7.svg",
+   "view_box": [
+    4.122,
+    6.188
+   ],
+   "baseline": 6.188,
+   "advance": 5.282,
+   "left_bearing": 0.58,
+   "uses": 27,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 064 of the copy (not distributed)",
+    "sha256": "014718fcb93de40e3b5298180014700f6e86da9caed771f2f751f703bec925ae",
+    "page": 64,
+    "copies": 27,
+    "box": [
+     22.709,
+     510.794,
+     26.831,
+     516.982
+    ],
+    "origin": [
+     22.7088,
+     510.7937
+    ]
+   }
+  },
+  {
+   "id": "digit_8",
+   "of": "digit",
+   "number": 8,
+   "text": "٨",
+   "file": "digit-8.svg",
+   "view_box": [
+    4.317,
+    5.893
+   ],
+   "baseline": 5.893,
+   "advance": 5.462,
+   "left_bearing": 0.572,
+   "uses": 27,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 072 of the copy (not distributed)",
+    "sha256": "e7d91136f6dacff60ab80a0d4261ab002b78a2e24244e498ac9c9ec8b3db21bb",
+    "page": 72,
+    "copies": 27,
+    "box": [
+     22.657,
+     541.141,
+     26.974,
+     547.035
+    ],
+    "origin": [
+     22.6565,
+     541.1412
+    ]
+   }
+  },
+  {
+   "id": "digit_9",
+   "of": "digit",
+   "number": 9,
+   "text": "٩",
+   "file": "digit-9.svg",
+   "view_box": [
+    3.42,
+    6.46
+   ],
+   "baseline": 6.46,
+   "advance": 4.911,
+   "left_bearing": 0.746,
+   "uses": 27,
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 084 of the copy (not distributed)",
+    "sha256": "56122b324fc4b3cb24cde354954d8d57647b7854ca675b4c8d2678dfc552e7ba",
+    "page": 84,
+    "copies": 27,
+    "box": [
+     22.896,
+     473.016,
+     26.316,
+     479.476
+    ],
+    "origin": [
+     22.896,
+     473.0164
+    ]
+   }
+  }
+ ],
+ "note": "drawings of hafs-kfgqpc-1414 (same original writing), checked on the green 1413H print; saktah 18:1 and 69:28 lines set at this print's spacing; no combined sajdah_rubu or sajdah_thalathat: the print has two boxes"
+}

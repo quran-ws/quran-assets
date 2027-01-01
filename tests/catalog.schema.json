@@ -45,6 +45,7 @@
     }
   },
   "$defs": {
+    "positions": {"type": "array", "items": {"type": "integer", "minimum": 0}, "uniqueItems": true, "minItems": 1},
     "asset": {
       "type": "object",
       "additionalProperties": false,
@@ -166,7 +167,7 @@
             "properties": {
               "name": {
                 "type": "string",
-                "pattern": "^(slot|line|ink|tint|lace|[cs][0-9]+)$"
+                "pattern": "^(slot|line|ink|tint|ground|lace|[cs][0-9]+)$"
               },
               "hex": {
                 "type": "string",
@@ -344,6 +345,9 @@
             }
           }
         },
+        "opening": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^#[0-9a-f]{6}$"}, "description": "A medallion's inks inside the decorated frame of its own print's opening pages, by palette name. Without it, the inks of every page."},
+        "label_layout_own": {"type": "string", "description": "The label layout of the frame's own print, for engine 1.1; label_layout stays for 1.0."},
+        "ring_scale": {"type": "number", "exclusiveMinimum": 0, "description": "A medallion's height against the printed ayah ring, as measured on its print."},
         "label_layout": {
           "type": "string",
           "description": "Page frames: the entry of label_layouts whose running heads and page number go with the border."
@@ -677,8 +681,22 @@
         "solid"
       ],
       "properties": {
+        "printed_page": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["size", "blank", "right", "left"],
+          "description": "Where the frame stands on the pages of its own print, in page units. A page belongs to it when it has this size and states this blank above its first row and below its last. `right` and `left` are x, y, width and height of the whole drawing on a right page and on a left one; `band` is the width of the surah header.",
+          "properties": {
+            "size": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number" } },
+            "blank": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number" } },
+            "right": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "number" } },
+            "left": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "number" } },
+            "band": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        },
         "files": {
           "type": "object",
+          "description": "Names of the pieces and their files. `edge-side` and `joint-side` are optional (joint-side likewise replaces joint on the sides): where a print draws the edges of the left and right sides apart from those of the top and bottom, the sides draw `edge-side` wherever the list says `edge`; both have the same length and joints, and a reader that does not know it draws `edge` there.",
           "additionalProperties": {
             "$ref": "#/$defs/path"
           },
@@ -714,6 +732,18 @@
           "type": "number",
           "exclusiveMinimum": 0,
           "description": "From flower to flower."
+        },
+        "left_page": {"const": "mirrored", "description": "The pages of an even number carry the mirror image of the frame, which is measured and drawn as the right pages have it. Without it both pages carry the same."},
+        "turned": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "top": {"$ref": "#/$defs/positions"},
+            "right": {"$ref": "#/$defs/positions"},
+            "bottom": {"$ref": "#/$defs/positions"},
+            "left": {"$ref": "#/$defs/positions"}
+          },
+          "description": "The edges a print turns on its own pages: positions over the links of each side of `printed`, from 0, top and bottom from the left, left and right from the top. Each is drawn the other way round along its side. At other counts the sides are plain."
         },
         "axis_side": {
           "type": "number",

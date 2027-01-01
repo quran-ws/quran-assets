@@ -192,6 +192,7 @@ the file must be right on its own.
 | `palette`, `mono_classes`, `mono_paths`, `source_parts` | the colour groups, the groups that make the one-ink drawing and its paths, and for a font marker the source part of each group |
 | `stroke_widths_px`, `symmetry` | pen widths in source pixels, and the symmetry that was used |
 | `ground` | the tint of the page behind the holes of the drawing, as the print has it |
+| `opening` | a medallion only: its inks inside the decorated frame of its own print's opening pages, `{palette name: colour}`; without it, the inks of every page |
 | `differences`, `notes`, `note` | known departures from the print, and other remarks, written by hand |
 | `redraw` | when and how the drawing was drawn again |
 | `parts` | the parts of a page that is built from several drawings |
@@ -200,6 +201,8 @@ the file must be right on its own.
 | `grey` | the grey of each colour of the pieces |
 | `font` | a font marker: the codepoint and glyph of its source |
 | `label_layout`, `no_page_frame` | the print whose labels go with a frame; why a margin frame has no page frame yet |
+| `label_layout_own` | a frame whose own print letters otherwise than the print `label_layout` names: engine 1.1 takes this one, 1.0 the other |
+| `ring_scale` | an ayah marker's size against the ring its print draws; `catalog.json` carries it as it stands here |
 | `license_key` | which licence of `qa/licenses.json` covers the asset |
 | `generated` | the day the files were written |
 
@@ -236,19 +239,37 @@ same `data-layer` and `data-part` in different pieces become one shape in the fi
 | `outset`, `inset` | how far the artwork reaches over the outer line, and how deep the band is |
 | `scale` | drawing units → `viewBox` units of `color.svg` |
 | `printed` | the counts of the printed page: `top`, `side`, `bottom` |
+| `printed_page` | where the frame stands around the pages of its own mushaf: `size` of the page, `blank` above and below its header, the box `[x, y, w, h]` of the finished drawing on a `right` and a `left` page, and the `band` the lines stand in; all in page units |
 | `plaque` | `end`, `least` (shortest length), `name` and `number` (printed lengths), `text` (blank ends, top and bottom of the free space), `outset` |
 | `solid` | the layers that are filled in `line` and `mono`, next to the pen lines |
 | `holes` | the layers that are cut out of an ink silhouette in `line` and `mono` |
+| `turned` | `top`, `right`, `bottom`, `left`: the edges the print turns on its own pages (rule 3) |
+| `left_page` | `mirrored`: the left pages carry the mirror image of the frame (rule 5) |
 | `stretch` | the print shows the frame this much higher than wide; the finished files do too, the pieces do not |
 
-The assembly has four rules. `frame()` in `@quran.ws/assets` and `qa/frame/border.py` both
+The assembly has five rules. `frame()` in `@quran.ws/assets` and `qa/frame/border.py` both
 follow them, and `tests/test_frame_js.py` compares the two:
 
 1. A side is a whole number of repeats. The ornament is never stretched.
 2. Both directions use one scale.
-3. The second half of a side mirrors the first.
+3. The second half of a side mirrors the first. A print that turns single rings of the weave says
+   which in `slices.turned`: for each of `top`, `right`, `bottom` and `left` a list of positions,
+   counted from 0 over every link of that side of `slices.printed` (joints and corners are not
+   counted), `top` and `bottom` from left to right, `left` and `right` from the top down; these are
+   sides of the frame, not pages. A listed link is drawn the other way round along its side from
+   what the plain rule draws. Only an `edge` can be listed (on `left` and `right`, `edge-side` where
+   there is one), and a side with none is left out. It holds at the printed counts alone: at any
+   other count, and for a reader that does not know the key, the sides are the plain ones. A ring
+   on the arm of a corner is part of the corner slice.
 4. The counts and the scale that leave the smallest blank strip win. The strip stays outside
    the border, equal on opposite sides.
+5. A frame is always measured and drawn as its print's right pages have it, those of an odd page
+   number. Where `slices.left_page` is `mirrored`, the pages of an even number carry the whole ring,
+   corners and turned edges with it, mirrored about its vertical middle line. The number of the page
+   decides, not the side of a screen it is shown on, and the same holds on another mushaf's pages.
+   The writing, the places for numbers and the side marks are not mirrored. Without the key both
+   pages carry the same frame. `mirrored` is the only value.
+   This rule is for whoever places a frame on a page; a single composed frame is the right page's.
 
 ### Two layouts of a page frame
 

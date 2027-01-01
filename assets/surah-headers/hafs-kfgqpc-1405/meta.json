@@ -23,7 +23,7 @@
     ],
     "occurrence": 0,
     "occurrences_on_page": 1,
-    "pipeline": "quran-assets 0b2e309"
+    "pipeline": "quran-assets 0f82438"
   },
   "more_sources": [],
   "symmetry": {
@@ -54,12 +54,12 @@
     },
     {
       "class": "c2",
-      "hex": "#def0d0",
+      "hex": "#d3ede1",
       "paths": 1
     },
     {
       "class": "c3",
-      "hex": "#9a7c42",
+      "hex": "#9c7f49",
       "paths": 1
     },
     {
@@ -71,7 +71,7 @@
   "mono_paths": 1,
   "grey": {
     "#221e17": "#1e1e1e",
-    "#9a7c42": "#808080",
-    "#def0d0": "#eaeaea"
+    "#9c7f49": "#838383",
+    "#d3ede1": "#e7e7e7"
   }
 }

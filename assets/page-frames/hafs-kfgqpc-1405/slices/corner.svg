@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" data-style="hafs-kfgqpc-1405" data-lineage="scan" data-mushaf="hafs-kfgqpc-1405" data-asset="page-frame" data-source-file="02. مصحف المدينة الإصدار القديم - 1405_1985.pdf" data-source-page="8" data-source-box="27 125 668 1050" data-source-url="https://quranpedia.net/book/20275" data-variant="color" data-slice="corner" viewBox="-17.25 -17.25 369.07 369.07">
 <metadata>{"mushaf": "hafs-kfgqpc-1405", "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)", "file": "02. مصحف المدينة الإصدار القديم - 1405_1985.pdf", "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988", "url": "https://quranpedia.net/book/20275", "url_mirror": null, "archive_item": null, "archive_url": null, "pdf_page": 8, "crop_box_px": [27, 125, 668, 1050], "occurrence": 0, "occurrences_on_page": 1, "pipeline": "quran-assets 19e766d"}</metadata>
-<g class="c2" data-part="c2" data-layer="2" fill="#cce2bf">
+<g class="c2" data-part="c2" data-layer="2" fill="#c3e9d8">
 <path d="M54.35 41.93l36.38 0 21.62 21.09 21.62-21.09 36.38 0-58 56.59zM309.29 41.93l36.38 0 6.15 6 0 35.49zM351.82 140.18l0 35.49-6.15 6-36.38 0zM98.52 112.35l-56.59 58 0-36.38 21.09-21.62-21.09-21.62 0-36.38zM83.42 351.82l-35.49 0-6-6.15 0-36.38zM181.67 309.29l0 36.38-6 6.15-35.49 0z"/>
 </g>
-<g class="c3" data-part="c3" data-layer="3" fill="#5b9e65">
+<g class="c3" data-part="c3" data-layer="3" fill="#56a371">
 <path d="M168.23 95.8l-36.38 0 55.22-53.87 36.38 0zM256.19 41.93l36.38 0 55.22 53.87-36.38 0zM223.45 181.67l-33.38 0-51.89-50.62 33.38 0zM311.41 127.8l36.38 0-55.22 53.87-36.38 0zM41.93 223.45l0-36.38 53.87-55.22 0 36.38zM95.8 311.41l0 36.38-53.87-55.22 0-36.38zM131.05 171.56l0-33.38 50.62 51.89 0 33.38zM181.67 256.19l0 36.38-53.87 55.22 0-36.38z"/>
 </g>
-<g class="c4" data-part="c4" data-layer="4" fill="#93773c">
+<g class="c4" data-part="c4" data-layer="4" fill="#9b804a">
 <path d="M236.95 42.67l5.74 0 54.46 53.13-36.38 0-20.95-20.44-20.95 20.44-36.38 0zM182.49 127.8l36.38 0 20.95 20.44 20.95-20.44 36.38 0-54.46 53.13-5.74 0zM165.45 111.8l16.75-10.75 115.24 0 16.75 10.75-16.75 10.75-115.24 0zM95.8 182.49l0 36.38-20.44 20.95 20.44 20.95 0 36.38-53.13-54.46 0-5.74zM180.93 236.95l0 5.74-53.13 54.46 0-36.38 20.44-20.95-20.44-20.95 0-36.38zM122.55 182.2l0 115.24-10.75 16.75-10.75-16.75 0-115.24 10.75-16.75z"/>
 </g>
-<g class="line" data-part="line" data-layer="10" stroke="#93773c" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="34.5">
+<g class="line" data-part="line" data-layer="10" stroke="#9b804a" fill="none" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="8" stroke-width="34.5">
 <path d="M351.82 0l-351.82 0 0 351.82M351.82 221.68l-130.14 0 0 130.14"/>
 </g>
 </svg>

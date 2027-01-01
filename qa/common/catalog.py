@@ -78,6 +78,7 @@ def write_catalog():
                       "variants": {k: f"{d}/{k}.svg" for k in ("color", "grey", "mono", "line", "color-2", "grey-2", "mono-2", "line-2", "color-3", "mono-3", "line-3") if (meta.parent / f"{k}.svg").exists()},
                       **({"source_crop": f"{d}/{crop}"} if (meta.parent / crop).exists() else {}),   # a print we may not show has none
                       "palette": [{"name": p["class"], "hex": p["hex"], **{k: True for k in ("stroke", "shade") if p.get(k)}} for p in m.get("palette", [])],
+                      **({"opening": m["opening"]} if m.get("opening") else {}),
                       "stroke_widths_px": m.get("stroke_widths_px"),
                       "slots": slots(m, typ),
                       "symmetry": m.get("symmetry", {}).get("folds"),
@@ -87,7 +88,8 @@ def write_catalog():
                       **({"label_layout": m["label_layout"]} if m.get("label_layout") else {}),
                       "sources": sources(m, lineage),
                       "license": dict(LICENSES[m.get("license_key", lineage)]),
-                      "pipeline_commit": (m.get("provenance") or {}).get("pipeline")})
+                      "pipeline_commit": (m.get("provenance") or {}).get("pipeline"),
+                      **{k: m[k] for k in ("label_layout_own", "ring_scale") if m.get(k)}})
     layouts = PKG / "label-layouts.json"
     json.dump({"generated": time.strftime("%Y-%m-%d"), "schema": "quran-assets/catalog@1", "count": len(items), "assets": items,
                "label_sets": label_sets(), "label_layouts": json.loads(layouts.read_text())["layouts"] if layouts.exists() else {}},

@@ -1,0 +1,5600 @@
+{
+ "type": "running-heads",
+ "style": "hafs-kfgqpc-1405",
+ "mushaf": "hafs-kfgqpc-1405",
+ "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+ "units": "points",
+ "lineage": "scan",
+ "sources": [
+  {
+   "kind": "mushaf-scan",
+   "mushaf": "hafs-kfgqpc-1414",
+   "riwayah": "Hafs 'an 'Asim (Madinah, mumtaza, 1414 AH)",
+   "file": "600 dpi scans of a copy of this writing printed in 1414H (not distributed)",
+   "sha256": "eb8d9822d0c20c19c200fcb6d556c781741074bf4445b4e4f065d3f7375c38ce",
+   "url": null,
+   "pdf_page": 1,
+   "crop_box_px": [
+    0,
+    0,
+    5060,
+    7016
+   ],
+   "pages_read": 604,
+   "source": "mean of all printed copies, traced (curve A, tools/ornament_curves.py)"
+  }
+ ],
+ "license_key": "scan",
+ "labels": [
+  {
+   "id": "surah_002",
+   "of": "surah",
+   "number": 2,
+   "text": "سورة البقرة",
+   "file": "surah-002.svg",
+   "view_box": [
+    56.712,
+    24.118
+   ],
+   "baseline": 17.623,
+   "official_name": "البَقَرَة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.2
+   },
+   "pages": [
+    "3-49"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 003 of the copy (not distributed)",
+    "sha256": "c4154dc35cd0bcb042573f47ab5d87cdc0da9bb94fce8bc453cbcaea5625e3a4",
+    "page": 3,
+    "copies": 46,
+    "box": [
+     62.801,
+     27.196,
+     116.251,
+     49.927
+    ],
+    "origin": [
+     62.801,
+     27.196
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_003",
+   "of": "surah",
+   "number": 3,
+   "text": "سورة آل عمران",
+   "file": "surah-003.svg",
+   "view_box": [
+    64.732,
+    18.661
+   ],
+   "baseline": 12.877,
+   "official_name": "آل عِمران",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "50-76"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 050 of the copy (not distributed)",
+    "sha256": "1c93886e9877505a9df5dfb49b471c1b7f1c86363edfd9baea3a9cea7e5081d7",
+    "page": 50,
+    "copies": 27,
+    "box": [
+     62.998,
+     31.531,
+     127.211,
+     50.043
+    ],
+    "origin": [
+     62.998,
+     31.531
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_004",
+   "of": "surah",
+   "number": 4,
+   "text": "سورة النساء",
+   "file": "surah-004.svg",
+   "view_box": [
+    58.21,
+    18.781
+   ],
+   "baseline": 12.868,
+   "official_name": "النِّسَاء",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.96
+   },
+   "pages": [
+    "77-105"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 077 of the copy (not distributed)",
+    "sha256": "94b8479a5564916da8385308458d16b4e9fc2c470c93a701645f54833734617e",
+    "page": 77,
+    "copies": 29,
+    "box": [
+     62.1,
+     32.101,
+     117.591,
+     50.005
+    ],
+    "origin": [
+     62.1,
+     32.101
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_005",
+   "of": "surah",
+   "number": 5,
+   "text": "سورة المائدة",
+   "file": "surah-005.svg",
+   "view_box": [
+    58.011,
+    17.668
+   ],
+   "baseline": 12.539,
+   "official_name": "المَائدة",
+   "border_inset": {
+    "edge": "left",
+    "ink": -0.6
+   },
+   "pages": [
+    "106-127"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 107 of the copy (not distributed)",
+    "sha256": "a919fd9786937b0fd7bb8dbd7237c20761b2dc6097b22b9ec2dc7f8b63471818",
+    "page": 107,
+    "copies": 22,
+    "box": [
+     60.422,
+     31.805,
+     117.018,
+     49.042
+    ],
+    "origin": [
+     60.422,
+     31.805
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_006",
+   "of": "surah",
+   "number": 6,
+   "text": "سورة الأنعام",
+   "file": "surah-006.svg",
+   "view_box": [
+    61.624,
+    20.327
+   ],
+   "baseline": 14.51,
+   "official_name": "الأنعَام",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "128-150"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 128 of the copy (not distributed)",
+    "sha256": "14cee281c11552c2fc70bb49b19ba44dcd7e5ea79795385c5bc6816d0c848bbd",
+    "page": 128,
+    "copies": 23,
+    "box": [
+     62.716,
+     29.969,
+     124.002,
+     50.185
+    ],
+    "origin": [
+     62.716,
+     29.969
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_007",
+   "of": "surah",
+   "number": 7,
+   "text": "سورة الأعراف",
+   "file": "surah-007.svg",
+   "view_box": [
+    61.295,
+    20.028
+   ],
+   "baseline": 14.364,
+   "official_name": "الأعرَاف",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "151-176"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 151 of the copy (not distributed)",
+    "sha256": "e1345abdeca4194d071ea28d8b444183f4825712de28c32c9b076941cf5c0984",
+    "page": 151,
+    "copies": 26,
+    "box": [
+     62.628,
+     29.76,
+     122.428,
+     49.3
+    ],
+    "origin": [
+     62.628,
+     29.76
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_008",
+   "of": "surah",
+   "number": 8,
+   "text": "سورة الأنفال",
+   "file": "surah-008.svg",
+   "view_box": [
+    66.978,
+    19.988
+   ],
+   "baseline": 14.63,
+   "official_name": "الأنفَال",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.38
+   },
+   "pages": [
+    "177-186"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 177 of the copy (not distributed)",
+    "sha256": "e7d60d36ca74abf6b684e38c924cc329418cc32f117ae07fd8988bbb00c4b549",
+    "page": 177,
+    "copies": 10,
+    "box": [
+     62.378,
+     29.88,
+     128.824,
+     49.709
+    ],
+    "origin": [
+     62.378,
+     29.88
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_009",
+   "of": "surah",
+   "number": 9,
+   "text": "سورة التوبة",
+   "file": "surah-009.svg",
+   "view_box": [
+    54.796,
+    17.929
+   ],
+   "baseline": 12.468,
+   "official_name": "التوبَة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "187-207"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 187 of the copy (not distributed)",
+    "sha256": "711b4742192421ecb05fcf2b394d159cdb8c8e9e5998f1212cbdeb90e09b4110",
+    "page": 187,
+    "copies": 21,
+    "box": [
+     62.884,
+     32.076,
+     116.83,
+     49.727
+    ],
+    "origin": [
+     62.884,
+     32.076
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_010",
+   "of": "surah",
+   "number": 10,
+   "text": "سورة يونس",
+   "file": "surah-010.svg",
+   "view_box": [
+    53.223,
+    18.454
+   ],
+   "baseline": 13.073,
+   "official_name": "يُونس",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.2
+   },
+   "pages": [
+    "208-220"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 208 of the copy (not distributed)",
+    "sha256": "b938b102bf5b0bc9df733db0c79ce0456ecfbea2e8a7dd471eef091c5e60ae96",
+    "page": 208,
+    "copies": 13,
+    "box": [
+     62.061,
+     33.27,
+     111.709,
+     50.485
+    ],
+    "origin": [
+     62.061,
+     33.27
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "surah_011",
+   "of": "surah",
+   "number": 11,
+   "text": "سورة هود",
+   "file": "surah-011.svg",
+   "view_box": [
+    43.336,
+    18.166
+   ],
+   "baseline": 13.097,
+   "official_name": "هُود",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "221-235"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 222 of the copy (not distributed)",
+    "sha256": "5a19e73aa4f04cff6d9b7969aed18edb3e4540b765aeb0be9075820d806e1a3d",
+    "page": 222,
+    "copies": 15,
+    "box": [
+     62.882,
+     31.806,
+     105.161,
+     49.529
+    ],
+    "origin": [
+     62.882,
+     31.806
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_012",
+   "of": "surah",
+   "number": 12,
+   "text": "سورة يوسف",
+   "file": "surah-012.svg",
+   "view_box": [
+    56.875,
+    18.436
+   ],
+   "baseline": 12.996,
+   "official_name": "يُوسُف",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "236-248"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 236 of the copy (not distributed)",
+    "sha256": "713a24ed2d03246bb084f2aab718186a795482fcc27dc029e30d0f488c16ee0b",
+    "page": 236,
+    "copies": 13,
+    "box": [
+     62.406,
+     32.829,
+     115.759,
+     50.124
+    ],
+    "origin": [
+     62.406,
+     32.829
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_013",
+   "of": "surah",
+   "number": 13,
+   "text": "سورة الرعد",
+   "file": "surah-013.svg",
+   "view_box": [
+    55.87,
+    17.688
+   ],
+   "baseline": 12.625,
+   "official_name": "الرَّعد",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.68
+   },
+   "pages": [
+    "249-254"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 249 of the copy (not distributed)",
+    "sha256": "deb3033d53417098e7fd726ce6b5b00c159f666f866ba86783a77d5dc3b80218",
+    "page": 249,
+    "copies": 6,
+    "box": [
+     63.032,
+     32.418,
+     118.425,
+     49.956
+    ],
+    "origin": [
+     63.032,
+     32.418
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_014",
+   "of": "surah",
+   "number": 14,
+   "text": "سورة إبراهيم",
+   "file": "surah-014.svg",
+   "view_box": [
+    64.649,
+    17.675
+   ],
+   "baseline": 12.532,
+   "official_name": "إبراهِيم",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.84
+   },
+   "pages": [
+    "255-261"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 256 of the copy (not distributed)",
+    "sha256": "17aa5229e64cbe0bda280a9b6e4d23a18501b15d398f84be448e13563ac163ca",
+    "page": 256,
+    "copies": 7,
+    "box": [
+     62.436,
+     32.362,
+     125.508,
+     49.606
+    ],
+    "origin": [
+     62.436,
+     32.362
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_015",
+   "of": "surah",
+   "number": 15,
+   "text": "سورة الحجر",
+   "file": "surah-015.svg",
+   "view_box": [
+    52.611,
+    19.46
+   ],
+   "baseline": 12.411,
+   "official_name": "الحِجر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.56
+   },
+   "pages": [
+    "262-266"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 262 of the copy (not distributed)",
+    "sha256": "1923873f4eb981a3cf429ee685cc505d889c28b4ac88bbc4ab2c87a785398926",
+    "page": 262,
+    "copies": 5,
+    "box": [
+     62.531,
+     32.463,
+     113.859,
+     51.448
+    ],
+    "origin": [
+     62.531,
+     32.463
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_016",
+   "of": "surah",
+   "number": 16,
+   "text": "سورة النحل",
+   "file": "surah-016.svg",
+   "view_box": [
+    56.534,
+    19.21
+   ],
+   "baseline": 13.413,
+   "official_name": "النَّحل",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "267-281"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 268 of the copy (not distributed)",
+    "sha256": "5812b2ed2d270bd10ffada5e9eee8f8bd6e2b07d3ecdc5fba01b88927e499097",
+    "page": 268,
+    "copies": 15,
+    "box": [
+     62.642,
+     33.642,
+     110.471,
+     49.894
+    ],
+    "origin": [
+     62.642,
+     33.642
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "surah_017",
+   "of": "surah",
+   "number": 17,
+   "text": "سورة الإسراء",
+   "file": "surah-017.svg",
+   "view_box": [
+    56.4,
+    18.493
+   ],
+   "baseline": 13.02,
+   "official_name": "الإسرَاء",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.84
+   },
+   "pages": [
+    "282-293"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 282 of the copy (not distributed)",
+    "sha256": "2232efc88b69cbe4bc5a1327e7d86f932e12e91e4143f29af231de0a0a54474d",
+    "page": 282,
+    "copies": 12,
+    "box": [
+     62.089,
+     32.019,
+     115.246,
+     49.45
+    ],
+    "origin": [
+     62.089,
+     32.019
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_018",
+   "of": "surah",
+   "number": 18,
+   "text": "سورة الكهف",
+   "file": "surah-018.svg",
+   "view_box": [
+    67.954,
+    19.335
+   ],
+   "baseline": 13.47,
+   "official_name": "الكَهف",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.96
+   },
+   "pages": [
+    "294-304"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 294 of the copy (not distributed)",
+    "sha256": "85294302161fc950829f87421e2c8c0aa8b3996b50bf08f1acaaa42beac3ec22",
+    "page": 294,
+    "copies": 11,
+    "box": [
+     62.076,
+     32.041,
+     126.063,
+     50.247
+    ],
+    "origin": [
+     62.076,
+     32.041
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_019",
+   "of": "surah",
+   "number": 19,
+   "text": "سورة مريم",
+   "file": "surah-019.svg",
+   "view_box": [
+    56.444,
+    17.646
+   ],
+   "baseline": 12.39,
+   "official_name": "مَريَم",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "305-311"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 305 of the copy (not distributed)",
+    "sha256": "b7f9f5d72df47e6c7fce617dc0d32f2c18f9fc0197840839b4aa1b809282cc40",
+    "page": 305,
+    "copies": 7,
+    "box": [
+     62.408,
+     31.55,
+     118.485,
+     49.081
+    ],
+    "origin": [
+     62.408,
+     31.55
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_020",
+   "of": "surah",
+   "number": 20,
+   "text": "سورة طه",
+   "file": "surah-020.svg",
+   "view_box": [
+    49.463,
+    18.748
+   ],
+   "baseline": 12.994,
+   "official_name": "طه",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.5
+   },
+   "pages": [
+    "312-321"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 313 of the copy (not distributed)",
+    "sha256": "1b88dddff262ff7b5e4386be7e701c8868408e800933435b056b454ed2c53102",
+    "page": 313,
+    "copies": 10,
+    "box": [
+     62.504,
+     30.555,
+     109.837,
+     48.496
+    ],
+    "origin": [
+     62.504,
+     30.555
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_021",
+   "of": "surah",
+   "number": 21,
+   "text": "سورة الأنبياء",
+   "file": "surah-021.svg",
+   "view_box": [
+    66.713,
+    19.697
+   ],
+   "baseline": 14.488,
+   "official_name": "الأنبيَاء",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "322-331"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 322 of the copy (not distributed)",
+    "sha256": "d8d3791262aaefae632b43afd535cdbf7f4edd5c71fd667ca4fbfc356e5e9899",
+    "page": 322,
+    "copies": 10,
+    "box": [
+     62.821,
+     30.119,
+     129.269,
+     49.738
+    ],
+    "origin": [
+     62.821,
+     30.119
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_022",
+   "of": "surah",
+   "number": 22,
+   "text": "سورة الحج",
+   "file": "surah-022.svg",
+   "view_box": [
+    52.39,
+    18.334
+   ],
+   "baseline": 12.95,
+   "official_name": "الحج",
+   "border_inset": {
+    "edge": "left",
+    "ink": -0.72
+   },
+   "pages": [
+    "332-341"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 332 of the copy (not distributed)",
+    "sha256": "7511ec913d66abb09b200d098cdb0ccb39b8635d08c4ea127b994cb8a5560678",
+    "page": 332,
+    "copies": 10,
+    "box": [
+     61.239,
+     30.815,
+     113.394,
+     49.067
+    ],
+    "origin": [
+     61.239,
+     30.815
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_023",
+   "of": "surah",
+   "number": 23,
+   "text": "سورة المؤمنون",
+   "file": "surah-023.svg",
+   "view_box": [
+    66.189,
+    19.217
+   ],
+   "baseline": 12.912,
+   "official_name": "المؤمنُون",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.56
+   },
+   "pages": [
+    "342-349"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 342 of the copy (not distributed)",
+    "sha256": "41f5b442eadfdfbebdbded4c2e43f07483fa8070db144c9af2992e563dc3eda5",
+    "page": 342,
+    "copies": 8,
+    "box": [
+     62.997,
+     31.841,
+     127.571,
+     50.588
+    ],
+    "origin": [
+     62.997,
+     31.841
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_024",
+   "of": "surah",
+   "number": 24,
+   "text": "سورة النور",
+   "file": "surah-024.svg",
+   "view_box": [
+    63.305,
+    18.143
+   ],
+   "baseline": 12.763,
+   "official_name": "النور",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "350-359"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 350 of the copy (not distributed)",
+    "sha256": "17ec76399c917ad99fb75501f1f82ce68e025ec91aef68271b081cde3d29e11b",
+    "page": 350,
+    "copies": 10,
+    "box": [
+     62.887,
+     31.984,
+     125.555,
+     49.945
+    ],
+    "origin": [
+     62.887,
+     31.984
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_025",
+   "of": "surah",
+   "number": 25,
+   "text": "سورة الفرقان",
+   "file": "surah-025.svg",
+   "view_box": [
+    65.494,
+    18.159
+   ],
+   "baseline": 12.583,
+   "official_name": "الفُرقَان",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "360-366"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 360 of the copy (not distributed)",
+    "sha256": "1f67c7260808adad419257a137b764150b9e8c01900a9d1f61432a7b726e3869",
+    "page": 360,
+    "copies": 7,
+    "box": [
+     62.656,
+     30.801,
+     128.024,
+     48.925
+    ],
+    "origin": [
+     62.656,
+     30.801
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_026",
+   "of": "surah",
+   "number": 26,
+   "text": "سورة الشعراء",
+   "file": "surah-026.svg",
+   "view_box": [
+    59.14,
+    18.674
+   ],
+   "baseline": 13.296,
+   "official_name": "الشعراء",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.96
+   },
+   "pages": [
+    "367-376"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 367 of the copy (not distributed)",
+    "sha256": "db5f3d0218eaafbb8c219f0ee7aea98dbd645c8c917fda3e2e9bc3bb57307216",
+    "page": 367,
+    "copies": 10,
+    "box": [
+     62.143,
+     30.853,
+     119.841,
+     49.071
+    ],
+    "origin": [
+     62.143,
+     30.853
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_027",
+   "of": "surah",
+   "number": 27,
+   "text": "سورة النمل",
+   "file": "surah-027.svg",
+   "view_box": [
+    62.643,
+    17.994
+   ],
+   "baseline": 12.775,
+   "official_name": "النَّمل",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.84
+   },
+   "pages": [
+    "377-385"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 377 of the copy (not distributed)",
+    "sha256": "8d7ff60a06eb892ba4a4da9dd6ed3b118b94289d3b6b6884319d7d32d5281fef",
+    "page": 377,
+    "copies": 9,
+    "box": [
+     61.859,
+     30.959,
+     122.608,
+     48.41
+    ],
+    "origin": [
+     61.859,
+     30.959
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "surah_028",
+   "of": "surah",
+   "number": 28,
+   "text": "سورة القصص",
+   "file": "surah-028.svg",
+   "view_box": [
+    65.615,
+    18.315
+   ],
+   "baseline": 12.787,
+   "official_name": "القَصَص",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "386-396"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 386 of the copy (not distributed)",
+    "sha256": "a7b85cc735ba17a4bb5c2a3ec261009612d3b0ca851628bec5de40d2063b3ec7",
+    "page": 386,
+    "copies": 11,
+    "box": [
+     62.543,
+     32.451,
+     125.704,
+     50.081
+    ],
+    "origin": [
+     62.543,
+     32.451
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_029",
+   "of": "surah",
+   "number": 29,
+   "text": "سورة العنكبوت",
+   "file": "surah-029.svg",
+   "view_box": [
+    74.545,
+    17.98
+   ],
+   "baseline": 12.698,
+   "official_name": "العَنكبُوت",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.56
+   },
+   "pages": [
+    "397-404"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 397 of the copy (not distributed)",
+    "sha256": "d4ceb497914348711de830d64dc5814cb57092b2c4ba022c418f3971cdb9258e",
+    "page": 397,
+    "copies": 8,
+    "box": [
+     62.314,
+     31.44,
+     134.823,
+     48.929
+    ],
+    "origin": [
+     62.314,
+     31.44
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_030",
+   "of": "surah",
+   "number": 30,
+   "text": "سورة الروم",
+   "file": "surah-030.svg",
+   "view_box": [
+    55.114,
+    17.578
+   ],
+   "baseline": 12.466,
+   "official_name": "الرُّوم",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.56
+   },
+   "pages": [
+    "405-410"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 405 of the copy (not distributed)",
+    "sha256": "44344b92f22c7a7bc90027ae0866c44b47bee2a1ba890cab2df6b07159cee47e",
+    "page": 405,
+    "copies": 6,
+    "box": [
+     62.575,
+     32.393,
+     116.997,
+     49.75
+    ],
+    "origin": [
+     62.575,
+     32.393
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_031",
+   "of": "surah",
+   "number": 31,
+   "text": "سورة لقمان",
+   "file": "surah-031.svg",
+   "view_box": [
+    63.931,
+    18.179
+   ],
+   "baseline": 12.987,
+   "official_name": "لُقمَان",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.26
+   },
+   "pages": [
+    "411-414"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 411 of the copy (not distributed)",
+    "sha256": "1fb77216aa9e146b2e016ecce845162b5c6b977ab95b15cf0df42c2f31fc04db",
+    "page": 411,
+    "copies": 4,
+    "box": [
+     62.473,
+     31.931,
+     124.503,
+     49.57
+    ],
+    "origin": [
+     62.473,
+     31.931
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_032",
+   "of": "surah",
+   "number": 32,
+   "text": "سورة السجدة",
+   "file": "surah-032.svg",
+   "view_box": [
+    63.536,
+    18.222
+   ],
+   "baseline": 12.699,
+   "official_name": "السَّجدة",
+   "border_inset": {
+    "edge": "left",
+    "ink": -1.08
+   },
+   "pages": [
+    "415-417"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 415 of the copy (not distributed)",
+    "sha256": "35e6cc80985614c4b4835f14277b06119bbea235f2b08ca3e1a8d54e5d3ec5c0",
+    "page": 415,
+    "copies": 3,
+    "box": [
+     60.003,
+     31.826,
+     121.989,
+     49.604
+    ],
+    "origin": [
+     60.003,
+     31.826
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_033",
+   "of": "surah",
+   "number": 33,
+   "text": "سورة الأحزاب",
+   "file": "surah-033.svg",
+   "view_box": [
+    68.662,
+    19.791
+   ],
+   "baseline": 14.669,
+   "official_name": "الأحزَاب",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.14
+   },
+   "pages": [
+    "418-427"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 418 of the copy (not distributed)",
+    "sha256": "17ba1b9711ea9859936d72ec2cd1e8c7ffe17d15835542b41cdcc53845b64f5e",
+    "page": 418,
+    "copies": 10,
+    "box": [
+     62.568,
+     29.431,
+     130.507,
+     49.013
+    ],
+    "origin": [
+     62.568,
+     29.431
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_034",
+   "of": "surah",
+   "number": 34,
+   "text": "سورة سبإ",
+   "file": "surah-034.svg",
+   "view_box": [
+    51.464,
+    20.641
+   ],
+   "baseline": 13.71,
+   "official_name": "سَبإ",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.24
+   },
+   "pages": [
+    "428-434"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 428 of the copy (not distributed)",
+    "sha256": "a525b3cf08f18200f0e296cf358c5729ab1813ceaf2fea43642e91bfcdc99ee4",
+    "page": 428,
+    "copies": 7,
+    "box": [
+     62.005,
+     30.759,
+     113.211,
+     51.297
+    ],
+    "origin": [
+     62.005,
+     30.759
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_035",
+   "of": "surah",
+   "number": 35,
+   "text": "سورة فاطر",
+   "file": "surah-035.svg",
+   "view_box": [
+    45.115,
+    18.389
+   ],
+   "baseline": 13.209,
+   "official_name": "فَاطِر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "435-439"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 435 of the copy (not distributed)",
+    "sha256": "611b0e998bce8c3a946201b6af7f9c0be30bc772e9835b1140a1c4311ad03a72",
+    "page": 435,
+    "copies": 5,
+    "box": [
+     63.232,
+     31.357,
+     107.962,
+     49.589
+    ],
+    "origin": [
+     63.232,
+     31.357
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_036",
+   "of": "surah",
+   "number": 36,
+   "text": "سورة يس",
+   "file": "surah-036.svg",
+   "view_box": [
+    44.121,
+    18.003
+   ],
+   "baseline": 12.83,
+   "official_name": "يسٓ",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "440-445"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 441 of the copy (not distributed)",
+    "sha256": "3225cdaae2d28d35494fbdaecc860e1acbd54198808cfff6726e146a635e9013",
+    "page": 441,
+    "copies": 6,
+    "box": [
+     62.433,
+     32.179,
+     105.478,
+     49.742
+    ],
+    "origin": [
+     62.433,
+     32.179
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_037",
+   "of": "surah",
+   "number": 37,
+   "text": "سورة الصافات",
+   "file": "surah-037.svg",
+   "view_box": [
+    70.759,
+    18.741
+   ],
+   "baseline": 13.375,
+   "official_name": "الصَّافَات",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.2
+   },
+   "pages": [
+    "446-452"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 446 of the copy (not distributed)",
+    "sha256": "568afd55d9e07f78e0716d749cccb9a7e99ef6620ae0b7d48dea2d2d444b6cea",
+    "page": 446,
+    "copies": 7,
+    "box": [
+     62.379,
+     31.369,
+     129.704,
+     49.201
+    ],
+    "origin": [
+     62.379,
+     31.369
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_038",
+   "of": "surah",
+   "number": 38,
+   "text": "سورة ص",
+   "file": "surah-038.svg",
+   "view_box": [
+    44.397,
+    18.402
+   ],
+   "baseline": 12.81,
+   "official_name": "صٓ",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.56
+   },
+   "pages": [
+    "453-457"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 453 of the copy (not distributed)",
+    "sha256": "0535806aa3b5df2fdfbc11acfe295ee00947dd69e47ab90ebb7b50fb7820968c",
+    "page": 453,
+    "copies": 5,
+    "box": [
+     63.115,
+     30.611,
+     106.063,
+     48.413
+    ],
+    "origin": [
+     63.115,
+     30.611
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "surah_039",
+   "of": "surah",
+   "number": 39,
+   "text": "سورة الزمر",
+   "file": "surah-039.svg",
+   "view_box": [
+    56.619,
+    18.119
+   ],
+   "baseline": 12.827,
+   "official_name": "الزُّمَر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "458-466"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 459 of the copy (not distributed)",
+    "sha256": "82580a856fa19705be7acb5595bfbae00f7648dc8f795b6a8924e3ad6b67d1c2",
+    "page": 459,
+    "copies": 9,
+    "box": [
+     61.824,
+     31.79,
+     117.062,
+     49.467
+    ],
+    "origin": [
+     61.824,
+     31.79
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_040",
+   "of": "surah",
+   "number": 40,
+   "text": "سورة غافر",
+   "file": "surah-040.svg",
+   "view_box": [
+    52.579,
+    21.002
+   ],
+   "baseline": 13.766,
+   "official_name": "غَافِر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.02
+   },
+   "pages": [
+    "467-476"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 468 of the copy (not distributed)",
+    "sha256": "0f584083f8fc9866c2340b1448a9012ab1887c875864f329b266065395b737e5",
+    "page": 468,
+    "copies": 10,
+    "box": [
+     62.264,
+     31.443,
+     113.562,
+     51.932
+    ],
+    "origin": [
+     62.264,
+     31.443
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_041",
+   "of": "surah",
+   "number": 41,
+   "text": "سورة فصلت",
+   "file": "surah-041.svg",
+   "view_box": [
+    63.295,
+    18.122
+   ],
+   "baseline": 12.741,
+   "official_name": "فُصِّلَت",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.5
+   },
+   "pages": [
+    "477-482"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 477 of the copy (not distributed)",
+    "sha256": "473d69303891ebf2cfb4c5ba8ef55d6ecb7c85d7cf3ecdbf8087fe00a1f45d85",
+    "page": 477,
+    "copies": 6,
+    "box": [
+     62.659,
+     31.728,
+     124.41,
+     49.409
+    ],
+    "origin": [
+     62.659,
+     31.728
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_042",
+   "of": "surah",
+   "number": 42,
+   "text": "سورة الشورى",
+   "file": "surah-042.svg",
+   "view_box": [
+    63.322,
+    18.251
+   ],
+   "baseline": 12.937,
+   "official_name": "الشُّوري",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.2
+   },
+   "pages": [
+    "483-488"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 483 of the copy (not distributed)",
+    "sha256": "86922fb17db5e9203776fe7970aa5605ad43991d2602a69bd484ef0ba22a94cb",
+    "page": 483,
+    "copies": 6,
+    "box": [
+     62.619,
+     31.47,
+     123.664,
+     49.065
+    ],
+    "origin": [
+     62.619,
+     31.47
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_043",
+   "of": "surah",
+   "number": 43,
+   "text": "سورة الزخرف",
+   "file": "surah-043.svg",
+   "view_box": [
+    55.905,
+    18.359
+   ],
+   "baseline": 13.083,
+   "official_name": "الزُّخرُف",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "489-495"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 490 of the copy (not distributed)",
+    "sha256": "d471adbcb8d2d9d2a996fea60340ae0c6a09abbe59aed6fc552fb98a5a27298e",
+    "page": 490,
+    "copies": 7,
+    "box": [
+     62.241,
+     31.726,
+     116.782,
+     49.637
+    ],
+    "origin": [
+     62.241,
+     31.726
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_044",
+   "of": "surah",
+   "number": 44,
+   "text": "سورة الدخان",
+   "file": "surah-044.svg",
+   "view_box": [
+    69.905,
+    18.839
+   ],
+   "baseline": 13.273,
+   "official_name": "الدُّخان",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "496-498"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 496 of the copy (not distributed)",
+    "sha256": "376c367886a759913aa24929f327c4e2d9c1828308ceebacd6327ddb849ed9ad",
+    "page": 496,
+    "copies": 3,
+    "box": [
+     62.932,
+     31.513,
+     129.955,
+     49.575
+    ],
+    "origin": [
+     62.932,
+     31.513
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_045",
+   "of": "surah",
+   "number": 45,
+   "text": "سورة الجاثية",
+   "file": "surah-045.svg",
+   "view_box": [
+    61.579,
+    18.091
+   ],
+   "baseline": 12.912,
+   "official_name": "الجاثِية",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.72
+   },
+   "pages": [
+    "499-501"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 499 of the copy (not distributed)",
+    "sha256": "9554627d385e41c242186dd0fc3eb66bd956e56bf0881c527d52be5faad34aec",
+    "page": 499,
+    "copies": 3,
+    "box": [
+     61.972,
+     31.675,
+     122.05,
+     49.325
+    ],
+    "origin": [
+     61.972,
+     31.675
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_046",
+   "of": "surah",
+   "number": 46,
+   "text": "سورة الأحقاف",
+   "file": "surah-046.svg",
+   "view_box": [
+    64.386,
+    19.761
+   ],
+   "baseline": 14.237,
+   "official_name": "الأحقَاف",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.96
+   },
+   "pages": [
+    "502-506"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 503 of the copy (not distributed)",
+    "sha256": "a09425ad265fdb7108d8b3cae050df3655f8ad4100c6427c7cadfa73beac3728",
+    "page": 503,
+    "copies": 5,
+    "box": [
+     62.299,
+     30.593,
+     126.072,
+     50.166
+    ],
+    "origin": [
+     62.299,
+     30.593
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_047",
+   "of": "surah",
+   "number": 47,
+   "text": "سورة محمد",
+   "file": "surah-047.svg",
+   "view_box": [
+    59.125,
+    18.781
+   ],
+   "baseline": 12.743,
+   "official_name": "مُحمد",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.5
+   },
+   "pages": [
+    "507-510"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 507 of the copy (not distributed)",
+    "sha256": "8fba3b50d7f5c6abeecff2bc1550b397ce0a118091d4bb6e047e0a696c2f3345",
+    "page": 507,
+    "copies": 4,
+    "box": [
+     63.065,
+     31.872,
+     120.547,
+     50.131
+    ],
+    "origin": [
+     63.065,
+     31.872
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_048",
+   "of": "surah",
+   "number": 48,
+   "text": "سورة الفتح",
+   "file": "surah-048.svg",
+   "view_box": [
+    60.516,
+    18.83
+   ],
+   "baseline": 13.514,
+   "official_name": "الفَتح",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.6
+   },
+   "pages": [
+    "511-514"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 511 of the copy (not distributed)",
+    "sha256": "416720159f43764376a9f34569a8ee57ca3ff9ad8bd6b286a86962ed97b21cf2",
+    "page": 511,
+    "copies": 4,
+    "box": [
+     62.442,
+     30.736,
+     121.483,
+     49.107
+    ],
+    "origin": [
+     62.442,
+     30.736
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_049",
+   "of": "surah",
+   "number": 49,
+   "text": "سورة الحجرات",
+   "file": "surah-049.svg",
+   "view_box": [
+    63.219,
+    18.067
+   ],
+   "baseline": 12.532,
+   "official_name": "الحُجُرَات",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "515-517"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 516 of the copy (not distributed)",
+    "sha256": "ae0399a9259101179adbbc60f37ae23b62afd5df27060c05485e9441412e03e1",
+    "page": 516,
+    "copies": 3,
+    "box": [
+     62.614,
+     31.596,
+     124.291,
+     49.223
+    ],
+    "origin": [
+     62.614,
+     31.596
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_050",
+   "of": "surah",
+   "number": 50,
+   "text": "سورة ق",
+   "file": "surah-050.svg",
+   "view_box": [
+    44.667,
+    18.595
+   ],
+   "baseline": 13.155,
+   "official_name": "قٓ",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.84
+   },
+   "pages": [
+    "518-520"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 518 of the copy (not distributed)",
+    "sha256": "91a86c2f54efd2e7a70622b0625c25a42a9a58783f8eeb65b3645c72b34cfba7",
+    "page": 518,
+    "copies": 3,
+    "box": [
+     61.764,
+     32.284,
+     103.982,
+     49.861
+    ],
+    "origin": [
+     61.764,
+     32.284
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_051",
+   "of": "surah",
+   "number": 51,
+   "text": "سورة الذاريات",
+   "file": "surah-051.svg",
+   "view_box": [
+    69.949,
+    18.17
+   ],
+   "baseline": 12.782,
+   "official_name": "الذَّاريَات",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "521-523"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 521 of the copy (not distributed)",
+    "sha256": "f8741e7187f44ba8e35ffe77d147084557646a1b00e9ce6ff1cc91a5b44f45b2",
+    "page": 521,
+    "copies": 3,
+    "box": [
+     62.701,
+     31.179,
+     129.831,
+     48.617
+    ],
+    "origin": [
+     62.701,
+     31.179
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_052",
+   "of": "surah",
+   "number": 52,
+   "text": "سورة الطور",
+   "file": "surah-052.svg",
+   "view_box": [
+    57.493,
+    18.286
+   ],
+   "baseline": 12.658,
+   "official_name": "الطُّور",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.26
+   },
+   "pages": [
+    "524-525"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 524 of the copy (not distributed)",
+    "sha256": "2251dad13ae3f7a5880ce59495597ab6456f3e2cfc9b976b06e13ec23a639d5f",
+    "page": 524,
+    "copies": 2,
+    "box": [
+     62.705,
+     30.879,
+     117.694,
+     48.369
+    ],
+    "origin": [
+     62.705,
+     30.879
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_053",
+   "of": "surah",
+   "number": 53,
+   "text": "سورة النجم",
+   "file": "surah-053.svg",
+   "view_box": [
+    58.079,
+    18.345
+   ],
+   "baseline": 13.129,
+   "official_name": "النَّجم",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.56
+   },
+   "pages": [
+    "526-528"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 526 of the copy (not distributed)",
+    "sha256": "3b92365dfe440374ddb4b5c6949088b2a3f0045e1c39ce8f0fa05eea55286875",
+    "page": 526,
+    "copies": 2,
+    "box": [
+     62.192,
+     32.745,
+     118.855,
+     50.643
+    ],
+    "origin": [
+     62.192,
+     32.745
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_054",
+   "of": "surah",
+   "number": 54,
+   "text": "سورة القمر",
+   "file": "surah-054.svg",
+   "view_box": [
+    60.63,
+    19.978
+   ],
+   "baseline": 12.597,
+   "official_name": "القَمَر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.96
+   },
+   "pages": [
+    "529-530"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 529 of the copy (not distributed)",
+    "sha256": "4915f5859530053cbfbc0030476d5ea3e7cadb082b04de69c54973427d50a7f6",
+    "page": 529,
+    "copies": 2,
+    "box": [
+     61.757,
+     31.428,
+     122.333,
+     51.388
+    ],
+    "origin": [
+     61.757,
+     31.428
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_055",
+   "of": "surah",
+   "number": 55,
+   "text": "سورة الرحمن",
+   "file": "surah-055.svg",
+   "view_box": [
+    58.76,
+    19.971
+   ],
+   "baseline": 12.741,
+   "official_name": "الرَّحمٰن",
+   "border_inset": {
+    "edge": "left",
+    "ink": -1.44
+   },
+   "pages": [
+    "531-533"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 532 of the copy (not distributed)",
+    "sha256": "8c72af30c6796a4c1f90548f050f3d68b9a41ef9be84f43eb02f37515257a74e",
+    "page": 532,
+    "copies": 3,
+    "box": [
+     59.26,
+     32.645,
+     116.588,
+     52.129
+    ],
+    "origin": [
+     59.26,
+     32.645
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_056",
+   "of": "surah",
+   "number": 56,
+   "text": "سورة الواقعة",
+   "file": "surah-056.svg",
+   "view_box": [
+    66.112,
+    18.25
+   ],
+   "baseline": 12.912,
+   "official_name": "الوَاقِعة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "534-537"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 535 of the copy (not distributed)",
+    "sha256": "2b3184de960da72cf1ad45866d396ae5adbe044123b74a8094413e8548322b48",
+    "page": 535,
+    "copies": 4,
+    "box": [
+     62.668,
+     31.96,
+     127.168,
+     49.765
+    ],
+    "origin": [
+     62.668,
+     31.96
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_057",
+   "of": "surah",
+   "number": 57,
+   "text": "سورة الحديد",
+   "file": "surah-057.svg",
+   "view_box": [
+    60.35,
+    18.175
+   ],
+   "baseline": 12.439,
+   "official_name": "الحدِيد",
+   "border_inset": {
+    "edge": "left",
+    "ink": -0.42
+   },
+   "pages": [
+    "538-541"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 538 of the copy (not distributed)",
+    "sha256": "9c91b7194bd4462564d1f83de2114bd23053e2cbdfefa37d80c76ea81a0fd3db",
+    "page": 538,
+    "copies": 4,
+    "box": [
+     61.446,
+     31.989,
+     121.556,
+     50.092
+    ],
+    "origin": [
+     61.446,
+     31.989
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_058",
+   "of": "surah",
+   "number": 58,
+   "text": "سورة المجادلة",
+   "file": "surah-058.svg",
+   "view_box": [
+    68.371,
+    18.392
+   ],
+   "baseline": 12.696,
+   "official_name": "المُجَادلة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "542-544"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 542 of the copy (not distributed)",
+    "sha256": "c0eed146cb4e0a1de240434a83e7a0af943ed693afca44eb160ac4522066d19c",
+    "page": 542,
+    "copies": 3,
+    "box": [
+     62.353,
+     31.852,
+     127.967,
+     49.503
+    ],
+    "origin": [
+     62.353,
+     31.852
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_059",
+   "of": "surah",
+   "number": 59,
+   "text": "سورة الحشر",
+   "file": "surah-059.svg",
+   "view_box": [
+    52.732,
+    18.086
+   ],
+   "baseline": 12.857,
+   "official_name": "الحَشر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "545-548"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 546 of the copy (not distributed)",
+    "sha256": "bf310c6dd5feff7f48858f9a802f5c60f388fd4183baab0c4e2c41febad8d5ed",
+    "page": 546,
+    "copies": 4,
+    "box": [
+     62.256,
+     31.847,
+     112.912,
+     49.221
+    ],
+    "origin": [
+     62.256,
+     31.847
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_060",
+   "of": "surah",
+   "number": 60,
+   "text": "سورة الممتحنة",
+   "file": "surah-060.svg",
+   "view_box": [
+    64.663,
+    17.828
+   ],
+   "baseline": 12.51,
+   "official_name": "المُمتَحنَة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.38
+   },
+   "pages": [
+    "549-550"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 549 of the copy (not distributed)",
+    "sha256": "d2f93cae25ebb59ba30c8d4b4007a66257fb1a9505e0b8413bebf455c0d6f7e4",
+    "page": 549,
+    "copies": 2,
+    "box": [
+     63.125,
+     30.748,
+     127.758,
+     48.568
+    ],
+    "origin": [
+     63.125,
+     30.748
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_061",
+   "of": "surah",
+   "number": 61,
+   "text": "سورة الصف",
+   "file": "surah-061.svg",
+   "view_box": [
+    60.381,
+    19.737
+   ],
+   "baseline": 12.756,
+   "official_name": "الصَّف",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.86
+   },
+   "pages": [
+    "551-552"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 552 of the copy (not distributed)",
+    "sha256": "8bbc7334bab65a1eeca3ec1e0d1cd8ff27d0dcb2276f4eb86227989569ad32f1",
+    "page": 552,
+    "copies": 1,
+    "box": [
+     63.284,
+     29.625,
+     120.404,
+     48.296
+    ],
+    "origin": [
+     63.284,
+     29.625
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_062",
+   "of": "surah",
+   "number": 62,
+   "text": "سورة الجمعة",
+   "file": "surah-062.svg",
+   "view_box": [
+    58.514,
+    18.086
+   ],
+   "baseline": 12.557,
+   "official_name": "الجُمعَة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.2
+   },
+   "pages": [
+    "553"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 553 of the copy (not distributed)",
+    "sha256": "b937127b53754923aed148706ae95070310a88afd3b809b1da1aa2c530533df4",
+    "page": 553,
+    "copies": 1,
+    "box": [
+     62.607,
+     31.417,
+     118.852,
+     48.802
+    ],
+    "origin": [
+     62.607,
+     31.417
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_063",
+   "of": "surah",
+   "number": 63,
+   "text": "سورة المنافقون",
+   "file": "surah-063.svg",
+   "view_box": [
+    66.211,
+    18.715
+   ],
+   "baseline": 13.397,
+   "official_name": "المُنَافِقُونَ",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.38
+   },
+   "pages": [
+    "554-555"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 555 of the copy (not distributed)",
+    "sha256": "6972f7c05bc8bc8d3bb4ceacb2d0497ccb4fcf446022701ce88bbc178973e03e",
+    "page": 555,
+    "copies": 2,
+    "box": [
+     62.517,
+     31.954,
+     126.661,
+     49.884
+    ],
+    "origin": [
+     62.517,
+     31.954
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "surah_064",
+   "of": "surah",
+   "number": 64,
+   "text": "سورة التغابن",
+   "file": "surah-064.svg",
+   "view_box": [
+    65.163,
+    18.34
+   ],
+   "baseline": 12.727,
+   "official_name": "التغَابُن",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.62
+   },
+   "pages": [
+    "556-557"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 556 of the copy (not distributed)",
+    "sha256": "5bd0b62f764b6f3a7c4ea335972cc260dec1fc1e6a62ee7a99329d62ffacd96f",
+    "page": 556,
+    "copies": 2,
+    "box": [
+     62.765,
+     31.671,
+     125.368,
+     49.291
+    ],
+    "origin": [
+     62.765,
+     31.671
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_065",
+   "of": "surah",
+   "number": 65,
+   "text": "سورة الطلاق",
+   "file": "surah-065.svg",
+   "view_box": [
+    66.548,
+    18.311
+   ],
+   "baseline": 12.917,
+   "official_name": "الطَّلَاق",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.5
+   },
+   "pages": [
+    "558-559"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 558 of the copy (not distributed)",
+    "sha256": "6eca19cabaf5a8da26fcf425b92f7c778b43226490b60e537510df50dc165ee5",
+    "page": 558,
+    "copies": 2,
+    "box": [
+     62.962,
+     31.269,
+     126.823,
+     48.641
+    ],
+    "origin": [
+     62.962,
+     31.269
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_066",
+   "of": "surah",
+   "number": 66,
+   "text": "سورة التحريم",
+   "file": "surah-066.svg",
+   "view_box": [
+    71.064,
+    19.583
+   ],
+   "baseline": 13.021,
+   "official_name": "التَّحرِيم",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "560-561"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 560 of the copy (not distributed)",
+    "sha256": "83f27a84419cafbf2205b59e460c9c2e8e42864d4a6c30c4d24b3669b5f7dcd2",
+    "page": 560,
+    "copies": 2,
+    "box": [
+     62.775,
+     30.968,
+     132.914,
+     50.296
+    ],
+    "origin": [
+     62.775,
+     30.968
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_067",
+   "of": "surah",
+   "number": 67,
+   "text": "سورة الملك",
+   "file": "surah-067.svg",
+   "view_box": [
+    52.354,
+    17.811
+   ],
+   "baseline": 12.528,
+   "official_name": "المُلك",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.5
+   },
+   "pages": [
+    "562-563"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 562 of the copy (not distributed)",
+    "sha256": "d14ca695fb1870058b096f9d9286982efec33b2c67982e41396dbb84588ac7d1",
+    "page": 562,
+    "copies": 2,
+    "box": [
+     63.159,
+     31.96,
+     114.256,
+     49.344
+    ],
+    "origin": [
+     63.159,
+     31.96
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_068",
+   "of": "surah",
+   "number": 68,
+   "text": "سورة القلم",
+   "file": "surah-068.svg",
+   "view_box": [
+    62.187,
+    21.025
+   ],
+   "baseline": 14.795,
+   "official_name": "القَلَم",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "564-566"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 565 of the copy (not distributed)",
+    "sha256": "6f74095fa0869aa5c493eba6bba0da1eaabd116c969fb72dfdd8a65095b989e4",
+    "page": 565,
+    "copies": 3,
+    "box": [
+     62.597,
+     28.436,
+     123.267,
+     48.948
+    ],
+    "origin": [
+     62.597,
+     28.436
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_069",
+   "of": "surah",
+   "number": 69,
+   "text": "سورة الحاقة",
+   "file": "surah-069.svg",
+   "view_box": [
+    54.437,
+    17.446
+   ],
+   "baseline": 12.304,
+   "official_name": "الحَاقة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.02
+   },
+   "pages": [
+    "567-568"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 567 of the copy (not distributed)",
+    "sha256": "e048819c84b9927dbd27f6e719fc2c7c36b565ba115361a2d31926f7023a00aa",
+    "page": 567,
+    "copies": 2,
+    "box": [
+     62.08,
+     31.542,
+     116.416,
+     48.955
+    ],
+    "origin": [
+     62.08,
+     31.542
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_070",
+   "of": "surah",
+   "number": 70,
+   "text": "سورة المعارج",
+   "file": "surah-070.svg",
+   "view_box": [
+    63.129,
+    20.03
+   ],
+   "baseline": 13.044,
+   "official_name": "المَعَارج",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.72
+   },
+   "pages": [
+    "569"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 569 of the copy (not distributed)",
+    "sha256": "a6ef86f6da32fa5cf1b3b235222d655aa81459a7d3ac7d521a8157be982cf8e6",
+    "page": 569,
+    "copies": 1,
+    "box": [
+     62.159,
+     31.389,
+     123.737,
+     50.927
+    ],
+    "origin": [
+     62.159,
+     31.389
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_071",
+   "of": "surah",
+   "number": 71,
+   "text": "سورة نوح",
+   "file": "surah-071.svg",
+   "view_box": [
+    42.974,
+    17.543
+   ],
+   "baseline": 12.403,
+   "official_name": "نُوح",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.36
+   },
+   "pages": [
+    "570-571"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 571 of the copy (not distributed)",
+    "sha256": "49314b0de679df3c13bdebf845c95f2c13192f4eedf429cc8482c2fae0b8d3dd",
+    "page": 571,
+    "copies": 2,
+    "box": [
+     61.924,
+     31.137,
+     104.566,
+     48.544
+    ],
+    "origin": [
+     61.924,
+     31.137
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_072",
+   "of": "surah",
+   "number": 72,
+   "text": "سورة الجن",
+   "file": "surah-072.svg",
+   "view_box": [
+    46.125,
+    17.903
+   ],
+   "baseline": 12.416,
+   "official_name": "الجِن",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.62
+   },
+   "pages": [
+    "572-573"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 572 of the copy (not distributed)",
+    "sha256": "15ca6eeb89097eb7547fef4bc4ad3c0f3e5f97a44c56cc9dc266d7cbc55ce0ab",
+    "page": 572,
+    "copies": 2,
+    "box": [
+     63.44,
+     31.555,
+     108.001,
+     48.851
+    ],
+    "origin": [
+     63.44,
+     31.555
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_073",
+   "of": "surah",
+   "number": 73,
+   "text": "سورة المزمل",
+   "file": "surah-073.svg",
+   "view_box": [
+    58.927,
+    18.311
+   ],
+   "baseline": 12.988,
+   "official_name": "المُزمل",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "574-575"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 574 of the copy (not distributed)",
+    "sha256": "351990724d257e49ceb6ad62e9f7914b7ff354385d7b8dc976856a45d2fd8369",
+    "page": 574,
+    "copies": 2,
+    "box": [
+     62.654,
+     31.904,
+     119.205,
+     49.477
+    ],
+    "origin": [
+     62.654,
+     31.904
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_074",
+   "of": "surah",
+   "number": 74,
+   "text": "سورة المدثر",
+   "file": "surah-074.svg",
+   "view_box": [
+    58.052,
+    19.882
+   ],
+   "baseline": 14.539,
+   "official_name": "المُدثر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.84
+   },
+   "pages": [
+    "576"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 576 of the copy (not distributed)",
+    "sha256": "82231632206d0eda9bccc2f7ba8cc2bb53bb8bcbadd385a06c0cc503ead5169f",
+    "page": 576,
+    "copies": 1,
+    "box": [
+     62.331,
+     29.693,
+     118.981,
+     49.095
+    ],
+    "origin": [
+     62.331,
+     29.693
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_075",
+   "of": "surah",
+   "number": 75,
+   "text": "سورة القيامة",
+   "file": "surah-075.svg",
+   "view_box": [
+    66.645,
+    17.762
+   ],
+   "baseline": 12.353,
+   "official_name": "القِيَامة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.96
+   },
+   "pages": [
+    "577-578"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 577 of the copy (not distributed)",
+    "sha256": "3a56a4a22011552ba4396d8b9c6b5614590273fa774847c15a2be84eb8f35175",
+    "page": 577,
+    "copies": 2,
+    "box": [
+     62.472,
+     32.697,
+     124.94,
+     49.346
+    ],
+    "origin": [
+     62.472,
+     32.697
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_076",
+   "of": "surah",
+   "number": 76,
+   "text": "سورة الإنسان",
+   "file": "surah-076.svg",
+   "view_box": [
+    59.666,
+    18.813
+   ],
+   "baseline": 13.477,
+   "official_name": "الإنسَان",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "579"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 579 of the copy (not distributed)",
+    "sha256": "b04c52bbc1bee8a393cea18ab0595df6b554047d8bf1a21cf7cd554c5b9d0aa5",
+    "page": 579,
+    "copies": 1,
+    "box": [
+     62.826,
+     31.284,
+     120.083,
+     49.338
+    ],
+    "origin": [
+     62.826,
+     31.284
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_077",
+   "of": "surah",
+   "number": 77,
+   "text": "سورة المرسلات",
+   "file": "surah-077.svg",
+   "view_box": [
+    68.109,
+    19.344
+   ],
+   "baseline": 12.577,
+   "official_name": "المُرسَلات",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "580-581"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 581 of the copy (not distributed)",
+    "sha256": "c205340a971da685a08c55b7af846adbd3679ddefd67fd98866bcbe5a1bcb890",
+    "page": 581,
+    "copies": 2,
+    "box": [
+     62.716,
+     31.694,
+     128.477,
+     50.371
+    ],
+    "origin": [
+     62.716,
+     31.694
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_078",
+   "of": "surah",
+   "number": 78,
+   "text": "سورة النبإ",
+   "file": "surah-078.svg",
+   "view_box": [
+    55.959,
+    22.141
+   ],
+   "baseline": 12.827,
+   "official_name": "النَّبَإ",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.68
+   },
+   "pages": [
+    "582-583"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 582 of the copy (not distributed)",
+    "sha256": "c7d123657a0c8465d3e99b9541e73cdc4bf6b73490054afaf9d5428fc6d20913",
+    "page": 582,
+    "copies": 2,
+    "box": [
+     58.69,
+     32.739,
+     113.276,
+     54.337
+    ],
+    "origin": [
+     58.69,
+     32.739
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "582": 382.956,
+    "583": 384.58
+   }
+  },
+  {
+   "id": "surah_079",
+   "of": "surah",
+   "number": 79,
+   "text": "سورة النازعات",
+   "file": "surah-079.svg",
+   "view_box": [
+    68.354,
+    18.633
+   ],
+   "baseline": 12.544,
+   "official_name": "النَّازعَات",
+   "border_inset": {
+    "edge": "left",
+    "ink": 2.04
+   },
+   "pages": [
+    "584"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 584 of the copy (not distributed)",
+    "sha256": "43ce8875d94286fce1f7b22b100ce6b2dece41bf8d04dfce96d980c6e4847583",
+    "page": 584,
+    "copies": 1,
+    "box": [
+     63.479,
+     31.597,
+     128.159,
+     49.228
+    ],
+    "origin": [
+     63.479,
+     31.597
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_080",
+   "of": "surah",
+   "number": 80,
+   "text": "سورة عبس",
+   "file": "surah-080.svg",
+   "view_box": [
+    52.714,
+    17.894
+   ],
+   "baseline": 12.51,
+   "official_name": "عَبَسَ",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "585"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 585 of the copy (not distributed)",
+    "sha256": "70c61d8e93abe41cfe7f034bfb15c1d0806931b861e02f93da02be14863ff2ce",
+    "page": 585,
+    "copies": 1,
+    "box": [
+     62.827,
+     32.245,
+     112.811,
+     49.212
+    ],
+    "origin": [
+     62.827,
+     32.245
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_081",
+   "of": "surah",
+   "number": 81,
+   "text": "سورة التكوير",
+   "file": "surah-081.svg",
+   "view_box": [
+    64.091,
+    20.274
+   ],
+   "baseline": 14.069,
+   "official_name": "التَّكوير",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.84
+   },
+   "pages": [
+    "586"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 586 of the copy (not distributed)",
+    "sha256": "84c251be98d507886d11bb6ec747e69a9bad54785158304d232d12a76b788f9f",
+    "page": 586,
+    "copies": 1,
+    "box": [
+     62.057,
+     29.559,
+     124.592,
+     49.341
+    ],
+    "origin": [
+     62.057,
+     29.559
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_082",
+   "of": "surah",
+   "number": 82,
+   "text": "سورة الانفطار",
+   "file": "surah-082.svg",
+   "view_box": [
+    64.411,
+    19.567
+   ],
+   "baseline": 12.097,
+   "official_name": "الانفِطَار",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.96
+   },
+   "pages": [
+    "587"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 587 of the copy (not distributed)",
+    "sha256": "2127db8ecf9a609af2e29321776d2bdbae963800898fae360e46ea7129711931",
+    "page": 587,
+    "copies": 1,
+    "box": [
+     62.339,
+     28.875,
+     126.707,
+     48.429
+    ],
+    "origin": [
+     62.339,
+     28.875
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_083",
+   "of": "surah",
+   "number": 83,
+   "text": "سورة المطففين",
+   "file": "surah-083.svg",
+   "view_box": [
+    66.432,
+    18.391
+   ],
+   "baseline": 12.628,
+   "official_name": "المُطَففين",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "588"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 588 of the copy (not distributed)",
+    "sha256": "51f4fa532faa567d9f26117e1f6d3ae95b32ce922bb6e90c08f152fdebe57b2a",
+    "page": 588,
+    "copies": 1,
+    "box": [
+     62.547,
+     31.518,
+     128.209,
+     49.696
+    ],
+    "origin": [
+     62.547,
+     31.518
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_084",
+   "of": "surah",
+   "number": 84,
+   "text": "سورة الانشقاق",
+   "file": "surah-084.svg",
+   "view_box": [
+    67.07,
+    19.665
+   ],
+   "baseline": 12.546,
+   "official_name": "الانشِقَاق",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "589"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 589 of the copy (not distributed)",
+    "sha256": "90745d56da0584559c4f5ab7b212d1b311798b1bd262a694b0de6b0f112532ee",
+    "page": 589,
+    "copies": 1,
+    "box": [
+     62.789,
+     30.642,
+     127.589,
+     49.641
+    ],
+    "origin": [
+     62.789,
+     30.642
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "surah_085",
+   "of": "surah",
+   "number": 85,
+   "text": "سورة البروج",
+   "file": "surah-085.svg",
+   "view_box": [
+    55.377,
+    18.26
+   ],
+   "baseline": 12.502,
+   "official_name": "البُرُوج",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.84
+   },
+   "pages": [
+    "590"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 590 of the copy (not distributed)",
+    "sha256": "3ab666ed90598db474bb1673d8a3b0ae65e50ffb8e6fc2b0187aae6a80181626",
+    "page": 590,
+    "copies": 1,
+    "box": [
+     62.317,
+     32.098,
+     115.161,
+     49.522
+    ],
+    "origin": [
+     62.317,
+     32.098
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "surah_086",
+   "of": "surah",
+   "number": 86,
+   "text": "سورة الطارق",
+   "file": "surah-086.svg",
+   "view_box": [
+    63.037,
+    18.491
+   ],
+   "baseline": 13.232,
+   "official_name": "الطَّارق",
+   "pages": [
+    "591"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 591 of the copy (not distributed)",
+    "sha256": "7f5b60913d74f20cf49a910061ec89cab052ecbae99a807b4d444cadfaa4e688",
+    "page": 591,
+    "copies": 1,
+    "box": [
+     158.96,
+     31.047,
+     218.482,
+     48.506
+    ],
+    "origin": [
+     158.96,
+     31.047
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "591": 281.934
+   }
+  },
+  {
+   "id": "surah_087",
+   "of": "surah",
+   "number": 87,
+   "text": "سورة الأعلى",
+   "file": "surah-087.svg",
+   "view_box": [
+    52.728,
+    20.754
+   ],
+   "baseline": 15.05,
+   "official_name": "الأعلى",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.32
+   },
+   "pages": [
+    "591"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 591 of the copy (not distributed)",
+    "sha256": "7f5b60913d74f20cf49a910061ec89cab052ecbae99a807b4d444cadfaa4e688",
+    "page": 591,
+    "copies": 1,
+    "box": [
+     62.788,
+     29.078,
+     114.943,
+     49.607
+    ],
+    "origin": [
+     62.788,
+     29.078
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review; marks set as the first 1405H print has them",
+   "places": {
+    "591": 382.076
+   }
+  },
+  {
+   "id": "surah_088",
+   "of": "surah",
+   "number": 88,
+   "text": "سورة الغاشية",
+   "file": "surah-088.svg",
+   "view_box": [
+    67.029,
+    18.373
+   ],
+   "baseline": 12.875,
+   "official_name": "الغَاشِية",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.68
+   },
+   "pages": [
+    "592"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 592 of the copy (not distributed)",
+    "sha256": "c58aa084a60063a577cb29d752baa84422387b9a627c8166e530e1447bdcbdb2",
+    "page": 592,
+    "copies": 1,
+    "box": [
+     62.811,
+     31.919,
+     126.849,
+     49.472
+    ],
+    "origin": [
+     62.811,
+     31.919
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_089",
+   "of": "surah",
+   "number": 89,
+   "text": "سورة الفجر",
+   "file": "surah-089.svg",
+   "view_box": [
+    58.603,
+    19.34
+   ],
+   "baseline": 12.499,
+   "official_name": "الفَجر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.48
+   },
+   "pages": [
+    "593"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 593 of the copy (not distributed)",
+    "sha256": "0dfae2d3da4755b0693fc786f2167247f360941c77e1c04981755f1b7fb9febb",
+    "page": 593,
+    "copies": 1,
+    "box": [
+     61.941,
+     31.248,
+     120.196,
+     50.474
+    ],
+    "origin": [
+     61.941,
+     31.248
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_090",
+   "of": "surah",
+   "number": 90,
+   "text": "سورة البلد",
+   "file": "surah-090.svg",
+   "view_box": [
+    55.624,
+    21.061
+   ],
+   "baseline": 15.777,
+   "official_name": "البَلَد",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.44
+   },
+   "pages": [
+    "594"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 594 of the copy (not distributed)",
+    "sha256": "5ca2ccb9af0e240294130212619cca81faa66a87567f6d89cd15e347886aeb20",
+    "page": 594,
+    "copies": 1,
+    "box": [
+     62.876,
+     30.015,
+     117.158,
+     50.568
+    ],
+    "origin": [
+     62.876,
+     30.015
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review"
+  },
+  {
+   "id": "surah_091",
+   "of": "surah",
+   "number": 91,
+   "text": "سورة الشمس",
+   "file": "surah-091.svg",
+   "view_box": [
+    57.798,
+    17.959
+   ],
+   "baseline": 12.781,
+   "official_name": "الشَّمس",
+   "pages": [
+    "595"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 595 of the copy (not distributed)",
+    "sha256": "fbe68c0a1e1f50b090d7b4427cd83a5ccd98524348423ba90af49a674693887e",
+    "page": 595,
+    "copies": 1,
+    "box": [
+     155.32,
+     31.715,
+     212.674,
+     49.536
+    ],
+    "origin": [
+     155.32,
+     31.715
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "595": 282.62
+   }
+  },
+  {
+   "id": "surah_092",
+   "of": "surah",
+   "number": 92,
+   "text": "سورة الليل",
+   "file": "surah-092.svg",
+   "view_box": [
+    51.451,
+    18.971
+   ],
+   "baseline": 13.044,
+   "official_name": "اللَّيل",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "595"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 595 of the copy (not distributed)",
+    "sha256": "fbe68c0a1e1f50b090d7b4427cd83a5ccd98524348423ba90af49a674693887e",
+    "page": 595,
+    "copies": 1,
+    "box": [
+     62.471,
+     30.685,
+     112.703,
+     49.206
+    ],
+    "origin": [
+     62.471,
+     30.685
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "595": 382.766
+   }
+  },
+  {
+   "id": "surah_093",
+   "of": "surah",
+   "number": 93,
+   "text": "سورة الضحى",
+   "file": "surah-093.svg",
+   "view_box": [
+    58.607,
+    18.116
+   ],
+   "baseline": 12.788,
+   "official_name": "الضُّحى",
+   "pages": [
+    "596"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 596 of the copy (not distributed)",
+    "sha256": "ebc10138592c5648d7d6bc7fcc2cf48c289681124f127cb81f713af4818709e9",
+    "page": 596,
+    "copies": 1,
+    "box": [
+     158.146,
+     31.408,
+     215.313,
+     49.079
+    ],
+    "origin": [
+     158.146,
+     31.408
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "596": 277.754
+   }
+  },
+  {
+   "id": "surah_094",
+   "of": "surah",
+   "number": 94,
+   "text": "سورة الشرح",
+   "file": "surah-094.svg",
+   "view_box": [
+    54.238,
+    18.475
+   ],
+   "baseline": 12.745,
+   "official_name": "الشَّرح",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.6
+   },
+   "pages": [
+    "596"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 596 of the copy (not distributed)",
+    "sha256": "ebc10138592c5648d7d6bc7fcc2cf48c289681124f127cb81f713af4818709e9",
+    "page": 596,
+    "copies": 1,
+    "box": [
+     62.004,
+     31.423,
+     114.872,
+     49.431
+    ],
+    "origin": [
+     62.004,
+     31.423
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "596": 380.306
+   }
+  },
+  {
+   "id": "surah_095",
+   "of": "surah",
+   "number": 95,
+   "text": "سورة التين",
+   "file": "surah-095.svg",
+   "view_box": [
+    50.617,
+    20.053
+   ],
+   "baseline": 13.257,
+   "official_name": "التِّين",
+   "pages": [
+    "597"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 597 of the copy (not distributed)",
+    "sha256": "40e26fadecb53ab5c70f0fb92fb3618979d133d632b6859e25e3a0131cf6581b",
+    "page": 597,
+    "copies": 1,
+    "box": [
+     163.569,
+     30.391,
+     213.01,
+     49.979
+    ],
+    "origin": [
+     163.569,
+     30.391
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "597": 276.182
+   }
+  },
+  {
+   "id": "surah_096",
+   "of": "surah",
+   "number": 96,
+   "text": "سورة العلق",
+   "file": "surah-096.svg",
+   "view_box": [
+    59.027,
+    18.018
+   ],
+   "baseline": 12.617,
+   "official_name": "العَلَق",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.8
+   },
+   "pages": [
+    "597"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 597 of the copy (not distributed)",
+    "sha256": "40e26fadecb53ab5c70f0fb92fb3618979d133d632b6859e25e3a0131cf6581b",
+    "page": 597,
+    "copies": 1,
+    "box": [
+     63.237,
+     31.294,
+     120.804,
+     48.867
+    ],
+    "origin": [
+     63.237,
+     31.294
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "597": 380.057
+   }
+  },
+  {
+   "id": "surah_097",
+   "of": "surah",
+   "number": 97,
+   "text": "سورة القدر",
+   "file": "surah-097.svg",
+   "view_box": [
+    60.289,
+    17.554
+   ],
+   "baseline": 12.077,
+   "official_name": "القَدر",
+   "pages": [
+    "598"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 598 of the copy (not distributed)",
+    "sha256": "012793315dd683d0a0684642d11b05f3a9b5462d267a001bbc3844baeab33cae",
+    "page": 598,
+    "copies": 1,
+    "box": [
+     157.411,
+     32.124,
+     217.377,
+     49.584
+    ],
+    "origin": [
+     157.411,
+     32.124
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "598": 280.699
+   }
+  },
+  {
+   "id": "surah_098",
+   "of": "surah",
+   "number": 98,
+   "text": "سورة البينة",
+   "file": "surah-098.svg",
+   "view_box": [
+    55.336,
+    17.593
+   ],
+   "baseline": 12.404,
+   "official_name": "البَينَة",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.2
+   },
+   "pages": [
+    "598"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 598 of the copy (not distributed)",
+    "sha256": "012793315dd683d0a0684642d11b05f3a9b5462d267a001bbc3844baeab33cae",
+    "page": 598,
+    "copies": 1,
+    "box": [
+     62.614,
+     32.213,
+     116.54,
+     49.358
+    ],
+    "origin": [
+     62.614,
+     32.213
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "598": 380.415
+   }
+  },
+  {
+   "id": "surah_099",
+   "of": "surah",
+   "number": 99,
+   "text": "سورة الزلزلة",
+   "file": "surah-099.svg",
+   "view_box": [
+    51.458,
+    17.796
+   ],
+   "baseline": 12.288,
+   "official_name": "الزَّلزَلة",
+   "pages": [
+    "599"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 599 of the copy (not distributed)",
+    "sha256": "b50ff9098e4fbb381c70c2be2d6d22cf61ff34f58dce01ce59125a7790a4819b",
+    "page": 599,
+    "copies": 1,
+    "box": [
+     172.872,
+     32.948,
+     224.047,
+     50.646
+    ],
+    "origin": [
+     172.872,
+     32.948
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "599": 268.324
+   }
+  },
+  {
+   "id": "surah_100",
+   "of": "surah",
+   "number": 100,
+   "text": "سورة العاديات",
+   "file": "surah-100.svg",
+   "view_box": [
+    69.93,
+    17.621
+   ],
+   "baseline": 12.493,
+   "official_name": "العَاديَات",
+   "border_inset": {
+    "edge": "left",
+    "ink": 0.6
+   },
+   "pages": [
+    "599"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 599 of the copy (not distributed)",
+    "sha256": "b50ff9098e4fbb381c70c2be2d6d22cf61ff34f58dce01ce59125a7790a4819b",
+    "page": 599,
+    "copies": 1,
+    "box": [
+     62.061,
+     32.991,
+     130.261,
+     50.176
+    ],
+    "origin": [
+     62.061,
+     32.991
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "599": 374.605
+   }
+  },
+  {
+   "id": "surah_101",
+   "of": "surah",
+   "number": 101,
+   "text": "سورة القارعة",
+   "file": "surah-101.svg",
+   "view_box": [
+    61.942,
+    17.643
+   ],
+   "baseline": 12.489,
+   "official_name": "القَارعَة",
+   "pages": [
+    "600"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 600 of the copy (not distributed)",
+    "sha256": "5a40188557c47572142521bfeadcab504fcbc8c9a381254cf2cb89ec7b3ab320",
+    "page": 600,
+    "copies": 1,
+    "box": [
+     150.061,
+     33.516,
+     210.46,
+     50.72
+    ],
+    "origin": [
+     150.061,
+     33.516
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "600": 270.74
+   }
+  },
+  {
+   "id": "surah_102",
+   "of": "surah",
+   "number": 102,
+   "text": "سورة التكاثر",
+   "file": "surah-102.svg",
+   "view_box": [
+    58.632,
+    19.558
+   ],
+   "baseline": 14.103,
+   "official_name": "التَّكاثُر",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.2
+   },
+   "pages": [
+    "600"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 600 of the copy (not distributed)",
+    "sha256": "5a40188557c47572142521bfeadcab504fcbc8c9a381254cf2cb89ec7b3ab320",
+    "page": 600,
+    "copies": 1,
+    "box": [
+     62.411,
+     30.833,
+     120.488,
+     50.206
+    ],
+    "origin": [
+     62.411,
+     30.833
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "600": 380.264
+   }
+  },
+  {
+   "id": "surah_103",
+   "of": "surah",
+   "number": 103,
+   "text": "سورة العصر",
+   "file": "surah-103.svg",
+   "view_box": [
+    56.979,
+    18.064
+   ],
+   "baseline": 12.446,
+   "official_name": "العَصر",
+   "pages": [
+    "601"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 601 of the copy (not distributed)",
+    "sha256": "85e23da92f287cb9688b0842f31039c1ce8107bf619110b52d8157bbc385c72a",
+    "page": 601,
+    "copies": 1,
+    "box": [
+     261.703,
+     30.532,
+     317.273,
+     48.149
+    ],
+    "origin": [
+     261.703,
+     30.532
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "601": 188.363
+   }
+  },
+  {
+   "id": "surah_104",
+   "of": "surah",
+   "number": 104,
+   "text": "سورة الهمزة",
+   "file": "surah-104.svg",
+   "view_box": [
+    58.887,
+    17.893
+   ],
+   "baseline": 12.275,
+   "official_name": "الهُمَزة",
+   "pages": [
+    "601"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 601 of the copy (not distributed)",
+    "sha256": "85e23da92f287cb9688b0842f31039c1ce8107bf619110b52d8157bbc385c72a",
+    "page": 601,
+    "copies": 1,
+    "box": [
+     162.626,
+     31.147,
+     220.097,
+     48.61
+    ],
+    "origin": [
+     162.626,
+     31.147
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "601": 281.788
+   }
+  },
+  {
+   "id": "surah_105",
+   "of": "surah",
+   "number": 105,
+   "text": "سورة الفيل",
+   "file": "surah-105.svg",
+   "view_box": [
+    62.71,
+    18.584
+   ],
+   "baseline": 12.125,
+   "official_name": "الفِيل",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "601"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 601 of the copy (not distributed)",
+    "sha256": "85e23da92f287cb9688b0842f31039c1ce8107bf619110b52d8157bbc385c72a",
+    "page": 601,
+    "copies": 1,
+    "box": [
+     62.522,
+     31.9,
+     124.623,
+     50.303
+    ],
+    "origin": [
+     62.522,
+     31.9
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "601": 377.2
+   }
+  },
+  {
+   "id": "surah_106",
+   "of": "surah",
+   "number": 106,
+   "text": "سورة قريش",
+   "file": "surah-106.svg",
+   "view_box": [
+    50.82,
+    20.938
+   ],
+   "baseline": 13.499,
+   "official_name": "قُرَيش",
+   "pages": [
+    "602"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 602 of the copy (not distributed)",
+    "sha256": "ecbeaad6c63283e98981e2e5f87e9f9325e02169f0b24aa26e5c3f9c49f5e860",
+    "page": 602,
+    "copies": 1,
+    "box": [
+     265.493,
+     31.211,
+     316.196,
+     52.1
+    ],
+    "origin": [
+     265.493,
+     31.211
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "602": 189.031
+   }
+  },
+  {
+   "id": "surah_107",
+   "of": "surah",
+   "number": 107,
+   "text": "سورة الماعون",
+   "file": "surah-107.svg",
+   "view_box": [
+    64.508,
+    17.879
+   ],
+   "baseline": 12.699,
+   "official_name": "المَاعُون",
+   "pages": [
+    "602"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 602 of the copy (not distributed)",
+    "sha256": "ecbeaad6c63283e98981e2e5f87e9f9325e02169f0b24aa26e5c3f9c49f5e860",
+    "page": 602,
+    "copies": 1,
+    "box": [
+     161.138,
+     32.847,
+     224.021,
+     50.276
+    ],
+    "origin": [
+     161.138,
+     32.847
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "602": 277.887
+   }
+  },
+  {
+   "id": "surah_108",
+   "of": "surah",
+   "number": 108,
+   "text": "سورة الكوثر",
+   "file": "surah-108.svg",
+   "view_box": [
+    59.719,
+    20.59
+   ],
+   "baseline": 14.325,
+   "official_name": "الكَوثر",
+   "border_inset": {
+    "edge": "left",
+    "ink": -0.48
+   },
+   "pages": [
+    "602"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 602 of the copy (not distributed)",
+    "sha256": "ecbeaad6c63283e98981e2e5f87e9f9325e02169f0b24aa26e5c3f9c49f5e860",
+    "page": 602,
+    "copies": 1,
+    "box": [
+     60.523,
+     30.336,
+     118.808,
+     50.432
+    ],
+    "origin": [
+     60.523,
+     30.336
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "602": 379.048
+   }
+  },
+  {
+   "id": "surah_109",
+   "of": "surah",
+   "number": 109,
+   "text": "سورة الكافرون",
+   "file": "surah-109.svg",
+   "view_box": [
+    67.882,
+    19.002
+   ],
+   "baseline": 13.253,
+   "official_name": "الكافِرون",
+   "pages": [
+    "603"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 603 of the copy (not distributed)",
+    "sha256": "788c1b747e675cf1b485ea426471c17718d83147a39b18f6a1c60b3fe8f55777",
+    "page": 603,
+    "copies": 1,
+    "box": [
+     248.247,
+     30.901,
+     314.486,
+     49.444
+    ],
+    "origin": [
+     248.247,
+     30.901
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "603": 251.39
+   }
+  },
+  {
+   "id": "surah_110",
+   "of": "surah",
+   "number": 110,
+   "text": "سورة النصر",
+   "file": "surah-110.svg",
+   "view_box": [
+    52.823,
+    17.655
+   ],
+   "baseline": 13.099,
+   "official_name": "النَّصر",
+   "pages": [],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 603 of the copy (not distributed)",
+    "sha256": "788c1b747e675cf1b485ea426471c17718d83147a39b18f6a1c60b3fe8f55777",
+    "page": 603,
+    "copies": 1,
+    "box": [
+     154.467,
+     32.238,
+     206.002,
+     49.461
+    ],
+    "origin": [
+     154.4669,
+     32.2377
+    ]
+   },
+   "places": {
+    "603": 333.327
+   }
+  },
+  {
+   "id": "surah_111",
+   "of": "surah",
+   "number": 111,
+   "text": "سورة المسد",
+   "file": "surah-111.svg",
+   "view_box": [
+    50.69,
+    18.373
+   ],
+   "baseline": 13.714,
+   "official_name": "المَسَد",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 603 of the copy (not distributed)",
+    "sha256": "788c1b747e675cf1b485ea426471c17718d83147a39b18f6a1c60b3fe8f55777",
+    "page": 603,
+    "copies": 1,
+    "box": [
+     62.514,
+     31.297,
+     111.968,
+     49.222
+    ],
+    "origin": [
+     62.5143,
+     31.297
+    ]
+   },
+   "places": {
+    "603": 395.484
+   }
+  },
+  {
+   "id": "surah_112",
+   "of": "surah",
+   "number": 112,
+   "text": "سورة الإخلاص",
+   "file": "surah-112.svg",
+   "view_box": [
+    67.672,
+    18.08
+   ],
+   "baseline": 12.578,
+   "official_name": "الإخلَاص",
+   "pages": [
+    "604"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 604 of the copy (not distributed)",
+    "sha256": "746ef43dc3ad4da6595aaa3bd26f2533912a14f0e47b124cdb28ed057a09d895",
+    "page": 604,
+    "copies": 1,
+    "box": [
+     259.871,
+     31.331,
+     325.872,
+     48.965
+    ],
+    "origin": [
+     259.871,
+     31.331
+    ]
+   },
+   "note": "traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "604": 239.155
+   }
+  },
+  {
+   "id": "surah_113",
+   "of": "surah",
+   "number": 113,
+   "text": "سورة الفلق",
+   "file": "surah-113.svg",
+   "view_box": [
+    58.374,
+    18.707
+   ],
+   "baseline": 12.976,
+   "official_name": "الفَلَق",
+   "pages": [],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 604 of the copy (not distributed)",
+    "sha256": "746ef43dc3ad4da6595aaa3bd26f2533912a14f0e47b124cdb28ed057a09d895",
+    "page": 604,
+    "copies": 1,
+    "box": [
+     161.616,
+     31.692,
+     218.566,
+     49.643
+    ],
+    "origin": [
+     161.6156,
+     31.6916
+    ]
+   },
+   "places": {
+    "604": 322.601
+   }
+  },
+  {
+   "id": "surah_114",
+   "of": "surah",
+   "number": 114,
+   "text": "سورة الناس",
+   "file": "surah-114.svg",
+   "view_box": [
+    57.99,
+    17.904
+   ],
+   "baseline": 15.682,
+   "official_name": "النَّاس",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.56
+   },
+   "pages": [],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 604 of the copy (not distributed)",
+    "sha256": "746ef43dc3ad4da6595aaa3bd26f2533912a14f0e47b124cdb28ed057a09d895",
+    "page": 604,
+    "copies": 1,
+    "box": [
+     62.952,
+     31.644,
+     119.528,
+     49.112
+    ],
+    "origin": [
+     62.9523,
+     31.6441
+    ]
+   },
+   "places": {
+    "604": 390.152
+   }
+  },
+  {
+   "id": "juz_01",
+   "of": "juz",
+   "number": 1,
+   "text": "الجزء الأول",
+   "file": "juz-01.svg",
+   "view_box": [
+    45.789,
+    20.464
+   ],
+   "baseline": 15.229,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.24
+   },
+   "pages": [
+    "3-21"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 003 of the copy (not distributed)",
+    "sha256": "c4154dc35cd0bcb042573f47ab5d87cdc0da9bb94fce8bc453cbcaea5625e3a4",
+    "page": 3,
+    "copies": 19,
+    "box": [
+     502.106,
+     29.642,
+     546.175,
+     49.338
+    ],
+    "origin": [
+     502.106,
+     29.642
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "juz_02",
+   "of": "juz",
+   "number": 2,
+   "text": "الجزء الثاني",
+   "file": "juz-02.svg",
+   "view_box": [
+    54.38,
+    19.077
+   ],
+   "baseline": 13.012,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.36
+   },
+   "pages": [
+    "22-41"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 022 of the copy (not distributed)",
+    "sha256": "9658f0f157ef5ae756a5a7985caa4e8801678ec368c979965787787a5fb0d9ed",
+    "page": 22,
+    "copies": 20,
+    "box": [
+     493.723,
+     30.572,
+     546.062,
+     48.933
+    ],
+    "origin": [
+     493.723,
+     30.572
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; the word al-juz is set as the 1405H print sets it; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "juz_03",
+   "of": "juz",
+   "number": 3,
+   "text": "الجزء الثالث",
+   "file": "juz-03.svg",
+   "view_box": [
+    49.73,
+    18.166
+   ],
+   "baseline": 12.609,
+   "border_inset": {
+    "edge": "right",
+    "ink": -0.06
+   },
+   "pages": [
+    "42-61"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 042 of the copy (not distributed)",
+    "sha256": "61f16f9f9d8bb434ccd90b848fe40cdc614134c02b684c7f2a71f7659de4cd99",
+    "page": 42,
+    "copies": 20,
+    "box": [
+     497.96,
+     32.652,
+     545.823,
+     50.136
+    ],
+    "origin": [
+     497.96,
+     32.652
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_04",
+   "of": "juz",
+   "number": 4,
+   "text": "الجزء الرابع",
+   "file": "juz-04.svg",
+   "view_box": [
+    41.427,
+    17.823
+   ],
+   "baseline": 11.712,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.12
+   },
+   "pages": [
+    "62-81"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 062 of the copy (not distributed)",
+    "sha256": "384beb1ae742810f50b5f8eec2457ac7e0ee2d6d85b18126bdb17665aa4dd861",
+    "page": 62,
+    "copies": 20,
+    "box": [
+     506.428,
+     32.202,
+     546.3,
+     49.356
+    ],
+    "origin": [
+     506.428,
+     32.202
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_05",
+   "of": "juz",
+   "number": 5,
+   "text": "الجزء الخامس",
+   "file": "juz-05.svg",
+   "view_box": [
+    48.737,
+    18.775
+   ],
+   "baseline": 13.377,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.36
+   },
+   "pages": [
+    "82-101"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 082 of the copy (not distributed)",
+    "sha256": "31e7c00a8c5b7590b756c170bafa92b65855e8a21fe29fd1c65a63b22a9e3245",
+    "page": 82,
+    "copies": 20,
+    "box": [
+     498.642,
+     30.203,
+     545.549,
+     48.273
+    ],
+    "origin": [
+     498.642,
+     30.203
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_06",
+   "of": "juz",
+   "number": 6,
+   "text": "الجزء السادس",
+   "file": "juz-06.svg",
+   "view_box": [
+    64.901,
+    19.321
+   ],
+   "baseline": 12.996,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.6
+   },
+   "pages": [
+    "102-121"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 102 of the copy (not distributed)",
+    "sha256": "6340209a6d217b47aaecee3fd81efff1c3e2a5ded4849d45e716de7ed592ea46",
+    "page": 102,
+    "copies": 19,
+    "box": [
+     483.36,
+     31.364,
+     545.825,
+     49.96
+    ],
+    "origin": [
+     483.36,
+     31.364
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_07",
+   "of": "juz",
+   "number": 7,
+   "text": "الجزء السابع",
+   "file": "juz-07.svg",
+   "view_box": [
+    51.268,
+    18.586
+   ],
+   "baseline": 12.331,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.6
+   },
+   "pages": [
+    "122-141"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 122 of the copy (not distributed)",
+    "sha256": "989d77ece4f0ceca8f4f6ece87823cdd55c554417ead89f946324cec39a99cf8",
+    "page": 122,
+    "copies": 20,
+    "box": [
+     490.036,
+     32.165,
+     539.38,
+     50.052
+    ],
+    "origin": [
+     490.036,
+     32.165
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_08",
+   "of": "juz",
+   "number": 8,
+   "text": "الجزء الثامن",
+   "file": "juz-08.svg",
+   "view_box": [
+    48.312,
+    19.371
+   ],
+   "baseline": 12.901,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.72
+   },
+   "pages": [
+    "142-161"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 142 of the copy (not distributed)",
+    "sha256": "7291057848d6d67e49b1d60044646bd8349b662e51d51a5f40b2c9343f022523",
+    "page": 142,
+    "copies": 20,
+    "box": [
+     499.575,
+     31.762,
+     546.074,
+     50.406
+    ],
+    "origin": [
+     499.575,
+     31.762
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_09",
+   "of": "juz",
+   "number": 9,
+   "text": "الجزء التاسع",
+   "file": "juz-09.svg",
+   "view_box": [
+    49.938,
+    18.45
+   ],
+   "baseline": 12.38,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.84
+   },
+   "pages": [
+    "162-181"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 162 of the copy (not distributed)",
+    "sha256": "6260f98b9763d417cc2ff340794b4db5f5d0cf6dcebd78a72c6b62ed55cd1a9d",
+    "page": 162,
+    "copies": 20,
+    "box": [
+     497.697,
+     31.399,
+     545.761,
+     49.156
+    ],
+    "origin": [
+     497.697,
+     31.399
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_10",
+   "of": "juz",
+   "number": 10,
+   "text": "الجزء العاشر",
+   "file": "juz-10.svg",
+   "view_box": [
+    53.231,
+    19.416
+   ],
+   "baseline": 13.143,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.66
+   },
+   "pages": [
+    "182-201"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 182 of the copy (not distributed)",
+    "sha256": "2b7c1b93f7b9a5745e258fe6c9235d439f7fc1e601a31cc080b46b516a343752",
+    "page": 182,
+    "copies": 19,
+    "box": [
+     494.493,
+     31.03,
+     545.726,
+     49.716
+    ],
+    "origin": [
+     494.493,
+     31.03
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_11",
+   "of": "juz",
+   "number": 11,
+   "text": "الجزء الحادي عشر",
+   "file": "juz-11.svg",
+   "view_box": [
+    71.261,
+    19.037
+   ],
+   "baseline": 13.145,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.6
+   },
+   "pages": [
+    "202-221"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 202 of the copy (not distributed)",
+    "sha256": "b74861ef7c86f5b1cca58b58dab22afe59c17aa919d5dd807792a4d28d16cb45",
+    "page": 202,
+    "copies": 20,
+    "box": [
+     485.185,
+     32.169,
+     553.772,
+     50.491
+    ],
+    "origin": [
+     485.185,
+     32.169
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "juz_12",
+   "of": "juz",
+   "number": 12,
+   "text": "الجزء الثاني عشر",
+   "file": "juz-12.svg",
+   "view_box": [
+    70.217,
+    18.427
+   ],
+   "baseline": 12.987,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.9
+   },
+   "pages": [
+    "222-241"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 222 of the copy (not distributed)",
+    "sha256": "5a19e73aa4f04cff6d9b7969aed18edb3e4540b765aeb0be9075820d806e1a3d",
+    "page": 222,
+    "copies": 20,
+    "box": [
+     477.649,
+     31.432,
+     545.23,
+     49.167
+    ],
+    "origin": [
+     477.649,
+     31.432
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "juz_13",
+   "of": "juz",
+   "number": 13,
+   "text": "الجزء الثالث عشر",
+   "file": "juz-13.svg",
+   "view_box": [
+    70.896,
+    19.09
+   ],
+   "baseline": 13.716,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.9
+   },
+   "pages": [
+    "242-261"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 242 of the copy (not distributed)",
+    "sha256": "b7b0c592d83a888d436565639b116c7278dac935d271ce9f3cdd194bbc196353",
+    "page": 242,
+    "copies": 20,
+    "box": [
+     476.518,
+     30.555,
+     544.753,
+     48.927
+    ],
+    "origin": [
+     476.518,
+     30.555
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_14",
+   "of": "juz",
+   "number": 14,
+   "text": "الجزء الرابع عشر",
+   "file": "juz-14.svg",
+   "view_box": [
+    70.295,
+    19.074
+   ],
+   "baseline": 13.822,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.54
+   },
+   "pages": [
+    "262-281"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 262 of the copy (not distributed)",
+    "sha256": "1923873f4eb981a3cf429ee685cc505d889c28b4ac88bbc4ab2c87a785398926",
+    "page": 262,
+    "copies": 20,
+    "box": [
+     477.67,
+     31.455,
+     545.327,
+     49.812
+    ],
+    "origin": [
+     477.67,
+     31.455
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_15",
+   "of": "juz",
+   "number": 15,
+   "text": "الجزء الخامس عشر",
+   "file": "juz-15.svg",
+   "view_box": [
+    71.654,
+    19.215
+   ],
+   "baseline": 13.637,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.3
+   },
+   "pages": [
+    "282-301"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 282 of the copy (not distributed)",
+    "sha256": "2232efc88b69cbe4bc5a1327e7d86f932e12e91e4143f29af231de0a0a54474d",
+    "page": 282,
+    "copies": 20,
+    "box": [
+     476.942,
+     30.442,
+     545.906,
+     48.936
+    ],
+    "origin": [
+     476.942,
+     30.442
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_16",
+   "of": "juz",
+   "number": 16,
+   "text": "الجزء السادس عشر",
+   "file": "juz-16.svg",
+   "view_box": [
+    74.236,
+    19.419
+   ],
+   "baseline": 13.532,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.72
+   },
+   "pages": [
+    "302-321"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 302 of the copy (not distributed)",
+    "sha256": "dfc3ec5d6b43e0fb68dfde8c57007076aa5a3cfb4b0c34790269cda247738489",
+    "page": 302,
+    "copies": 20,
+    "box": [
+     473.421,
+     29.973,
+     544.87,
+     48.662
+    ],
+    "origin": [
+     473.421,
+     29.973
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_17",
+   "of": "juz",
+   "number": 17,
+   "text": "الجزء السابع عشر",
+   "file": "juz-17.svg",
+   "view_box": [
+    76.847,
+    19.215
+   ],
+   "baseline": 13.113,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.54
+   },
+   "pages": [
+    "322-341"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 322 of the copy (not distributed)",
+    "sha256": "d8d3791262aaefae632b43afd535cdbf7f4edd5c71fd667ca4fbfc356e5e9899",
+    "page": 322,
+    "copies": 19,
+    "box": [
+     471.581,
+     32.164,
+     545.543,
+     50.657
+    ],
+    "origin": [
+     471.581,
+     32.164
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_18",
+   "of": "juz",
+   "number": 18,
+   "text": "الجزء الثامن عشر",
+   "file": "juz-18.svg",
+   "view_box": [
+    67.497,
+    19.004
+   ],
+   "baseline": 13.736,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.3
+   },
+   "pages": [
+    "342-361"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 342 of the copy (not distributed)",
+    "sha256": "41f5b442eadfdfbebdbded4c2e43f07483fa8070db144c9af2992e563dc3eda5",
+    "page": 342,
+    "copies": 20,
+    "box": [
+     480.814,
+     32.673,
+     545.776,
+     50.964
+    ],
+    "origin": [
+     480.814,
+     32.673
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_19",
+   "of": "juz",
+   "number": 19,
+   "text": "الجزء التاسع عشر",
+   "file": "juz-19.svg",
+   "view_box": [
+    76.191,
+    18.719
+   ],
+   "baseline": 13.438,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.66
+   },
+   "pages": [
+    "362-381"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 362 of the copy (not distributed)",
+    "sha256": "d337bb1f0d1d5a1bf5b2f74d7d57d0e5cbff8b54d13e25ebb6b135d58a9a5d55",
+    "page": 362,
+    "copies": 20,
+    "box": [
+     472.155,
+     30.77,
+     545.486,
+     48.787
+    ],
+    "origin": [
+     472.155,
+     30.77
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_20",
+   "of": "juz",
+   "number": 20,
+   "text": "الجزء العشرون",
+   "file": "juz-20.svg",
+   "view_box": [
+    55.389,
+    19.174
+   ],
+   "baseline": 13.04,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.9
+   },
+   "pages": [
+    "382-401"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 382 of the copy (not distributed)",
+    "sha256": "bc1bcdcdd6a1393dc904dc21f1ed07bb94f16101ab9a22e61dd2d62b3cc68bbe",
+    "page": 382,
+    "copies": 20,
+    "box": [
+     491.775,
+     31.345,
+     545.085,
+     49.799
+    ],
+    "origin": [
+     491.775,
+     31.345
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_21",
+   "of": "juz",
+   "number": 21,
+   "text": "الجزء الحادي والعشرون",
+   "file": "juz-21.svg",
+   "view_box": [
+    82.994,
+    19.1
+   ],
+   "baseline": 12.989,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.6
+   },
+   "pages": [
+    "402-421"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 402 of the copy (not distributed)",
+    "sha256": "82a8865e6941711e7a6bdf49f2ee9f47ca7cfbfe482bd29b2561e01e3d7131dd",
+    "page": 402,
+    "copies": 20,
+    "box": [
+     465.775,
+     30.377,
+     545.654,
+     48.759
+    ],
+    "origin": [
+     465.775,
+     30.377
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_22",
+   "of": "juz",
+   "number": 22,
+   "text": "الجزء الثاني والعشرون",
+   "file": "juz-22.svg",
+   "view_box": [
+    78.923,
+    19.356
+   ],
+   "baseline": 13.792,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.72
+   },
+   "pages": [
+    "422-441"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 422 of the copy (not distributed)",
+    "sha256": "82c701fc5a24bf44923911fd43bdbe7a16f6b4e10c70c378db8319e8931ee7d5",
+    "page": 422,
+    "copies": 20,
+    "box": [
+     469.26,
+     30.226,
+     545.221,
+     48.855
+    ],
+    "origin": [
+     469.26,
+     30.226
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review; marks set as the first 1405H print has them"
+  },
+  {
+   "id": "juz_23",
+   "of": "juz",
+   "number": 23,
+   "text": "الجزء الثالث والعشرون",
+   "file": "juz-23.svg",
+   "view_box": [
+    84.8,
+    19.403
+   ],
+   "baseline": 13.607,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.72
+   },
+   "pages": [
+    "442-461"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 442 of the copy (not distributed)",
+    "sha256": "49bd1185869507e4f759b46a36a2e9466a5cbd3a8c8399f76b0b21aa8c426645",
+    "page": 442,
+    "copies": 20,
+    "box": [
+     463.624,
+     29.921,
+     545.242,
+     48.596
+    ],
+    "origin": [
+     463.624,
+     29.921
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_24",
+   "of": "juz",
+   "number": 24,
+   "text": "الجزء الرابع والعشرون",
+   "file": "juz-24.svg",
+   "view_box": [
+    83.621,
+    18.484
+   ],
+   "baseline": 13.442,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.54
+   },
+   "pages": [
+    "462-481"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 462 of the copy (not distributed)",
+    "sha256": "c961b2571f5cfeed70b777821090776627d2495f1aa7aaa44c121e7972c57829",
+    "page": 462,
+    "copies": 20,
+    "box": [
+     464.537,
+     31.536,
+     545.02,
+     49.325
+    ],
+    "origin": [
+     464.537,
+     31.536
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_25",
+   "of": "juz",
+   "number": 25,
+   "text": "الجزء الخامس والعشرون",
+   "file": "juz-25.svg",
+   "view_box": [
+    85.66,
+    19.29
+   ],
+   "baseline": 13.732,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.66
+   },
+   "pages": [
+    "482-501"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 482 of the copy (not distributed)",
+    "sha256": "614d9e14b6dad8c31ee6de2e05aa8fe283118624d2ae465fa0e99ef7b03c9ef6",
+    "page": 482,
+    "copies": 20,
+    "box": [
+     462.944,
+     30.617,
+     545.389,
+     49.182
+    ],
+    "origin": [
+     462.944,
+     30.617
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_26",
+   "of": "juz",
+   "number": 26,
+   "text": "الجزء السادس والعشرون",
+   "file": "juz-26.svg",
+   "view_box": [
+    87.285,
+    18.901
+   ],
+   "baseline": 12.753,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.6
+   },
+   "pages": [
+    "502-521"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 502 of the copy (not distributed)",
+    "sha256": "dafd49dad9fc5f12a8d195d5cc09213487a47938dab7a4b89507e40c9ec3d993",
+    "page": 502,
+    "copies": 20,
+    "box": [
+     460.995,
+     31.568,
+     545.004,
+     49.761
+    ],
+    "origin": [
+     460.995,
+     31.568
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_27",
+   "of": "juz",
+   "number": 27,
+   "text": "الجزء السابع والعشرون",
+   "file": "juz-27.svg",
+   "view_box": [
+    88.233,
+    18.785
+   ],
+   "baseline": 13.078,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.48
+   },
+   "pages": [
+    "522-541"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 522 of the copy (not distributed)",
+    "sha256": "939863330b6ec9135c62f10b71d6a9e494f8fcf3f07fc22054b234a48a97827e",
+    "page": 522,
+    "copies": 20,
+    "box": [
+     460.621,
+     30.903,
+     545.542,
+     48.982
+    ],
+    "origin": [
+     460.621,
+     30.903
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_28",
+   "of": "juz",
+   "number": 28,
+   "text": "الجزء الثامن والعشرون",
+   "file": "juz-28.svg",
+   "view_box": [
+    79.296,
+    18.237
+   ],
+   "baseline": 12.065,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.54
+   },
+   "pages": [
+    "542-561"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 542 of the copy (not distributed)",
+    "sha256": "c0eed146cb4e0a1de240434a83e7a0af943ed693afca44eb160ac4522066d19c",
+    "page": 542,
+    "copies": 20,
+    "box": [
+     469.411,
+     30.354,
+     545.731,
+     47.906
+    ],
+    "origin": [
+     469.411,
+     30.354
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_29",
+   "of": "juz",
+   "number": 29,
+   "text": "الجزء التاسع والعشرون",
+   "file": "juz-29.svg",
+   "view_box": [
+    80.084,
+    19.487
+   ],
+   "baseline": 13.593,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.6
+   },
+   "pages": [
+    "562-581"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 562 of the copy (not distributed)",
+    "sha256": "d14ca695fb1870058b096f9d9286982efec33b2c67982e41396dbb84588ac7d1",
+    "page": 562,
+    "copies": 20,
+    "box": [
+     469.063,
+     30.825,
+     546.141,
+     49.581
+    ],
+    "origin": [
+     469.063,
+     30.825
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "juz_30",
+   "of": "juz",
+   "number": 30,
+   "text": "الجزء الثلاثون",
+   "file": "juz-30.svg",
+   "view_box": [
+    55.278,
+    18.936
+   ],
+   "baseline": 12.916,
+   "border_inset": {
+    "edge": "right",
+    "ink": 0.48
+   },
+   "pages": [
+    "582-604"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 582 of the copy (not distributed)",
+    "sha256": "c7d123657a0c8465d3e99b9541e73cdc4bf6b73490054afaf9d5428fc6d20913",
+    "page": 582,
+    "copies": 22,
+    "box": [
+     491.888,
+     32.189,
+     545.091,
+     50.414
+    ],
+    "origin": [
+     491.888,
+     32.189
+    ]
+   },
+   "note": "traced by Quran.ws from the mean of the printed copies of this head in the 1414H print (the same writing), corrected sign by sign; awaiting review"
+  },
+  {
+   "id": "surah_head_110",
+   "of": "surah_head",
+   "number": 110,
+   "text": "النصر",
+   "file": "surah-name-110.svg",
+   "view_box": [
+    28.38,
+    18.164
+   ],
+   "baseline": 12.873,
+   "official_name": "النَّصر",
+   "pages": [
+    "603"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 603 of the copy (not distributed)",
+    "sha256": "788c1b747e675cf1b485ea426471c17718d83147a39b18f6a1c60b3fe8f55777",
+    "page": 603,
+    "copies": 1,
+    "box": [
+     154.319,
+     31.979,
+     181.978,
+     49.681
+    ],
+    "origin": [
+     154.319,
+     31.979
+    ]
+   },
+   "note": "printed without the word surah in the 1405H print; the running head is the name alone; traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "603": 333.327
+   }
+  },
+  {
+   "id": "surah_head_111",
+   "of": "surah_head",
+   "number": 111,
+   "text": "المسد",
+   "file": "surah-name-111.svg",
+   "view_box": [
+    26.699,
+    18.097
+   ],
+   "baseline": 12.411,
+   "official_name": "المَسَد",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.08
+   },
+   "pages": [
+    "603"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 603 of the copy (not distributed)",
+    "sha256": "788c1b747e675cf1b485ea426471c17718d83147a39b18f6a1c60b3fe8f55777",
+    "page": 603,
+    "copies": 1,
+    "box": [
+     62.375,
+     31.302,
+     88.416,
+     48.953
+    ],
+    "origin": [
+     62.375,
+     31.302
+    ]
+   },
+   "note": "printed without the word surah in the 1405H print; the running head is the name alone; traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "603": 395.484
+   }
+  },
+  {
+   "id": "surah_head_113",
+   "of": "surah_head",
+   "number": 113,
+   "text": "الفلق",
+   "file": "surah-name-113.svg",
+   "view_box": [
+    35.078,
+    19.121
+   ],
+   "baseline": 11.947,
+   "official_name": "الفَلَق",
+   "pages": [
+    "604"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 604 of the copy (not distributed)",
+    "sha256": "746ef43dc3ad4da6595aaa3bd26f2533912a14f0e47b124cdb28ed057a09d895",
+    "page": 604,
+    "copies": 1,
+    "box": [
+     161.262,
+     31.28,
+     195.514,
+     49.25
+    ],
+    "origin": [
+     161.262,
+     31.28
+    ]
+   },
+   "note": "printed without the word surah in the 1405H print; the running head is the name alone; traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "604": 322.601
+   }
+  },
+  {
+   "id": "surah_head_114",
+   "of": "surah_head",
+   "number": 114,
+   "text": "الناس",
+   "file": "surah-name-114.svg",
+   "view_box": [
+    34.598,
+    17.621
+   ],
+   "baseline": 13.255,
+   "official_name": "النَّاس",
+   "border_inset": {
+    "edge": "left",
+    "ink": 1.56
+   },
+   "pages": [
+    "604"
+   ],
+   "fill_rule": "evenodd",
+   "source": {
+    "file": "scan page 604 of the copy (not distributed)",
+    "sha256": "746ef43dc3ad4da6595aaa3bd26f2533912a14f0e47b124cdb28ed057a09d895",
+    "page": 604,
+    "copies": 1,
+    "box": [
+     62.728,
+     31.995,
+     96.449,
+     49.169
+    ],
+    "origin": [
+     62.728,
+     31.995
+    ]
+   },
+   "note": "printed without the word surah in the 1405H print; the running head is the name alone; traced by Quran.ws from photographs of a printed copy of the 1405H print; awaiting review",
+   "places": {
+    "604": 390.152
+   }
+  }
+ ]
+}

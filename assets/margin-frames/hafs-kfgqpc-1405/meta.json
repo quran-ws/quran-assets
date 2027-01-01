@@ -56,23 +56,23 @@
     },
     {
       "class": "c2",
-      "hex": "#68a56f",
+      "hex": "#56a371",
       "paths": 1
     },
     {
       "class": "c3",
-      "hex": "#9c834c",
+      "hex": "#9b804a",
       "paths": 2
     },
     {
       "class": "s1",
-      "hex": "#e4eed2",
+      "hex": "#d3ede1",
       "paths": 8,
       "shade": true
     },
     {
       "class": "s2",
-      "hex": "#cdb884",
+      "hex": "#d8c5a0",
       "paths": 7,
       "shade": true
     }
@@ -127,9 +127,10 @@
   },
   "grey": {
     "#231f19": "#202020",
-    "#68a56f": "#9b9b9b",
-    "#9c834c": "#868686",
-    "#cdb884": "#bcbcbc",
-    "#e4eed2": "#ebebeb"
-  }
+    "#56a371": "#989898",
+    "#9b804a": "#848484",
+    "#d3ede1": "#e8e8e8",
+    "#d8c5a0": "#cacaca"
+  },
+  "label_layout_own": "hafs-1405"
 }

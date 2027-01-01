@@ -179,12 +179,14 @@ def check_license(asset, problems):
 # every key of meta.json, of its `slices` and of the objects in them: each is described in docs/CONVENTIONS.md
 META = set("""mushaf riwayah asset style variant form lineage source provenance more_sources page pages page_px boxes pick slot_px
     slot_fill viewBox slot slots slot_circle palette mono_classes mono_paths source_parts stroke_widths_px symmetry ground
-    differences notes note redraw parts slices grey label_layout no_page_frame license_key generated font left_out left_out_note""".split())
+    differences notes note redraw parts slices grey label_layout no_page_frame license_key generated font left_out left_out_note opening
+    label_layout_own ring_scale""".split())
 SLICES = set("""files scale solid holes printed outset inset axis axis_side repeat repeat_short repeat_side lengths cut run plaque
-    stretch width cap foot join pair text points pointed one_outline""".split())
+    stretch width cap foot join pair text points pointed one_outline printed_page turned left_page""".split())
 INNER = {"run": set("top side bottom steps axis_side spare after drop even text over".split()),
          "plaque": set("end least name number text outset".split()),
-         "printed": set("top side bottom ends length sajdah two".split())}
+         "printed": set("top side bottom ends length sajdah two".split()),
+         "turned": set("top right bottom left".split())}
 
 
 def check_keys(problems):

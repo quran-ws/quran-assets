@@ -1,0 +1,814 @@
+{
+ "type": "margin-marks",
+ "style": "hafs-kfgqpc-1405",
+ "mushaf": "hafs-kfgqpc-1405",
+ "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+ "units": "points",
+ "lineage": "scan",
+ "sources": [
+  {
+   "kind": "mushaf-scan",
+   "mushaf": "hafs-kfgqpc-1405",
+   "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+   "file": "scan of a copy of this writing printed in 1405H, 72 dpi (not distributed)",
+   "sha256": "c3d68d9a85e7ab8fea022da42b480e923b4f81f3e6d72d1d3cd6b8b778b26988",
+   "url": null,
+   "pdf_page": 6,
+   "crop_box_px": [
+    0,
+    0,
+    759,
+    1100
+   ],
+   "pages_read": 604,
+   "source": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; not traced from one copy"
+  }
+ ],
+ "license_key": "scan",
+ "note": "Quran.ws.",
+ "labels": [
+  {
+   "id": "rubu_al_hizb",
+   "of": "rubu_al_hizb",
+   "text": "ربع الحزب",
+   "text_with_numbers": "ربع الحزب {hizb}",
+   "file": "rubu-al-hizb.svg",
+   "view_box": [
+    23.908,
+    17.386
+   ],
+   "words": [
+    "fraction",
+    "hizb"
+   ],
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 11.53,
+     "baseline": 26.367,
+     "scale": 1.0,
+     "digit_spacing": 1.025,
+     "box": [
+      5.848,
+      19.393,
+      11.364,
+      6.975
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1405",
+   "fill_rule": "evenodd",
+   "pages": [
+    "5",
+    "14",
+    "24",
+    "34",
+    "44",
+    "54",
+    "64",
+    "74",
+    "84",
+    "94",
+    "104",
+    "114",
+    "124",
+    "134",
+    "144",
+    "154",
+    "164",
+    "175",
+    "184",
+    "194",
+    "204",
+    "214",
+    "224",
+    "233",
+    "244",
+    "254",
+    "264",
+    "275",
+    "284",
+    "295",
+    "304",
+    "315",
+    "324",
+    "334",
+    "344",
+    "354",
+    "364",
+    "374",
+    "384",
+    "394",
+    "404",
+    "415",
+    "425",
+    "433",
+    "444",
+    "454",
+    "464",
+    "474",
+    "484",
+    "493",
+    "505",
+    "515",
+    "524",
+    "534",
+    "544",
+    "554",
+    "564",
+    "575",
+    "585",
+    "594"
+   ],
+   "uses": 60,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; no mark over the ba of al-hizb (the coloured print has one): none is drawn"
+  },
+  {
+   "id": "nisf_al_hizb",
+   "of": "nisf_al_hizb",
+   "text": "نصف الحزب",
+   "text_with_numbers": "نصف الحزب {hizb}",
+   "file": "nisf-al-hizb.svg",
+   "view_box": [
+    23.281,
+    16.645
+   ],
+   "words": [
+    "fraction",
+    "hizb"
+   ],
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 10.897,
+     "baseline": 25.848,
+     "scale": 1.0,
+     "digit_spacing": 1.025,
+     "box": [
+      5.215,
+      18.874,
+      11.364,
+      6.975
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1405",
+   "fill_rule": "evenodd",
+   "pages": [
+    "7",
+    "17",
+    "27",
+    "37",
+    "46",
+    "56",
+    "67",
+    "77",
+    "87",
+    "97",
+    "106",
+    "117",
+    "126",
+    "137",
+    "146",
+    "156",
+    "167",
+    "177",
+    "187",
+    "196",
+    "206",
+    "217",
+    "226",
+    "236",
+    "247",
+    "256",
+    "267",
+    "277",
+    "287",
+    "297",
+    "306",
+    "317",
+    "326",
+    "336",
+    "347",
+    "356",
+    "367",
+    "377",
+    "386",
+    "396",
+    "407",
+    "418",
+    "426",
+    "436",
+    "446",
+    "456",
+    "467",
+    "477",
+    "486",
+    "496",
+    "507",
+    "517",
+    "526",
+    "536",
+    "547",
+    "558",
+    "566",
+    "577",
+    "587",
+    "596"
+   ],
+   "uses": 60,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; no mark over the ba of al-hizb (the coloured print has one): none is drawn"
+  },
+  {
+   "id": "thalathat_arba_al_hizb",
+   "of": "thalathat_arba_al_hizb",
+   "text": "ثلاثة أرباع الحزب",
+   "text_with_numbers": "ثلاثة أرباع الحزب {hizb}",
+   "file": "thalathat-arba-al-hizb.svg",
+   "view_box": [
+    23.361,
+    17.052
+   ],
+   "words": [
+    "fraction",
+    "hizb"
+   ],
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 10.949,
+     "baseline": 26.385,
+     "scale": 1.0,
+     "digit_spacing": 1.025,
+     "box": [
+      5.267,
+      19.411,
+      11.364,
+      6.975
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1405",
+   "fill_rule": "evenodd",
+   "pages": [
+    "9",
+    "19",
+    "29",
+    "39",
+    "49",
+    "59",
+    "69",
+    "79",
+    "89",
+    "100",
+    "109",
+    "119",
+    "129",
+    "140",
+    "148",
+    "158",
+    "170",
+    "179",
+    "189",
+    "199",
+    "209",
+    "219",
+    "228",
+    "238",
+    "249",
+    "259",
+    "270",
+    "280",
+    "289",
+    "299",
+    "309",
+    "319",
+    "329",
+    "339",
+    "350",
+    "359",
+    "369",
+    "379",
+    "389",
+    "399",
+    "410",
+    "420",
+    "429",
+    "439",
+    "449",
+    "459",
+    "469",
+    "479",
+    "488",
+    "499",
+    "510",
+    "519",
+    "529",
+    "539",
+    "550",
+    "560",
+    "569",
+    "579",
+    "589",
+    "599"
+   ],
+   "uses": 60,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; no mark over the ba of al-hizb (the coloured print has one): none is drawn; one mark of the fraction stands where this print has it"
+  },
+  {
+   "id": "hizb",
+   "of": "hizb",
+   "text": "الحزب",
+   "text_with_numbers": "الحزب {hizb}",
+   "file": "hizb.svg",
+   "view_box": [
+    24.358,
+    11.38
+   ],
+   "words": [
+    "hizb"
+   ],
+   "number_slots": [
+    {
+     "center_x_one_digit": 12.093,
+     "number": "hizb",
+     "center_x": 11.653,
+     "baseline": 19.817,
+     "scale": 1.0,
+     "digit_spacing": 1.025,
+     "box": [
+      5.971,
+      12.842,
+      11.364,
+      6.975
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1405",
+   "fill_rule": "evenodd",
+   "pages": [
+    "11",
+    "32",
+    "51",
+    "72",
+    "92",
+    "112",
+    "132",
+    "151",
+    "173",
+    "192",
+    "212",
+    "231",
+    "252",
+    "272",
+    "292",
+    "312",
+    "332",
+    "352",
+    "371",
+    "392",
+    "413",
+    "431",
+    "451",
+    "472",
+    "491",
+    "513",
+    "531",
+    "553",
+    "572",
+    "591"
+   ],
+   "uses": 30,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans"
+  },
+  {
+   "id": "juz",
+   "of": "juz",
+   "text": "الجزء الحزب",
+   "text_with_numbers": "الجزء {juz} الحزب {hizb}",
+   "file": "juz.svg",
+   "view_box": [
+    16.984,
+    16.769
+   ],
+   "words": [
+    "juz",
+    "hizb"
+   ],
+   "number_slots": [
+    {
+     "center_x_one_digit": -5.712,
+     "number": "juz",
+     "center_x": -5.198,
+     "baseline": 7.085,
+     "scale": 1.0,
+     "digit_spacing": 1.025,
+     "box": [
+      -10.88,
+      0.11,
+      11.364,
+      6.975
+     ]
+    },
+    {
+     "number": "hizb",
+     "center_x": -5.321,
+     "baseline": 16.966,
+     "scale": 1.0,
+     "digit_spacing": 1.025,
+     "box": [
+      -11.003,
+      9.992,
+      11.364,
+      6.975
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1405",
+   "fill_rule": "evenodd",
+   "pages": [
+    "22",
+    "42",
+    "62",
+    "82",
+    "102",
+    "121",
+    "142",
+    "162",
+    "182",
+    "201",
+    "222",
+    "242",
+    "262",
+    "282",
+    "302",
+    "322",
+    "342",
+    "362",
+    "382",
+    "402",
+    "422",
+    "442",
+    "462",
+    "482",
+    "502",
+    "522",
+    "542",
+    "562",
+    "582"
+   ],
+   "uses": 29,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans"
+  },
+  {
+   "id": "sajdah",
+   "of": "sajdah",
+   "text": "سجدة",
+   "file": "sajdah.svg",
+   "view_box": [
+    23.964,
+    9.925
+   ],
+   "words": [
+    "sajdah"
+   ],
+   "fill_rule": "evenodd",
+   "pages": [
+    "176",
+    "251",
+    "293",
+    "309",
+    "334",
+    "341",
+    "365",
+    "379",
+    "416",
+    "454",
+    "480",
+    "528",
+    "589",
+    "597"
+   ],
+   "uses": 14,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans"
+  },
+  {
+   "id": "sajdah_hizb",
+   "of": "sajdah_hizb",
+   "text": "سجدة الحزب",
+   "text_with_numbers": "سجدة الحزب {hizb}",
+   "file": "sajdah-hizb.svg",
+   "view_box": [
+    26.781,
+    31.553
+   ],
+   "words": [
+    "hizb",
+    "rule",
+    "sajdah"
+   ],
+   "number_slots": [
+    {
+     "number": "hizb",
+     "center_x": 12.181,
+     "baseline": 19.554,
+     "scale": 1.0,
+     "digit_spacing": 1.025,
+     "box": [
+      6.499,
+      12.579,
+      11.364,
+      6.975
+     ]
+    }
+   ],
+   "digits": "margin-marks/hafs-kfgqpc-1405",
+   "fill_rule": "evenodd",
+   "pages": [
+    "272"
+   ],
+   "uses": 1,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; drawn from the photographs of the field of page 272 itself, each part at the place and size that page 272 gives it. The word there has no fathah over the dal, and none is drawn"
+  },
+  {
+   "id": "saktah_18_1",
+   "of": "saktah",
+   "text": "سكتة لطيفة على ألف عوجا",
+   "file": "saktah-18-1.svg",
+   "view_box": [
+    25.067,
+    23.295
+   ],
+   "fill_rule": "evenodd",
+   "pages": [
+    "293"
+   ],
+   "uses": 1,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; the lines stand as this print sets them; from_field is measured from the frame of the note",
+   "baseline": 23.295,
+   "ayah": "18:1",
+   "from_field": {
+    "center_x": -0.475,
+    "top": 5.641
+   }
+  },
+  {
+   "id": "saktah_36_52",
+   "of": "saktah",
+   "text": "سكتة لطيفة على الألف",
+   "file": "saktah-36-52.svg",
+   "view_box": [
+    22.466,
+    26.112
+   ],
+   "fill_rule": "evenodd",
+   "pages": [
+    "443"
+   ],
+   "uses": 1,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; the lines stand as this print sets them; from_field is measured from the frame of the note",
+   "baseline": 26.112,
+   "ayah": "36:52",
+   "from_field": {
+    "center_x": -0.301,
+    "top": 4.611
+   }
+  },
+  {
+   "id": "saktah_69_28",
+   "of": "saktah",
+   "text": "سكتة لطيفة على هاء ماليه",
+   "file": "saktah-69-28.svg",
+   "view_box": [
+    21.512,
+    41.21
+   ],
+   "fill_rule": "evenodd",
+   "pages": [
+    "567"
+   ],
+   "uses": 1,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; the lines stand as this print sets them; from_field is measured from the frame of the note",
+   "baseline": 41.21,
+   "ayah": "69:28",
+   "from_field": {
+    "center_x": 0.494,
+    "top": 4.419
+   }
+  },
+  {
+   "id": "saktah_75_27",
+   "of": "saktah",
+   "text": "سكتة لطيفة على النون",
+   "file": "saktah-75-27.svg",
+   "view_box": [
+    21.28,
+    27.669
+   ],
+   "fill_rule": "evenodd",
+   "pages": [
+    "578"
+   ],
+   "uses": 1,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; the lines stand as this print sets them; from_field is measured from the frame of the note",
+   "baseline": 27.669,
+   "ayah": "75:27",
+   "from_field": {
+    "center_x": 0.896,
+    "top": 3.125
+   }
+  },
+  {
+   "id": "saktah_83_14",
+   "of": "saktah",
+   "text": "سكتة لطيفة على اللام",
+   "file": "saktah-83-14.svg",
+   "view_box": [
+    22.086,
+    26.606
+   ],
+   "fill_rule": "evenodd",
+   "pages": [
+    "588"
+   ],
+   "uses": 1,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; the lines stand as this print sets them; from_field is measured from the frame of the note",
+   "baseline": 26.606,
+   "ayah": "83:14",
+   "from_field": {
+    "center_x": -0.277,
+    "top": 3.973
+   }
+  },
+  {
+   "id": "digit_0",
+   "of": "digit",
+   "number": 0,
+   "text": "٠",
+   "file": "digit-0.svg",
+   "view_box": [
+    1.693,
+    1.779
+   ],
+   "advance": 1.693,
+   "left_bearing": 0.0,
+   "baseline": 3.862,
+   "fill_rule": "evenodd",
+   "uses": 27,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  },
+  {
+   "id": "digit_1",
+   "of": "digit",
+   "number": 1,
+   "text": "١",
+   "file": "digit-1.svg",
+   "view_box": [
+    2.226,
+    6.975
+   ],
+   "advance": 2.226,
+   "left_bearing": 0.0,
+   "baseline": 6.968,
+   "fill_rule": "evenodd",
+   "uses": 75,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  },
+  {
+   "id": "digit_2",
+   "of": "digit",
+   "number": 2,
+   "text": "٢",
+   "file": "digit-2.svg",
+   "view_box": [
+    3.543,
+    7.102
+   ],
+   "advance": 3.543,
+   "left_bearing": 0.0,
+   "baseline": 6.981,
+   "fill_rule": "evenodd",
+   "uses": 76,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  },
+  {
+   "id": "digit_3",
+   "of": "digit",
+   "number": 3,
+   "text": "٣",
+   "file": "digit-3.svg",
+   "view_box": [
+    5.169,
+    6.993
+   ],
+   "advance": 5.169,
+   "left_bearing": 0.0,
+   "baseline": 6.79,
+   "fill_rule": "evenodd",
+   "uses": 67,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  },
+  {
+   "id": "digit_4",
+   "of": "digit",
+   "number": 4,
+   "text": "٤",
+   "file": "digit-4.svg",
+   "view_box": [
+    3.648,
+    6.616
+   ],
+   "advance": 3.648,
+   "left_bearing": 0.0,
+   "baseline": 6.645,
+   "fill_rule": "evenodd",
+   "uses": 66,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  },
+  {
+   "id": "digit_5",
+   "of": "digit",
+   "number": 5,
+   "text": "٥",
+   "file": "digit-5.svg",
+   "view_box": [
+    3.656,
+    5.741
+   ],
+   "advance": 3.656,
+   "left_bearing": 0.0,
+   "baseline": 6.147,
+   "fill_rule": "evenodd",
+   "uses": 64,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  },
+  {
+   "id": "digit_6",
+   "of": "digit",
+   "number": 6,
+   "text": "٦",
+   "file": "digit-6.svg",
+   "view_box": [
+    4.496,
+    6.981
+   ],
+   "advance": 4.496,
+   "left_bearing": 0.0,
+   "baseline": 7.001,
+   "fill_rule": "evenodd",
+   "uses": 30,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  },
+  {
+   "id": "digit_7",
+   "of": "digit",
+   "number": 7,
+   "text": "٧",
+   "file": "digit-7.svg",
+   "view_box": [
+    4.946,
+    6.695
+   ],
+   "advance": 4.946,
+   "left_bearing": 0.0,
+   "baseline": 6.827,
+   "fill_rule": "evenodd",
+   "uses": 27,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  },
+  {
+   "id": "digit_8",
+   "of": "digit",
+   "number": 8,
+   "text": "٨",
+   "file": "digit-8.svg",
+   "view_box": [
+    4.766,
+    6.606
+   ],
+   "advance": 4.766,
+   "left_bearing": 0.0,
+   "baseline": 6.695,
+   "fill_rule": "evenodd",
+   "uses": 23,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have; the photographs have it only at the smaller size of the field of hizb 28: enlarged to the size of this print's numbers"
+  },
+  {
+   "id": "digit_9",
+   "of": "digit",
+   "number": 9,
+   "text": "٩",
+   "file": "digit-9.svg",
+   "view_box": [
+    3.777,
+    7.228
+   ],
+   "advance": 3.777,
+   "left_bearing": 0.0,
+   "baseline": 7.0,
+   "fill_rule": "evenodd",
+   "uses": 26,
+   "note": "drawn by Quran.ws from photographs of a blue printing of the same writing (not distributed), repeated fields averaged, as curves close to the ink; laid on this print as this print sets it, at the ink weight measured from its own scans; turned to the angle that the many copies of this print have"
+  }
+ ]
+}

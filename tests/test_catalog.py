@@ -30,8 +30,23 @@ def test_label_sets_follow_the_contract():
 
 
 def test_every_surah_that_has_a_running_head_is_there():
-    """Surah 1 fills an opening page, which has no running head in any of the prints."""
+    """Surah 1 fills an opening page, which has no running head in any of the prints. A print with a few heads
+    of its own lists that set before the one it shares: together they have every surah."""
+    every = {"surah": set(range(2, 115)), "juz": set(range(1, 31)), "hizb": set(range(1, 61))}
+    heads, partial = {}, set()
     for label_set in CATALOG["label_sets"]:
+        if label_set["type"] == "running-heads":
+            labels = json.loads((ROOT / label_set["index"]).read_text())["labels"]
+            heads[label_set["id"]] = {(label["of"], label["number"]) for label in labels if label["of"] in every}
+    for layout in CATALOG["label_layouts"].values():
+        *own, shared = layout["sets"]["running-heads"]
+        partial.update(own)
+        have = set().union(heads[shared], *(heads[name] for name in own))
+        assert {n for of, n in have if of == "surah"} == every["surah"]
+        assert every["juz"] <= {n for of, n in have if of == "juz"} or every["hizb"] <= {n for of, n in have if of == "hizb"}
+    for label_set in CATALOG["label_sets"]:
+        if label_set["id"] in partial:
+            continue
         labels = json.loads((ROOT / label_set["index"]).read_text())["labels"]
         numbers = {of: [label.get("number") for label in labels if label["of"] == of] for of in label_set["kinds"]}
         if label_set["type"] == "running-heads":

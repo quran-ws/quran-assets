@@ -159,7 +159,9 @@ def ayah_marker(job):
     mark = read_slices(job)
     x0, y0, x1, y1 = pieces.extent(mark["mark"])
     edge = (y1 - y0) * MARKER_EDGE / (1 - 2 * MARKER_EDGE)
-    return Finished(mark["mark"], (x0 - edge, y0 - edge, x1 - x0 + 2 * edge, y1 - y0 + 2 * edge),
+    # `box`: a marker that takes the place of a traced one keeps its box, so an app sees no shift
+    box = job["drawing"].get("box") or (x0 - edge, y0 - edge, x1 - x0 + 2 * edge, y1 - y0 + 2 * edge)
+    return Finished(mark["mark"], tuple(box),
                     [("ayah-number", *job["drawing"]["slot"])])
 
 

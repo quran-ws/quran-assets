@@ -13,7 +13,49 @@
   "jobs": [
     {
       "mushaf": "qalun-kfgqpc-1441",
-      "page": 607
+      "drawing": {
+        "pieces": [
+          "end",
+          "bar"
+        ],
+        "end": 400.0,
+        "length": 1256.14,
+        "slot": [
+          366.0,
+          -57.9,
+          524.14,
+          116.2
+        ]
+      },
+      "solid": {
+        "line": [
+          12
+        ],
+        "mono": [
+          6,
+          11,
+          12
+        ]
+      },
+      "one_outline": true,
+      "provenance": {
+        "mushaf": "qalun-kfgqpc-1441",
+        "riwayah": "Qalun 'an Nafi'",
+        "file": "qalon.pdf",
+        "sha256": "cbbb52b2a195fd43f9e8ac167a8e9a4173593e9b3dc22a83298550be27aef8de",
+        "url": "https://dn760102.eu.archive.org/0/items/quran-qalon/%D9%85%D8%B5%D8%AD%D9%81%20%D9%82%D8%A7%D9%84%D9%88%D9%86.pdf",
+        "archive_item": "quran-qalon",
+        "archive_url": "https://archive.org/details/quran-qalon",
+        "pdf_page": 607,
+        "crop_box_px": [
+          341,
+          300,
+          1348,
+          416
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 3
+      }
     },
     {
       "mushaf": "hafs-kfgqpc-1440-large",
@@ -34,7 +76,50 @@
     },
     {
       "mushaf": "warsh-kfgqpc-1440",
-      "page": 607
+      "drawing": {
+        "pieces": [
+          "end",
+          "bar"
+        ],
+        "end": 400.0,
+        "length": 1256.14,
+        "slot": [
+          366.0,
+          -57.9,
+          524.14,
+          116.2
+        ]
+      },
+      "solid": {
+        "line": [
+          12
+        ],
+        "mono": [
+          6,
+          11,
+          12
+        ]
+      },
+      "one_outline": true,
+      "provenance": {
+        "mushaf": "warsh-kfgqpc-1440",
+        "riwayah": "Warsh 'an Nafi'",
+        "file": "warsh.pdf",
+        "sha256": "f33a6e55530548d9cbf7e0ab6d8154ba46eea12d227208ce849915b808850074",
+        "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/warsh39-1.pdf",
+        "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/warsh39-1/warsh39-1.pdf",
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 607,
+        "crop_box_px": [
+          341,
+          300,
+          1348,
+          416
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 3
+      }
     },
     {
       "mushaf": "hafs-kfgqpc-1443-premium",
@@ -46,7 +131,53 @@
     },
     {
       "mushaf": "duri-kfgqpc-1443",
-      "page": 607
+      "drawing": {
+        "pieces": [
+          "end",
+          "bar"
+        ],
+        "end": 461.0,
+        "length": 1247.38,
+        "slot": [
+          426.59,
+          -55.4,
+          394.21,
+          111.0
+        ]
+      },
+      "solid": {
+        "line": [
+          12
+        ],
+        "mono": [
+          5,
+          6,
+          12,
+          11,
+          10
+        ]
+      },
+      "provenance": {
+        "mushaf": "duri-kfgqpc-1443",
+        "riwayah": "al-Duri 'an Abi 'Amr",
+        "file": "douri.pdf",
+        "sha256": "918f24f92104407712224ebb0f3172f8c18f33dbddd1db85d16c3705e4644ea0",
+        "url": "https://qurancomplex.gov.sa/wp-content/uploads/isdarat/qiraat/douri-1.pdf",
+        "url_mirror": "https://cdn.quran.ws/KFGQPC/resources/quran-qiraat/douri-1/douri-1.pdf",
+        "archive_item": null,
+        "archive_url": null,
+        "pdf_page": 607,
+        "crop_box_px": [
+          359,
+          282,
+          1359,
+          398
+        ],
+        "occurrence": 0,
+        "occurrences_on_page": 3,
+        "extracted": "2026-09-10T02:10:12+0300"
+      },
+      "one_outline": true
     },
     {
       "mushaf": "shubah-kfgqpc-1442",
@@ -253,9 +384,9 @@
         "end": 461.0,
         "length": 1245.21,
         "slot": [
-          394.3,
+          425.5,
           -55.4,
-          456.6,
+          394.21,
           111.0
         ]
       },
@@ -267,7 +398,8 @@
           5,
           6,
           12,
-          11
+          11,
+          10
         ]
       },
       "provenance": {
