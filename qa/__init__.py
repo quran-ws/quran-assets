@@ -17,7 +17,8 @@ SOURCES = Path(os.environ.get("QA_SOURCES_DIR", ROOT / "sources"))  # mushaf PDF
 
 # `<type>` in assets/<type>/<style> for each job's asset name, and back.
 TYPE_DIR = {"surah-header": "surah-headers", "page-frame": "page-frames", "margin-frame": "margin-frames", "ayah-marker": "ayah-markers", "opening-frame": "opening-frames",
-            "title-page": "title-pages", "cover": "covers", "end-piece": "end-pieces", "back-matter": "back-matter"}
+            "title-page": "title-pages", "cover": "covers", "end-piece": "end-pieces", "back-matter": "back-matter",
+            "sided-page-number-frame": "sided-page-number-frames", "page-number-frame": "page-number-frames"}
 ASSET_OF_TYPE = {v: k for k, v in TYPE_DIR.items()}
 
 # One naming standard for every asset, both lineages: `<lineage>-<name>`. The two lineages

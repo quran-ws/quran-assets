@@ -1,0 +1,77 @@
+{
+  "mushaf": "hafs-kfgqpc-1405-coloured",
+  "asset": "sided-page-number-frame",
+  "page": 1,
+  "source": "003.jpg (600 dpi scan of page 375 of the coloured print, not distributed)",
+  "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+  "generated": "2027-01-01 14:32",
+  "provenance": {
+    "mushaf": "hafs-kfgqpc-1405-coloured",
+    "riwayah": "Hafs 'an 'Asim (Madinah, 1405 AH)",
+    "file": "003.jpg (600 dpi scan of page 375 of the coloured print, not distributed)",
+    "sha256": "554ad48190ea8acfbeff77439641fcbab814f638674eca87a1ac2bf99d270858",
+    "url": null,
+    "url_mirror": null,
+    "archive_item": null,
+    "archive_url": null,
+    "pdf_page": 1,
+    "crop_box_px": [
+      1035,
+      912,
+      1225,
+      1126
+    ],
+    "occurrence": 0,
+    "occurrences_on_page": 23,
+    "pipeline": "quran-assets 5140726",
+    "note": "Composed by Mobin (mobin.app) from the ayah marker; this drawing is not a printed form. The upper ornament of the marker is on the outer side of the page."
+  },
+  "more_sources": [],
+  "symmetry": {
+    "folds": 1
+  },
+  "stroke_widths_px": [],
+  "viewBox": "0 0 233.9609 100",
+  "slot": "62.7278 29.16 108.5053 41.6799",
+  "slots": [
+    {
+      "role": "page-number",
+      "x": 62.7278,
+      "y": 29.16,
+      "w": 108.5053,
+      "h": 41.6799,
+      "page": 1
+    },
+    {
+      "role": "page-number",
+      "x": 62.7278,
+      "y": 29.16,
+      "w": 108.5053,
+      "h": 41.6799,
+      "page": 2
+    }
+  ],
+  "palette": [
+    {
+      "class": "slot",
+      "hex": "none",
+      "paths": 1
+    },
+    {
+      "class": "line",
+      "hex": "#4a4241",
+      "paths": 1
+    },
+    {
+      "class": "c1",
+      "hex": "#3e9eb5",
+      "paths": 1
+    },
+    {
+      "class": "c2",
+      "hex": "#b4905a",
+      "paths": 1
+    }
+  ],
+  "mono_paths": 1
+}

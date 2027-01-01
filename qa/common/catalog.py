@@ -11,7 +11,8 @@ from pathlib import Path
 from qa import ROOT, PKG, split_style
 
 SLOT_ROLE = {"surah-headers": "surah-name", "page-frames": "text-area", "margin-frames": "margin-mark", "ayah-markers": "ayah-number", "opening-frames": "text-area",
-             "title-pages": "text-area", "covers": "text-area", "end-pieces": "text-area", "back-matter": "text-area"}
+             "title-pages": "text-area", "covers": "text-area", "end-pieces": "text-area", "back-matter": "text-area",
+             "sided-page-number-frames": "page-number", "page-number-frames": "page-number"}
 LICENSES = {k: v for k, v in json.loads((PKG / "licenses.json").read_text()).items() if not k.startswith("_")}
 
 

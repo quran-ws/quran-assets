@@ -19,7 +19,8 @@ The file `assets/<kind>/<mushaf id>/<file>` of the package, and of `catalog.json
 of the release.
 
 The kinds, in order: `surah-headers`, `page-frames`, `margin-frames`, `ayah-markers`,
-`opening-frames`, `title-pages`, `covers`, `end-pieces`, `back-matter`, then the label sets
+`opening-frames`, `title-pages`, `covers`, `end-pieces`, `back-matter`,
+`sided-page-number-frames`, `page-number-frames`, then the label sets
 `running-heads`, `page-numbers`, `margin-marks`, `margin-medallions`, `surah-names`, `ayah-numbers`,
 `basmalas`, `text-signs`. A mushaf has only some of them. The ids that start with `font-` are the
 ayah markers of fonts. They have no zips.

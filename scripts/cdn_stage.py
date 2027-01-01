@@ -28,7 +28,7 @@ from pathlib import Path
 HOST = "https://cdn.quran.ws/assets"
 # the order of the catalog, then of the label sets; the engine's ornament files use the same names and order
 KINDS = ["surah-headers", "page-frames", "margin-frames", "ayah-markers", "opening-frames", "title-pages",
-         "covers", "end-pieces", "back-matter", "running-heads", "page-numbers", "margin-marks",
+         "covers", "end-pieces", "back-matter", "sided-page-number-frames", "page-number-frames", "running-heads", "page-numbers", "margin-marks",
          "margin-medallions", "surah-names", "ayah-numbers", "basmalas", "text-signs"]
 VARIANTS = ("color", "grey", "mono", "line")
 PRIVATE = re.compile(rb"/home/|/mnt/|/media/|/Users/|BEGIN [A-Z ]*PRIVATE KEY")
