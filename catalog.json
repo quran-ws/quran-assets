@@ -5569,38 +5569,37 @@
           "hex": "none"
         },
         {
-          "name": "c1",
-          "hex": "#ffffff"
-        },
-        {
-          "name": "c2",
-          "hex": "#eb8eba"
-        },
-        {
-          "name": "c3",
-          "hex": "#00649b"
+          "name": "ground",
+          "hex": "#e1e6ec"
         },
         {
           "name": "line",
-          "hex": "#303641",
-          "stroke": true
+          "hex": "#323235"
+        },
+        {
+          "name": "c1",
+          "hex": "#e98db7"
+        },
+        {
+          "name": "c2",
+          "hex": "#00659c"
         }
       ],
       "stroke_widths_px": [
-        1.73
+        1.58
       ],
       "slots": [
         {
           "role": "ayah-number",
-          "x": 13.2353,
-          "y": 23.1618,
-          "w": 46.3235,
-          "h": 54.0441,
-          "cx": 36.39705,
-          "cy": 50.18385
+          "x": 19.2574,
+          "y": 37.2133,
+          "w": 34.2794,
+          "h": 25.9412,
+          "cx": 36.3971,
+          "cy": 50.183899999999994
         }
       ],
-      "symmetry": 2,
+      "symmetry": 1,
       "sources": [
         {
           "kind": "mushaf-scan",
@@ -5620,7 +5619,6 @@
           ],
           "occurrence": 0,
           "occurrences_on_page": 6,
-          "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
           "extracted": "2026-09-10T02:05:54+0300"
         }
       ],
@@ -5630,7 +5628,7 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets 3011d73"
+      "pipeline_commit": "quran-assets 8f0826e"
     },
     {
       "id": "ayah-markers/shubah-kfgqpc-1442",
@@ -5843,46 +5841,37 @@
           "hex": "none"
         },
         {
-          "name": "c1",
-          "hex": "#ffffff"
-        },
-        {
-          "name": "c2",
-          "hex": "#eab2c4"
-        },
-        {
-          "name": "c3",
-          "hex": "#7acdfa"
-        },
-        {
-          "name": "c4",
-          "hex": "#d09eae"
-        },
-        {
-          "name": "c5",
-          "hex": "#6bb6e0"
+          "name": "ground",
+          "hex": "#faeff2"
         },
         {
           "name": "line",
-          "hex": "#3d3c40",
-          "stroke": true
+          "hex": "#323235"
+        },
+        {
+          "name": "c1",
+          "hex": "#7ac7f4"
+        },
+        {
+          "name": "c2",
+          "hex": "#e8afbf"
         }
       ],
       "stroke_widths_px": [
-        1.46
+        1.54
       ],
       "slots": [
         {
           "role": "ayah-number",
-          "x": 12.9032,
-          "y": 22.5806,
-          "w": 46.2366,
-          "h": 54.8387,
-          "cx": 36.0215,
-          "cy": 49.99995
+          "x": 23.0753,
+          "y": 33.5483,
+          "w": 25.8925,
+          "h": 32.9032,
+          "cx": 36.02155,
+          "cy": 49.9999
         }
       ],
-      "symmetry": 2,
+      "symmetry": 1,
       "sources": [
         {
           "kind": "mushaf-scan",
@@ -5903,7 +5892,6 @@
           ],
           "occurrence": 0,
           "occurrences_on_page": 7,
-          "pipeline_sha256": "cb8d14caa65815e6eb7c1ba1137bdbc9c5f4ed1c90b89aad7ee822a28981c3e2",
           "extracted": "2026-09-10T02:05:56+0300"
         }
       ],
@@ -5913,7 +5901,7 @@
         "attribution": "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex. Name the Complex and the mushaf (both in each asset's `sources`).",
         "note": "The Complex permits all use except printing inside Saudi Arabia. Its published usage rights also rule out the import of printed mushafs into the Kingdom for sale. The evidence is in sources/licenses/, one file per mushaf."
       },
-      "pipeline_commit": "quran-assets 3011d73"
+      "pipeline_commit": "quran-assets 8f0826e"
     },
     {
       "id": "back-matter/hafs-kfgqpc-1414",
